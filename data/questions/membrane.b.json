@@ -1,0 +1,1065 @@
+{
+  "argomento": "membrane",
+  "titolo": "Membrane e trasporto (secondo blocco)",
+  "domande": [
+    {
+      "id": "mem-027",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione su steroidi e steroli è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Gli steroidi hanno quattro anelli aromatici",
+          "spiegazione": "Errata: gli anelli sono condensati e non aromatici."
+        },
+        {
+          "id": "B",
+          "testo": "Gli steroli sono privi di gruppi ossidrilici",
+          "spiegazione": "Errata: hanno un –OH in C3."
+        },
+        {
+          "id": "C",
+          "testo": "Il nucleo steroideo ha 4 anelli a 6 atomi di C",
+          "spiegazione": "Errata: 3 anelli a 6 C e 1 a 5 C."
+        },
+        {
+          "id": "D",
+          "testo": "Gli steroidi contengono acidi grassi esterificati",
+          "spiegazione": "Errata: sono lipidi non saponificabili."
+        },
+        {
+          "id": "E",
+          "testo": "Gli steroidi hanno come struttura base il ciclopentanoperidrofenantrene (4 anelli condensati non aromatici, 17 C); gli steroli sono steroidi con un gruppo alcolico (–OH in C3)",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Gli steroidi hanno come struttura base il ciclopentanoperidrofenantrene: 4 anelli condensati e non aromatici (3 a 6 atomi di C e 1 a 5), per un totale di 17 C. Gli steroli sono un sottogruppo di steroidi con un gruppo alcolico: possiedono il nucleo steroideo, una catena idrocarburica variabile legata al C17, un –OH legato al C3 e un doppio legame nel nucleo.",
+      "pagine": [
+        622,
+        623
+      ]
+    },
+    {
+      "id": "mem-028",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale descrizione della struttura del colesterolo è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "27 atomi di C, un –OH in C3, un doppio legame tra C5 e C6, una catena alifatica di 8 C legata al C17 e due metili (C18 su C13, C19 su C10)",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "17 atomi di C e nessun doppio legame",
+          "spiegazione": "Errata: 17 C è il solo nucleo steroideo; il colesterolo ne ha 27 e un doppio legame."
+        },
+        {
+          "id": "C",
+          "testo": "Un gruppo carbossilico in C3",
+          "spiegazione": "Errata: in C3 c'è un ossidrile."
+        },
+        {
+          "id": "D",
+          "testo": "Una catena alifatica legata al C3",
+          "spiegazione": "Errata: la catena è legata al C17."
+        },
+        {
+          "id": "E",
+          "testo": "Due gruppi ossidrilici, in C3 e C17",
+          "spiegazione": "Errata: l'unico gruppo polare è l'–OH in C3."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il colesterolo, principale sterolo dei tessuti animali, ha 27 atomi di C: un –OH in C3 (unico gruppo polare, esterificabile con un acido grasso), un doppio legame tra C5 e C6, una catena alifatica di 8 C legata al C17, un metile legato al C10 (C19) e uno al C13 (C18). È una molecola anfipatica, con la parte polare (–OH) e il resto altamente idrofobico.",
+      "pagine": [
+        622,
+        624
+      ]
+    },
+    {
+      "id": "mem-029",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il colesterolo endogeno è sintetizzato in quantità inversamente proporzionale a quello introdotto con la dieta. Quale conseguenza ha per una dieta molto povera di colesterolo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La colesterolemia scende a zero",
+          "spiegazione": "Errata: la sintesi endogena compensa."
+        },
+        {
+          "id": "B",
+          "testo": "La sintesi endogena si blocca",
+          "spiegazione": "Errata: aumenta."
+        },
+        {
+          "id": "C",
+          "testo": "La sintesi endogena (soprattutto epatica) aumenta, compensando in parte il minor apporto",
+          "spiegazione": "Corretta: è la conseguenza della relazione inversa."
+        },
+        {
+          "id": "D",
+          "testo": "Il colesterolo viene sostituito dai trigliceridi nelle membrane",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Non ha alcun effetto sulla sintesi",
+          "spiegazione": "Errata: la sintesi è regolata dall'apporto."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il colesterolo ha origine esogena (dieta, raccomandata < 300 mg/die) ed endogena: la biosintesi, soprattutto epatica, è inversamente proporzionale alla quota introdotta con la dieta. Con una dieta povera di colesterolo la sintesi endogena aumenta e compensa in parte il minor apporto. Lo stesso principio spiega perché i fitosteroli riducono la colesterolemia solo di circa il 10%.",
+      "pagine": [
+        624,
+        630
+      ]
+    },
+    {
+      "id": "mem-030",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Da quale precursore comune derivano tutti gli steroli, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Dall'acido palmitico",
+          "spiegazione": "Errata: non è il precursore indicato."
+        },
+        {
+          "id": "B",
+          "testo": "Dal glicerolo",
+          "spiegazione": "Errata: è lo scheletro dei gliceridi."
+        },
+        {
+          "id": "C",
+          "testo": "Dalla sfingosina",
+          "spiegazione": "Errata: è lo scheletro degli sfingolipidi."
+        },
+        {
+          "id": "D",
+          "testo": "Dallo squalene, triterpene di 6 unità isopreniche, che ciclizza formando lanosterolo",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Dall'acido arachidonico",
+          "spiegazione": "Errata: è il precursore degli eicosanoidi."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Tutti gli steroli derivano dallo squalene, idrocarburo triterpenico costituito da 6 unità isopreniche condensate testa-coda, che tende facilmente a ciclizzare formando lanosterolo; da questo deriva il colesterolo nei tessuti animali. Nello schema del destino dei lipidi: acetil-CoA → HMG-CoA → steroli.",
+      "pagine": [
+        581,
+        625
+      ]
+    },
+    {
+      "id": "mem-031",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti NON è una molecola derivata dal colesterolo, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Cortisolo e aldosterone (ormoni corticosurrenalici)",
+          "spiegazione": "Errata come risposta: derivano dal colesterolo."
+        },
+        {
+          "id": "B",
+          "testo": "Vitamina D (via 7-deidrocolesterolo)",
+          "spiegazione": "Errata come risposta: deriva dal colesterolo."
+        },
+        {
+          "id": "C",
+          "testo": "Prostaglandine",
+          "spiegazione": "Corretta come risposta: derivano dall'acido arachidonico."
+        },
+        {
+          "id": "D",
+          "testo": "Acidi biliari (colico e chenodesossicolico)",
+          "spiegazione": "Errata come risposta: derivano dal colesterolo."
+        },
+        {
+          "id": "E",
+          "testo": "Testosterone, estrogeni e progesterone",
+          "spiegazione": "Errata come risposta: derivano dal colesterolo."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il colesterolo è componente delle membrane cellulari ed è precursore di: ormoni corticosurrenalici (corticosterone, glucocorticoide; aldosterone, mineralcorticoide), androgeni (testosterone), estrogeni (estrone, estriolo, estradiolo), progestinici (progesterone), acidi biliari (colico e chenodesossicolico) e vitamina D (via 7-deidrocolesterolo). Le prostaglandine derivano dall'acido arachidonico.",
+      "pagine": [
+        626,
+        627
+      ]
+    },
+    {
+      "id": "mem-032",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono i fitosteroli più frequenti negli alimenti e in quali proporzioni?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Colesterolo 65%, lanosterolo 30%, squalene 3%",
+          "spiegazione": "Errata: non sono fitosteroli."
+        },
+        {
+          "id": "B",
+          "testo": "Sitosterolo circa 65%, campesterolo circa 30%, stigmasterolo circa 3%",
+          "spiegazione": "Corretta: sono i valori indicati nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Stigmasterolo 65%, sitosterolo 3%",
+          "spiegazione": "Errata: le proporzioni sono invertite."
+        },
+        {
+          "id": "D",
+          "testo": "Ergosterolo 90%",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Un unico tipo di fitosterolo",
+          "spiegazione": "Errata: ne esistono circa 200 tipi."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I fitosteroli sono steroli vegetali (circa 200 tipi) con struttura molto simile al colesterolo, che cambia nella catena alchilica legata al C17. Sitosterolo, campesterolo e stigmasterolo sono i più frequenti negli alimenti: circa 65, 30 e 3% dei fitosteroli assunti. Fonti: oli vegetali spremuti a freddo, segale e cereali, frutta secca, broccoli, cavolini di Bruxelles, cavolfiori, olive, alimenti funzionali addizionati.",
+      "pagine": [
+        628,
+        629
+      ]
+    },
+    {
+      "id": "mem-033",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Qual è il primo meccanismo con cui i fitosteroli riducono la colesterolemia, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Inibiscono la sintesi epatica di colesterolo",
+          "spiegazione": "Errata: la sintesi epatica anzi aumenta per compenso."
+        },
+        {
+          "id": "B",
+          "testo": "Degradano il colesterolo a CO₂",
+          "spiegazione": "Errata: il colesterolo non ha vie cataboliche."
+        },
+        {
+          "id": "C",
+          "testo": "Per l'analogia strutturale con il colesterolo competono con esso per l'assorbimento intestinale (e a livello enzimatico), riducendone l'assorbimento",
+          "spiegazione": "Corretta: è il primo meccanismo indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Aumentano la secrezione di lipasi pancreatica",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Si legano all'emoglobina",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "1) Le analogie strutturali tra fitosteroli e colesterolo determinano una competizione nel meccanismo di assorbimento intestinale (e anche a livello enzimatico): se viene assorbito l'uno, è rallentato l'assorbimento dell'altro. I fitosteroli esercitano quindi un ruolo inibitore dell'assorbimento del colesterolo (analogo a quello della fibra vegetale). 2) Il secondo meccanismo coinvolge LXR e i trasportatori ABCG5/ABCG8.",
+      "pagine": [
+        628,
+        630
+      ]
+    },
+    {
+      "id": "mem-034",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Qual è il ruolo del recettore LXR e dei trasportatori ABCG5/ABCG8 nell'effetto dei fitosteroli?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "LXR inibisce ABCG5/ABCG8, aumentando l'assorbimento",
+          "spiegazione": "Errata: LXR ne induce l'espressione."
+        },
+        {
+          "id": "B",
+          "testo": "ABCG5/ABCG8 sono canali per il cloruro",
+          "spiegazione": "Errata: il canale ABC per il cloruro è il CFTR."
+        },
+        {
+          "id": "C",
+          "testo": "LXR è un enzima che degrada il colesterolo",
+          "spiegazione": "Errata: è un recettore nucleare/fattore di trascrizione."
+        },
+        {
+          "id": "D",
+          "testo": "ABCG5/ABCG8 importano colesterolo nell'enterocita",
+          "spiegazione": "Errata: lo pompano fuori dalle cellule."
+        },
+        {
+          "id": "E",
+          "testo": "Gli ossisteroli attivano LXR, fattore di trascrizione per ABCG5 e ABCG8, che pompano colesterolo e fitosteroli fuori dalle cellule aumentandone l'escrezione biliare e intestinale",
+          "spiegazione": "Corretta: è il secondo meccanismo descritto nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "2) Secondo meccanismo: composti ossidati del colesterolo (ossisteroli) attivano il recettore epatico LXR (Liver X Receptor), che funge da fattore di trascrizione per i geni dei trasportatori ABCG5 e ABCG8, che pompano colesterolo e fitosteroli fuori dalle cellule, aumentando l'escrezione biliare e intestinale. Le cellule epatiche che ricevono meno colesterolo ne aumentano la sintesi endogena e richiamano quello circolante: la riduzione della colesterolemia è parzialmente compensata, fino a circa il 10%.",
+      "pagine": [
+        630
+      ]
+    },
+    {
+      "id": "mem-035",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Un paziente ha colesterolo LDL di 160 mg/dl. Assumendo la riduzione massima indicata nelle slide per i fitosteroli (circa 10%), quale valore ci si può aspettare?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 16 mg/dl",
+          "spiegazione": "Errata: 16 è la riduzione, non il valore finale."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 144 mg/dl",
+          "spiegazione": "Corretta: 160 − 10% (16) = 144 mg/dl."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 100 mg/dl",
+          "spiegazione": "Errata: corrisponde a una riduzione di circa il 37%."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 150 mg/dl",
+          "spiegazione": "Errata: corrisponde a una riduzione di circa il 6%."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 176 mg/dl",
+          "spiegazione": "Errata: i fitosteroli riducono, non aumentano."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le slide indicano che l'effetto ipocolesterolemizzante dei fitosteroli, parzialmente compensato dall'aumento della sintesi endogena epatica, porta a una riduzione dei valori ematici fino a circa il 10%. 160 × 0,10 = 16; 160 − 16 = 144 mg/dl. Il calcolo applica solo la percentuale indicata nelle slide.",
+      "pagine": [
+        630
+      ]
+    },
+    {
+      "id": "mem-036",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché il colesterolo, inserito tra i fosfolipidi, riduce la fluidità della membrana a temperatura ambiente?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché forma legami covalenti con i fosfolipidi",
+          "spiegazione": "Errata: le interazioni sono non covalenti."
+        },
+        {
+          "id": "B",
+          "testo": "Perché è carico negativamente",
+          "spiegazione": "Errata: il colesterolo non è carico."
+        },
+        {
+          "id": "C",
+          "testo": "Perché sostituisce le proteine",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il suo nucleo steroideo planare e rigido interagisce con le catene alifatiche dei fosfolipidi, limitandone il movimento",
+          "spiegazione": "Corretta: è la spiegazione strutturale delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Perché introduce doppi legami cis nelle catene",
+          "spiegazione": "Errata: non modifica le catene dei fosfolipidi."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il colesterolo si intercala tra i fosfolipidi: il nucleo steroideo, planare e relativamente rigido, è a contatto con le catene alifatiche, mentre l'–OH in C3 è vicino alle teste polari. La rigidità della struttura limita il movimento delle code: a temperatura ambiente conferisce rigidità e riduce la fluidità (mentre a basse temperature impedisce la cristallizzazione).",
+      "pagine": [
+        606,
+        607,
+        622,
+        624
+      ]
+    },
+    {
+      "id": "mem-037",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale quota dell'energia metabolica della cellula eucariotica è impiegata nel trasporto di membrana, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 5%",
+          "spiegazione": "Errata: la quota indicata è molto più alta."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 20%",
+          "spiegazione": "Errata: 20% è la quota spesa dalla sola pompa Na⁺/K⁺ a riposo."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 95%",
+          "spiegazione": "Errata: non è il valore indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 65%",
+          "spiegazione": "Corretta: è il valore indicato per il trasporto attivo di membrana."
+        },
+        {
+          "id": "E",
+          "testo": "Nessuna energia",
+          "spiegazione": "Errata: il trasporto attivo richiede energia."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le membrane biologiche non sono barriere impermeabili (la cellula è un sistema aperto), ma la loro permeabilità è altamente selettiva. Circa il 65% dell'energia metabolica a disposizione della cellula eucariotica è impiegata nel trasporto di membrana (trasporto attivo); la sola pompa Na⁺/K⁺ consuma circa il 20% dell'energia di una cellula a riposo.",
+      "pagine": [
+        632,
+        651
+      ]
+    },
+    {
+      "id": "mem-038",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti molecole attraversa il doppio strato lipidico per diffusione semplice?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Glucosio",
+          "spiegazione": "Errata: è una grande molecola polare e richiede un trasportatore."
+        },
+        {
+          "id": "B",
+          "testo": "O₂",
+          "spiegazione": "Corretta: è una piccola molecola idrofobica che diffonde liberamente."
+        },
+        {
+          "id": "C",
+          "testo": "Na⁺",
+          "spiegazione": "Errata: gli ioni richiedono proteine di membrana."
+        },
+        {
+          "id": "D",
+          "testo": "Amminoacidi",
+          "spiegazione": "Errata: richiedono trasportatori."
+        },
+        {
+          "id": "E",
+          "testo": "Nucleotidi",
+          "spiegazione": "Errata: sono grandi molecole polari."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Piccole molecole idrofobiche (O₂, CO₂, N₂, benzene) e piccole molecole polari prive di carica (H₂O, glicerolo, etanolo) attraversano il doppio strato per diffusione semplice: non richiede proteine né energia, segue il gradiente e procede fino all'equilibrio. Grandi molecole polari (glucosio, amminoacidi, nucleotidi) e ioni (H⁺, K⁺, Na⁺, Mg²⁺, Ca²⁺, HCO₃⁻, Cl⁻) richiedono proteine di membrana (trasporto passivo mediato o attivo).",
+      "pagine": [
+        633,
+        641
+      ]
+    },
+    {
+      "id": "mem-039",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione distingue correttamente trasporti passivi e attivi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "I passivi richiedono ATP",
+          "spiegazione": "Errata: non richiedono energia."
+        },
+        {
+          "id": "B",
+          "testo": "Gli attivi sono equilibranti",
+          "spiegazione": "Errata: sono disequilibranti."
+        },
+        {
+          "id": "C",
+          "testo": "Gli attivi muovono i soluti secondo gradiente",
+          "spiegazione": "Errata: li muovono contro gradiente."
+        },
+        {
+          "id": "D",
+          "testo": "I passivi sono spontanei ed equilibranti (soluti secondo gradiente); gli attivi richiedono energia, spostano soluti contro gradiente, sono disequilibranti e non spontanei",
+          "spiegazione": "Corretta: è la distinzione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "I passivi non usano mai proteine",
+          "spiegazione": "Errata: la diffusione facilitata usa proteine."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Trasporti passivi: la cellula non fornisce energia, i soluti si muovono secondo gradiente; sono spontanei ed equilibranti (i soluti tendono a distribuirsi uniformemente). Trasporti attivi: l'organismo spende energia metabolica perché il soluto si muove contro gradiente; sono disequilibranti (accumulano il soluto in uno dei due ambienti) e non spontanei.",
+      "pagine": [
+        635,
+        647
+      ]
+    },
+    {
+      "id": "mem-040",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale dei seguenti NON è un fattore che influenza la velocità di diffusione attraverso le membrane, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Quantità di ATP intracellulare",
+          "spiegazione": "Corretta come risposta: la diffusione è passiva e non dipende dall'ATP."
+        },
+        {
+          "id": "B",
+          "testo": "Solubilità nei lipidi",
+          "spiegazione": "Errata come risposta: è un fattore elencato."
+        },
+        {
+          "id": "C",
+          "testo": "Dimensione molecolare",
+          "spiegazione": "Errata come risposta: è un fattore elencato."
+        },
+        {
+          "id": "D",
+          "testo": "Gradiente di concentrazione",
+          "spiegazione": "Errata come risposta: è un fattore elencato."
+        },
+        {
+          "id": "E",
+          "testo": "Spessore e area di superficie della membrana",
+          "spiegazione": "Errata come risposta: sono fattori elencati."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Fattori che influenzano la velocità di diffusione attraverso una membrana: solubilità nei lipidi, dimensione molecolare, spessore della membrana, gradiente di concentrazione, area di superficie della membrana, composizione dello strato lipidico. La diffusione è un trasporto passivo e non richiede energia metabolica (ATP).",
+      "pagine": [
+        639
+      ]
+    },
+    {
+      "id": "mem-041",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla diffusione facilitata è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Avviene contro gradiente usando ATP",
+          "spiegazione": "Errata: avviene secondo gradiente, senza ATP."
+        },
+        {
+          "id": "B",
+          "testo": "Le molecole diffondono secondo gradiente ma necessitano di proteine: trasportatrici (cambiamento conformazionale) o canale (pori per ioni e piccole molecole polari)",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Riguarda solo O₂ e CO₂",
+          "spiegazione": "Errata: questi usano la diffusione semplice."
+        },
+        {
+          "id": "D",
+          "testo": "Non è saturabile",
+          "spiegazione": "Errata: i trasportatori (es. GLUT) sono saturabili."
+        },
+        {
+          "id": "E",
+          "testo": "Richiede sempre un gradiente di Na⁺",
+          "spiegazione": "Errata: questo è il trasporto attivo secondario."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nella diffusione facilitata le molecole diffondono secondo gradiente ma, per la loro struttura chimica (ioni, piccole molecole cariche, molecole polari come zuccheri e amminoacidi), non possono attraversare liberamente il doppio strato. Il trasporto è mediato da proteine trasportatrici, che traslocano la sostanza con un cambiamento conformazionale, o da proteine canale, che formano pori per ioni o piccole molecole polari.",
+      "pagine": [
+        640,
+        642
+      ]
+    },
+    {
+      "id": "mem-042",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché il glucosio continua a entrare nella cellula tramite GLUT anche se il trasporto è passivo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il glucosio intracellulare viene continuamente metabolizzato, mantenendo il gradiente; se le concentrazioni interna ed esterna si eguagliassero, il trasporto si fermerebbe",
+          "spiegazione": "Corretta: è la spiegazione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il GLUT idrolizza ATP",
+          "spiegazione": "Errata: il GLUT media un trasporto passivo."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il GLUT è accoppiato al Na⁺",
+          "spiegazione": "Errata: è l'SGLT a essere accoppiato al Na⁺."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il trasportatore non è saturabile",
+          "spiegazione": "Errata: i GLUT sono saturabili."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il glucosio è idrofobico",
+          "spiegazione": "Errata: è polare."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I GLUT mediano la diffusione facilitata del glucosio, secondo gradiente, e sono saturabili. Il glucosio entra costantemente perché all'interno viene continuamente metabolizzato (es. fosforilato a glucosio 6-fosfato), mantenendo bassa la concentrazione intracellulare; se le concentrazioni interna ed esterna fossero uguali il processo si fermerebbe.",
+      "pagine": [
+        645
+      ]
+    },
+    {
+      "id": "mem-043",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Secondo la tabella dei trasportatori del glucosio, quale associazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "GLUT4: tutti i tessuti, Km 1 mM, trasporto basale",
+          "spiegazione": "Errata: GLUT4 è di muscolo e tessuto adiposo (Km 5 mM)."
+        },
+        {
+          "id": "B",
+          "testo": "GLUT5: trasportatore principale del galattosio",
+          "spiegazione": "Errata: è principalmente un trasportatore di fruttosio."
+        },
+        {
+          "id": "C",
+          "testo": "GLUT2: fegato e cellule β pancreatiche, Km 15-20 mM; regola la secrezione di insulina e rimuove il glucosio in eccesso dal sangue",
+          "spiegazione": "Corretta: è la riga della tabella."
+        },
+        {
+          "id": "D",
+          "testo": "SGLT: sensibile all'insulina",
+          "spiegazione": "Errata: non è sensibile all'insulina."
+        },
+        {
+          "id": "E",
+          "testo": "GLUT1: solo nel fegato",
+          "spiegazione": "Errata: è presente in tutti i tessuti dei mammiferi."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Tabella: SGLT (tubuli renali, epiteli intestinali, membrana apicale): trasporto attivo secondario, assorbimento e riassorbimento del glucosio, non sensibile all'insulina. GLUT1 e GLUT3: tutti i tessuti, Km 1 mM, uptake basale. GLUT2: fegato e cellule β, Km 15-20 mM, regola l'insulina e rimuove il glucosio in eccesso. GLUT4: muscolo e tessuto adiposo, Km 5 mM, aumenta con l'allenamento di resistenza. GLUT5: intestino tenue, soprattutto fruttosio.",
+      "pagine": [
+        646
+      ]
+    },
+    {
+      "id": "mem-044",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il GLUT2 ha una Km di 15-20 mM, il GLUT1 di circa 1 mM. Con una glicemia di circa 5 mM, quale conseguenza funzionale ne deriva?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il GLUT2 è saturo e il GLUT1 no",
+          "spiegazione": "Errata: è il contrario."
+        },
+        {
+          "id": "B",
+          "testo": "Entrambi sono saturi",
+          "spiegazione": "Errata: il GLUT2, con Km alta, non è saturo."
+        },
+        {
+          "id": "C",
+          "testo": "La Km non influisce sul trasporto",
+          "spiegazione": "Errata: determina la saturazione a una data concentrazione."
+        },
+        {
+          "id": "D",
+          "testo": "Il GLUT2 funziona solo sotto insulina",
+          "spiegazione": "Errata: GLUT4 è quello regolato dall'insulina."
+        },
+        {
+          "id": "E",
+          "testo": "Il GLUT1 è quasi saturo e garantisce un uptake basale costante; il GLUT2 lavora lontano dalla saturazione, quindi il suo flusso varia proporzionalmente alla glicemia, permettendo a fegato e cellule β di «sentire» il glucosio",
+          "spiegazione": "Corretta: è la conseguenza delle diverse Km."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La Km è la concentrazione di substrato che dà metà della velocità massima. Con glicemia ~5 mM, il GLUT1 (Km ~1 mM) lavora vicino alla saturazione: uptake basale stabile. Il GLUT2 (Km 15-20 mM) lavora molto sotto la saturazione, quindi il flusso aumenta proporzionalmente alla glicemia: per questo nel pancreas partecipa alla regolazione dell'insulina e nel fegato rimuove il glucosio in eccesso dal sangue.",
+      "pagine": [
+        646
+      ]
+    },
+    {
+      "id": "mem-045",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Come regola l'ADH (vasopressina) il riassorbimento renale di acqua, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Agendo su proteine canale per l'acqua: in risposta all'aumento dell'osmolarità plasmatica (osmocettori, barocettori, volocettori ipotalamici) l'ADH aumenta il riassorbimento di acqua e concentra le urine, evitando la disidratazione",
+          "spiegazione": "Corretta: è quanto indicato nella slide sulle proteine canale."
+        },
+        {
+          "id": "B",
+          "testo": "Attivando una pompa ATP-dipendente per l'acqua",
+          "spiegazione": "Errata: l'acqua passa per proteine canale (trasporto passivo)."
+        },
+        {
+          "id": "C",
+          "testo": "Riducendo il riassorbimento di acqua quando l'osmolarità aumenta",
+          "spiegazione": "Errata: lo aumenta."
+        },
+        {
+          "id": "D",
+          "testo": "Agendo sulla pompa Na⁺/K⁺",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        },
+        {
+          "id": "E",
+          "testo": "È prodotto dal rene",
+          "spiegazione": "Errata: è prodotto dall'ipotalamo."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Tra le proteine canale ci sono quelle per l'acqua sotto il controllo dell'ADH (vasopressina o ormone antidiuretico, prodotto dall'ipotalamo). Quando aumenta l'osmolarità plasmatica (osmocettori, barocettori e volocettori ipotalamici → ADH + sete), l'ADH controlla il riassorbimento di acqua: concentrando le urine si evita la disidratazione.",
+      "pagine": [
+        644
+      ]
+    },
+    {
+      "id": "mem-046",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale esempio di diffusione facilitata tramite recettore-canale è riportato nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La pompa Na⁺/K⁺",
+          "spiegazione": "Errata: è un trasporto attivo primario."
+        },
+        {
+          "id": "B",
+          "testo": "L'SGLT1 intestinale",
+          "spiegazione": "Errata: è un trasporto attivo secondario."
+        },
+        {
+          "id": "C",
+          "testo": "La glicoproteina P",
+          "spiegazione": "Errata: è un trasportatore ABC attivo."
+        },
+        {
+          "id": "D",
+          "testo": "L'ATP sintasi",
+          "spiegazione": "Errata: è un'ATPasi F."
+        },
+        {
+          "id": "E",
+          "testo": "Canali ionici che si aprono in seguito allo stimolo dei neurotrasmettitori, a livello delle sinapsi",
+          "spiegazione": "Corretta: è l'esempio riportato."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Le proteine canale consentono il passaggio di ioni o piccole molecole polari secondo gradiente elettrochimico. L'esempio della diffusione facilitata tramite recettore-canale sono i canali ionici che si aprono in risposta ai neurotrasmettitori a livello delle sinapsi. Nello schema dei tipi di trasporto, il canale ionico può essere aperto da un ligando o da uno ione.",
+      "pagine": [
+        638,
+        643
+      ]
+    },
+    {
+      "id": "mem-047",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali caratteristiche ha la diffusione semplice di piccole molecole come CO₂ e glicerolo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Non richiede proteine né energia, segue il gradiente di concentrazione e procede fino all'equilibrio",
+          "spiegazione": "Corretta: sono le quattro caratteristiche elencate nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Richiede proteine di membrana e ATP",
+          "spiegazione": "Errata: non richiede né proteine né energia."
+        },
+        {
+          "id": "C",
+          "testo": "Procede contro gradiente",
+          "spiegazione": "Errata: segue il gradiente."
+        },
+        {
+          "id": "D",
+          "testo": "Accumula il soluto oltre l'equilibrio",
+          "spiegazione": "Errata: procede fino all'equilibrio."
+        },
+        {
+          "id": "E",
+          "testo": "È saturabile",
+          "spiegazione": "Errata: la saturabilità è tipica dei trasportatori."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il passaggio di piccole molecole idrofobiche (O₂, CO₂, N₂, benzene) e piccole molecole polari prive di carica (H₂O, glicerolo, etanolo) avviene per diffusione semplice: 1) non richiede proteine di membrana; 2) non richiede energia; 3) segue il gradiente di concentrazione; 4) procede fino all'equilibrio.",
+      "pagine": [
+        633
+      ]
+    },
+    {
+      "id": "mem-048",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "In base alla modalità di attraversamento del bilayer, quali due categorie di trasporto si distinguono, e in base alla richiesta energetica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Modalità: diffusione semplice e trasporto mediato; energia: trasporto passivo e attivo",
+          "spiegazione": "Corretta: sono le due classificazioni delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Modalità: endocitosi e esocitosi; energia: uniporto e simporto",
+          "spiegazione": "Errata: non sono le classificazioni indicate."
+        },
+        {
+          "id": "C",
+          "testo": "Modalità: attivo e passivo; energia: semplice e mediato",
+          "spiegazione": "Errata: le categorie sono scambiate."
+        },
+        {
+          "id": "D",
+          "testo": "Modalità: simporto e antiporto; energia: diffusione e osmosi",
+          "spiegazione": "Errata: simporto e antiporto sono tipi di cotrasporto."
+        },
+        {
+          "id": "E",
+          "testo": "Esiste un'unica categoria di trasporto",
+          "spiegazione": "Errata: le slide distinguono più categorie."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "In base alla modalità di attraversamento del bilayer si distinguono diffusione semplice (senza proteine) e trasporto mediato (con proteine). In base alla richiesta energetica si distinguono trasporti passivi (secondo gradiente, spontanei, equilibranti) e attivi (contro gradiente, con spesa di energia, disequilibranti). Il trasporto mediato può essere passivo (diffusione facilitata) o attivo (primario o secondario).",
+      "pagine": [
+        634,
+        635
+      ]
+    },
+    {
+      "id": "mem-049",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente diabetico di tipo 2 inizia un programma di allenamento di resistenza e migliora la captazione di glucosio nel muscolo. Quale trasportatore è coinvolto, secondo la tabella delle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "GLUT2 del fegato",
+          "spiegazione": "Errata: non riguarda il muscolo."
+        },
+        {
+          "id": "B",
+          "testo": "GLUT5 intestinale",
+          "spiegazione": "Errata: trasporta soprattutto fruttosio."
+        },
+        {
+          "id": "C",
+          "testo": "SGLT2 renale",
+          "spiegazione": "Errata: non riguarda il muscolo."
+        },
+        {
+          "id": "D",
+          "testo": "GLUT4, la cui quantità nella membrana plasmatica muscolare aumenta con l'allenamento di resistenza",
+          "spiegazione": "Corretta: è il commento della tabella."
+        },
+        {
+          "id": "E",
+          "testo": "GLUT1 eritrocitario",
+          "spiegazione": "Errata: non è indicato come regolato dall'allenamento."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nella tabella dei trasportatori del glucosio, GLUT4 è espresso in muscolo e tessuto adiposo (Km 5 mM) e la sua quantità nella membrana plasmatica muscolare aumenta con l'allenamento di resistenza. Una maggiore presenza di GLUT4 aumenta la captazione di glucosio da parte del muscolo.",
+      "pagine": [
+        646
+      ]
+    },
+    {
+      "id": "mem-050",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale gruppo del colesterolo può essere esterificato con un acido grasso?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il metile C18",
+          "spiegazione": "Errata: non è un gruppo esterificabile."
+        },
+        {
+          "id": "B",
+          "testo": "Il doppio legame C5-C6",
+          "spiegazione": "Errata: non è un gruppo esterificabile."
+        },
+        {
+          "id": "C",
+          "testo": "La catena laterale in C17",
+          "spiegazione": "Errata: è idrocarburica."
+        },
+        {
+          "id": "D",
+          "testo": "Il carbossile in C27",
+          "spiegazione": "Errata: il colesterolo non ha carbossili."
+        },
+        {
+          "id": "E",
+          "testo": "L'–OH in posizione 3, unico gruppo polare della molecola",
+          "spiegazione": "Corretta: è il sito di esterificazione indicato nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'–OH in posizione 3 costituisce l'unico gruppo polare del colesterolo e può andare incontro a esterificazione con un acido grasso, formando un estere del colesterolo, più idrofobico. Nell'intestino gli esteri sono idrolizzati dalla colesterolo esterasi; nell'enterocita il colesterolo è riesterificato dall'ACAT-2.",
+      "pagine": [
+        578,
+        622
+      ]
+    },
+    {
+      "id": "mem-051",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui cerebrosidi è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Contengono acido sialico",
+          "spiegazione": "Errata: l'acido sialico caratterizza i gangliosidi."
+        },
+        {
+          "id": "B",
+          "testo": "Sono glicerofosfolipidi",
+          "spiegazione": "Errata: sono glicosfingolipidi."
+        },
+        {
+          "id": "C",
+          "testo": "Sono abbondanti nella guaina mielinica e nel tessuto cerebrale; i galattocerebrosidi prevalgono nelle cellule nervose, i glucocerebrosidi nei tessuti non nervosi",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Sono carichi negativamente",
+          "spiegazione": "Errata: sono neutri (salvo i solfatidi)."
+        },
+        {
+          "id": "E",
+          "testo": "Contengono una catena di molti zuccheri",
+          "spiegazione": "Errata: contengono un solo monosaccaride."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "I cerebrosidi (ceramide + un monosaccaride) sono glicolipidi neutri abbondanti nella guaina mielinica dei nervi e nel tessuto cerebrale; hanno ruoli nel riconoscimento cellulare e nel mantenimento della struttura della membrana. Galattocerebrosidi nelle cellule nervose, glucocerebrosidi nei tessuti non nervosi.",
+      "pagine": [
+        591,
+        592
+      ]
+    },
+    {
+      "id": "mem-052",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale funzione svolgono i globosidi sulla superficie cellulare?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Riserva energetica",
+          "spiegazione": "Errata: è la funzione dei trigliceridi."
+        },
+        {
+          "id": "B",
+          "testo": "Determinanti antigenici e recettori nel riconoscimento cellulare",
+          "spiegazione": "Corretta: sono le funzioni indicate."
+        },
+        {
+          "id": "C",
+          "testo": "Trasporto di ossigeno",
+          "spiegazione": "Errata: è la funzione dell'emoglobina."
+        },
+        {
+          "id": "D",
+          "testo": "Catalisi dell'idrolisi dei fosfolipidi",
+          "spiegazione": "Errata: è la funzione delle fosfolipasi."
+        },
+        {
+          "id": "E",
+          "testo": "Pompaggio di ioni",
+          "spiegazione": "Errata: è la funzione delle ATPasi."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I globosidi (ceramide + oligosaccaride neutro) sono presenti sulla superficie delle membrane cellulari, dove svolgono funzione di determinanti antigenici (es. antigene H del sistema AB0, globo-H) o di recettori implicati nel riconoscimento cellulare.",
+      "pagine": [
+        592,
+        595
+      ]
+    }
+  ]
+}

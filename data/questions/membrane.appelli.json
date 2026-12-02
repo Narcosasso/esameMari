@@ -1,0 +1,44 @@
+{
+  "argomento": "membrane",
+  "titolo": "Lipidi di membrana e trasporto — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "mem-901",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni riguardanti i glicolipidi risulta CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "I cerebrosidi possono contenere zolfo", "spiegazione": "Corretta: nel galattocerebroside l'–OH in C3 (più raramente in C6) del galattosio può essere esterificato con acido solforico, formando i solfatidi (cerebrosidi solfati), tipici della sostanza bianca." },
+        { "id": "B", "testo": "I gangliosidi GM1 contengono un solo monosaccaride", "spiegazione": "Errata: il GM1 contiene una catena oligosaccaridica (glucosio, galattosio, N-acetilgalattosammina, galattosio) più l'acido sialico; un solo monosaccaride caratterizza i cerebrosidi." },
+        { "id": "C", "testo": "L'acido sialico è contenuto nei globosidi", "spiegazione": "Errata: l'acido sialico (acido N-acetilneuramminico) caratterizza i gangliosidi, che per questo sono carichi negativamente; i globosidi sono glicolipidi neutri." },
+        { "id": "D", "testo": "I cerebrosidi contengono lattosio", "spiegazione": "Errata: i cerebrosidi sono costituiti da ceramide più un singolo monosaccaride (glucosio o galattosio), non da un disaccaride." },
+        { "id": "E", "testo": "La ceramide non è un componente comune di tutti i glicosfingolipidi", "spiegazione": "Errata: tutti gli sfingolipidi, e quindi tutti i glicosfingolipidi, derivano dalla ceramide (sfingosina + acido grasso legato con legame amidico)." }
+      ],
+      "corretta": "A",
+      "spiegazione": "I glicosfingolipidi derivano dalla ceramide (sfingosina + acido grasso), al cui –OH terminale è legato con legame O-glicosidico uno zucchero o una catena di zuccheri. Si distinguono cerebrosidi (un monosaccaride: galattocerebrosidi nel tessuto nervoso, glucocerebrosidi negli altri tessuti), globosidi (oligosaccaride neutro, es. antigeni del sistema AB0) e gangliosidi (oligosaccaride con una o più unità di acido sialico, carichi negativamente, es. GM1). Se il galattosio di un galattocerebroside è esterificato con acido solforico si ottiene un solfatide.",
+      "pagine": [591, 592, 593, 594],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "mem-902",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni sui fitosteroli è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "I fitosteroli vengono sintetizzati dall'uomo a partire dal colesterolo", "spiegazione": "Errata: i fitosteroli sono steroli vegetali, assunti con la dieta; l'uomo non li sintetizza." },
+        { "id": "B", "testo": "I fitosteroli sono precursori degli ormoni steroidei umani", "spiegazione": "Errata: il precursore degli ormoni steroidei è il colesterolo; i fitosteroli agiscono riducendo l'assorbimento del colesterolo." },
+        { "id": "C", "testo": "I fitosteroli abbassano il colesterolo senza modificarne l'assorbimento intestinale", "spiegazione": "Errata: il principale meccanismo è proprio la competizione con il colesterolo per l'assorbimento intestinale." },
+        { "id": "D", "testo": "I fitosteroli abbassano il colesterolo perché vengono convertiti in acidi biliari", "spiegazione": "Errata: gli acidi biliari derivano dal colesterolo; i fitosteroli agiscono per competizione nell'assorbimento e aumentando l'escrezione tramite i trasportatori ABCG5/ABCG8 (attivazione di LXR)." },
+        { "id": "E", "testo": "Rispetto al colesterolo, i fitosteroli possiedono una catena alchilica differente legata al C17", "spiegazione": "Corretta: i fitosteroli hanno una struttura molto simile al colesterolo; ciò che cambia è la catena alchilica legata al C17." }
+      ],
+      "corretta": "E",
+      "spiegazione": "I fitosteroli sono circa 200 steroli vegetali; i più frequenti nella dieta sono sitosterolo (~65%), campesterolo (~30%) e stigmasterolo (~3%). Rispetto al colesterolo cambia solo la catena alchilica legata al C17. Grazie a questa somiglianza competono con il colesterolo per l'assorbimento intestinale; inoltre la riduzione del colesterolo aumenta gli ossisteroli che attivano il recettore LXR, il quale induce i trasportatori ABCG5 e ABCG8, che pompano colesterolo e fitosteroli fuori dalle cellule aumentandone l'escrezione. Il fegato compensa in parte aumentando la sintesi endogena, con una riduzione netta della colesterolemia di circa il 10%.",
+      "pagine": [628, 630],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

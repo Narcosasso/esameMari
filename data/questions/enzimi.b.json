@@ -1,0 +1,762 @@
+{
+  "argomento": "enzimi",
+  "titolo": "Enzimi (secondo blocco)",
+  "domande": [
+    {
+      "id": "enz-046",
+      "argomento": "enzimi",
+      "sottoargomento": "Catalisi ed energia di attivazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Gli enzimi condividono alcune proprietà con i catalizzatori non proteici e se ne distinguono per altre. Quale proprietà è specifica degli enzimi e NON dei catalizzatori non proteici?",
+      "opzioni": [
+        { "id": "A", "testo": "La regolabilità della loro attività", "spiegazione": "Corretta: rispetto ai catalizzatori non proteici, gli enzimi hanno maggiore efficienza, specificità di substrato e regolabilità; quest'ultima permette all'organismo di scegliere quali reazioni accelerare, rallentare o bloccare." },
+        { "id": "B", "testo": "Aumentare la velocità di una reazione", "spiegazione": "Errata: è comune a tutti i catalizzatori." },
+        { "id": "C", "testo": "Non alterare la Keq della reazione", "spiegazione": "Errata: nessun catalizzatore, proteico o no, modifica la costante di equilibrio." },
+        { "id": "D", "testo": "Rimanere inalterati alla fine della reazione", "spiegazione": "Errata: è una caratteristica generale dei catalizzatori, che si ritrovano nella stessa quantità prima e dopo la reazione." },
+        { "id": "E", "testo": "Abbassare l'energia di attivazione", "spiegazione": "Errata: è il meccanismo comune a tutti i catalizzatori." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Come i catalizzatori non proteici, gli enzimi aumentano la velocità di una reazione, non ne alterano la Keq e rimangono inalterati alla fine. Diversamente da questi, hanno una maggiore efficienza (potere catalitico elevato), specificità di substrato e regolabilità. La regolazione consente all'organismo di selezionare quali reazioni devono essere accelerate e quali rallentate o bloccate.",
+      "pagine": [105, 107, 109]
+    },
+    {
+      "id": "enz-047",
+      "argomento": "enzimi",
+      "sottoargomento": "Catalisi ed energia di attivazione",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Come le altre proteine, anche gli enzimi hanno un tempo di vita definito. Quali sistemi riconoscono e degradano gli enzimi da eliminare, restituendo gli amminoacidi per nuove sintesi?",
+      "opzioni": [
+        { "id": "A", "testo": "La circolazione entero-epatica e la bile", "spiegazione": "Errata: la circolazione entero-epatica ricicla i sali biliari, non degrada le proteine intracellulari." },
+        { "id": "B", "testo": "I lisosomi e il sistema dell'ubiquitina", "spiegazione": "Corretta: i sistemi cellulari di degradazione delle proteine (lisosomi e ubiquitina) riconoscono le proteine destinate alla distruzione e restituiscono gli amminoacidi per la sintesi di nuove proteine." },
+        { "id": "C", "testo": "Le proteasi pancreatiche secrete nel duodeno", "spiegazione": "Errata: tripsina e chimotripsina digeriscono le proteine alimentari nel lume intestinale, non gli enzimi intracellulari." },
+        { "id": "D", "testo": "La fosforilazione da parte delle chinasi", "spiegazione": "Errata: la fosforilazione è una modificazione covalente reversibile che regola l'attività, non un sistema di degradazione." },
+        { "id": "E", "testo": "L'escrezione renale della creatinina", "spiegazione": "Errata: la creatinina è il prodotto di degradazione di creatina e fosfocreatina, non degli enzimi." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Gli enzimi hanno un'emivita che va da qualche secondo ad alcune ore. I sistemi cellulari di degradazione delle proteine, lisosomi e ubiquitina, riconoscono le proteine destinate alla distruzione e le degradano, restituendo gli amminoacidi al sistema DNA/RNA/ribosomi per la sintesi di nuove proteine. La proteolisi ubiquitina-dipendente serve sia a regolare i processi cellulari sia a eliminare le proteine difettose.",
+      "pagine": [108, 128, 225]
+    },
+    {
+      "id": "enz-048",
+      "argomento": "enzimi",
+      "sottoargomento": "Struttura, sito attivo e specificità",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Sulla struttura generale degli enzimi, quale abbinamento è corretto?",
+      "opzioni": [
+        { "id": "A", "testo": "Enzimi monomerici – complessi della sintesi degli acidi grassi", "spiegazione": "Errata: la sintesi degli acidi grassi è l'esempio di complesso enzimatico; i monomerici sono esemplificati dalle proteasi digestive." },
+        { "id": "B", "testo": "Complessi enzimatici – proteasi digestive", "spiegazione": "Errata: le proteasi digestive sono monomeriche." },
+        { "id": "C", "testo": "Enzimi oligomerici – enzimi della glicolisi, con più monomeri legati in modo non covalente", "spiegazione": "Corretta: gli enzimi oligomerici sono formati da più monomeri associati in modo non covalente; l'esempio citato sono gli enzimi della glicolisi." },
+        { "id": "D", "testo": "Enzimi oligomerici – monomeri uniti esclusivamente da ponti disolfuro", "spiegazione": "Errata: nella definizione delle slide i monomeri degli oligomeri sono legati in modo non covalente." },
+        { "id": "E", "testo": "Complessi enzimatici – singola catena con un unico sito attivo", "spiegazione": "Errata: un complesso enzimatico è un'associazione organizzata di più enzimi che cooperano in una serie di reazioni." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Gli enzimi sono in genere proteine globulari. Si distinguono: monomerici (una sola unità proteica, es. proteasi digestive); oligomerici (più monomeri legati in modo non covalente, es. enzimi della glicolisi); complessi enzimatici (associazioni organizzate di enzimi che cooperano in una serie di reazioni costituenti un evento metabolico, es. sintesi degli acidi grassi). La struttura terziaria colloca i residui in posizioni ben definite, indispensabili per l'attività.",
+      "pagine": [125]
+    },
+    {
+      "id": "enz-049",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Un enzima michaelisiano raggiunge una velocità pari a 1/3 della Vmax quando [S] = 1 mM. Quanto vale la Km?",
+      "opzioni": [
+        { "id": "A", "testo": "2 mM", "spiegazione": "Corretta: v/Vmax = [S]/(Km + [S]) → 1/3 = 1/(Km + 1) → Km + 1 = 3 → Km = 2 mM." },
+        { "id": "B", "testo": "0,33 mM", "spiegazione": "Errata: confonde la frazione di Vmax con la Km." },
+        { "id": "C", "testo": "1 mM", "spiegazione": "Errata: con Km = 1 mM e [S] = 1 mM la velocità sarebbe Vmax/2, non Vmax/3." },
+        { "id": "D", "testo": "3 mM", "spiegazione": "Errata: con Km = 3 mM si avrebbe v/Vmax = 1/4." },
+        { "id": "E", "testo": "0,5 mM", "spiegazione": "Errata: con Km = 0,5 mM si avrebbe v/Vmax = 1/1,5 = 2/3." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Dall'equazione di Michaelis-Menten, v/Vmax = [S]/(Km + [S]). Con v/Vmax = 1/3 e [S] = 1 mM: 1/3 = 1/(Km + 1), quindi Km = 2 mM. Controllo intuitivo: la velocità è inferiore a Vmax/2, quindi [S] deve essere minore della Km.",
+      "pagine": [145, 146, 148]
+    },
+    {
+      "id": "enz-050",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Si raddoppia la quantità di enzima in un saggio, lasciando invariate le altre condizioni. Come cambiano Vmax e Km?",
+      "opzioni": [
+        { "id": "A", "testo": "Vmax invariata, Km dimezzata", "spiegazione": "Errata: la Km è indipendente dalla concentrazione dell'enzima." },
+        { "id": "B", "testo": "Vmax raddoppiata, Km invariata", "spiegazione": "Corretta: più molecole di enzima significano più siti attivi da saturare, quindi la Vmax raddoppia; la Km, costante caratteristica della coppia enzima-substrato, non cambia." },
+        { "id": "C", "testo": "Vmax e Km entrambe raddoppiate", "spiegazione": "Errata: la Km non dipende dalla quantità di enzima." },
+        { "id": "D", "testo": "Vmax invariata, Km raddoppiata", "spiegazione": "Errata: è il quadro di un inibitore competitivo, non di un aumento dell'enzima." },
+        { "id": "E", "testo": "Entrambe invariate, perché sono costanti dell'enzima", "spiegazione": "Errata: la Vmax dipende dal numero di siti attivi disponibili, cioè dalla quantità di enzima." }
+      ],
+      "corretta": "B",
+      "spiegazione": "La Vmax si raggiunge quando tutte le molecole di enzima sono impegnate nel complesso ES: dipende quindi dalla quantità di enzima presente, e raddoppiando l'enzima raddoppia. La Km esprime l'affinità per il substrato ed è indipendente dalle concentrazioni di enzima e substrato. Per questo nei dosaggi clinici l'attività (UI) misurata in condizioni di saturazione riflette la quantità di enzima nel campione.",
+      "pagine": [145, 146, 148, 153]
+    },
+    {
+      "id": "enz-051",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni sulla Km è ERRATA?",
+      "opzioni": [
+        { "id": "A", "testo": "È la concentrazione di substrato a cui la velocità è metà della Vmax", "spiegazione": "Errata come risposta, perché l'affermazione è vera: è la definizione operativa della Km." },
+        { "id": "B", "testo": "Corrisponde alla concentrazione di substrato a cui metà dei siti attivi sono occupati", "spiegazione": "Errata come risposta, perché l'affermazione è vera: a [S] = Km metà dell'enzima è nel complesso ES." },
+        { "id": "C", "testo": "Fornisce una stima della concentrazione intracellulare del substrato", "spiegazione": "Errata come risposta, perché l'affermazione è vera: è uno dei motivi per cui la Km è importante." },
+        { "id": "D", "testo": "Aumenta proporzionalmente all'aumentare della concentrazione dell'enzima", "spiegazione": "Corretta come risposta, perché l'affermazione è falsa: la Km è indipendente dalla concentrazione sia dell'enzima sia del substrato." },
+        { "id": "E", "testo": "Il suo studio in presenza di diversi composti permette di identificare eventuali inibitori", "spiegazione": "Errata come risposta, perché l'affermazione è vera: le variazioni della Km apparente rivelano, per esempio, un'inibizione competitiva." }
+      ],
+      "corretta": "D",
+      "spiegazione": "La Km è la [S] a cui v = Vmax/2, ossia a cui metà dei siti attivi è occupata; una Km bassa indica alta affinità. È importante perché: a) è una costante specifica di ogni enzima; b) stima la concentrazione intracellulare del substrato; c) le sue variazioni in presenza di altri composti permettono di identificare inibitori; d) conoscendola si può misurare la Vmax lavorando a [S] >> Km. È indipendente dalle concentrazioni di enzima e substrato.",
+      "pagine": [146, 148]
+    },
+    {
+      "id": "enz-052",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "La chimotripsina ha Km = 108 mM per la glicil-tirosinil-glicina e Km = 2,5 mM per la N-benzoil-tirosinammide. Se entrambi i substrati sono presenti a 2,5 mM, cosa si prevede?",
+      "opzioni": [
+        { "id": "A", "testo": "Entrambi i substrati sono idrolizzati alla Vmax, perché la concentrazione è uguale", "spiegazione": "Errata: la frazione di Vmax raggiunta dipende dal rapporto tra [S] e Km, che è molto diverso per i due substrati." },
+        { "id": "B", "testo": "La glicil-tirosinil-glicina è legata con affinità maggiore, avendo Km più alta", "spiegazione": "Errata: una Km più alta indica minore affinità." },
+        { "id": "C", "testo": "Il tripeptide è già vicino alla saturazione, mentre la benzoil-tirosinammide no", "spiegazione": "Errata: è l'opposto; a 2,5 mM il tripeptide è molto al di sotto della sua Km (108 mM)." },
+        { "id": "D", "testo": "Le due Km sono uguali, perché l'enzima è lo stesso", "spiegazione": "Errata: la Km è specifica della coppia enzima-substrato; lo stesso enzima ha Km diverse per substrati diversi." },
+        { "id": "E", "testo": "Per la N-benzoil-tirosinammide l'enzima lavora a metà della Vmax, mentre per il tripeptide lavora a una piccola frazione della Vmax", "spiegazione": "Corretta: per la benzoil-tirosinammide [S] = Km, quindi v = Vmax/2; per il tripeptide [S] << Km e v ≈ 2,5/110,5 di Vmax, cioè circa il 2%." }
+      ],
+      "corretta": "E",
+      "spiegazione": "La Km è caratteristica della coppia enzima-substrato: la tabella delle slide riporta per la chimotripsina 108 mM con la glicil-tirosinil-glicina e 2,5 mM con la N-benzoil-tirosinammide, quindi un'affinità circa 40 volte maggiore per il secondo substrato. A [S] = 2,5 mM: per la benzoil-tirosinammide [S] = Km → v = Vmax/2; per il tripeptide v/Vmax = 2,5/(108 + 2,5) ≈ 0,023, circa il 2% della Vmax.",
+      "pagine": [146, 148, 149]
+    },
+    {
+      "id": "enz-053",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "L'utilizzo clinico dei dosaggi enzimatici nel siero si basa su diversi presupposti. Quale NON è tra quelli indicati nelle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Differenze nella concentrazione degli enzimi tra tessuti", "spiegazione": "Errata come risposta: è uno dei presupposti dei dosaggi enzimatici." },
+        { "id": "B", "testo": "La localizzazione intracellulare degli enzimi", "spiegazione": "Errata come risposta: è uno dei presupposti dei dosaggi enzimatici." },
+        { "id": "C", "testo": "L'esistenza di isoenzimi specifici per determinati tessuti", "spiegazione": "Errata come risposta: è uno dei presupposti dei dosaggi enzimatici." },
+        { "id": "D", "testo": "La misura diretta della massa della proteina enzimatica con la bilancia analitica", "spiegazione": "Corretta come risposta: la concentrazione degli enzimi si determina in base all'attività catalitica (velocità di consumo del substrato o di formazione del prodotto), espressa in Unità Internazionali." },
+        { "id": "E", "testo": "La determinazione dell'attività catalitica come velocità di formazione del prodotto", "spiegazione": "Errata come risposta: è proprio il modo in cui si misura la concentrazione degli enzimi." }
+      ],
+      "corretta": "D",
+      "spiegazione": "I dosaggi enzimatici clinici si basano su differenze di concentrazione degli enzimi tra tessuti, sulla loro localizzazione intracellulare e sull'esistenza di isoenzimi tessuto-specifici. La concentrazione di un enzima si determina dalla sua attività catalitica (velocità di consumo del substrato o di formazione del prodotto) e si esprime in Unità Internazionali: 1 UI trasforma 1 µmol di substrato al minuto in condizioni definite (37 °C).",
+      "pagine": [153]
+    },
+    {
+      "id": "enz-054",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Nella separazione elettroforetica degli isoenzimi LDH, come vengono evidenziate le singole frazioni sul supporto?",
+      "opzioni": [
+        { "id": "A", "testo": "Mediante substrati che, per azione dell'enzima, danno prodotti di reazione insolubili e colorati che precipitano sulle bande", "spiegazione": "Corretta: le frazioni isoenzimatiche si evidenziano direttamente sul supporto con substrati appositi, che formano prodotti insolubili e colorati in corrispondenza delle bande." },
+        { "id": "B", "testo": "Misurando la radioattività delle subunità H", "spiegazione": "Errata: le slide descrivono una rivelazione basata sull'attività catalitica, non su marcatori radioattivi." },
+        { "id": "C", "testo": "Con anticorpi specifici per la subunità M, gli unici disponibili", "spiegazione": "Errata: l'uso di anticorpi specifici è citato per gli isoenzimi della CK; per la LDH si usa la rivelazione dell'attività sul gel." },
+        { "id": "D", "testo": "Riscaldando il gel per denaturare gli isoenzimi termolabili", "spiegazione": "Errata: la diversa termolabilità è un criterio di distinzione (es. fosfatasi alcalina), non il modo di rendere visibili le bande elettroforetiche." },
+        { "id": "E", "testo": "Pesando i frammenti di gel corrispondenti a ciascuna banda", "spiegazione": "Errata: non è un metodo di rivelazione delle frazioni." }
+      ],
+      "corretta": "A",
+      "spiegazione": "I metodi generali separano e misurano tutti gli isoenzimi presenti; tra questi l'elettroforesi separa gli isoenzimi in base alla mobilità su supporti come acetato di cellulosa, agarosio o poliacrilammide, con tamponi di pH e forza ionica idonei. Le frazioni si evidenziano sul supporto con substrati che l'enzima trasforma in prodotti insolubili e colorati, che precipitano in corrispondenza delle bande. I metodi specifici misurano invece un singolo isoenzima di interesse diagnostico.",
+      "pagine": [162, 163, 167]
+    },
+    {
+      "id": "enz-055",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale associazione tra isoenzima LDH e tessuto in cui è prevalente è corretta secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "LDH5 (M₄) – miocardio ed eritrociti", "spiegazione": "Errata: miocardio ed eritrociti contengono soprattutto LDH1 e LDH2; LDH5 prevale in fegato e muscolo scheletrico." },
+        { "id": "B", "testo": "LDH3 (H₂M₂) – milza, pancreas, tiroide e linfonodi", "spiegazione": "Corretta: secondo la tabella della struttura degli isoenzimi, LDH3 è presente nella milza, nel pancreas, nella tiroide e nei linfonodi." },
+        { "id": "C", "testo": "LDH1 (H₄) – fegato e muscolo scheletrico", "spiegazione": "Errata: LDH1 è tipica di miocardio, eritrociti e rene." },
+        { "id": "D", "testo": "LDH4 (HM₃) – miocardio", "spiegazione": "Errata: LDH4 e LDH5 sono gli isoenzimi del fegato e del muscolo scheletrico." },
+        { "id": "E", "testo": "LDH2 (H₃M) – esclusivamente nel tessuto nervoso", "spiegazione": "Errata: LDH1 e LDH2 sono presenti nel miocardio, negli eritrociti, nel rene e nel polmone." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Struttura e distribuzione degli isoenzimi della LDH: LDH1 (H₄) e LDH2 (H₃M) prevalgono in miocardio, eritrociti, rene e polmone; LDH3 (H₂M₂) in milza, pancreas, tiroide e linfonodi; LDH4 (HM₃) e LDH5 (M₄) in fegato e muscolo scheletrico. Quando un tessuto è danneggiato, il profilo sierico assomiglia a quello del tessuto di origine.",
+      "pagine": [158, 164]
+    },
+    {
+      "id": "enz-056",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente sviluppa improvvisamente dispnea e dolore toracico pleuritico dopo un lungo viaggio; l'elettroforesi della LDH mostra un aumento prevalente delle frazioni intermedie. Quale diagnosi è più coerente con il profilo isoenzimatico?",
+      "opzioni": [
+        { "id": "A", "testo": "Epatite acuta", "spiegazione": "Errata: nelle malattie epatiche aumentano LDH5 e LDH4." },
+        { "id": "B", "testo": "Infarto miocardico", "spiegazione": "Errata: nell'infarto miocardico aumenta soprattutto LDH1, che supera LDH2." },
+        { "id": "C", "testo": "Distrofia muscolare", "spiegazione": "Errata: nelle lesioni muscolari aumenta LDH5." },
+        { "id": "D", "testo": "Infarto polmonare", "spiegazione": "Corretta: nell'infarto polmonare aumentano LDH2 e LDH3, le frazioni intermedie del profilo." },
+        { "id": "E", "testo": "Infarto renale", "spiegazione": "Errata: le slide associano a infarto renale, traumi e distrofie muscolari l'aumento di LDH5." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il profilo degli isoenzimi LDH nel siero riflette il tessuto danneggiato: infarto miocardico → LDH1 (con LDH1 > LDH2); infarto polmonare → LDH2 e LDH3; malattie epatiche → LDH5 e LDH4; lesioni muscolari, traumi, distrofie e infarto renale → LDH5. Le frazioni intermedie LDH2 e LDH3 orientano verso il polmone. La LDH totale di per sé non è specifica e va sempre interpretata con altri parametri.",
+      "pagine": [165, 166, 167]
+    },
+    {
+      "id": "enz-057",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Un profilo elettroforetico mostra un aumento della LDH5. Perché questa frazione si trova vicino al catodo, mentre l'LDH1 migra verso l'anodo?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché LDH5 è più piccola di LDH1 e viene trattenuta dal gel", "spiegazione": "Errata: tutti gli isoenzimi della LDH sono tetrameri di dimensioni simili; la differenza di migrazione dipende dalla carica." },
+        { "id": "B", "testo": "Perché LDH5 contiene subunità H, più ricche di residui basici", "spiegazione": "Errata: LDH5 è formata da sole subunità M (M₄)." },
+        { "id": "C", "testo": "Perché le subunità H e M hanno carica diversa: LDH1 (H₄) ha la maggiore mobilità verso il polo positivo, LDH5 (M₄) la minore", "spiegazione": "Corretta: gli isoenzimi differiscono nella parte proteica, e quindi nella carica; l'LDH1 è il più anodico, l'LDH5 il meno mobile e resta vicino al catodo." },
+        { "id": "D", "testo": "Perché LDH5 lega più NAD⁺ e diventa neutra", "spiegazione": "Errata: la separazione riflette la carica della parte proteica degli isoenzimi." },
+        { "id": "E", "testo": "Perché l'LDH5 viene denaturata durante l'elettroforesi", "spiegazione": "Errata: una proteina denaturata non darebbe la banda colorata da attività enzimatica usata per evidenziare gli isoenzimi." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Gli isoenzimi catalizzano la stessa reazione ma differiscono nella parte proteica e quindi in proprietà come la carica elettrica, su cui si basa l'elettroforesi. I 5 isoenzimi della LDH sono numerati secondo la velocità di migrazione: l'LDH1 (H₄) è il più anodico, con la massima mobilità elettroforetica, mentre l'LDH5 (M₄) migra più lentamente e resta vicino al catodo; gli ibridi hanno mobilità intermedie.",
+      "pagine": [155, 160, 163]
+    },
+    {
+      "id": "enz-058",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Le forme molecolari multiple di un enzima (isoenzimi) possono originarsi in vari modi. Quale dei seguenti NON è un meccanismo indicato nelle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Espressione di geni strutturali distinti", "spiegazione": "Errata come risposta: è una delle origini degli isoenzimi." },
+        { "id": "B", "testo": "Modificazioni post-traduzionali come fosforilazione, acilazione o deamminazione", "spiegazione": "Errata come risposta: le modificazioni post-traduzionali sono una delle origini delle isoforme." },
+        { "id": "C", "testo": "Assemblaggio alternativo di subunità differenti", "spiegazione": "Errata come risposta: è il meccanismo che genera, per esempio, i 5 isoenzimi della LDH." },
+        { "id": "D", "testo": "Alterazione delle catene glucidiche laterali o clivaggio della catena", "spiegazione": "Errata come risposta: sono tra le modificazioni post-traduzionali che portano a isoforme." },
+        { "id": "E", "testo": "Variazione della reazione catalizzata in base al tessuto", "spiegazione": "Corretta come risposta: gli isoenzimi catalizzano tutti la stessa reazione; cambia la parte proteica, non la reazione." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Gli isoenzimi sono forme molecolari multiple di un enzima che catalizzano la stessa reazione e possono originare da: 1) espressione di geni strutturali distinti; 2) modificazioni post-traduzionali (alterazione delle catene glucidiche, deamminazione, clivaggio della catena, acilazione, fosforilazione, decarbossilazione, aggregazione in polimeri o con altre proteine); 3) assemblaggio alternativo di subunità differenti. In nessun caso cambia la reazione catalizzata.",
+      "pagine": [155, 156]
+    },
+    {
+      "id": "enz-059",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale criterio distingue un inibitore reversibile da uno irreversibile secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Il reversibile agisce solo sugli enzimi allosterici, l'irreversibile solo sugli enzimi michaelisiani", "spiegazione": "Errata: la distinzione non dipende dal tipo di enzima." },
+        { "id": "B", "testo": "Il reversibile forma legami non covalenti e transitori; l'irreversibile si lega molto fortemente, spesso covalentemente, e dissocia lentamente o mai", "spiegazione": "Corretta: un inibitore irreversibile inattiva l'enzima, che non lega più il substrato normale; quello reversibile forma complessi non produttivi transitori." },
+        { "id": "C", "testo": "Il reversibile riduce sempre la Vmax, l'irreversibile aumenta la Km", "spiegazione": "Errata: gli effetti sulla cinetica dipendono dal tipo di inibizione reversibile (competitiva, non competitiva, incompetitiva)." },
+        { "id": "D", "testo": "L'irreversibile è sempre un analogo del substrato", "spiegazione": "Errata: gli analoghi del substrato possono essere anche inibitori competitivi reversibili (es. malonato); gli irreversibili possono legare il sito attivo o, come il cianuro, gli ioni metallici." },
+        { "id": "E", "testo": "Il reversibile si lega solo al complesso ES", "spiegazione": "Errata: solo l'inibitore incompetitivo si lega esclusivamente a ES; il competitivo si lega all'enzima libero." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Ogni sostanza che riduce la velocità di una reazione enzimatica è un inibitore. L'inibizione è irreversibile quando inibitore ed enzima si uniscono con un legame molto forte (covalente o non covalente) e il complesso EI si dissocia molto lentamente o mai: l'enzima è inattivato. L'inibitore reversibile forma legami non covalenti e transitori e genera complessi anomali non produttivi. Le inibizioni reversibili si dividono in competitiva, non competitiva e incompetitiva.",
+      "pagine": [173, 174]
+    },
+    {
+      "id": "enz-060",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "In un esperimento si aggiunge un grande eccesso di substrato a un enzima inibito. La velocità torna quella osservata senza inibitore solo in uno dei seguenti casi. Quale?",
+      "opzioni": [
+        { "id": "A", "testo": "Inibitore competitivo", "spiegazione": "Corretta: per qualsiasi [I] esiste una [S] tale da annullare l'effetto inibitorio, perché l'aumento di [S] sposta l'equilibrio verso la formazione di ES; la Vmax resta invariata." },
+        { "id": "B", "testo": "Inibitore non competitivo", "spiegazione": "Errata: l'inibitore si lega a un sito diverso dal sito attivo e l'eccesso di substrato non lo spiazza; la Vmax resta ridotta." },
+        { "id": "C", "testo": "Inibitore incompetitivo", "spiegazione": "Errata: l'inibizione incompetitiva è anzi più marcata ad alte [S], perché aumenta la forma ES a cui si lega l'inibitore." },
+        { "id": "D", "testo": "Inibitore irreversibile come il DFP", "spiegazione": "Errata: l'enzima inattivato covalentemente non può essere recuperato con l'aggiunta di substrato." },
+        { "id": "E", "testo": "In tutti i casi precedenti", "spiegazione": "Errata: solo nell'inibizione competitiva l'eccesso di substrato ripristina la velocità massima." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nell'inibizione competitiva substrato e inibitore competono per lo stesso sito sull'enzima libero: aumentando [S] l'equilibrio si sposta verso ES e l'effetto dell'inibitore viene «cancellato», per cui la Vmax non cambia mentre la Km apparente aumenta. Nelle inibizioni non competitiva e incompetitiva la Vmax si riduce e non può essere ripristinata dal substrato; l'incompetitiva è addirittura più marcata ad alte [S]. Un inibitore irreversibile riduce la quantità di enzima attivo in modo permanente.",
+      "pagine": [174, 183, 189, 191]
+    },
+    {
+      "id": "enz-061",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Un enzima ha Km = 1 mM e Vmax = 100 µmol/min. In presenza di un inibitore competitivo la Km apparente diventa 3 mM. Quale velocità si osserva con [S] = 3 mM in presenza dell'inibitore?",
+      "opzioni": [
+        { "id": "A", "testo": "25 µmol/min", "spiegazione": "Errata: corrisponde a [S]/(Km_app + 3[S]); il calcolo corretto dà la metà della Vmax." },
+        { "id": "B", "testo": "75 µmol/min", "spiegazione": "Errata: 75 µmol/min è la velocità senza inibitore (3/(1+3) × 100)." },
+        { "id": "C", "testo": "33 µmol/min", "spiegazione": "Errata: deriva dal dividere la Vmax per 3, senza applicare l'equazione di Michaelis-Menten." },
+        { "id": "D", "testo": "100 µmol/min", "spiegazione": "Errata: la Vmax resta 100 ma si raggiunge solo a [S] >> Km apparente." },
+        { "id": "E", "testo": "50 µmol/min", "spiegazione": "Corretta: con l'inibitore competitivo la Vmax resta 100 e la Km apparente è 3 mM; a [S] = 3 mM = Km_app, v = Vmax/2 = 50 µmol/min." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Un inibitore competitivo non modifica la Vmax ma aumenta la Km apparente. Si applica Michaelis-Menten con i parametri apparenti: v = 100 × 3/(3 + 3) = 50 µmol/min. Senza inibitore, alla stessa [S], v = 100 × 3/(1 + 3) = 75 µmol/min: l'inibitore riduce la velocità del 33% a questa concentrazione, ma aumentando ulteriormente [S] la velocità tende comunque alla stessa Vmax.",
+      "pagine": [145, 183, 188]
+    },
+    {
+      "id": "enz-062",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nel grafico di Lineweaver-Burk di un enzima in presenza di un inibitore, la retta risulta parallela a quella senza inibitore ma spostata verso l'alto. Quale meccanismo è compatibile?",
+      "opzioni": [
+        { "id": "A", "testo": "Inibizione competitiva", "spiegazione": "Errata: le rette competitive si incrociano sull'asse y (Vmax invariata) e hanno pendenza diversa." },
+        { "id": "B", "testo": "Inibizione non competitiva", "spiegazione": "Errata: le rette non competitive si incrociano sull'asse x (Km invariata) e hanno pendenza maggiore." },
+        { "id": "C", "testo": "Inibizione incompetitiva: Km e Vmax diminuiscono nella stessa proporzione, la pendenza Km/Vmax resta costante", "spiegazione": "Corretta: l'inibitore incompetitivo riduce sia la Km sia la Vmax; il rapporto Km/Vmax (pendenza) non cambia, quindi la retta è parallela, con intercetta 1/Vmax più alta." },
+        { "id": "D", "testo": "Attivazione allosterica", "spiegazione": "Errata: un attivatore aumenterebbe la velocità, spostando la retta verso il basso." },
+        { "id": "E", "testo": "Aggiunta di una maggiore quantità di enzima", "spiegazione": "Errata: più enzima aumenta la Vmax e sposta la retta verso il basso (1/Vmax minore)." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nella forma dei doppi reciproci la pendenza è Km/Vmax e l'intercetta y è 1/Vmax. L'inibitore incompetitivo, che si lega solo a ES, diminuisce sia la Km sia la Vmax: se entrambe calano dello stesso fattore la pendenza non cambia e la retta trasla verso l'alto, parallela (intercetta y = 1/Vmax maggiore, intercetta x = −1/Km più negativa). È il grafico mostrato nelle slide per l'inibizione incompetitiva.",
+      "pagine": [150, 191, 193]
+    },
+    {
+      "id": "enz-063",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui gas nervini è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Sono sostanze naturali prodotte da batteri del suolo", "spiegazione": "Errata: sono sostanze di sintesi, prodotte dagli anni '30 da industrie tedesche durante la ricerca di nuovi insetticidi." },
+        { "id": "B", "testo": "Inibiscono competitivamente e reversibilmente l'acetilcolinesterasi", "spiegazione": "Errata: si legano all'enzima con legami stabili (covalenti) e non possono essere rimossi con mezzi semplici." },
+        { "id": "C", "testo": "Agiscono legando l'istidina del sito attivo della chimotripsina", "spiegazione": "Errata: il bersaglio è la serina del sito attivo dell'acetilcolinesterasi." },
+        { "id": "D", "testo": "Si legano irreversibilmente alla serina del sito attivo dell'acetilcolinesterasi, bloccandone la funzione", "spiegazione": "Corretta: la serina del sito attivo, in una tasca stretta che contiene anche istidina e glutammato, è il bersaglio dei gas nervini, che vi si legano in modo irreversibile." },
+        { "id": "E", "testo": "Aumentano l'idrolisi dell'acetilcolina nella placca neuromuscolare", "spiegazione": "Errata: bloccando l'enzima, l'acetilcolina non viene idrolizzata e si accumula." }
+      ],
+      "corretta": "D",
+      "spiegazione": "I gas nervini sono sostanze di sintesi, prodotte a partire dagli anni '30 da industrie tedesche che cercavano nuovi insetticidi, e poi usate come armi chimiche. Inibiscono l'acetilcolinesterasi legandosi con legami stabili (covalenti) alla serina del sito attivo, che si trova in una tasca molto stretta insieme a istidina e glutammato. L'enzima non scinde più l'acetilcolina, neurotrasmettitore delle sinapsi e della placca neuromuscolare. Gli inibitori irreversibili si usano anche come farmaci antimetaboliti, antiparassitari e per lo studio dei siti catalitici.",
+      "pagine": [175, 176, 178, 179]
+    },
+    {
+      "id": "enz-064",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Il cianuro è un inibitore irreversibile riportato nella tabella delle slide. Su quale bersaglio agisce?",
+      "opzioni": [
+        { "id": "A", "testo": "Sulla serina del sito attivo delle serina-proteasi", "spiegazione": "Errata: è il bersaglio di DFP, sarin e fisostigmina." },
+        { "id": "B", "testo": "Sugli ioni metallici (Fe, Zn, Cu) degli enzimi, soprattutto quelli della catena respiratoria", "spiegazione": "Corretta: il cianuro, presente nelle mandorle amare, reagisce con gli ioni metallici degli enzimi; i bersagli primari sono gli enzimi della catena respiratoria." },
+        { "id": "C", "testo": "Sulla transpeptidasi della parete batterica", "spiegazione": "Errata: è il bersaglio della penicillina." },
+        { "id": "D", "testo": "Sull'istidina 57 della chimotripsina", "spiegazione": "Errata: è il bersaglio del TPCK." },
+        { "id": "E", "testo": "Sull'HMG-CoA reduttasi", "spiegazione": "Errata: è il bersaglio delle statine, inibitori competitivi reversibili." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nella tabella degli inibitori irreversibili: il cianuro (CN⁻, presente nelle mandorle amare) reagisce con gli ioni metallici degli enzimi (Fe, Zn, Cu), con bersagli primari negli enzimi della catena respiratoria; DFP e sarin inibiscono gli enzimi con serina nel sito attivo; il parathion l'acetilcolinesterasi degli insetti; il TPCK l'His57 della chimotripsina; la penicillina gli enzimi della sintesi della parete batterica. Si collega ai cofattori metallici degli enzimi (es. Zn²⁺ di alcol deidrogenasi e anidrasi carbonica).",
+      "pagine": [126, 181]
+    },
+    {
+      "id": "enz-065",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Un inibitore competitivo può avere diverse origini. Quale delle seguenti NON corrisponde alla definizione delle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Un analogo non metabolizzabile del substrato", "spiegazione": "Errata come risposta: è una delle possibili nature dell'inibitore competitivo (es. malonato per la succinato deidrogenasi)." },
+        { "id": "B", "testo": "Un substrato alternativo per l'enzima", "spiegazione": "Errata come risposta: è una delle possibili nature (es. etanolo per l'alcol deidrogenasi in presenza di metanolo)." },
+        { "id": "C", "testo": "Un prodotto della reazione", "spiegazione": "Errata come risposta: anche il prodotto può comportarsi da inibitore competitivo." },
+        { "id": "D", "testo": "Una molecola che si lega esclusivamente al complesso enzima-substrato", "spiegazione": "Corretta come risposta: questa è la definizione di inibitore incompetitivo; il competitivo si lega unicamente all'enzima libero." },
+        { "id": "E", "testo": "Una molecola che non interferisce con la catalisi ma impedisce il legame del substrato", "spiegazione": "Errata come risposta: è proprio il modo d'azione dell'inibitore competitivo." }
+      ],
+      "corretta": "D",
+      "spiegazione": "L'inibitore competitivo si lega all'enzima libero e impedisce la formazione del complesso ES; può essere un analogo non metabolizzabile del substrato, un substrato alternativo o un prodotto di reazione, e non interferisce con la catalisi. L'inibitore incompetitivo invece si lega solo al complesso ES (formando ESI) e interferisce con la catalisi senza impedire il legame del substrato.",
+      "pagine": [182, 183, 187]
+    },
+    {
+      "id": "enz-066",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Perché gli inibitori dell'α-glicosidasi come l'acarbosio hanno scarsi effetti sistemici diretti?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché vengono rapidamente metabolizzati dal fegato", "spiegazione": "Errata: la ragione indicata è lo scarsissimo assorbimento intestinale." },
+        { "id": "B", "testo": "Perché la quota assorbita è inferiore al 2% e l'azione si svolge sull'orletto a spazzola dell'intestino", "spiegazione": "Corretta: non essendo assorbiti a livello sistemico, questi farmaci inibiscono le α-glicosidasi localmente, sugli enterociti dei villi." },
+        { "id": "C", "testo": "Perché si legano irreversibilmente all'albumina plasmatica", "spiegazione": "Errata: le slide non descrivono legami plasmatici; il punto chiave è la scarsa quota assorbita." },
+        { "id": "D", "testo": "Perché agiscono solo nella cavità orale sull'amilasi salivare", "spiegazione": "Errata: il bersaglio è l'α-glicosidasi del tratto prossimale dell'intestino tenue." },
+        { "id": "E", "testo": "Perché sono inibitori irreversibili che vengono eliminati con l'enzima", "spiegazione": "Errata: agiscono come inibitori competitivi dell'α-glicosidasi." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Gli inibitori dell'α-glicosidasi sono farmaci antidiabetici che non vengono assorbiti a livello sistemico (quota assorbita < 2%) e agiscono nell'intestino, inibendo in modo competitivo l'α-glicosidasi dell'orletto a spazzola degli enterociti. Impediscono la scissione di disaccaridi e oligosaccaridi in monosaccaridi assorbibili, rallentano la digestione dei carboidrati e attenuano i picchi glicemici post-prandiali.",
+      "pagine": [204, 205, 206]
+    },
+    {
+      "id": "enz-067",
+      "argomento": "enzimi",
+      "sottoargomento": "Regolazione dell'attività enzimatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Allosterismo e cooperatività sono concetti collegati ma distinti. Quale definizione è corretta?",
+      "opzioni": [
+        { "id": "A", "testo": "Cooperatività: il cambiamento conformazionale di una catena indotto da un ligando induce in una catena adiacente una nuova conformazione con diversa affinità", "spiegazione": "Corretta: è la definizione delle slide; la cooperatività presuppone più subunità che comunicano tra loro." },
+        { "id": "B", "testo": "Allosterismo: legame covalente di un gruppo fosfato a una serina del sito attivo", "spiegazione": "Errata: l'allosterismo è il cambiamento conformazionale in risposta all'interazione modulatore-sito allosterico; la fosforilazione è una modificazione covalente." },
+        { "id": "C", "testo": "Cooperatività: competizione tra substrato e inibitore per lo stesso sito", "spiegazione": "Errata: questa è l'inibizione competitiva." },
+        { "id": "D", "testo": "Allosterismo: conversione irreversibile di uno zimogeno in enzima attivo", "spiegazione": "Errata: questa è l'attivazione proteolitica." },
+        { "id": "E", "testo": "Cooperatività: proprietà esclusiva degli enzimi monomerici", "spiegazione": "Errata: la cooperatività riguarda proteine con più catene (enzimi polimerici)." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Allosterismo: cambiamento conformazionale in una catena polipeptidica in risposta all'interazione tra modulatore e sito allosterico. Cooperatività: il cambiamento conformazionale di una catena, indotto da un effettore, induce in una catena adiacente una nuova conformazione con diversa affinità per l'effettore o per un secondo ligando. Gli enzimi allosterici sono per lo più polimerici e mostrano anche cooperatività, con curve sigmoidali; lo stesso principio spiega la curva di saturazione dell'emoglobina.",
+      "pagine": [214, 215, 685]
+    },
+    {
+      "id": "enz-068",
+      "argomento": "enzimi",
+      "sottoargomento": "Regolazione dell'attività enzimatica",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "In un enzima allosterico la curva della velocità in funzione di [S] è sigmoidale. Che cosa comporta questa forma rispetto a un'iperbole michaelisiana?",
+      "opzioni": [
+        { "id": "A", "testo": "L'enzima ha la stessa sensibilità alle variazioni di [S] a qualsiasi concentrazione", "spiegazione": "Errata: nella curva sigmoide c'è un intervallo di [S] in cui piccole variazioni producono grandi variazioni di velocità, mentre altrove la risposta è debole." },
+        { "id": "B", "testo": "In un ristretto intervallo di concentrazioni di substrato l'attività passa rapidamente da bassa ad alta, in modo simile a un interruttore", "spiegazione": "Corretta: per la cooperatività tra subunità, la curva sigmoide concentra la transizione dell'attività in un intervallo stretto di [S], permettendo una regolazione fine; gli effettori spostano questa zona." },
+        { "id": "C", "testo": "La velocità massima non può mai essere raggiunta", "spiegazione": "Errata: anche gli enzimi allosterici raggiungono una velocità massima ad alte [S]." },
+        { "id": "D", "testo": "L'enzima non può essere regolato da effettori", "spiegazione": "Errata: gli enzimi allosterici sono proprio quelli regolati da effettori positivi e negativi." },
+        { "id": "E", "testo": "L'enzima è necessariamente monomerico", "spiegazione": "Errata: gli enzimi allosterici hanno quasi sempre struttura quaternaria." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Negli enzimi allosterici, quasi sempre con struttura quaternaria e cooperatività, la curva v/[S] è sigmoidale: a basse [S] la velocità cresce poco, poi in un intervallo ristretto aumenta bruscamente, infine si avvicina al massimo. Questo comportamento «a interruttore» rende l'attività molto sensibile alle variazioni di substrato in un certo intervallo. Gli effettori allosterici spostano la curva: per la PFK-1, l'ATP alto la sposta a destra e il fruttosio 2,6-bisfosfato a sinistra.",
+      "pagine": [211, 214, 215, 217]
+    },
+    {
+      "id": "enz-069",
+      "argomento": "enzimi",
+      "sottoargomento": "Regolazione dell'attività enzimatica",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Quale coppia «zimogeno → enzima attivo» NON è tra quelle elencate nelle slide come esempio di attivazione proteolitica?",
+      "opzioni": [
+        { "id": "A", "testo": "Pepsinogeno → pepsina", "spiegazione": "Errata come risposta: è uno degli esempi riportati." },
+        { "id": "B", "testo": "Proelastasi → elastasi", "spiegazione": "Errata come risposta: è uno degli esempi riportati." },
+        { "id": "C", "testo": "Protrombina → trombina", "spiegazione": "Errata come risposta: è l'esempio relativo alla cascata della coagulazione." },
+        { "id": "D", "testo": "Procarbossipeptidasi → carbossipeptidasi", "spiegazione": "Errata come risposta: è uno degli esempi riportati." },
+        { "id": "E", "testo": "Glicogeno sintasi fosforilata → glicogeno sintasi defosforilata", "spiegazione": "Corretta come risposta: la defosforilazione della glicogeno sintasi è una modificazione covalente reversibile, non un'attivazione proteolitica." }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'attivazione proteolitica converte un precursore inattivo (zimogeno o proenzima) nell'enzima attivo mediante taglio proteolitico, in modo irreversibile. Esempi delle slide: chimotripsinogeno → chimotripsina, tripsinogeno → tripsina, pepsinogeno → pepsina, proelastasi → elastasi, procarbossipeptidasi → carbossipeptidasi (digestione) e protrombina → trombina (coagulazione). La glicogeno sintasi è invece regolata per fosforilazione/defosforilazione, un meccanismo reversibile: è attiva nella forma defosforilata.",
+      "pagine": [220, 224]
+    },
+    {
+      "id": "enz-070",
+      "argomento": "enzimi",
+      "sottoargomento": "Regolazione dell'attività enzimatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla regolazione da parte della calmodulina è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "La calmodulina è uno zimogeno attivato dal taglio proteolitico", "spiegazione": "Errata: la calmodulina è una proteina regolatrice, non uno zimogeno." },
+        { "id": "B", "testo": "La calmodulina attiva le CaM-chinasi, protein-chinasi che fosforilano altre proteine su serine e treonine", "spiegazione": "Corretta: le protein-chinasi dipendenti da Ca²⁺/calmodulina trasferiscono gruppi fosfato su serine e treonine selezionate di altre proteine." },
+        { "id": "C", "testo": "La calmodulina defosforila la glicogeno fosforilasi", "spiegazione": "Errata: la rimozione dei fosfati è svolta dalle fosfatasi." },
+        { "id": "D", "testo": "La calmodulina è un inibitore irreversibile della PFK-1", "spiegazione": "Errata: la PFK-1 è regolata allostericamente da ATP e fruttosio 2,6-bisfosfato." },
+        { "id": "E", "testo": "La calmodulina agisce solo legando il Mg²⁺", "spiegazione": "Errata: la calmodulina media gli effetti del Ca²⁺ (chinasi Ca²⁺/calmodulina-dipendenti)." }
+      ],
+      "corretta": "B",
+      "spiegazione": "La stimolazione o inibizione da parte di proteine regolatrici è uno dei quattro meccanismi di regolazione dell'attività catalitica. Il ruolo della calmodulina è esemplificato dalle protein-chinasi Ca²⁺/calmodulina-dipendenti (CaM-chinasi), che trasferiscono gruppi fosfato su serine e treonine selezionate di altre proteine. Si collega così alla regolazione per modificazione covalente (fosforilazione/defosforilazione).",
+      "pagine": [210, 226, 227]
+    },
+    {
+      "id": "enz-071",
+      "argomento": "enzimi",
+      "sottoargomento": "Catalisi ed energia di attivazione",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Fenilchetonuria e favismo sono citati nelle slide come esempi di:",
+      "opzioni": [
+        { "id": "A", "testo": "Avvelenamenti da inibitori enzimatici irreversibili di origine alimentare", "spiegazione": "Errata: sono citati come patologie da malfunzionamento enzimatico, non come intossicazioni da inibitori." },
+        { "id": "B", "testo": "Malattie da eccesso di attivazione proteolitica degli zimogeni", "spiegazione": "Errata: nessuna delle due è descritta come difetto di attivazione degli zimogeni." },
+        { "id": "C", "testo": "Disturbi e patologie che si possono avere quando gli enzimi non funzionano correttamente", "spiegazione": "Corretta: le slide li citano per mostrare che, se gli enzimi non funzionano correttamente, si possono avere disturbi e patologie di ogni tipo." },
+        { "id": "D", "testo": "Malattie da carenza di vitamine liposolubili", "spiegazione": "Errata: non sono avitaminosi." },
+        { "id": "E", "testo": "Patologie diagnosticate con l'elettroforesi degli isoenzimi LDH", "spiegazione": "Errata: la LDH è usata per altri quadri (infarti, malattie epatiche e muscolari)." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Gli enzimi sono indispensabili alla vita: per esempio, le reazioni chimiche connesse a un singolo respiro durerebbero ore senza enzimi. Se gli enzimi non funzionano correttamente si possono avere disturbi e patologie di ogni tipo: le slide citano fenilchetonuria e favismo. Nella stessa sezione si ricorda che anche gli enzimi hanno un'emivita definita e vengono degradati da lisosomi e sistema dell'ubiquitina.",
+      "pagine": [107, 108]
+    },
+    {
+      "id": "enz-072",
+      "argomento": "enzimi",
+      "sottoargomento": "Catalisi ed energia di attivazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Rispetto alla localizzazione degli enzimi, quale affermazione è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Tutti gli enzimi si trovano liberi nel citoplasma", "spiegazione": "Errata: molti enzimi sono confinati in organelli o nella membrana plasmatica." },
+        { "id": "B", "testo": "Gli enzimi possono essere liberi nel citoplasma, confinati in organelli o membrane, oppure espressi solo in un determinato tessuto", "spiegazione": "Corretta: è la classificazione della localizzazione intracellulare e tissutale degli enzimi riportata nelle slide." },
+        { "id": "C", "testo": "Gli enzimi mitocondriali sono assenti nelle cellule muscolari", "spiegazione": "Errata: le slide non sostengono questa affermazione, e il muscolo è un tessuto a intenso metabolismo ossidativo." },
+        { "id": "D", "testo": "La localizzazione intracellulare non ha rilevanza per la diagnostica clinica", "spiegazione": "Errata: la localizzazione intracellulare è uno dei presupposti dei dosaggi enzimatici clinici." },
+        { "id": "E", "testo": "Gli isoenzimi hanno sempre la stessa distribuzione tissutale", "spiegazione": "Errata: la distribuzione tissutale diversa è proprio ciò che rende utili gli isoenzimi in diagnostica." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Gli enzimi possono trovarsi liberi nel citoplasma delle cellule di diversi tessuti, confinati in particolari strutture (organelli, membrana plasmatica) oppure in un determinato tessuto od organo. Questa distribuzione è alla base dei dosaggi clinici, che sfruttano differenze di concentrazione, localizzazione intracellulare e isoenzimi tessuto-specifici. Un esempio di enzima citoplasmatico è la LDH; esistono anche isoforme mitocondriali e citosoliche dello stesso enzima, come l'isocitrato deidrogenasi.",
+      "pagine": [116, 153, 158, 161]
+    },
+    {
+      "id": "enz-073",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sull'effetto del pH sull'attività enzimatica è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "La velocità aumenta linearmente con il pH fino a un plateau", "spiegazione": "Errata: la curva dell'attività in funzione del pH ha un andamento a campana, con un massimo al pH ottimale." },
+        { "id": "B", "testo": "Tutti gli enzimi hanno lo stesso pH ottimale, vicino a 7,4", "spiegazione": "Errata: gli effetti del pH dipendono dall'enzima e dal substrato." },
+        { "id": "C", "testo": "La curva ha un andamento a campana con un massimo al pH ottimale, che dipende dall'enzima e, per uno stesso enzima, dal substrato", "spiegazione": "Corretta: come per la temperatura, la curva in funzione del pH è a campana; il pH ottimale varia tra enzimi e anche con il substrato." },
+        { "id": "D", "testo": "Il pH influenza solo la stabilità del substrato e non quella dell'enzima", "spiegazione": "Errata: il pH influenza la velocità della reazione enzimatica; un pH non ottimale può anche causare la denaturazione dell'enzima." },
+        { "id": "E", "testo": "Le variazioni di pH spostano la costante di equilibrio, non la velocità", "spiegazione": "Errata: il pH influenza la velocità delle reazioni enzimatiche, come indicato nelle slide." }
+      ],
+      "corretta": "C",
+      "spiegazione": "La velocità di una reazione enzimatica è influenzata da concentrazione di substrato ed enzima, temperatura, pH e inibitori. Come per la temperatura, la curva dell'attività in funzione del pH è a campana, con attività massima al pH ottimale. Gli effetti del pH dipendono sia dall'enzima sia, per uno stesso enzima, dal tipo di substrato. Un pH non ottimale può anche portare alla denaturazione della proteina.",
+      "pagine": [74, 143, 152]
+    },
+    {
+      "id": "enz-074",
+      "argomento": "enzimi",
+      "sottoargomento": "Classificazione e nomenclatura",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Il nome sistematico «creatina:ATP fosfotransferasi» corrisponde a quale enzima di uso clinico, e a quale classe appartiene?",
+      "opzioni": [
+        { "id": "A", "testo": "Lattato deidrogenasi; ossidoreduttasi", "spiegazione": "Errata: il nome sistematico della LDH è L-lattato:NAD⁺ ossidoreduttasi." },
+        { "id": "B", "testo": "Creatinchinasi; ligasi", "spiegazione": "Errata: l'enzima è la creatinchinasi, ma trasferisce un gruppo fosfato e quindi è una transferasi, non una ligasi." },
+        { "id": "C", "testo": "Creatinchinasi; transferasi", "spiegazione": "Corretta: la creatinchinasi trasferisce un fosfato dall'ATP alla creatina (creatina + ATP ⇄ creatina-fosfato + ADP); le chinasi sono transferasi." },
+        { "id": "D", "testo": "Creatinina sintasi; liasi", "spiegazione": "Errata: la creatinina deriva dalla degradazione di creatina e fosfocreatina; il nome si riferisce alla creatinchinasi." },
+        { "id": "E", "testo": "Fosfatasi alcalina; idrolasi", "spiegazione": "Errata: una fosfatasi rimuove fosfati per idrolisi; qui il fosfato viene trasferito dall'ATP alla creatina." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il nome sistematico indica substrato, coenzima o cosubstrato e tipo di reazione. «Creatina:ATP fosfotransferasi» descrive la reazione creatina + ATP ⇄ creatina-fosfato + ADP, catalizzata dalla creatinchinasi (CK o CPK), una transferasi (le chinasi trasferiscono gruppi fosfato). Allo stesso modo «L-lattato:NAD⁺ ossidoreduttasi» è la lattato deidrogenasi, che catalizza L-lattato + NAD⁺ → piruvato + NADH + H⁺.",
+      "pagine": [119, 120, 123, 168]
+    },
+    {
+      "id": "enz-075",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Si confrontano due inibitori dello stesso enzima: X aumenta la Km lasciando invariata la Vmax; Y riduce la Vmax lasciando invariata la Km. In una cellula in cui il substrato si accumula molto, quale inibitore perderà efficacia?",
+      "opzioni": [
+        { "id": "A", "testo": "Y, perché l'accumulo di substrato lo sposta dal sito allosterico", "spiegazione": "Errata: Y è un inibitore non competitivo; il substrato non compete con il suo sito di legame." },
+        { "id": "B", "testo": "Entrambi, perché tutti gli inibitori reversibili sono superati dal substrato", "spiegazione": "Errata: solo l'inibizione competitiva viene superata da alte [S]." },
+        { "id": "C", "testo": "Nessuno dei due, perché la loro efficacia non dipende da [S]", "spiegazione": "Errata: l'effetto dell'inibitore competitivo si riduce aumentando [S]." },
+        { "id": "D", "testo": "X, perché è un inibitore competitivo il cui effetto viene annullato da concentrazioni elevate di substrato", "spiegazione": "Corretta: X è competitivo (Km ↑, Vmax =); con molto substrato l'equilibrio si sposta verso ES e la velocità si avvicina alla Vmax non inibita." },
+        { "id": "E", "testo": "Y, perché l'inibizione non competitiva è più marcata a basse [S]", "spiegazione": "Errata: l'effetto di Y (riduzione della Vmax) persiste a qualsiasi [S]." }
+      ],
+      "corretta": "D",
+      "spiegazione": "X ha il profilo dell'inibizione competitiva (Km apparente ↑, Vmax invariata): substrato e inibitore competono per lo stesso sito, e ad alte [S] l'effetto inibitorio viene «cancellato». Y ha il profilo dell'inibizione non competitiva (Vmax ↓, Km invariata): l'inibitore si lega a un sito diverso e altera la catalisi, e nessun eccesso di substrato ripristina la Vmax. Se il substrato si accumula, perde efficacia soprattutto X.",
+      "pagine": [182, 183, 189]
+    },
+    {
+      "id": "enz-076",
+      "argomento": "enzimi",
+      "sottoargomento": "Struttura, sito attivo e specificità",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Il complesso enzima-substrato viene rappresentato come E + S ⇄ ES ⇄ EP ⇄ E + P. Quale affermazione su questo schema è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "La catalisi procede sempre attraverso la formazione di complessi tra enzima e reagenti, e la reazione avviene all'interno del complesso", "spiegazione": "Corretta: in tutti i casi la catalisi procede attraverso complessi enzima-reagenti, e una caratteristica specifica della catalisi enzimatica è che le reazioni avvengono all'interno del complesso enzima-substrato." },
+        { "id": "B", "testo": "Il passaggio ES → EP è irreversibile per tutti gli enzimi", "spiegazione": "Errata: nello schema tutte le tappe sono rappresentate come reversibili; l'enzima catalizza anche la reazione inversa." },
+        { "id": "C", "testo": "L'enzima si trasforma nel prodotto P", "spiegazione": "Errata: l'enzima esce inalterato dal ciclo (E + P) ed è pronto per una nuova catalisi." },
+        { "id": "D", "testo": "Una molecola di enzima trasforma al massimo una molecola di substrato", "spiegazione": "Errata: in molti casi una sola molecola di enzima trasforma migliaia di molecole di substrato in un secondo." },
+        { "id": "E", "testo": "Il complesso ES si forma soltanto negli enzimi allosterici", "spiegazione": "Errata: la formazione del complesso ES è comune a tutta la catalisi enzimatica." }
+      ],
+      "corretta": "A",
+      "spiegazione": "La catalisi enzimatica procede sempre attraverso la formazione di complessi tra enzima e reagenti: E + S ⇄ ES ⇄ EP ⇄ E + P. Il processo può essere estremamente rapido: in molti casi una sola molecola di enzima trasforma migliaia di molecole di substrato al secondo. Le reazioni avvengono all'interno del complesso ES; per capirne il meccanismo bisogna conoscere la struttura dell'enzima nativo e dei complessi intermedi, per identificare i residui di legame e quelli catalitici.",
+      "pagine": [106, 130, 137]
+    },
+    {
+      "id": "enz-077",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Uno studente legge che i farmaci inibitori enzimatici sono usati in diversi ambiti terapeutici. Quale delle seguenti classi NON compare nell'elenco degli impieghi riportato nelle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Antinfiammatori", "spiegazione": "Errata come risposta: compaiono (FANS, inibitori delle ciclossigenasi)." },
+        { "id": "B", "testo": "Antibiotici", "spiegazione": "Errata come risposta: compaiono (es. penicillina, inibitore della transpeptidasi)." },
+        { "id": "C", "testo": "Trattamento dell'ipercolesterolemia", "spiegazione": "Errata come risposta: compaiono (statine, inibitori dell'HMG-CoA reduttasi)." },
+        { "id": "D", "testo": "Chemioterapici", "spiegazione": "Errata come risposta: compaiono nell'elenco degli impieghi." },
+        { "id": "E", "testo": "Anticoagulanti che inibiscono irreversibilmente la trombina", "spiegazione": "Corretta come risposta: nell'elenco delle slide non compaiono; la trombina vi è citata solo come enzima attivato per proteolisi dalla protrombina." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Le slide elencano come impieghi degli inibitori enzimatici: antinfiammatori (aspirina, ibuprofene, ketoprofene sulle COX), antibiotici (penicillina sulla transpeptidasi), trattamento dell'ipercolesterolemia (statine), inibitori dell'α-glicosidasi (acarbosio, antidiabetici) e chemioterapici; nella stessa sezione compare l'allopurinolo per l'iperuricemia. La trombina è citata solo come esempio di enzima attivato proteoliticamente dalla protrombina.",
+      "pagine": [194, 198, 207, 220]
+    },
+    {
+      "id": "enz-078",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "La catalasi ha Km = 25 mM per l'H₂O₂, mentre l'esochinasi cerebrale ha Km = 0,05 mM per il glucosio. Quale interpretazione è coerente con il significato della Km?",
+      "opzioni": [
+        { "id": "A", "testo": "La catalasi lavora in modo efficiente solo quando il suo substrato raggiunge concentrazioni relativamente elevate; l'esochinasi lavora quasi a saturazione già a basse concentrazioni di glucosio", "spiegazione": "Corretta: una Km elevata indica bassa affinità e la necessità di [S] elevate per avvicinare la Vmax; una Km molto bassa indica che l'enzima è quasi saturo anche a basse concentrazioni." },
+        { "id": "B", "testo": "La catalasi ha un'affinità per il proprio substrato 500 volte maggiore dell'esochinasi", "spiegazione": "Errata: una Km maggiore indica una minore affinità." },
+        { "id": "C", "testo": "La catalasi è 500 volte più veloce dell'esochinasi", "spiegazione": "Errata: la Km non indica la velocità massima." },
+        { "id": "D", "testo": "Le due Km non sono confrontabili perché sono espresse in unità diverse", "spiegazione": "Errata: entrambe sono concentrazioni in mM." },
+        { "id": "E", "testo": "La Km della catalasi aumenterebbe se si aumentasse la quantità di catalasi", "spiegazione": "Errata: la Km è indipendente dalla concentrazione dell'enzima." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Per la stessa definizione di Km (concentrazione di substrato che dà metà della Vmax), un valore basso significa alta affinità e saturazione a basse concentrazioni; un valore alto significa bassa affinità. La Km fornisce anche una stima della concentrazione intracellulare del substrato. Nella tabella: catalasi/H₂O₂ 25 mM, anidrasi carbonica/HCO₃⁻ 26 mM, esochinasi cerebrale/glucosio 0,05 mM, β-galattosidasi/lattosio 4,0 mM.",
+      "pagine": [148, 149]
+    },
+    {
+      "id": "enz-079",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla determinazione della LDH totale nel siero è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "È un test specifico che identifica da solo la sede del danno tissutale", "spiegazione": "Errata: per l'ubiquità dell'enzima, la LDH totale non permette di determinare cause o localizzazione del danno." },
+        { "id": "B", "testo": "È un test non specifico, utile insieme ad altri parametri per monitorare patologie con danno tissutale", "spiegazione": "Corretta: la LDH è ubiquitaria; il dosaggio totale non è specifico ma, con altri parametri, aiuta a monitorare o valutare patologie con danno tissutale." },
+        { "id": "C", "testo": "È utile solo nelle malattie epatiche", "spiegazione": "Errata: l'aumento di LDH si osserva in numerose condizioni (cuore, polmone, fegato, muscolo, rene)." },
+        { "id": "D", "testo": "Il valore di riferimento nel siero è inferiore a 10 U/L", "spiegazione": "Errata: l'intervallo di riferimento riportato è 230-450 U/L." },
+        { "id": "E", "testo": "Aumenta solo in seguito a emolisi", "spiegazione": "Errata: l'emolisi (eritrociti ricchi di LDH1-LDH2) è solo una delle possibili cause di aumento." }
+      ],
+      "corretta": "B",
+      "spiegazione": "La LDH è un enzima ubiquitario: la sua determinazione totale è un test non specifico, che non permette da solo di stabilire cause o sede del danno, ma che insieme ad altri parametri aiuta a monitorare e valutare patologie con danno tissutale. Per localizzare il danno si separano gli isoenzimi (elettroforesi), il cui profilo riflette il tessuto di provenienza. Intervallo di riferimento nel siero: 230-450 U/L.",
+      "pagine": [164, 165, 167]
+    },
+    {
+      "id": "enz-080",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Un inibitore non competitivo (o misto) si lega reversibilmente a un sito diverso dal sito attivo. Perché, secondo le slide, riduce la Vmax?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché compete con il substrato per il sito attivo", "spiegazione": "Errata: non competendo per il sito attivo, l'inibitore non competitivo non viene spostato dal substrato." },
+        { "id": "B", "testo": "Perché distrugge covalentemente l'enzima", "spiegazione": "Errata: è un inibitore reversibile." },
+        { "id": "C", "testo": "Perché sequestra il substrato in soluzione", "spiegazione": "Errata: l'inibitore agisce sull'enzima, non sul substrato." },
+        { "id": "D", "testo": "Perché aumenta la Km, cioè diminuisce l'affinità per il substrato", "spiegazione": "Errata: nell'inibizione non competitiva la Km resta invariata." },
+        { "id": "E", "testo": "Perché induce una modifica conformazionale che altera il sito attivo e interferisce con la catalisi, rendendo inefficace una quota di enzima", "spiegazione": "Corretta: il legame dell'inibitore a un sito distinto deforma la conformazione dell'enzima e del sito attivo, così che la catalisi è rallentata o impedita." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nell'inibizione non competitiva inibitore e substrato si legano reversibilmente all'enzima in siti differenti. L'inibitore induce una modifica conformazionale che altera il sito attivo: il substrato non si lega, si lega con difficoltà o reagisce a velocità molto ridotta. L'inibitore interferisce con la catalisi; la quota di enzima legata è funzionalmente persa, quindi la Vmax diminuisce mentre la Km resta inalterata. L'aumento di [S] non può spostare l'inibitore.",
+      "pagine": [182, 189, 190]
+    },
+    {
+      "id": "enz-081",
+      "argomento": "enzimi",
+      "sottoargomento": "Regolazione dell'attività enzimatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale dei seguenti NON è un fattore che regola l'attività degli enzimi secondo lo schema delle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "La quantità di enzima (enzimi inducibili e costitutivi)", "spiegazione": "Errata come risposta: è uno dei fattori di regolazione." },
+        { "id": "B", "testo": "La disponibilità di coenzimi e cofattori", "spiegazione": "Errata come risposta: è uno dei fattori di regolazione (collegato anche all'alimentazione: vitamine e metalli)." },
+        { "id": "C", "testo": "La disponibilità di substrati", "spiegazione": "Errata come risposta: è uno dei fattori di regolazione." },
+        { "id": "D", "testo": "La sequenza del codice EC assegnato all'enzima", "spiegazione": "Corretta come risposta: il codice EC è uno strumento di classificazione e non ha alcun ruolo nella regolazione dell'attività." },
+        { "id": "E", "testo": "La presenza di metaboliti modulatori positivi o negativi", "spiegazione": "Errata come risposta: è uno dei fattori di regolazione." }
+      ],
+      "corretta": "D",
+      "spiegazione": "L'attività degli enzimi è regolata da: quantità di enzima (enzimi inducibili e costitutivi); disponibilità di coenzimi e cofattori; disponibilità di substrati; presenza di metaboliti modulatori positivi o negativi. Con l'alimentazione assumiamo elementi che fungono da cofattori metallici e vitamine liposolubili e idrosolubili (dalle idrosolubili derivano i coenzimi). Il codice EC serve solo a classificare gli enzimi in base alla reazione catalizzata.",
+      "pagine": [118, 208, 228, 232]
+    },
+    {
+      "id": "enz-082",
+      "argomento": "enzimi",
+      "sottoargomento": "Catalisi ed energia di attivazione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "In una popolazione di molecole a temperatura costante, perché la maggior parte delle molecole di substrato non reagisce spontaneamente, anche se la reazione è esoergonica?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché la reazione esoergonica è termodinamicamente impossibile senza enzimi", "spiegazione": "Errata: la reazione è possibile; è la velocità a essere trascurabile per l'alta barriera di attivazione." },
+        { "id": "B", "testo": "Perché le molecole stabili si trovano per lo più a un livello di energia relativamente basso e solo una piccola frazione supera la barriera dell'energia di attivazione", "spiegazione": "Corretta: la distribuzione dell'energia nella popolazione fa sì che solo una piccola frazione delle molecole abbia energia sufficiente a raggiungere lo stato di transizione." },
+        { "id": "C", "testo": "Perché i prodotti hanno energia libera maggiore dei reagenti", "spiegazione": "Errata: in una reazione esoergonica i prodotti hanno energia libera minore dei reagenti." },
+        { "id": "D", "testo": "Perché la costante di equilibrio è sfavorevole", "spiegazione": "Errata: se la reazione è esoergonica l'equilibrio è a favore dei prodotti; il problema è cinetico." },
+        { "id": "E", "testo": "Perché manca l'ATP necessario a spostare l'equilibrio", "spiegazione": "Errata: una reazione esoergonica non richiede energia per procedere; serve solo superare la barriera di attivazione." }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'energia di attivazione è l'energia richiesta per rompere i legami nei reagenti e formarne di nuovi nei prodotti. Nella popolazione di molecole, quelle stabili si trovano per lo più a un livello di energia relativamente basso, e solo una piccola frazione possiede energia sufficiente a superare la barriera. La scissione del glucosio richiederebbe 100 °C e tempi lunghissimi: gli enzimi abbassano la barriera, aumentando la frazione di molecole che reagiscono, senza modificare l'equilibrio.",
+      "pagine": [107, 111, 112, 113]
+    },
+    {
+      "id": "enz-083",
+      "argomento": "enzimi",
+      "sottoargomento": "Struttura, sito attivo e specificità",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Mg²⁺ e Zn²⁺ sono cofattori metallici di enzimi diversi. Quale dei seguenti enzimi richiede Zn²⁺ secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Esochinasi", "spiegazione": "Errata: l'esochinasi richiede Mg²⁺ (il complesso MgATP)." },
+        { "id": "B", "testo": "Piruvato chinasi", "spiegazione": "Errata: la piruvato chinasi è un enzima Mg²⁺-dipendente." },
+        { "id": "C", "testo": "Glucosio 6-fosfatasi", "spiegazione": "Errata: la glucosio 6-fosfatasi è elencata tra gli enzimi che richiedono Mg²⁺." },
+        { "id": "D", "testo": "Anidrasi carbonica", "spiegazione": "Corretta: l'anidrasi carbonica è uno zinco-enzima, come l'alcol deidrogenasi, la catalasi e la perossidasi." },
+        { "id": "E", "testo": "Creatinchinasi", "spiegazione": "Errata: le chinasi che usano ATP come donatore richiedono tipicamente il complesso Mg-ATP; la CK non è tra gli zinco-enzimi delle slide." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nelle slide: Mg²⁺ → esochinasi, piruvato chinasi, glucosio 6-fosfatasi; Zn²⁺ → alcol deidrogenasi, anidrasi carbonica, catalasi, perossidasi. Nelle reazioni con l'ATP come donatore del fosfato il vero substrato è il complesso MgATP²⁻, perché il Mg²⁺ stabilizza le cariche negative dei gruppi fosforici. L'anidrasi carbonica catalizza CO₂ + H₂O ⇄ H₂CO₃ ed è fondamentale negli eritrociti e nelle cellule parietali gastriche.",
+      "pagine": [126, 335, 483, 664]
+    },
+    {
+      "id": "enz-084",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un maratoneta asintomatico, che si è allenato intensamente il giorno prima, presenta CK sierica di 700 U/ml. Quale interpretazione è più ragionevole in base ai dati delle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Infarto miocardico certo, perché la CK supera i valori dei sedentari", "spiegazione": "Errata: valori di 500-1000 U/ml sono riportati negli atleti; in assenza di sintomi e di altri dati, il valore non indica un infarto." },
+        { "id": "B", "testo": "Danno epatico acuto", "spiegazione": "Errata: la CK è un indicatore di danno muscolare (e cerebrale), non epatico." },
+        { "id": "C", "testo": "Valore compatibile con l'attività fisica intensa: negli atleti la CK sierica può essere 500-1000 U/ml, contro 30-50 U/ml nei sedentari", "spiegazione": "Corretta: la CK aumenta anche dopo sforzo muscolare; l'interpretazione deve tenere conto dell'attività fisica e del contesto clinico." },
+        { "id": "D", "testo": "Deficit genetico di creatinchinasi", "spiegazione": "Errata: un deficit enzimatico ridurrebbe l'attività, non la aumenterebbe." },
+        { "id": "E", "testo": "Errore di laboratorio, perché la CK non supera mai 50 U/ml", "spiegazione": "Errata: 30-50 U/ml è il valore dei sedentari; valori molto più alti sono possibili e fisiologici negli atleti." }
+      ],
+      "corretta": "C",
+      "spiegazione": "La CK si libera in circolo dopo danni muscolari di varia origine (ischemica, traumatica, infiammatoria) e aumenta anche per danno cerebrale, folgorazione, traumi da schiacciamento, convulsioni e tetania. I valori dipendono dall'attività fisica: 30-50 U/ml nei sedentari, 500-1000 U/ml negli atleti. In un atleta asintomatico dopo un allenamento intenso un valore di 700 U/ml è compatibile con l'attività muscolare; il principale impiego clinico della CK resta la diagnosi di infarto, da valutare nel contesto clinico.",
+      "pagine": [169, 170]
+    },
+    {
+      "id": "enz-085",
+      "argomento": "enzimi",
+      "sottoargomento": "Regolazione dell'attività enzimatica",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Lo schema della «sintesi degli enzimi» parte da DNA, RNA e ribosomi e arriva all'enzima attivo e alla sua degradazione. Quale sequenza di eventi è coerente con lo schema?",
+      "opzioni": [
+        { "id": "A", "testo": "Sintesi dello zimogeno → taglio da parte di proteasi → apoenzima + cofattore (ione metallico o coenzima) → enzima attivo, regolato da effettori allosterici → degradazione da ubiquitina e lisosomi", "spiegazione": "Corretta: è il percorso rappresentato nella slide, che riassume sintesi, attivazione proteolitica, formazione dell'oloenzima, regolazione allosterica e degradazione." },
+        { "id": "B", "testo": "Apoenzima → degradazione lisosomiale → zimogeno → enzima attivo", "spiegazione": "Errata: la degradazione è l'ultima tappa della vita dell'enzima, non precede l'attivazione." },
+        { "id": "C", "testo": "Enzima attivo → zimogeno → apoenzima → DNA", "spiegazione": "Errata: la sequenza è invertita." },
+        { "id": "D", "testo": "Coenzima → sintesi di DNA → enzima attivo senza parte proteica", "spiegazione": "Errata: gli enzimi sono proteine sintetizzate dai ribosomi; il coenzima si associa all'apoenzima." },
+        { "id": "E", "testo": "Zimogeno → fosforilazione → isoenzima → codice EC", "spiegazione": "Errata: il codice EC è un sistema di classificazione, non una tappa della vita dell'enzima." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Lo schema riassume l'intera vita di un enzima: dall'informazione genetica (DNA, RNA, ribosomi) si forma un precursore (zimogeno), che le proteasi convertono in apoenzima. L'associazione con la parte non proteica (ione metallico o coenzima) genera l'enzima attivo, con sito attivo (substrato → prodotto) e sito allosterico (effettore allosterico). Infine l'enzima viene degradato da ubiquitina e lisosomi. Ogni tappa è un punto di regolazione possibile.",
+      "pagine": [108, 126, 128]
+    },
+    {
+      "id": "enz-086",
+      "argomento": "enzimi",
+      "sottoargomento": "Classificazione e nomenclatura",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla doppia nomenclatura degli enzimi è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Il nome comune descrive con maggior precisione la reazione rispetto al nome sistematico", "spiegazione": "Errata: è il nome sistematico a definire con maggior precisione la reazione catalizzata." },
+        { "id": "B", "testo": "Il nome sistematico è formato da nome del substrato, nome del coenzima e nome della reazione catalizzata seguito da «-asi»", "spiegazione": "Corretta: è la struttura del nome sistematico, per esempio alcol:NAD⁺ ossidoreduttasi." },
+        { "id": "C", "testo": "Il nome sistematico non indica mai il coenzima", "spiegazione": "Errata: il coenzima o cosubstrato è una delle tre parti del nome sistematico (es. NAD⁺, ATP)." },
+        { "id": "D", "testo": "Tutti gli enzimi hanno un nome comune che coincide con la loro classe IUBMB", "spiegazione": "Errata: il nome comune talvolta differisce dalla classe (es. «chinasi» per una fosfotransferasi, «deidrogenasi» per un'ossidoreduttasi)." },
+        { "id": "E", "testo": "Il codice EC e il nome sistematico sono alternativi: un enzima ha l'uno o l'altro", "spiegazione": "Errata: ogni enzima ha un codice EC e un nome sistematico, oltre al nome comune." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Gli enzimi hanno un nome sistematico, che definisce con precisione la reazione catalizzata (nome del substrato + nome del coenzima + nome della reazione + «-asi»), e un nome comune di uso corrente (es. alcol deidrogenasi), formato dal substrato e da un termine con suffisso -asi, talvolta diverso dal nome della classe. Esempi: alcol:NAD⁺ ossidoreduttasi (alcol deidrogenasi), creatina:ATP fosfotransferasi (creatinchinasi).",
+      "pagine": [118, 123]
+    },
+    {
+      "id": "enz-087",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Un enzima ha Km = 4 mM. Di quanto aumenta la velocità passando da [S] = 1 mM a [S] = 4 mM?",
+      "opzioni": [
+        { "id": "A", "testo": "Di 4 volte, perché la velocità è proporzionale a [S]", "spiegazione": "Errata: la proporzionalità con [S] vale solo per [S] << Km; qui [S] arriva fino alla Km." },
+        { "id": "B", "testo": "Di 1,25 volte", "spiegazione": "Errata: non corrisponde al rapporto tra le due frazioni di Vmax (0,5/0,2)." },
+        { "id": "C", "testo": "Non cambia, perché l'enzima è già saturo", "spiegazione": "Errata: con [S] ≤ Km l'enzima è lontano dalla saturazione." },
+        { "id": "D", "testo": "Di 2,5 volte", "spiegazione": "Corretta: v(1 mM) = 1/5 Vmax = 0,2 Vmax; v(4 mM) = 4/8 Vmax = 0,5 Vmax; 0,5/0,2 = 2,5." },
+        { "id": "E", "testo": "Di 2 volte", "spiegazione": "Errata: non tiene conto del termine Km + [S] al denominatore in modo corretto." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Con v = Vmax·[S]/(Km + [S]): a 1 mM, v = 1/(4 + 1) = 0,2 Vmax; a 4 mM, v = 4/(4 + 4) = 0,5 Vmax. Il rapporto è 2,5: quadruplicando il substrato la velocità aumenta meno che proporzionalmente, perché ci si avvicina alla saturazione. Solo per [S] molto inferiori alla Km la cinetica è (quasi) di primo ordine.",
+      "pagine": [145, 146]
+    }
+  ]
+}

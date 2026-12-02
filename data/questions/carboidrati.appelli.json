@@ -1,0 +1,44 @@
+{
+  "argomento": "carboidrati",
+  "titolo": "Carboidrati — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "cho-901",
+      "argomento": "carboidrati",
+      "sottoargomento": "Disaccaridi e oligosaccaridi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni sugli oligosaccaridi risulta ERRATA?",
+      "opzioni": [
+        { "id": "A", "testo": "Il raffinosio appartiene alla famiglia dei FOS", "spiegazione": "Corretta come risposta, perché l'affermazione è falsa: il raffinosio (Gal-Glc-Fru) è il più semplice degli α-galattosidi e capostipite degli oligosaccaridi della serie del raffinosio (RFO: raffinosio, stachiosio, verbascosio); i FOS sono invece oligomeri del β-D-fruttosio." },
+        { "id": "B", "testo": "Il verbascosio è un pentasaccaride", "spiegazione": "Errata come risposta, perché l'affermazione è vera: il verbascosio, presente nei legumi, è un pentasaccaride della serie del raffinosio." },
+        { "id": "C", "testo": "I FOS svolgono un'azione prebiotica", "spiegazione": "Errata come risposta, perché l'affermazione è vera: i FOS non vengono idrolizzati nel tenue e stimolano selettivamente la crescita di popolazioni microbiche del colon (es. bifidobatteri)." },
+        { "id": "D", "testo": "Sono costituiti da 3 a 9 residui di monosaccaridi", "spiegazione": "Errata come risposta, perché l'affermazione è vera: gli oligosaccaridi sono definiti come polimeri di 3-9 monosaccaridi (i polisaccaridi hanno ≥ 10 unità)." },
+        { "id": "E", "testo": "Possono contenere legami glicosidici in configurazione sia α sia β", "spiegazione": "Errata come risposta, perché l'affermazione è vera: il raffinosio contiene un legame α(1→6) e il legame α1→2β del saccarosio, mentre i FOS contengono legami β(2→1)." }
+      ],
+      "corretta": "A",
+      "spiegazione": "La domanda chiede l'affermazione falsa. Gli oligosaccaridi sono polimeri lineari di 3-9 monosaccaridi, per lo più non digeribili e fermentati dalla flora intestinale. Il raffinosio (trisaccaride Gal-Glc-Fru) è idrolizzato dall'α-galattosidasi, che l'uomo non possiede, ed è il capostipite della serie del raffinosio (RFO) insieme a stachiosio (tetrasaccaride) e verbascosio (pentasaccaride). I FOS sono una famiglia diversa: oligosaccaridi del β-D-fruttosio (grado di polimerizzazione 3-9, legami β(2→1), un'unità di glucosio terminale), ottenuti dall'inulina, con azione prebiotica.",
+      "pagine": [384, 385, 387],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "cho-902",
+      "argomento": "carboidrati",
+      "sottoargomento": "Disaccaridi e oligosaccaridi",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale delle seguenti caratteristiche strutturali rende un disaccaride non riducente?",
+      "opzioni": [
+        { "id": "A", "testo": "Presenza di un legame glicosidico α(1→4)", "spiegazione": "Errata: il maltosio ha un legame α(1→4) ma è riducente, perché il C1 anomerico della seconda unità di glucosio resta libero." },
+        { "id": "B", "testo": "Presenza di almeno un carbonio anomerico libero", "spiegazione": "Errata: un carbonio anomerico libero è proprio ciò che rende uno zucchero riducente (apertura dell'anello ed esposizione del gruppo C=O)." },
+        { "id": "C", "testo": "Presenza di un gruppo ossidabile in forma aperta", "spiegazione": "Errata: la possibilità di aprirsi esponendo un carbonile ossidabile è la caratteristica degli zuccheri riducenti." },
+        { "id": "D", "testo": "Coinvolgimento di entrambi i carboni anomerici nel legame glicosidico", "spiegazione": "Corretta: se entrambi i carboni anomerici sono impegnati nel legame (come nel saccarosio, Glc C1 – Fru C2), nessuna unità può aprirsi a catena aperta e il disaccaride non è riducente." },
+        { "id": "E", "testo": "Presenza di un legame β(1→4)", "spiegazione": "Errata: il lattosio ha un legame β(1→4) ma è riducente, perché il C1 anomerico del glucosio è libero." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Uno zucchero è riducente quando possiede un carbonio anomerico libero, cioè non impegnato in un legame glicosidico: l'anello può aprirsi ed esporre il gruppo carbonilico, che agisce da riducente. Maltosio (α1→4) e lattosio (β1→4) hanno un C1 anomerico libero e sono riducenti. Nel saccarosio il legame α1→2β unisce il C1 anomerico del glucosio e il C2 anomerico del fruttosio: entrambe le estremità riducenti sono bloccate e il saccarosio è non riducente.",
+      "pagine": [378, 379, 381, 383],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

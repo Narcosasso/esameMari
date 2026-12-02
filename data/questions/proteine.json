@@ -1,0 +1,726 @@
+{
+  "argomento": "proteine",
+  "titolo": "Amminoacidi e proteine",
+  "domande": [
+    {
+      "id": "pro-001",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura degli amminoacidi, chiralità e punto isoelettrico",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla chiralità degli amminoacidi proteici è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Tutti i 20 amminoacidi proteici hanno un Cα asimmetrico", "spiegazione": "Errata: la glicina, con due atomi di idrogeno sul Cα, non ha un centro chirale." },
+        { "id": "B", "testo": "Le proteine umane contengono una miscela equimolare di L- e D-amminoacidi", "spiegazione": "Errata: le proteine contengono solo L-amminoacidi." },
+        { "id": "C", "testo": "Tutti gli amminoacidi tranne la glicina hanno il Cα legato a quattro gruppi diversi e possono esistere come enantiomeri D e L; nelle proteine si trovano solo gli L", "spiegazione": "Corretta: il Cα asimmetrico è un centro chirale; le due forme speculari non sovrapponibili sono gli enantiomeri D e L, e le proteine contengono solo la forma L." },
+        { "id": "D", "testo": "Gli enantiomeri D e L di un amminoacido hanno sequenze diverse di atomi", "spiegazione": "Errata: gli enantiomeri hanno la stessa sequenza di atomi e differiscono solo per la disposizione spaziale (immagini speculari)." },
+        { "id": "E", "testo": "La prolina è l'unico amminoacido achirale perché contiene un gruppo imminico", "spiegazione": "Errata: l'unico amminoacido achirale è la glicina; il gruppo imminico della prolina non rende achirale il Cα." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Tutti gli amminoacidi tranne la glicina hanno il Cα legato a quattro gruppi diversi (gruppo amminico, carbossilico, idrogeno e catena laterale R): il Cα è quindi un centro chirale, otticamente attivo. Questi amminoacidi esistono in due forme speculari non sovrapponibili, le configurazioni D e L (stereoisomeri, isomeri ottici o enantiomeri). Le proteine contengono solo L-amminoacidi.",
+      "pagine": [13, 14]
+    },
+    {
+      "id": "pro-002",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura degli amminoacidi, chiralità e punto isoelettrico",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "La glicina ha pKa = 2,34 per il gruppo carbossilico e pKa = 9,60 per il gruppo amminico. Quale sarà la sua forma prevalente e la sua carica netta a pH 5,97?",
+      "opzioni": [
+        { "id": "A", "testo": "Forma completamente protonata, carica netta +1", "spiegazione": "Errata: la forma completamente protonata prevale solo a pH inferiori al primo pKa (2,34)." },
+        { "id": "B", "testo": "Forma completamente deprotonata, carica netta −1", "spiegazione": "Errata: la forma completamente deprotonata prevale solo a pH superiori al pKa del gruppo amminico (9,60)." },
+        { "id": "C", "testo": "Forma neutra non ionizzata (–COOH e –NH₂), carica netta 0", "spiegazione": "Errata: in acqua l'amminoacido si trova come ione dipolare; la forma con entrambi i gruppi non ionizzati è trascurabile." },
+        { "id": "D", "testo": "Zwitterione, carica netta 0", "spiegazione": "Corretta: 5,97 = (2,34 + 9,60)/2 è il punto isoelettrico della glicina; a questo pH prevale lo zwitterione (–COO⁻ e –NH₃⁺) e la carica netta è zero." },
+        { "id": "E", "testo": "Zwitterione, carica netta +1", "spiegazione": "Errata: lo zwitterione porta una carica positiva e una negativa, quindi la carica netta è zero." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Per un amminoacido senza catena laterale ionizzabile il pI si calcola come media dei pKa del carbossile e dell'ammino: (2,34 + 9,60)/2 = 5,97 (il valore riportato per la glicina nella tavola degli amminoacidi). Al pI prevale la forma zwitterionica e la carica netta è zero; a pH più acidi prevale la forma protonata (positiva), a pH più basici quella deprotonata (negativa). Il pKa è una misura della forza dell'acido: tanto più basso quanto più forte è l'acido.",
+      "pagine": [15, 16, 28]
+    },
+    {
+      "id": "pro-003",
+      "argomento": "proteine",
+      "sottoargomento": "Classificazione degli amminoacidi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "La catena laterale dell'istidina ha pKa ≈ 6,0. Perché questa proprietà rende l'istidina particolarmente adatta ai siti attivi degli enzimi?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché a pH fisiologico l'anello imidazolico è sempre carico positivamente e lega il substrato con legami ionici", "spiegazione": "Errata: a pH fisiologico l'istidina libera è in gran parte non ionizzata; la sua utilità sta nel poter essere carica oppure neutra." },
+        { "id": "B", "testo": "Perché, con un pKa vicino al pH fisiologico, l'anello imidazolico può legare o rilasciare protoni durante la reazione catalizzata", "spiegazione": "Corretta: l'istidina incorporata in una proteina può essere carica o neutra; nel sito attivo l'anello imidazolico può accettare o cedere protoni, come la His57 della chimotripsina che agisce da acido/base." },
+        { "id": "C", "testo": "Perché contiene un gruppo sulfidrilico che forma ponti disolfuro con il substrato", "spiegazione": "Errata: il gruppo –SH è della cisteina, non dell'istidina." },
+        { "id": "D", "testo": "Perché è un amminoacido idrofobico che crea una tasca apolare", "spiegazione": "Errata: l'istidina è classificata tra gli amminoacidi con catena laterale basica." },
+        { "id": "E", "testo": "Perché è l'unico amminoacido in grado di legare il ferro dell'eme", "spiegazione": "Errata: l'istidina prossimale coordina il ferro nell'emoglobina, ma non è questo il motivo della sua frequenza nei siti attivi; la proprietà chiave è lo scambio di protoni." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Lisina, arginina e istidina hanno catene laterali basiche. L'istidina è debolmente basica (pKa ≈ 6,0): a pH fisiologico l'amminoacido libero è in gran parte non ionizzato, mentre nella proteina può essere carico positivamente o neutro. Per questo l'istidina si trova spesso nei siti attivi, dove l'anello imidazolico può legare o rilasciare protoni durante la catalisi; è il caso della His57 della triade catalitica della chimotripsina. Lo stesso principio spiega il legame degli H⁺ ai residui di istidina dell'emoglobina (effetto Bohr).",
+      "pagine": [24, 25, 138, 693]
+    },
+    {
+      "id": "pro-004",
+      "argomento": "proteine",
+      "sottoargomento": "Classificazione degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale abbinamento tra amminoacido e gruppo funzionale responsabile della polarità della catena laterale è ERRATO?",
+      "opzioni": [
+        { "id": "A", "testo": "Serina – gruppo ossidrilico (–OH)", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto: la polarità di serina, treonina e tirosina è dovuta all'–OH." },
+        { "id": "B", "testo": "Cisteina – gruppo sulfidrilico (–SH)", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." },
+        { "id": "C", "testo": "Asparagina – gruppo ammidico (–CONH₂)", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto: asparagina e glutammina hanno un gruppo carbossammidico." },
+        { "id": "D", "testo": "Treonina – gruppo ossidrilico (–OH)", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." },
+        { "id": "E", "testo": "Glutammina – gruppo carbossilico ionizzato (–COO⁻)", "spiegazione": "Corretta come risposta, perché l'abbinamento è sbagliato: la glutammina ha un gruppo ammidico (–CONH₂) ed è polare non carica; il carbossile ionizzato in catena laterale è dell'acido glutammico." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Gli amminoacidi polari non carichi (serina, treonina, tirosina, cisteina, asparagina, glutammina) sono privi di carica a pH fisiologico ma hanno gruppi che formano legami a idrogeno con l'acqua: –OH (serina, treonina, tirosina), –SH (cisteina), –CONH₂ (asparagina e glutammina, in cui sia la parte carbonilica sia quella amminica possono partecipare). Glutammina e asparagina non vanno confuse con glutammato e aspartato, che hanno un carbossile ionizzato e sono carichi negativamente.",
+      "pagine": [22, 23, 26]
+    },
+    {
+      "id": "pro-005",
+      "argomento": "proteine",
+      "sottoargomento": "Classificazione degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Molte proteine mostrano un caratteristico assorbimento della luce a 280 nm, usato per stimarne la concentrazione. Da quali amminoacidi dipende soprattutto?",
+      "opzioni": [
+        { "id": "A", "testo": "Triptofano e tirosina", "spiegazione": "Corretta: triptofano e tirosina assorbono la luce ultravioletta, il che spiega perché la maggior parte delle proteine assorbe a 280 nm." },
+        { "id": "B", "testo": "Cisteina e metionina", "spiegazione": "Errata: sono gli amminoacidi solforati, non responsabili dell'assorbimento a 280 nm." },
+        { "id": "C", "testo": "Lisina e arginina", "spiegazione": "Errata: sono amminoacidi basici, privi di anelli aromatici." },
+        { "id": "D", "testo": "Glicina e alanina", "spiegazione": "Errata: sono amminoacidi alifatici piccoli, senza cromofori aromatici." },
+        { "id": "E", "testo": "Acido aspartico e acido glutammico", "spiegazione": "Errata: sono amminoacidi acidi, senza anelli aromatici." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Gli amminoacidi aromatici (fenilalanina, tirosina, triptofano) hanno catene laterali aromatiche relativamente apolari, che partecipano a interazioni idrofobiche; l'–OH della tirosina e l'NH del triptofano possono formare legami a idrogeno. Triptofano e tirosina assorbono la luce ultravioletta, con il triptofano che assorbe molto più della tirosina: per questo la maggior parte delle proteine ha un caratteristico assorbimento a 280 nm.",
+      "pagine": [20, 21]
+    },
+    {
+      "id": "pro-006",
+      "argomento": "proteine",
+      "sottoargomento": "Classificazione degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale dei seguenti gruppi contiene SOLO amminoacidi essenziali per l'uomo?",
+      "opzioni": [
+        { "id": "A", "testo": "Valina, leucina, tirosina", "spiegazione": "Errata: la tirosina è semi-indispensabile, perché viene sintetizzata a partire dalla fenilalanina." },
+        { "id": "B", "testo": "Metionina, cisteina, lisina", "spiegazione": "Errata: la cisteina è semi-indispensabile, sintetizzata a partire dalla metionina." },
+        { "id": "C", "testo": "Glicina, alanina, serina", "spiegazione": "Errata: sono amminoacidi non indispensabili." },
+        { "id": "D", "testo": "Treonina, triptofano, istidina", "spiegazione": "Corretta: sono tutti e tre tra i 9 amminoacidi essenziali (valina, leucina, isoleucina, treonina, metionina, triptofano, fenilalanina, istidina, lisina)." },
+        { "id": "E", "testo": "Arginina, prolina, glutammina", "spiegazione": "Errata: sono amminoacidi non indispensabili (arginina e prolina sono condizionatamente indispensabili)." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Gli amminoacidi essenziali devono essere introdotti con gli alimenti perché l'organismo non li sintetizza. Sono 9: valina, leucina, isoleucina, treonina, metionina, triptofano, fenilalanina, istidina e lisina; gli altri 11 sono non essenziali. Tirosina (da fenilalanina) e cisteina (da metionina) sono semi-indispensabili; glicina, prolina e arginina sono condizionatamente indispensabili.",
+      "pagine": [29, 30]
+    },
+    {
+      "id": "pro-007",
+      "argomento": "proteine",
+      "sottoargomento": "Classificazione degli amminoacidi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "In un paziente con una dieta molto povera di metionina, la sintesi di quale amminoacido non essenziale risulta più compromessa, rendendolo di fatto necessario con la dieta?",
+      "opzioni": [
+        { "id": "A", "testo": "Tirosina", "spiegazione": "Errata: la tirosina deriva dalla fenilalanina, non dalla metionina." },
+        { "id": "B", "testo": "Cisteina", "spiegazione": "Corretta: la cisteina è semi-indispensabile perché sintetizzata a partire dalla metionina; se la metionina scarseggia, anche la cisteina deve essere introdotta con la dieta." },
+        { "id": "C", "testo": "Glicina", "spiegazione": "Errata: la glicina non deriva dalla metionina nella classificazione delle slide." },
+        { "id": "D", "testo": "Serina", "spiegazione": "Errata: la serina è un amminoacido non indispensabile che non dipende dalla metionina." },
+        { "id": "E", "testo": "Alanina", "spiegazione": "Errata: l'alanina è non indispensabile e indipendente dalla metionina." }
+      ],
+      "corretta": "B",
+      "spiegazione": "La classificazione nutrizionale distingue amminoacidi indispensabili, semi-indispensabili e non indispensabili. I semi-indispensabili «risparmiano» i corrispondenti indispensabili: la tirosina è sintetizzata a partire dalla fenilalanina, la cisteina a partire dalla metionina. Se il precursore indispensabile è carente, anche il derivato diventa necessario con la dieta. Metionina e cisteina sono gli amminoacidi solforati.",
+      "pagine": [19, 29]
+    },
+    {
+      "id": "pro-008",
+      "argomento": "proteine",
+      "sottoargomento": "Legame peptidico",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il legame peptidico è lungo 1,32 Å, valore intermedio tra un legame singolo C–N (1,49 Å) e un doppio legame C=N (1,27 Å). Quale conseguenza strutturale deriva da questa proprietà?",
+      "opzioni": [
+        { "id": "A", "testo": "Il legame C–N ruota liberamente, conferendo grande flessibilità allo scheletro", "spiegazione": "Errata: il parziale carattere di doppio legame impedisce la rotazione attorno al legame C–N a temperatura fisiologica." },
+        { "id": "B", "testo": "Il legame peptidico è debole e si rompe facilmente con il calore durante la denaturazione", "spiegazione": "Errata: è un legame covalente forte; la denaturazione non rompe i legami peptidici." },
+        { "id": "C", "testo": "La conformazione cis è la più frequente nelle proteine naturali", "spiegazione": "Errata: oltre il 99% dei legami peptidici è in configurazione trans, energeticamente favorita (minima repulsione sterica)." },
+        { "id": "D", "testo": "Sei atomi (Cα, C, O, N, H e Cα successivo) giacciono sullo stesso piano e il legame è rigido; le uniche rotazioni possibili sono attorno a N–Cα (φ) e Cα–C (ψ)", "spiegazione": "Corretta: la risonanza dà un parziale carattere di doppio legame (circa 40%), con C e N ibridati sp²; il gruppo peptidico è planare e rigido, e la catena è una serie di piani «incernierati» sui Cα." },
+        { "id": "E", "testo": "Le catene laterali R partecipano alla formazione del legame peptidico", "spiegazione": "Errata: i gruppi R non partecipano mai alla formazione del legame peptidico e sporgono lateralmente dallo scheletro." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nel legame peptidico gli elettroni del doppio legame C=O sono delocalizzati con il doppietto di non legame dell'azoto: la risonanza tra due forme limite conferisce circa il 40% di carattere di doppio legame. Conseguenze: lunghezza di 1,32 Å; nessuna libera rotazione attorno a C–N; C e N ibridati sp²; sei atomi coplanari; configurazione trans in oltre il 99% dei casi. Lo scheletro della proteina è una serie di piani rigidi incernierati sui Cα, e le uniche rotazioni possibili sono gli angoli φ (N–Cα) e ψ (Cα–C).",
+      "pagine": [33, 34, 35, 36]
+    },
+    {
+      "id": "pro-009",
+      "argomento": "proteine",
+      "sottoargomento": "Legame peptidico",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Riguardo alla formazione e alla rappresentazione di un polipeptide, quale affermazione è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Il legame peptidico si forma per idrolisi, con consumo di una molecola d'acqua", "spiegazione": "Errata: si forma per condensazione, con eliminazione di una molecola d'acqua; l'idrolisi è il processo inverso." },
+        { "id": "B", "testo": "Per convenzione la sequenza si scrive dal residuo C-terminale al residuo N-terminale", "spiegazione": "Errata: la sequenza si scrive dall'N-terminale (gruppo amminico libero) al C-terminale (gruppo carbossilico libero)." },
+        { "id": "C", "testo": "Il gruppo carbossilico di un amminoacido reagisce con il gruppo amminico del successivo, formando un legame amidico (–CO–NH–)", "spiegazione": "Corretta: è la reazione di condensazione che forma il legame peptidico, detto anche carbammidico." },
+        { "id": "D", "testo": "Il legame peptidico si forma tra le catene laterali R di due amminoacidi adiacenti", "spiegazione": "Errata: le catene laterali non partecipano mai alla formazione dei legami peptidici." },
+        { "id": "E", "testo": "In un peptide esiste un'estremità N-terminale ma nessuna estremità C-terminale", "spiegazione": "Errata: ogni catena peptidica lineare ha un'estremità N-terminale e una C-terminale." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Gli amminoacidi si combinano con una reazione di condensazione: il gruppo carbossilico del primo reagisce con il gruppo amminico del secondo, con perdita di una molecola d'acqua. Il legame che si forma è un legame amidico (–CO–NH–), detto peptidico o carbammidico. Ripetendo il processo si ottiene un polipeptide, la cui sequenza si scrive per convenzione dal residuo N-terminale al C-terminale. I gruppi R sporgono lateralmente dalla catena principale.",
+      "pagine": [31, 32, 33]
+    },
+    {
+      "id": "pro-010",
+      "argomento": "proteine",
+      "sottoargomento": "Composizione e classificazione delle proteine",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Usando il peso molecolare medio di un residuo amminoacidico riportato nelle slide (circa 113 g/mol), quanti residui contiene approssimativamente una proteina di 56,5 kDa?",
+      "opzioni": [
+        { "id": "A", "testo": "Circa 50", "spiegazione": "Errata: corrisponde a un errore di un fattore 10 nella conversione da kDa a g/mol." },
+        { "id": "B", "testo": "Circa 113", "spiegazione": "Errata: 113 è il peso medio di un residuo, non il numero di residui." },
+        { "id": "C", "testo": "Circa 5000", "spiegazione": "Errata: corrisponde a un errore di un fattore 10 (5650 g/mol al posto di 56 500)." },
+        { "id": "D", "testo": "Circa 640", "spiegazione": "Errata: non deriva da un calcolo corretto; 640 × 113 ≈ 72 kDa." },
+        { "id": "E", "testo": "Circa 500", "spiegazione": "Corretta: 56 500 g/mol ÷ 113 g/mol ≈ 500 residui." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il peso molecolare dell'intera proteina permette di stimare quanti residui contiene, usando il peso medio di un amminoacido (circa 113 g/mol): 56,5 kDa = 56 500 g/mol; 56 500/113 ≈ 500 residui. Per confronto, l'ApoB-100 ha 4536 amminoacidi per circa 500 kDa, quindi rientra tra le proteine molto grandi (> 1000 amminoacidi); le proteine piccole hanno 50-150 amminoacidi.",
+      "pagine": [38, 48, 53]
+    },
+    {
+      "id": "pro-011",
+      "argomento": "proteine",
+      "sottoargomento": "Composizione e classificazione delle proteine",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Sulla composizione amminoacidica media delle proteine e sulla distribuzione delle proteine corporee, quale affermazione è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Leucina, serina, lisina e acido glutammico costituiscono insieme circa il 32% degli amminoacidi delle proteine", "spiegazione": "Corretta: sono gli amminoacidi più abbondanti; cisteina, triptofano e metionina, i meno presenti, sono circa il 5%." },
+        { "id": "B", "testo": "Cisteina, triptofano e metionina sono gli amminoacidi più abbondanti nelle proteine", "spiegazione": "Errata: sono i meno abbondanti (circa il 5% del totale)." },
+        { "id": "C", "testo": "Le proteine muscolari sono una forma di riserva paragonabile al glicogeno e ai lipidi", "spiegazione": "Errata: le proteine muscolari non sono una forma di riserva; la loro perdita comporta perdita di proteine funzionali." },
+        { "id": "D", "testo": "Il 70% delle proteine corporee si trova nei tessuti viscerali, rapidamente mobilizzabili", "spiegazione": "Errata: i tessuti viscerali contengono circa il 10% delle proteine, che non vengono mobilizzate rapidamente perché svolgono funzioni vitali." },
+        { "id": "E", "testo": "Insulina, glucagone, albumina ed emoglobina costituiscono metà delle proteine corporee", "spiegazione": "Errata: le 4 proteine che costituiscono circa la metà del totale sono miosina, actina, collagene ed emoglobina." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Gli amminoacidi più abbondanti nelle proteine sono leucina, serina, lisina e acido glutammico (32%); i meno presenti cisteina, triptofano e metionina (5%). Le proteine corporee si trovano per il 40% nel muscolo (65% miosina e actina), per il 10% nei tessuti viscerali (fegato, intestino), non mobilizzabili rapidamente, e per il 30% in pelle e sangue (lesioni cutanee e anemia nel deficit proteico). Miosina, actina, collagene ed emoglobina costituiscono circa la metà di tutte le proteine. Le proteine muscolari non sono una riserva come glicogeno e lipidi.",
+      "pagine": [38, 39]
+    },
+    {
+      "id": "pro-012",
+      "argomento": "proteine",
+      "sottoargomento": "Composizione e classificazione delle proteine",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Il valore biologico (VB) di una proteina alimentare è definito come rapporto tra amminoacidi utilizzati e amminoacidi assorbiti. Da cosa dipende principalmente?",
+      "opzioni": [
+        { "id": "A", "testo": "Dal contenuto di carboidrati dell'alimento", "spiegazione": "Errata: il valore biologico riguarda la qualità della componente proteica." },
+        { "id": "B", "testo": "Dalla struttura quaternaria della proteina", "spiegazione": "Errata: dopo la digestione la struttura nativa è irrilevante; conta la composizione in amminoacidi." },
+        { "id": "C", "testo": "Dalla presenza di gruppi prostetici legati alla proteina", "spiegazione": "Errata: il VB misura l'utilizzo degli amminoacidi, non dei gruppi prostetici." },
+        { "id": "D", "testo": "Dal contenuto di amminoacidi essenziali e dalla somiglianza con le proteine umane", "spiegazione": "Corretta: il VB misura il contenuto di amminoacidi essenziali; più la proteina alimentare è simile a quelle umane, più l'organismo ne utilizza gli amminoacidi." },
+        { "id": "E", "testo": "Dal peso molecolare medio della proteina", "spiegazione": "Errata: le dimensioni non determinano il valore biologico." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le proteine si classificano anche in base all'importanza nutrizionale: il valore biologico (VB = amminoacidi utilizzati/amminoacidi assorbiti) misura il contenuto di amminoacidi essenziali. Più la proteina alimentare è simile a quelle umane, più l'organismo è in grado di utilizzarne gli amminoacidi. Le slide distinguono alimenti ad alto valore biologico (es. uova, latticini, carne), medio (es. cereali) e basso (es. vegetali).",
+      "pagine": [40]
+    },
+    {
+      "id": "pro-013",
+      "argomento": "proteine",
+      "sottoargomento": "Composizione e classificazione delle proteine",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale abbinamento tra proteina coniugata e gruppo prostetico è ERRATO?",
+      "opzioni": [
+        { "id": "A", "testo": "Glicoproteine – glucidi", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." },
+        { "id": "B", "testo": "Lipoproteine – lipidi", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." },
+        { "id": "C", "testo": "Flavoproteine – nucleotidi flavinici", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto (es. FAD, FMN)." },
+        { "id": "D", "testo": "Fosfoproteine – fosfolipidi di membrana", "spiegazione": "Corretta come risposta, perché l'abbinamento è sbagliato: le fosfoproteine contengono gruppi fosforici legati alla proteina, non fosfolipidi." },
+        { "id": "E", "testo": "Metalloproteine – metalli (es. emoglobina)", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le proteine semplici danno per idrolisi solo amminoacidi; le coniugate liberano anche componenti organici o inorganici, il gruppo prostetico. Esempi: glicoproteine e proteoglicani (glucidi), lipoproteine (lipidi), flavoproteine (nucleotidi flavinici), metalloproteine (metalli, es. emoglobina), fosfoproteine (gruppi fosforici), nucleoproteine (acidi nucleici).",
+      "pagine": [41, 42]
+    },
+    {
+      "id": "pro-014",
+      "argomento": "proteine",
+      "sottoargomento": "Composizione e classificazione delle proteine",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Confrontando proteine fibrose e globulari, quale caratteristica è tipica delle proteine globulari?",
+      "opzioni": [
+        { "id": "A", "testo": "Sono insolubili in acqua e talvolta inattaccabili dagli enzimi proteolitici", "spiegazione": "Errata: questa è una caratteristica delle proteine fibrose, come collagene e cheratina." },
+        { "id": "B", "testo": "Hanno residui polari in superficie, residui idrofobici all'interno e struttura terziaria compatta; sono solubili in acqua", "spiegazione": "Corretta: è l'organizzazione che le rende solubili e adatte al lavoro metabolico (trasporto, catalisi, protezione)." },
+        { "id": "C", "testo": "Formano aggregazioni macroscopiche come le fibre muscolari", "spiegazione": "Errata: la formazione di aggregati e strutture macroscopiche è tipica delle proteine fibrose." },
+        { "id": "D", "testo": "Sono costituite da catene disposte parallelamente in lunghe fibre o fogli", "spiegazione": "Errata: è la definizione di proteina fibrosa; nelle globulari le catene sono avvolte in forma sferica." },
+        { "id": "E", "testo": "Svolgono soprattutto un ruolo meccanico e di resistenza", "spiegazione": "Errata: il ruolo strutturale e meccanico è tipico delle proteine fibrose." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le proteine fibrose (collagene, α-cheratina, elastina) hanno catene disposte parallelamente in fibre o fogli, sono tipicamente insolubili in acqua, ricche di amminoacidi idrofobici, conferiscono struttura, elasticità e resistenza e formano aggregazioni macroscopiche. Le proteine globulari hanno catene avvolte in forma sferica, residui polari in superficie e idrofobici all'interno, strutture terziarie compatte, sono solubili e svolgono la maggior parte del lavoro metabolico: tutti gli enzimi e le proteine regolatrici sono di questo tipo.",
+      "pagine": [43, 44, 45, 46]
+    },
+    {
+      "id": "pro-015",
+      "argomento": "proteine",
+      "sottoargomento": "Composizione e classificazione delle proteine",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Quale abbinamento tra categoria funzionale e proteine di esempio è corretto secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Proteine di deposito: ovalbumina, caseina, ferritina, gliadina", "spiegazione": "Corretta: sono gli esempi di proteine di deposito riportati." },
+        { "id": "B", "testo": "Proteine di trasporto: miosina e actina", "spiegazione": "Errata: miosina e actina sono proteine contrattili." },
+        { "id": "C", "testo": "Proteine protettive: insulina e glucagone", "spiegazione": "Errata: insulina e glucagone sono ormoni; le protettive sono immunoglobuline, fibrinogeno, trombina." },
+        { "id": "D", "testo": "Ormoni: emoglobina e transferrina", "spiegazione": "Errata: emoglobina e transferrina sono proteine di trasporto." },
+        { "id": "E", "testo": "Tossine: collagene ed elastina", "spiegazione": "Errata: sono proteine strutturali; le tossine sono, per esempio, la tossina difterica e quella del Clostridium botulinum." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Principali tipi di proteine: enzimi (esochinasi, lattico deidrogenasi); di deposito (ovalbumina, caseina, ferritina, gliadina); di trasporto (emoglobina, emocianina, albumina, transferrina); contrattili (miosina, actina); protettive (immunoglobuline, fibrinogeno, trombina); tossine (tossina difterica, tossina botulinica); ormoni (insulina, glucagone, ormone della crescita); strutturali (glicoproteine, collagene, elastina, α-cheratina).",
+      "pagine": [50]
+    },
+    {
+      "id": "pro-016",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sull'α-elica è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "È stabilizzata da legami a idrogeno tra catene polipeptidiche diverse", "spiegazione": "Errata: i legami a idrogeno dell'α-elica sono intracatena; quelli tra catene diverse caratterizzano il foglietto β." },
+        { "id": "B", "testo": "Le catene laterali R sono rivolte verso l'interno dell'asse della spirale", "spiegazione": "Errata: le catene laterali si protendono verso l'esterno rispetto all'asse." },
+        { "id": "C", "testo": "La prolina è uno dei residui che la stabilizzano maggiormente", "spiegazione": "Errata: la prolina «disturba» l'α-elica." },
+        { "id": "D", "testo": "Il legame a idrogeno si forma tra l'H dell'azoto ammidico e l'O carbonilico di un residuo a circa 4 posizioni di distanza; si ha un ponte ogni 3,6 residui", "spiegazione": "Corretta: l'α-elica è stabilizzata da legami a idrogeno intracatena tra gruppi del legame peptidico distanti circa 4 residui." },
+        { "id": "E", "testo": "Arginina, lisina e acido glutammico sono i residui più frequenti nelle α-eliche", "spiegazione": "Errata: questi residui polari a pH fisiologico destabilizzano l'elica; i più frequenti sono alanina, leucina e fenilalanina." }
+      ],
+      "corretta": "D",
+      "spiegazione": "La struttura secondaria è determinata da legami a idrogeno tra l'ossigeno carbonilico e l'idrogeno ammidico di legami peptidici. Nell'α-elica la catena è avvolta a spirale, le catene laterali sporgono all'esterno e i legami a idrogeno sono intracatena, a circa 4 residui di distanza (un ponte ogni 3,6 residui). La prolina disturba l'elica; i residui voluminosi o carichi possono ostacolarla. Residui frequenti: alanina, leucina, fenilalanina (piccoli o elettricamente neutri); poco frequenti: arginina, acido glutammico, serina, lisina (polari a pH fisiologico).",
+      "pagine": [57, 58, 59, 60]
+    },
+    {
+      "id": "pro-017",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Un foglietto β è formato da due filamenti con orientamento opposto. Rispetto a un foglietto con filamenti paralleli, cosa ci si aspetta?",
+      "opzioni": [
+        { "id": "A", "testo": "Maggiore stabilità, perché il foglietto antiparallelo è più stabile del parallelo", "spiegazione": "Corretta: le slide indicano il foglietto β antiparallelo come più stabile e il parallelo come meno stabile." },
+        { "id": "B", "testo": "Minore stabilità, perché i legami a idrogeno diventano intracatena", "spiegazione": "Errata: i legami intracatena si hanno quando un foglietto è formato da una singola catena ripiegata, indipendentemente dall'orientamento." },
+        { "id": "C", "testo": "Nessuna differenza, perché le catene laterali sono sempre all'interno del foglietto", "spiegazione": "Errata: nei foglietti β i gruppi R sono orientati sopra e sotto i piani dei legami peptidici." },
+        { "id": "D", "testo": "La formazione di un'α-elica, perché i filamenti opposti si avvolgono", "spiegazione": "Errata: l'α-elica è una struttura diversa, stabilizzata da legami a idrogeno intracatena lungo la spirale." },
+        { "id": "E", "testo": "L'impossibilità di formare legami a idrogeno tra i filamenti", "spiegazione": "Errata: nei foglietti β i legami a idrogeno si formano tra filamenti, perpendicolari allo scheletro." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il foglietto β è una struttura ripiegata formata da 2 o più filamenti quasi completamente distesi; i legami a idrogeno sono intercatena (o intracatena se è una singola catena ripiegata su sé stessa) e perpendicolari allo scheletro, e i gruppi R sporgono sopra e sotto il foglietto, la cui superficie è pieghettata. I filamenti possono essere paralleli (meno stabili) o antiparalleli (più stabili). Predominano piccoli residui non polari; la prolina tende a interrompere la struttura con gomiti e inversioni di direzione.",
+      "pagine": [61, 62, 63]
+    },
+    {
+      "id": "pro-018",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Il collagene contiene triplette ripetute Gly-X-X in cui X è prolina o idrossiprolina. In una carenza grave di vitamina C, quale passaggio della maturazione del collagene è compromesso?",
+      "opzioni": [
+        { "id": "A", "testo": "La formazione dei legami peptidici tra glicina e prolina", "spiegazione": "Errata: la vitamina C non interviene nella formazione dei legami peptidici." },
+        { "id": "B", "testo": "La glicosilazione dei residui di asparagina", "spiegazione": "Errata: la vitamina C non è coinvolta nella N-glicosilazione." },
+        { "id": "C", "testo": "La fosforilazione dei residui di serina", "spiegazione": "Errata: la fosforilazione è catalizzata dalle chinasi, indipendentemente dalla vitamina C." },
+        { "id": "D", "testo": "La formazione di ponti disolfuro tra cisteine", "spiegazione": "Errata: le cisteine non caratterizzano la sequenza ripetuta del collagene descritta nelle slide." },
+        { "id": "E", "testo": "L'idrossilazione della prolina e della lisina da parte di prolina e lisina idrossilasi", "spiegazione": "Corretta: la vitamina C è necessaria all'idrossilazione di lisina e prolina, reazioni importanti per la maturazione del collagene (l'idrossiprolina è parte delle triplette Gly-X-X)." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il collagene è un quarto di tutte le proteine del corpo e la principale componente strutturale di tendini, pelle e organi interni; ossa e denti si formano per aggiunta di sali minerali al collagene. È formato da microfibrille di tropocollagene (circa 280-300 nm di lunghezza, 1,4-1,5 nm di diametro), ciascuna con tre catene di circa 1000 amminoacidi avvolte in una tripla elica, con triplette ripetute Gly-X-X (X = prolina o idrossiprolina). L'idrossilazione di prolina e lisina, catalizzata dalla prolina e lisina idrossilasi, richiede la vitamina C ed è importante per la maturazione del collagene.",
+      "pagine": [64, 65, 66, 283]
+    },
+    {
+      "id": "pro-019",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "La ribonucleasi trattata con calore e un agente riducente perde la sua attività; riportata in condizioni native, ritrova spontaneamente la conformazione attiva. Qual è la conclusione principale dell'esperimento?",
+      "opzioni": [
+        { "id": "A", "testo": "La denaturazione rompe i legami peptidici, che si riformano spontaneamente", "spiegazione": "Errata: la denaturazione non rompe i legami peptidici; la struttura primaria resta intatta." },
+        { "id": "B", "testo": "La conformazione nativa richiede sempre l'intervento di altre proteine", "spiegazione": "Errata: nell'esperimento la proteina si ripiega spontaneamente, senza altri fattori." },
+        { "id": "C", "testo": "La sequenza amminoacidica contiene tutta l'informazione necessaria a specificare la forma tridimensionale della proteina", "spiegazione": "Corretta: allontanato l'agente denaturante, la proteina riprende spontaneamente la conformazione dettata dalla struttura primaria." },
+        { "id": "D", "testo": "I ponti disolfuro non contribuiscono alla struttura della ribonucleasi", "spiegazione": "Errata: l'agente riducente serve proprio a rompere i ponti disolfuro, che stabilizzano la proteina nativa." },
+        { "id": "E", "testo": "La denaturazione è sempre irreversibile", "spiegazione": "Errata: l'esperimento dimostra che in alcuni casi la denaturazione è reversibile." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Quando le interazioni che stabilizzano la struttura terziaria vengono meno (temperatura elevata, pH non ottimale, detergenti), la proteina si denatura e perde l'attività. La denaturazione a volte è reversibile: allontanando l'agente denaturante la proteina riprende spontaneamente la conformazione tridimensionale, dettata dalla struttura primaria. L'esperimento sulla ribonucleasi (riscaldamento e agente riducente che rompe i ponti disolfuro, poi ritorno alle condizioni native) mostra che la sequenza contiene tutta l'informazione per la forma tridimensionale.",
+      "pagine": [69, 74, 75]
+    },
+    {
+      "id": "pro-020",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui ponti disolfuro è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Sono legami non covalenti che si formano tra residui di metionina", "spiegazione": "Errata: sono legami covalenti tra due residui di cisteina." },
+        { "id": "B", "testo": "Si formano per riduzione dei gruppi –SH di due cisteine", "spiegazione": "Errata: si formano per ossidazione dei gruppi sulfidrilici, con perdita di due atomi di idrogeno." },
+        { "id": "C", "testo": "Possono formarsi solo tra cisteine adiacenti nella sequenza", "spiegazione": "Errata: le due cisteine possono essere molto lontane nella stessa catena o appartenere a catene diverse." },
+        { "id": "D", "testo": "Sono legami covalenti tra due cisteine che concorrono a stabilizzare le proteine, specie nell'ambiente extracellulare", "spiegazione": "Corretta: derivano dall'ossidazione dei gruppi –SH di due cisteine e, essendo covalenti, stabilizzano la struttura impedendo la denaturazione nell'ambiente extracellulare." },
+        { "id": "E", "testo": "Sono le uniche interazioni che stabilizzano la struttura terziaria", "spiegazione": "Errata: la struttura terziaria è stabilizzata anche da interazioni idrofobiche, interazioni ioniche e legami a idrogeno." }
+      ],
+      "corretta": "D",
+      "spiegazione": "La struttura terziaria è stabilizzata da 4 tipi di interazioni: idrofobiche, ioniche (–COO⁻ con –NH₃⁺), legami a idrogeno e legami disolfuro. Il ponte disolfuro è un legame covalente che deriva dall'ossidazione dei gruppi –SH di due cisteine, che possono essere lontane nella stessa catena o appartenere a catene diverse (es. recettore dell'insulina). Essendo covalenti, i ponti disolfuro stabilizzano la struttura e impediscono la denaturazione nell'ambiente extracellulare. Il glutatione ossidato (GSSG) contiene un ponte disolfuro tra due molecole.",
+      "pagine": [70, 71, 72, 73, 96]
+    },
+    {
+      "id": "pro-021",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione su domini e struttura quaternaria è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Le catene con più di 200 amminoacidi comprendono in genere 2 o più domini, unità strutturali e funzionali compatte e indipendenti", "spiegazione": "Corretta: ciascun dominio è una regione globulare formata da più elementi di struttura secondaria, strutturalmente indipendente dagli altri domini." },
+        { "id": "B", "testo": "La struttura quaternaria è stabilizzata da legami peptidici tra subunità diverse", "spiegazione": "Errata: le subunità sono unite da interazioni deboli, le stesse che stabilizzano la struttura terziaria." },
+        { "id": "C", "testo": "La mioglobina è l'esempio classico di proteina con struttura quaternaria", "spiegazione": "Errata: la mioglobina è l'esempio di struttura terziaria; l'emoglobina (4 subunità) di quaternaria." },
+        { "id": "D", "testo": "Un dominio coincide sempre con un'intera catena polipeptidica", "spiegazione": "Errata: una catena lunga può contenere più domini." },
+        { "id": "E", "testo": "Le subunità di una proteina oligomerica devono essere tutte identiche", "spiegazione": "Errata: le subunità possono essere identiche o diverse." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le catene polipeptidiche con più di 200 amminoacidi comprendono in genere due o più domini: piccole unità compatte, strutturali e funzionali, ciascuna formata da elementi di struttura secondaria e strutturalmente indipendente. La struttura terziaria comprende il ripiegamento di ciascun dominio e la loro disposizione reciproca. La struttura quaternaria deriva dall'associazione, con interazioni deboli, di più catene (subunità) identiche o diverse: esempi sono emoglobina (4 subunità), piruvato chinasi (4), glutammina sintetasi di E. coli (12), capside del virus del mosaico del tabacco (2130).",
+      "pagine": [55, 76, 77, 78]
+    },
+    {
+      "id": "pro-022",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Le proteine integrali di membrana fanno eccezione alla regola «residui apolari all'interno, polari all'esterno». Perché?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché non hanno struttura terziaria", "spiegazione": "Errata: anche le proteine di membrana hanno una struttura terziaria." },
+        { "id": "B", "testo": "Perché sono prive di residui idrofobici", "spiegazione": "Errata: al contrario, i segmenti transmembrana sono ricchi di amminoacidi apolari." },
+        { "id": "C", "testo": "Perché i segmenti transmembrana sono immersi nel doppio strato lipidico ed espongono residui apolari (es. Ala, Val, Leu, Ile, Phe) verso le code idrofobiche", "spiegazione": "Corretta: l'ambiente circostante è idrofobico, quindi i residui che vi sono esposti sono apolari." },
+        { "id": "D", "testo": "Perché sono sempre legate covalentemente al colesterolo", "spiegazione": "Errata: alcune proteine sono ancorate a lipidi (acidi grassi, gruppi prenile, GPI), ma questo non spiega la distribuzione dei residui nei segmenti transmembrana." },
+        { "id": "E", "testo": "Perché sono solubili in acqua come le proteine globulari", "spiegazione": "Errata: le proteine integrali si estraggono solo con trattamenti che disgregano il doppio strato (detergenti)." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nelle proteine globulari solubili le catene laterali apolari stanno all'interno e quelle polari all'esterno, solvatate dall'acqua. Nelle proteine integrali di membrana i segmenti transmembrana attraversano il doppio strato lipidico, un ambiente idrofobico: le catene laterali di questi segmenti appartengono ad amminoacidi non polari (Ala, Val, Leu, Ile, Phe). Per esempio il recettore per le LDL ha un dominio transmembrana ad α-elica di 22 amminoacidi.",
+      "pagine": [70, 82, 86, 616]
+    },
+    {
+      "id": "pro-023",
+      "argomento": "proteine",
+      "sottoargomento": "Glicoproteine e proteine di membrana",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Nelle glicoproteine, gli oligosaccaridi sono legati alla catena proteica con legami specifici. Quale affermazione è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Il legame N-glicosidico coinvolge serina e treonina", "spiegazione": "Errata: serina, treonina e tirosina formano legami O-glicosidici." },
+        { "id": "B", "testo": "Il legame O-glicosidico coinvolge serina, treonina o tirosina; il legame N-glicosidico coinvolge l'asparagina", "spiegazione": "Corretta: sono le due classi fondamentali di glicoproteine presenti nei tessuti." },
+        { "id": "C", "testo": "La componente glucidica rappresenta sempre più del 90% della massa", "spiegazione": "Errata: la componente glucidica va dall'1 al 60% circa." },
+        { "id": "D", "testo": "Il legame O-glicosidico coinvolge esclusivamente la glutammina", "spiegazione": "Errata: la glutammina non compare tra i residui glicosilati citati." },
+        { "id": "E", "testo": "Le glicoproteine non hanno ruoli nella coagulazione né nelle difese immunitarie", "spiegazione": "Errata: fibrinogeno e immunoglobuline sono glicoproteine; le glicoproteine determinano anche i gruppi sanguigni." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nelle glicoproteine la componente glucidica va dall'1 al 60%. Nei tessuti esistono due classi fondamentali: oligosaccaridi legati con legame O-glicosidico a serina, treonina o tirosina, e oligosaccaridi legati con legame N-glicosidico all'asparagina. Le glicoproteine determinano i gruppi sanguigni e partecipano a coagulazione (fibrinogeno) e difese immunitarie (immunoglobuline); anche il collagene è glicosilato.",
+      "pagine": [79, 80]
+    },
+    {
+      "id": "pro-024",
+      "argomento": "proteine",
+      "sottoargomento": "Glicoproteine e proteine di membrana",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il recettore per le LDL ha circa 700 amminoacidi extracellulari, un dominio transmembrana ad α-elica di 22 amminoacidi e una coda citoplasmatica di 50 amminoacidi. Una mutazione elimina i 6 amminoacidi della coda che costituiscono il segnale di internalizzazione. Cosa ci si aspetta?",
+      "opzioni": [
+        { "id": "A", "testo": "Il recettore non riesce più a legare le LDL", "spiegazione": "Errata: il dominio di legame per le LDL sono i 292 amminoacidi N-terminali extracellulari, non toccati dalla mutazione." },
+        { "id": "B", "testo": "Il recettore non si inserisce nella membrana", "spiegazione": "Errata: il dominio transmembrana (22 amminoacidi ad α-elica) è intatto." },
+        { "id": "C", "testo": "Il recettore diventa una proteina periferica", "spiegazione": "Errata: resta una proteina integrale con segmento transmembrana." },
+        { "id": "D", "testo": "Il recettore lega le LDL ma non viene internalizzato", "spiegazione": "Corretta: il legame dipende dal dominio N-terminale extracellulare, mentre l'internalizzazione dipende dal segnale di 6 amminoacidi nella coda citoplasmatica." },
+        { "id": "E", "testo": "Il recettore viene secreto nel plasma", "spiegazione": "Errata: la mutazione riguarda solo la coda citoplasmatica e non il dominio transmembrana." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il recettore per le LDL è un esempio di proteina di membrana con domini funzionalmente distinti: 700 amminoacidi extracellulari, di cui i 292 N-terminali formano il dominio di legame per le LDL; un dominio transmembrana ad α-elica di 22 amminoacidi; una coda citoplasmatica di 50 amminoacidi, in cui 6 residui definiscono il segnale di internalizzazione. Eliminato il segnale, il recettore lega ancora le LDL ma non le internalizza.",
+      "pagine": [76, 86]
+    },
+    {
+      "id": "pro-025",
+      "argomento": "proteine",
+      "sottoargomento": "Actina e miosina",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla struttura della miosina è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "È formata da due catene pesanti di circa 230 kDa, avvolte ad α-elica nella coda, e da catene leggere di circa 20 kDa vicino alle teste, che legano il calcio", "spiegazione": "Corretta: è la struttura descritta nelle slide; le teste globulari contengono l'attività ATPasica e il sito di legame per l'actina." },
+        { "id": "B", "testo": "È una proteina globulare monomerica di 42 kDa che polimerizza in filamenti", "spiegazione": "Errata: questa è la descrizione dell'actina G." },
+        { "id": "C", "testo": "La regione della coda contiene l'attività ATPasica", "spiegazione": "Errata: l'attività ATPasica e il sito di legame per l'actina si trovano nella testa globulare." },
+        { "id": "D", "testo": "L'estremità N-terminale delle catene pesanti si trova nella coda", "spiegazione": "Errata: nella coda si trova l'estremità C-terminale, dove le catene pesanti sono avvolte l'una sull'altra." },
+        { "id": "E", "testo": "Le catene leggere idrolizzano l'ATP e legano l'actina", "spiegazione": "Errata: le catene leggere legano il calcio; ATPasi e legame all'actina sono funzioni della testa delle catene pesanti." }
+      ],
+      "corretta": "A",
+      "spiegazione": "La miosina è una lunga molecola con due teste globulari a un'estremità. È composta da due catene pesanti di circa 230 kDa; vicino alla testa di ciascuna sono legate due catene leggere diverse, di circa 20 kDa, che legano il Ca²⁺. L'estremità C-terminale è nella coda, dove le catene pesanti sono avvolte ad α-elica. La testa contiene l'attività ATPasica, che fornisce energia alla contrazione, e il sito di legame per l'actina.",
+      "pagine": [88, 89]
+    },
+    {
+      "id": "pro-026",
+      "argomento": "proteine",
+      "sottoargomento": "Actina e miosina",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Come si forma l'actina F dei filamenti sottili?",
+      "opzioni": [
+        { "id": "A", "testo": "Per taglio proteolitico di un precursore inattivo, come gli zimogeni", "spiegazione": "Errata: l'actina F si forma per polimerizzazione dell'actina G, non per proteolisi." },
+        { "id": "B", "testo": "Per polimerizzazione dell'actina G (globulare, 42 kDa) attraverso l'aggregazione del complesso actina G-ATP-Mg²⁺, che può avvenire su entrambe le estremità", "spiegazione": "Corretta: l'actina G ha un sito di legame per l'ATP e uno ad alta affinità per ioni bivalenti; il complesso G-ATP-Mg²⁺ polimerizza formando l'actina F." },
+        { "id": "C", "testo": "Per associazione delle catene leggere della miosina", "spiegazione": "Errata: le catene leggere fanno parte della miosina e legano il calcio." },
+        { "id": "D", "testo": "Per formazione di ponti disolfuro tra monomeri di actina", "spiegazione": "Errata: la polimerizzazione descritta coinvolge il complesso actina-ATP-Mg²⁺, non ponti disolfuro." },
+        { "id": "E", "testo": "Per glicosilazione dei monomeri di actina G", "spiegazione": "Errata: la glicosilazione non è coinvolta nella formazione dell'actina F." }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'actina è la principale proteina dei filamenti sottili (20-25% delle proteine muscolari) ed è sintetizzata come proteina globulare di 42 kDa (actina G), con un sito di legame per l'ATP e uno ad alta affinità per ioni bivalenti (Ca²⁺ e Mg²⁺). L'actina G è una molecola polare che polimerizza in actina F (fibrosa) grazie all'aggregazione del complesso actina G-ATP-Mg²⁺, su entrambe le estremità del polimero (estremità + e −), con fasi di nucleazione, allungamento e stato stazionario.",
+      "pagine": [90, 91, 92]
+    },
+    {
+      "id": "pro-027",
+      "argomento": "proteine",
+      "sottoargomento": "Derivati degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sul glutatione è ERRATA?",
+      "opzioni": [
+        { "id": "A", "testo": "È un tripeptide sintetizzato da glutammato, cisteina e glicina", "spiegazione": "Errata come risposta, perché l'affermazione è vera." },
+        { "id": "B", "testo": "La forma ossidata (GSSG) è formata da due molecole unite da un ponte disolfuro", "spiegazione": "Errata come risposta, perché l'affermazione è vera." },
+        { "id": "C", "testo": "Mantiene il ferro dell'eme nella forma ridotta", "spiegazione": "Errata come risposta, perché l'affermazione è vera: è una delle sue funzioni (e il GSH è anche cofattore della ferrochelatasi)." },
+        { "id": "D", "testo": "Neutralizza i perossidi prodotti dal metabolismo aerobico", "spiegazione": "Errata come risposta, perché l'affermazione è vera." },
+        { "id": "E", "testo": "Agisce come tampone redox ossidando i gruppi sulfidrilici delle proteine", "spiegazione": "Corretta come risposta, perché l'affermazione è falsa: il glutatione protegge i gruppi sulfidrilici delle proteine dall'ossidazione, non li ossida." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il glutatione, presente in piante, animali e alcuni batteri, è un tripeptide sintetizzato da glutammato, cisteina e glicina, che agisce da tampone redox contro lo stress ossidativo. Esiste in forma ridotta (GSH) e ossidata (GSSG, due molecole unite da un ponte disolfuro). Funzioni: protegge i gruppi sulfidrilici delle proteine, mantiene il ferro dell'eme in forma ridotta e neutralizza i perossidi prodotti dal metabolismo aerobico.",
+      "pagine": [96, 728]
+    },
+    {
+      "id": "pro-028",
+      "argomento": "proteine",
+      "sottoargomento": "Derivati degli amminoacidi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Seguendo la sintesi della creatina, quale sequenza di organi ed enzimi è corretta?",
+      "opzioni": [
+        { "id": "A", "testo": "Fegato (AGAT) → rene (GAMT) → muscolo (CK)", "spiegazione": "Errata: l'AGAT agisce nel rene e la GAMT nel fegato." },
+        { "id": "B", "testo": "Muscolo (CK) → rene (AGAT) → fegato (GAMT)", "spiegazione": "Errata: la creatinchinasi agisce dopo la sintesi della creatina, nel muscolo, per formare fosfocreatina." },
+        { "id": "C", "testo": "Rene (AGAT: arginina + glicina → guanidinoacetato + ornitina) → fegato (GAMT: metilazione con S-adenosilmetionina) → muscolo (CK: creatina → fosfocreatina)", "spiegazione": "Corretta: è la sequenza descritta nelle slide, con il guanidinoacetato trasportato dal rene al fegato e la creatina accumulata soprattutto nel muscolo." },
+        { "id": "D", "testo": "Rene (GAMT) → muscolo (AGAT) → fegato (CK)", "spiegazione": "Errata: enzimi e organi sono associati in modo scorretto." },
+        { "id": "E", "testo": "Intestino → fegato → rene, con la creatinina come intermedio", "spiegazione": "Errata: la creatinina è il prodotto di degradazione di creatina e fosfocreatina, non un intermedio della sintesi." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nel rene arginina e glicina reagiscono grazie all'arginina-glicina amidinotransferasi (AGAT), formando ornitina e acido guanidinoacetico (GAA). Il GAA arriva al fegato, dove la guanidinoacetato N-metiltransferasi (GAMT) usa la S-adenosilmetionina come donatore di metile, producendo creatina e S-adenosilomocisteina. La creatina si accumula soprattutto (95%) nel muscolo, dove circa 2/3 vengono convertiti in fosfocreatina dalla creatinchinasi, con una reazione reversibile che usa ATP.",
+      "pagine": [97, 98, 99]
+    },
+    {
+      "id": "pro-029",
+      "argomento": "proteine",
+      "sottoargomento": "Derivati degli amminoacidi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché la creatinina plasmatica è usata per stimare la funzione renale, ed entro quali limiti va interpretata?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché la sua produzione varia molto di giorno in giorno in base alla dieta proteica; va interpretata solo dopo digiuno prolungato", "spiegazione": "Errata: la produzione di creatinina è quasi costante, ed è proprio questo che la rende utile." },
+        { "id": "B", "testo": "Perché è prodotta dal rene stesso; aumenta solo se il rene la sintetizza in eccesso", "spiegazione": "Errata: la creatinina deriva dalla degradazione di creatina e fosfocreatina, soprattutto muscolari." },
+        { "id": "C", "testo": "Perché è la sostanza ideale per il GFR, prodotta in modo costante e né secreta né riassorbita", "spiegazione": "Errata: le slide precisano che una sostanza endogena ideale non esiste; il gold standard è l'inulina, esogena." },
+        { "id": "D", "testo": "Perché deriva dalla degradazione quasi costante di creatina e fosfocreatina (circa 1-2 g al giorno); la sua concentrazione dipende però dalla massa muscolare, e quindi da sesso, età ed etnia", "spiegazione": "Corretta: la creatininemia è stabile di giorno in giorno ed è usata per stimare il filtrato glomerulare senza raccogliere le urine delle 24 ore, ma va letta tenendo conto della massa muscolare." },
+        { "id": "E", "testo": "Perché è un enzima rilasciato dal rene danneggiato", "spiegazione": "Errata: la creatinina non è un enzima ma un catabolita." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Creatina e fosfocreatina vengono metabolizzate a creatinina a ritmo giornaliero quasi costante (circa 1-2%, cioè 1-2 g): la creatinina plasmatica è quindi stabile, con variazioni proporzionali alla massa muscolare (che spiega le differenze legate a sesso, età ed etnia). Si usa a fini diagnostici per stimare il filtrato glomerulare senza dover raccogliere le urine delle 24 ore. Quando il GFR diminuisce, cataboliti come creatinina e urea si accumulano nel sangue.",
+      "pagine": [97, 98, 422, 423]
+    },
+    {
+      "id": "pro-030",
+      "argomento": "proteine",
+      "sottoargomento": "Derivati degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle catecolamine è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Derivano dal triptofano attraverso l'enzima triptofano idrossilasi", "spiegazione": "Errata: derivano dalla tirosina, tramite la tirosina idrossilasi che forma la DOPA." },
+        { "id": "B", "testo": "L'ordine di sintesi è adrenalina → noradrenalina → dopamina", "spiegazione": "Errata: l'ordine è dopamina → noradrenalina → adrenalina." },
+        { "id": "C", "testo": "Sono degradate dalle monoammino ossidasi (MAO) e dalla catecol-O-metiltransferasi (COMT), la cui inibizione prolunga l'azione delle catecolamine", "spiegazione": "Corretta: l'inibizione farmacologica di MAO e COMT prolunga l'azione delle catecolamine, con effetti utili in depressione e malattie neurodegenerative come il Parkinson." },
+        { "id": "D", "testo": "La midollare del surrene produce solo dopamina", "spiegazione": "Errata: la midollare del surrene produce adrenalina e noradrenalina." },
+        { "id": "E", "testo": "Derivano dalla decarbossilazione dell'istidina", "spiegazione": "Errata: dalla decarbossilazione dell'istidina deriva l'istamina." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Dopamina, noradrenalina e adrenalina sono catecolamine, sintetizzate a partire dalla tirosina: la tirosina idrossilasi forma la DOPA, da cui derivano in ordine dopamina, noradrenalina e adrenalina. Dopamina e noradrenalina agiscono come neurotrasmettitori nell'encefalo; la midollare del surrene produce adrenalina e noradrenalina. Sono degradate da MAO e COMT, e l'inibizione farmacologica di questi enzimi è sfruttata in depressione e Parkinson.",
+      "pagine": [102]
+    },
+    {
+      "id": "pro-031",
+      "argomento": "proteine",
+      "sottoargomento": "Derivati degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Un paziente con una reazione allergica acuta presenta vasodilatazione e prurito; il medico somministra un farmaco che inibisce il rilascio o l'azione di un mediatore. Da quale amminoacido e con quale reazione deriva tale mediatore?",
+      "opzioni": [
+        { "id": "A", "testo": "Dalla tirosina, per idrossilazione", "spiegazione": "Errata: dalla tirosina derivano le catecolamine." },
+        { "id": "B", "testo": "Dalla glicina, per condensazione con il succinil-CoA", "spiegazione": "Errata: glicina + succinil-CoA formano l'acido δ-amminolevulinico, precursore delle porfirine." },
+        { "id": "C", "testo": "Dall'arginina, per reazione con la glicina", "spiegazione": "Errata: arginina e glicina formano il guanidinoacetato, precursore della creatina." },
+        { "id": "D", "testo": "Dall'istidina, per decarbossilazione", "spiegazione": "Corretta: l'istamina, potente vasodilatatore secreto dai mastociti nelle reazioni allergiche, si forma per decarbossilazione dell'istidina." },
+        { "id": "E", "testo": "Dal glutammato, per condensazione con cisteina e glicina", "spiegazione": "Errata: così si forma il glutatione, tampone redox." }
+      ],
+      "corretta": "D",
+      "spiegazione": "L'istamina è un messaggero chimico che media risposte infiammatorie e allergiche, la secrezione acida gastrica e la neurotrasmissione in alcune zone dell'encefalo. Si sintetizza per decarbossilazione dell'istidina, ha una potente azione vasodilatatrice ed è secreta dai mastociti nelle reazioni allergiche e nei traumi. Il rilascio e l'azione dell'istamina possono essere inibiti da farmaci usati in allergie e asma.",
+      "pagine": [103]
+    },
+    {
+      "id": "pro-032",
+      "argomento": "proteine",
+      "sottoargomento": "Derivati degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle porfirine è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Derivano dalla condensazione di glicina e succinil-CoA, che forma l'acido δ-amminolevulinico (ALA)", "spiegazione": "Corretta: l'ALA è il precursore delle porfirine, da cui deriva il gruppo eme di emoglobina, mioglobina e citocromi." },
+        { "id": "B", "testo": "Acquisiscono la funzione biologica con l'aggiunta del ferro all'inizio della sintesi", "spiegazione": "Errata: l'atomo di ferro viene aggiunto al termine della sintesi." },
+        { "id": "C", "testo": "Nell'eme il ferro forma 4 legami di coordinazione, tutti con gli azoti pirrolici", "spiegazione": "Errata: il ferro forma 6 legami: 4 con gli azoti pirrolici, 1 con un'istidina prossimale e 1 con l'O₂." },
+        { "id": "D", "testo": "Le porfirie sono malattie da eccesso di ferro alimentare", "spiegazione": "Errata: le porfirie derivano dal deficit genetico di uno degli enzimi della sintesi delle porfirine." },
+        { "id": "E", "testo": "Nel gruppo eme il ferro si trova come ione ferrico (Fe³⁺)", "spiegazione": "Errata: nel gruppo eme funzionale il ferro è ione ferroso (Fe²⁺)." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Dalla combinazione di glicina e succinil-CoA origina l'acido δ-amminolevulinico (ALA), precursore delle porfirine da cui deriva il gruppo eme di emoglobina, mioglobina e citocromi. Le porfirine acquisiscono la funzione biologica con l'aggiunta del ferro alla fine della sintesi. Nell'eme lo ione ferroso Fe²⁺ sta al centro dell'anello tetrapirrolico e forma 6 legami di coordinazione. Difetti genetici degli enzimi della sintesi causano le porfirie, con anemia, dolore addominale, manifestazioni neurologiche e pigmentazione anomala di cute e annessi.",
+      "pagine": [100, 101, 718]
+    },
+    {
+      "id": "pro-033",
+      "argomento": "proteine",
+      "sottoargomento": "Filtrazione glomerulare e clearance",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Un paziente raccoglie le urine delle 24 ore (V = 1440 mL, T = 1440 min). La creatinina urinaria è 1,2 mg/mL e quella plasmatica 0,012 mg/mL. Qual è la clearance della creatinina?",
+      "opzioni": [
+        { "id": "A", "testo": "1 mL/min", "spiegazione": "Errata: corrisponde al solo rapporto V/T, senza il rapporto tra concentrazione urinaria e plasmatica." },
+        { "id": "B", "testo": "10 mL/min", "spiegazione": "Errata: il rapporto Us/Ps vale 100, non 10." },
+        { "id": "C", "testo": "100 mL/min", "spiegazione": "Corretta: Cs = (Us × V)/(Ps × T) = (1,2 × 1440)/(0,012 × 1440) = 100 mL/min." },
+        { "id": "D", "testo": "144 mL/min", "spiegazione": "Errata: deriva da un errore nell'uso di V o di T." },
+        { "id": "E", "testo": "1000 mL/min", "spiegazione": "Errata: errore di un fattore 10 nel rapporto delle concentrazioni." }
+      ],
+      "corretta": "C",
+      "spiegazione": "La clearance renale di una sostanza è il volume di plasma (mL) completamente depurato da quella sostanza nell'unità di tempo (min): Cs = (Us × V)/(Ps × T), con Us e Ps concentrazioni urinaria e plasmatica (mg/mL), V volume urinario raccolto (mL) e T durata della raccolta (min). Qui V e T valgono entrambi 1440, quindi Cs = Us/Ps = 1,2/0,012 = 100 mL/min. La raccolta inizia al mattino scartando la prima minzione e termina esattamente 24 ore dopo (1440 min).",
+      "pagine": [421]
+    },
+    {
+      "id": "pro-034",
+      "argomento": "proteine",
+      "sottoargomento": "Filtrazione glomerulare e clearance",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Un paziente alto 180 cm e del peso di 80 kg ha una clearance della creatinina di 100 mL/min. Qual è il valore normalizzato per la superficie corporea standard (1,73 m²), usando la formula di Mosteller?",
+      "opzioni": [
+        { "id": "A", "testo": "86,5 mL/min/1,73 m²", "spiegazione": "Corretta: S = √(180 × 80/3600) = √4 = 2,0 m²; Cs normalizzata = 100 × 1,73/2,0 = 86,5 mL/min/1,73 m²." },
+        { "id": "B", "testo": "115,6 mL/min/1,73 m²", "spiegazione": "Errata: il rapporto è stato invertito (100 × 2,0/1,73)." },
+        { "id": "C", "testo": "173 mL/min/1,73 m²", "spiegazione": "Errata: la superficie del paziente non è stata considerata." },
+        { "id": "D", "testo": "50 mL/min/1,73 m²", "spiegazione": "Errata: la clearance è stata divisa per S senza moltiplicare per 1,73." },
+        { "id": "E", "testo": "200 mL/min/1,73 m²", "spiegazione": "Errata: la clearance è stata moltiplicata per S invece di normalizzarla." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Per confrontare pazienti diversi, la clearance si normalizza per la superficie corporea: Cs normalizzata = Cs × (1,73 m²/S). Con la formula di Mosteller, S = √(altezza in cm × peso in kg/3600) = √(14 400/3600) = √4 = 2,0 m². Quindi 100 × 1,73/2,0 = 86,5 mL/min/1,73 m². Un paziente più grande dello standard ha una clearance normalizzata inferiore a quella misurata.",
+      "pagine": [422]
+    },
+    {
+      "id": "pro-035",
+      "argomento": "proteine",
+      "sottoargomento": "Filtrazione glomerulare e clearance",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'inulina è considerata il gold standard per la misura del GFR, pur essendo poco usata nella pratica clinica?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché è una sostanza endogena prodotta dal rene in quantità costante", "spiegazione": "Errata: l'inulina è una sostanza esogena (peso molecolare circa 5 kDa) e va somministrata." },
+        { "id": "B", "testo": "Perché viene secreta attivamente dai tubuli e riassorbita completamente", "spiegazione": "Errata: per misurare il GFR la sostanza non deve essere né secreta né riassorbita." },
+        { "id": "C", "testo": "Perché si misura con un semplice prelievo senza raccolta urinaria", "spiegazione": "Errata: la procedura richiede infusione endovenosa, continuo apporto idrico e cateterismo vescicale." },
+        { "id": "D", "testo": "Perché è una proteina plasmatica che non attraversa il glomerulo", "spiegazione": "Errata: l'inulina deve essere liberamente filtrata dal glomerulo; una sostanza non filtrata non servirebbe a misurare il GFR." },
+        { "id": "E", "testo": "Perché è liberamente filtrata e né secreta né riassorbita, ma la misura richiede infusione endovenosa, apporto idrico continuo e cateterismo vescicale", "spiegazione": "Corretta: l'inulina si comporta come la sostanza ideale per il GFR, ma la procedura è costosa e indaginosa, e il glucosio interferisce con il dosaggio." }
+      ],
+      "corretta": "E",
+      "spiegazione": "La sostanza ideale per il GFR sarebbe prodotta in modo costante dall'organismo, liberamente filtrata dal glomerulo e non soggetta a secrezione o riassorbimento tubulare: una sostanza endogena con queste caratteristiche non esiste. L'inulina (esogena, circa 5 kDa) è il gold standard, perché la sua clearance coincide con il filtrato (100 mL di filtrato depurati da tutta l'inulina = clearance di 100 mL/min). Il glucosio interferisce con il saggio e la procedura (infusione endovenosa, apporto idrico continuo, cateterismo vescicale) è costosa e indaginosa, quindi di uso limitato.",
+      "pagine": [421, 423]
+    },
+    {
+      "id": "pro-036",
+      "argomento": "proteine",
+      "sottoargomento": "Introduzione e nutrizione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Le slide introduttive confrontano la dieta del Paleolitico con quella moderna. Quale affermazione è coerente con il loro contenuto?",
+      "opzioni": [
+        { "id": "A", "testo": "La dieta moderna è rimasta invariata rispetto a quella paleolitica nelle proporzioni dei nutrienti", "spiegazione": "Errata: i grafici mostrano un forte cambiamento, con comparsa di carboidrati e grassi isolati, latticini e alcol." },
+        { "id": "B", "testo": "L'uomo si è evoluto per circa 1.200.000 generazioni tra abbondanza e carestia e solo da 2-3 generazioni vive in abbondanza energetica", "spiegazione": "Corretta: il confronto evidenzia la discordanza tra la lunga storia evolutiva e la recente abbondanza, legata ai fattori di rischio per le malattie degenerative." },
+        { "id": "C", "testo": "La dieta e lo stile di vita non sono considerati fattori di rischio per le malattie degenerative", "spiegazione": "Errata: la tabella collega dieta e stile di vita a tumori, ipertensione, diabete, osteoporosi, aterosclerosi, obesità e ictus." },
+        { "id": "D", "testo": "Nel Paleolitico la principale fonte di energia erano gli zuccheri raffinati", "spiegazione": "Errata: nella dieta paleolitica predominavano carne magra, pesce, frutta, verdura, noci e miele." },
+        { "id": "E", "testo": "I processi metabolici fondamentali sono diversi tra batteri e uomo", "spiegazione": "Errata: le slide sottolineano che la conversione del glucosio in CO₂ e H₂O è essenzialmente la stessa in E. coli e nell'uomo." }
+      ],
+      "corretta": "B",
+      "spiegazione": "La parte introduttiva ricorda che le molecole biologiche e i processi metabolici fondamentali sono comuni a molti organismi (la conversione di glucosio e O₂ in CO₂ e acqua è essenzialmente la stessa in E. coli e nell'uomo). In nutrizione si confronta la dieta paleolitica (1.200.000 generazioni tra abbondanza e carestia; carne magra, pesce, frutta, verdura, noci, miele) con quella moderna (2-3 generazioni in abbondanza energetica; carboidrati e grassi isolati, latticini, alcol). Dieta e stile di vita sono fattori di rischio per malattie degenerative come tumori, ipertensione, diabete, osteoporosi, aterosclerosi, obesità e ictus.",
+      "pagine": [3, 6, 7]
+    },
+    {
+      "id": "pro-037",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura degli amminoacidi, chiralità e punto isoelettrico",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "L'istidina ha pKa 1,8 (α-COOH), 6,0 (catena laterale imidazolica) e 9,2 (α-NH₃⁺). Il suo punto isoelettrico si calcola come media dei due pKa che delimitano la forma a carica netta zero. Qual è il pI?",
+      "opzioni": [
+        { "id": "A", "testo": "3,9", "spiegazione": "Errata: media di 1,8 e 6,0; a pH 3,9 l'istidina ha ancora l'imidazolo protonato e carica netta positiva." },
+        { "id": "B", "testo": "5,7", "spiegazione": "Errata: corrisponde alla media dei tre pKa, procedimento non corretto." },
+        { "id": "C", "testo": "6,0", "spiegazione": "Errata: è il pKa della catena laterale, non il pI." },
+        { "id": "D", "testo": "9,2", "spiegazione": "Errata: è il pKa del gruppo α-amminico." },
+        { "id": "E", "testo": "7,6", "spiegazione": "Corretta: la forma neutra esiste tra la deprotonazione dell'imidazolo (pKa 6,0) e quella dell'α-ammino (pKa 9,2); pI = (6,0 + 9,2)/2 = 7,6, in accordo con il valore 7,59 della tavola degli amminoacidi." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Quando la catena laterale ha un gruppo ionizzabile, partecipa alla determinazione del pI. Per l'istidina: sotto pH 1,8 la carica è +2; dopo la deprotonazione del carbossile +1; dopo quella dell'imidazolo (pKa 6,0) la forma è neutra; dopo quella dell'α-ammino (pKa 9,2) la carica è −1. Il pI è la media dei due pKa che delimitano la forma neutra: (6,0 + 9,2)/2 = 7,6. È coerente con il valore 7,59 della tavola. Per gli amminoacidi semplici come l'alanina si usano invece i pKa di carbossile e ammino.",
+      "pagine": [16, 25, 28]
+    },
+    {
+      "id": "pro-038",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura degli amminoacidi, chiralità e punto isoelettrico",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il punto isoelettrico di una proteina differisce da quello dei singoli amminoacidi che la compongono. Da quali gruppi dipende?",
+      "opzioni": [
+        { "id": "A", "testo": "Dai gruppi α-amminici e α-carbossilici di tutti i residui", "spiegazione": "Errata: all'interno della catena i gruppi α-amminici e α-carbossilici sono impegnati nei legami peptidici e non sono ionizzabili." },
+        { "id": "B", "testo": "Solo dalle catene laterali R ionizzabili", "spiegazione": "Errata: contribuiscono anche il gruppo amminico N-terminale e quello carbossilico C-terminale." },
+        { "id": "C", "testo": "Dal gruppo amminico del primo residuo, dal gruppo carbossilico dell'ultimo e dai gruppi ionizzabili delle catene laterali", "spiegazione": "Corretta: nelle proteine gli amminoacidi non sono liberi; i gruppi –COOH e –NH₂ interni formano i legami peptidici, quindi restano ionizzabili solo le estremità e le catene laterali." },
+        { "id": "D", "testo": "Dai legami peptidici, che sono gruppi ionizzabili", "spiegazione": "Errata: il legame peptidico non è un gruppo ionizzabile a pH fisiologico." },
+        { "id": "E", "testo": "Solo dal numero di residui di glicina", "spiegazione": "Errata: la glicina ha catena laterale non ionizzabile." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il pI di una proteina è determinato dal gruppo amminico del primo amminoacido (N-terminale), dal gruppo carbossilico dell'ultimo (C-terminale) e dai gruppi ionizzabili delle catene laterali R. All'interno della proteina gli amminoacidi non sono liberi: i gruppi –COOH e –NH₂ sono impegnati nei legami peptidici. Per questo le catene laterali di lisina, arginina, istidina, aspartato e glutammato determinano gran parte della carica della proteina.",
+      "pagine": [16, 17]
+    },
+    {
+      "id": "pro-039",
+      "argomento": "proteine",
+      "sottoargomento": "Composizione e classificazione delle proteine",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Le funzioni delle proteine possono essere raggruppate in tre grandi categorie. Quale descrizione è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Funzione energetica: le proteine sono la principale riserva di energia dell'organismo, come i trigliceridi", "spiegazione": "Errata: le proteine non sono una forma di riserva; gli amminoacidi possono essere usati a fini energetici (4 kcal/g), ma la riserva è affidata a glicogeno e trigliceridi." },
+        { "id": "B", "testo": "Funzione plastica: le proteine sono i «mattoni» dei tessuti, continuamente soggetti a demolizione e sintesi, primi fra tutti i muscoli", "spiegazione": "Corretta: è la definizione della funzione plastica nelle slide." },
+        { "id": "C", "testo": "Funzione regolatrice: le proteine regolano solo l'espressione genica", "spiegazione": "Errata: la funzione regolatrice comprende il ruolo di precursori di ormoni, neurotrasmettitori e altre molecole biologicamente importanti." },
+        { "id": "D", "testo": "Funzione energetica: gli amminoacidi vengono ossidati senza rimuovere la parte azotata", "spiegazione": "Errata: per trasformare gli amminoacidi in glucosio si rimuove la parte azotata." },
+        { "id": "E", "testo": "Funzione plastica: le proteine forniscono 9 kcal/g", "spiegazione": "Errata: le proteine forniscono 4 kcal/g (9 kcal/g sono i lipidi)." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le funzioni delle proteine (strutturale, regolatrice, di difesa, di riserva di sostanze come calcio e ferro, energetica con 4 kcal/g) si raggruppano in tre categorie: plastica (mattoni dei tessuti, in continuo ricambio, primi fra tutti i muscoli); regolatrice (precursori di ormoni, neurotrasmettitori e altre molecole); energetica (gli amminoacidi possono essere trasformati in glucosio rimuovendo la parte azotata). Le proteine muscolari però non sono una riserva come glicogeno e lipidi.",
+      "pagine": [39, 51, 52]
+    },
+    {
+      "id": "pro-040",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Un tratto di catena polipeptidica è ricco di arginina, lisina e acido glutammico e contiene alcune proline. Quale struttura secondaria è MENO probabile in quel tratto?",
+      "opzioni": [
+        { "id": "A", "testo": "α-elica", "spiegazione": "Corretta: arginina, lisina e acido glutammico sono poco frequenti nelle α-eliche (polari a pH fisiologico, destabilizzano l'elica) e la prolina «disturba» l'α-elica." },
+        { "id": "B", "testo": "Ripiegamento con gomiti e inversioni di direzione", "spiegazione": "Errata: la prolina tende proprio a produrre gomiti e inversioni di direzione." },
+        { "id": "C", "testo": "Regione non ripetitiva esposta in superficie", "spiegazione": "Errata: residui polari e carichi sono tipicamente esposti in superficie nelle proteine globulari." },
+        { "id": "D", "testo": "Regione di superficie solvatata dall'acqua", "spiegazione": "Errata: le catene laterali cariche sono favorite in superficie, a contatto con l'acqua." },
+        { "id": "E", "testo": "Interazioni ioniche tra residui carichi di segno opposto", "spiegazione": "Errata: lisina/arginina (positivi) e glutammato (negativo) possono formare interazioni ioniche, che stabilizzano la struttura terziaria." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nelle α-eliche sono frequenti residui piccoli o elettricamente neutri come alanina, leucina e fenilalanina; sono poco frequenti arginina, acido glutammico, serina e lisina, polari a pH fisiologico, che destabilizzano l'elica. La prolina disturba l'α-elica e nei foglietti β produce gomiti e inversioni di direzione. Le catene cariche stanno di preferenza in superficie e possono formare interazioni ioniche (–COO⁻ con –NH₃⁺) che stabilizzano la struttura terziaria.",
+      "pagine": [59, 60, 63, 70, 71]
+    }
+  ]
+}

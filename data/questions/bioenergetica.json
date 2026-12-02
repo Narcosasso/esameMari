@@ -1,0 +1,1557 @@
+{
+  "argomento": "bioenergetica",
+  "titolo": "Bioenergetica",
+  "domande": [
+    {
+      "id": "bio-001",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale definizione delle grandezze termodinamiche è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Energia libera (G): quantità di energia capace di compiere lavoro in una reazione a T e P costanti; reazioni con ΔG < 0 sono esoergoniche",
+          "spiegazione": "Corretta: è la definizione dell'energia libera di Gibbs."
+        },
+        {
+          "id": "B",
+          "testo": "Entalpia (H): misura del disordine del sistema",
+          "spiegazione": "Errata: il disordine è misurato dall'entropia; l'entalpia è il contenuto di calore a pressione costante."
+        },
+        {
+          "id": "C",
+          "testo": "Entropia (S): energia capace di compiere lavoro",
+          "spiegazione": "Errata: l'energia capace di compiere lavoro è l'energia libera."
+        },
+        {
+          "id": "D",
+          "testo": "Una reazione endotermica ha ΔH < 0",
+          "spiegazione": "Errata: le reazioni endotermiche assorbono calore e hanno ΔH > 0."
+        },
+        {
+          "id": "E",
+          "testo": "Una reazione che produce prodotti più ordinati ha ΔS > 0",
+          "spiegazione": "Errata: un aumento di entropia corrisponde a prodotti più disordinati."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Entalpia (H): contenuto di calore a pressione costante; ΔH < 0 per le reazioni esotermiche (liberano calore), ΔH > 0 per le endotermiche. Entropia (S): misura del disordine; prodotti meno complessi e più disordinati dei reagenti danno ΔS > 0. Energia libera (G, da J. Willard Gibbs): energia capace di compiere lavoro in una reazione a T e P costanti; reazioni che liberano energia libera sono esoergoniche (ΔG < 0), quelle in cui il sistema acquista energia libera sono endoergoniche (ΔG > 0).",
+      "pagine": [
+        474
+      ]
+    },
+    {
+      "id": "bio-002",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché piccole variazioni di ΔG°' corrispondono a grandi variazioni della costante di equilibrio Keq?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché la relazione tra ΔG°' e Keq è esponenziale (ΔG°' = −RT ln Keq), quindi ogni piccola variazione di ΔG°' moltiplica la Keq",
+          "spiegazione": "Corretta: le slide sottolineano la relazione esponenziale tra le due grandezze."
+        },
+        {
+          "id": "B",
+          "testo": "Perché ΔG°' e Keq sono legati da una relazione lineare",
+          "spiegazione": "Errata: la relazione è esponenziale (logaritmica)."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la Keq non dipende dal ΔG°'",
+          "spiegazione": "Errata: il ΔG°' è un modo alternativo di esprimere la Keq."
+        },
+        {
+          "id": "D",
+          "testo": "Perché gli enzimi modificano la Keq",
+          "spiegazione": "Errata: gli enzimi non modificano la Keq."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il ΔG°' dipende dalla velocità della reazione",
+          "spiegazione": "Errata: il ΔG°' è una grandezza termodinamica, indipendente dalla velocità."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La variazione di energia libera standard (ΔG°') di una reazione è semplicemente un modo alternativo di esprimerne la costante di equilibrio: ΔG°' = −RT ln Keq. Essendo la relazione esponenziale, piccole variazioni di ΔG°' corrispondono a grandi variazioni di Keq. In condizioni standard (concentrazioni iniziali 1 M di tutti i componenti) e all'equilibrio si possono mettere in relazione Keq e ΔG.",
+      "pagine": [
+        475,
+        476
+      ]
+    },
+    {
+      "id": "bio-003",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa si può prevedere conoscendo il ΔG di una reazione che avviene nella cellula?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La velocità con cui si raggiunge l'equilibrio",
+          "spiegazione": "Errata: la velocità dipende dall'energia di attivazione e dagli enzimi, non dal ΔG."
+        },
+        {
+          "id": "B",
+          "testo": "Il tipo di enzima che la catalizza",
+          "spiegazione": "Errata: il ΔG non dipende dall'enzima."
+        },
+        {
+          "id": "C",
+          "testo": "La direzione della reazione, la posizione dell'equilibrio e la quantità di lavoro teorico compiuto",
+          "spiegazione": "Corretta: è quanto indicato nelle slide per il ΔG in sistemi chiusi a T e P costanti."
+        },
+        {
+          "id": "D",
+          "testo": "Il numero di molecole di enzima necessarie",
+          "spiegazione": "Errata: non è prevedibile dal ΔG."
+        },
+        {
+          "id": "E",
+          "testo": "L'emivita dei reagenti",
+          "spiegazione": "Errata: non è una grandezza termodinamica."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il ΔG riguarda reazioni in sistemi chiusi (che scambiano calore ma non materia con l'ambiente) a temperatura e pressione costanti, condizioni presenti nei sistemi biologici. Il suo valore permette di prevedere la direzione della reazione, la posizione dell'equilibrio e la quantità di lavoro teorico ottenibile. Non dice nulla sulla velocità, che dipende dall'energia di attivazione e quindi dagli enzimi.",
+      "pagine": [
+        113,
+        475
+      ]
+    },
+    {
+      "id": "bio-004",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Una reazione ha ΔG°' fortemente negativo ma nella cellula non avviene in modo apprezzabile senza enzima. Come si spiega?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il ΔG°' indica che la reazione è termodinamicamente sfavorita",
+          "spiegazione": "Errata: un ΔG°' negativo indica una reazione favorita."
+        },
+        {
+          "id": "B",
+          "testo": "Il ΔG°' riguarda la termodinamica (direzione ed equilibrio), non la cinetica: senza enzima la barriera dell'energia di attivazione rende la reazione lentissima",
+          "spiegazione": "Corretta: gli enzimi abbassano l'energia di attivazione senza modificare il ΔG."
+        },
+        {
+          "id": "C",
+          "testo": "La reazione richiede ATP per diventare spontanea",
+          "spiegazione": "Errata: con ΔG negativo la reazione è già spontanea."
+        },
+        {
+          "id": "D",
+          "testo": "L'enzima rende il ΔG°' ancora più negativo",
+          "spiegazione": "Errata: l'enzima non cambia il ΔG°'."
+        },
+        {
+          "id": "E",
+          "testo": "La reazione è all'equilibrio",
+          "spiegazione": "Errata: a ΔG molto negativo il sistema è lontano dall'equilibrio."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "ΔG < 0 significa che i prodotti contengono meno energia libera dei reagenti e la reazione procede spontaneamente; ma la spontaneità termodinamica non dice nulla sulla velocità. Se la barriera di attivazione è alta, solo una piccola frazione di molecole la supera e la reazione è lentissima (es. la scissione del glucosio richiederebbe 100 °C e tempi lunghissimi). Gli enzimi abbassano l'energia di attivazione senza modificare il ΔG né la Keq.",
+      "pagine": [
+        107,
+        111,
+        113,
+        477
+      ]
+    },
+    {
+      "id": "bio-005",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Riguardo a sistema e ambiente in termodinamica chimica, quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il sistema è una porzione limitata dell'universo, circondata dall'ambiente; dell'energia si possono valutare solo le differenze (ΔE), non i valori assoluti",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "L'energia di un sistema si può misurare in termini assoluti",
+          "spiegazione": "Errata: si possono valutare solo le differenze di energia (ΔE)."
+        },
+        {
+          "id": "C",
+          "testo": "L'organismo umano è un sistema isolato",
+          "spiegazione": "Errata: scambia energia e materia con l'ambiente."
+        },
+        {
+          "id": "D",
+          "testo": "Le trasformazioni chimiche non comportano variazioni di energia",
+          "spiegazione": "Errata: sono sempre associate a variazioni di energia."
+        },
+        {
+          "id": "E",
+          "testo": "L'ambiente è la parte dell'universo all'interno del sistema",
+          "spiegazione": "Errata: l'ambiente è la parte che circonda il sistema."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le trasformazioni chimiche sono associate a variazioni di energia (e di materia) sotto varie forme e si svolgono in un sistema, porzione limitata dell'universo, circondato dall'ambiente. L'energia di un sistema non può essere misurata in termini assoluti (E): si valutano le differenze (ΔE). Lo schema delle slide indica che l'organismo umano non è un sistema isolato. La bioenergetica studia quantitativamente le trasformazioni di energia nelle cellule e i processi chimici che le accompagnano.",
+      "pagine": [
+        473,
+        474
+      ]
+    },
+    {
+      "id": "bio-006",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché il gruppo fosforico (–PO₃²⁻) è così frequentemente trasferito nelle vie metaboliche?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché è un pessimo gruppo uscente che stabilizza gli intermedi",
+          "spiegazione": "Errata: è un buon gruppo uscente che attiva gli intermedi."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il fosfato è un riducente forte",
+          "spiegazione": "Errata: il trasferimento di fosfato non è una reazione redox."
+        },
+        {
+          "id": "C",
+          "testo": "Perché è un buon gruppo uscente: legato a un substrato lo attiva per la reazione successiva; il P, meno elettronegativo dell'O, ha una parziale carica positiva e funge da elettrofilo",
+          "spiegazione": "Corretta: è la spiegazione riportata nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il fosfato è neutro",
+          "spiegazione": "Errata: il gruppo fosforico è carico negativamente."
+        },
+        {
+          "id": "E",
+          "testo": "Perché le chinasi lo prelevano dall'acqua",
+          "spiegazione": "Errata: le chinasi usano l'ATP come donatore."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Le vie metaboliche sono spesso caratterizzate da trasferimenti di gruppi fosforici (–PO₃²⁻), buoni gruppi uscenti: una volta legati a un substrato lo attivano per la reazione successiva, e partecipano a centinaia di reazioni. Poiché l'ossigeno è più elettronegativo del fosforo, la condivisione degli elettroni è sbilanciata e il P porta una parziale carica positiva (δ+), comportandosi da elettrofilo. In molte reazioni il fosforile è trasferito dall'ATP a un alcol (estere fosforico) o a un acido carbossilico (anidride mista) da enzimi detti chinasi (es. esochinasi).",
+      "pagine": [
+        479
+      ]
+    },
+    {
+      "id": "bio-007",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle reazioni di ossidoriduzione biologiche è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Un donatore può ossidarsi senza che nulla si riduca",
+          "spiegazione": "Errata: ossidazione e riduzione sono sempre accoppiate."
+        },
+        {
+          "id": "B",
+          "testo": "Il carbonio nelle biomolecole ha un solo stato di ossidazione",
+          "spiegazione": "Errata: può presentare cinque diversi stati di ossidazione."
+        },
+        {
+          "id": "C",
+          "testo": "L'accettore finale degli elettroni nei catabolismi aerobici è il NAD⁺",
+          "spiegazione": "Errata: l'accettore finale è l'O₂; il NAD⁺ è un trasportatore intermedio."
+        },
+        {
+          "id": "D",
+          "testo": "Le ossidazioni consumano sempre energia",
+          "spiegazione": "Errata: le ossidazioni generalmente liberano energia."
+        },
+        {
+          "id": "E",
+          "testo": "Le ossidazioni biologiche consistono nella perdita di elettroni e H⁺ (deidrogenazioni), catalizzate dalle deidrogenasi; l'ossidazione di un donatore è sempre accoppiata alla riduzione di un accettore",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nelle biomolecole il carbonio può avere cinque stati di ossidazione, e le transizioni tra essi avvengono nelle ossidoriduzioni del metabolismo. Le ossidazioni biologiche sono perdite di elettroni e H⁺ (deidrogenazioni) catalizzate dalle deidrogenasi. L'ossidazione di un donatore è sempre accoppiata alla riduzione di un accettore. Le ossidazioni in genere liberano energia: nei processi catabolici gli elettroni passano dai combustibili all'O₂ attraverso una serie di trasportatori.",
+      "pagine": [
+        480
+      ]
+    },
+    {
+      "id": "bio-008",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché il trasferimento di elettroni dai combustibili all'ossigeno è così esoergonico da fornire l'energia per la sintesi di ATP?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'ossigeno ha una grande affinità per gli elettroni, maggiore di quella dei trasportatori intermedi",
+          "spiegazione": "Corretta: la differenza di affinità rende il flusso di elettroni spontaneo e molto esoergonico."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'ossigeno cede elettroni ai combustibili",
+          "spiegazione": "Errata: l'ossigeno è l'accettore finale."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il NADH ha una grande affinità per gli elettroni",
+          "spiegazione": "Errata: il NADH è un donatore di elettroni."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la CO₂ è un accettore di elettroni",
+          "spiegazione": "Errata: la CO₂ è il prodotto terminale dell'ossidazione del carbonio."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il flusso di elettroni consuma ATP",
+          "spiegazione": "Errata: il flusso fornisce energia per sintetizzarlo."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Durante i processi catabolici gli elettroni passano dalle molecole combustibili all'O₂ tramite una serie di trasportatori. L'O₂ ha una grande affinità per gli elettroni, maggiore di quella degli intermedi: il trasferimento è molto esoergonico e fornisce l'energia per la sintesi di ATP, obiettivo centrale del catabolismo. Negli aerobi l'accettore finale è l'O₂ e il prodotto terminale dell'ossidazione del carbonio è la CO₂.",
+      "pagine": [
+        480,
+        489,
+        493
+      ]
+    },
+    {
+      "id": "bio-009",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Quali fattori chimici spiegano il ΔG°' di idrolisi dell'ATP grande e negativo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La rottura del legame tra adenina e ribosio",
+          "spiegazione": "Errata: l'idrolisi riguarda il legame del fosfato terminale."
+        },
+        {
+          "id": "B",
+          "testo": "La formazione di un legame tioestere",
+          "spiegazione": "Errata: i tioesteri riguardano l'acetil-CoA."
+        },
+        {
+          "id": "C",
+          "testo": "L'ossidazione dell'adenina",
+          "spiegazione": "Errata: l'idrolisi dell'ATP non è una reazione redox."
+        },
+        {
+          "id": "D",
+          "testo": "La scissione del fosfato terminale riduce la repulsione elettrostatica tra cariche negative, e il Pi liberato è stabilizzato da più forme di risonanza",
+          "spiegazione": "Corretta: è la base chimica indicata nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "L'aumento della repulsione tra cariche dopo l'idrolisi",
+          "spiegazione": "Errata: l'idrolisi riduce la repulsione."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La base chimica del grande ΔG°' negativo di idrolisi dell'ATP è duplice: la scissione del legame del fosfato terminale (uno dei tre) alleggerisce parte della repulsione elettrostatica interna tra gruppi negativi; il Pi liberato è stabilizzato da più forme di risonanza. In generale, le idrolisi di ATP, altri composti fosforilati e tioesteri hanno ΔG°' molto negativi perché i prodotti sono più stabili dei reagenti, per separazione di cariche e per stabilizzazione per risonanza o tautomerizzazione.",
+      "pagine": [
+        482,
+        486
+      ]
+    },
+    {
+      "id": "bio-010",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Nelle reazioni enzimatiche che usano l'ATP come donatore di fosfato, quale specie è il vero substrato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'ATP libero, privo di ioni",
+          "spiegazione": "Errata: nel citosol l'ATP è legato al Mg²⁺."
+        },
+        {
+          "id": "B",
+          "testo": "L'ATP legato al Na⁺",
+          "spiegazione": "Errata: lo ione indicato è il Mg²⁺."
+        },
+        {
+          "id": "C",
+          "testo": "L'AMP",
+          "spiegazione": "Errata: l'AMP non è il donatore del fosfato nelle chinasi."
+        },
+        {
+          "id": "D",
+          "testo": "L'ATP legato al Ca²⁺",
+          "spiegazione": "Errata: nel citosol lo ione che lega ATP e ADP è il Mg²⁺."
+        },
+        {
+          "id": "E",
+          "testo": "Il complesso MgATP²⁻, in cui il Mg²⁺ stabilizza le cariche negative dei gruppi fosforici",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nel citosol gli ioni Mg²⁺ si legano di solito ad ATP e ADP, stabilizzando le cariche negative dei gruppi fosforici. Nella maggior parte delle reazioni enzimatiche con l'ATP come donatore di fosfato, il substrato non è l'ATP ma il complesso MgATP²⁻. Per questo enzimi come esochinasi e piruvato chinasi richiedono Mg²⁺.",
+      "pagine": [
+        126,
+        483
+      ]
+    },
+    {
+      "id": "bio-011",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché è vantaggioso che l'ATP occupi una posizione intermedia nella scala del potenziale di trasferimento del fosfato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché così l'ATP non può essere idrolizzato",
+          "spiegazione": "Errata: l'ATP viene idrolizzato di continuo."
+        },
+        {
+          "id": "B",
+          "testo": "Perché così l'ATP è la forma di riserva a lungo termine dell'energia",
+          "spiegazione": "Errata: l'ATP è un donatore immediato, non una riserva a lungo termine."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'ATP ha il potenziale più alto di tutti",
+          "spiegazione": "Errata: PEP, 1,3-BPG e fosfocreatina hanno potenziali più alti."
+        },
+        {
+          "id": "D",
+          "testo": "Perché così può ricevere fosfato dai composti a potenziale più alto (PEP, 1,3-BPG, fosfocreatina) e cederlo a quelli a potenziale più basso (es. glucosio → glucosio 6-fosfato), facendo da trasportatore",
+          "spiegazione": "Corretta: la posizione intermedia permette all'ATP di fungere da trasportatore di gruppi fosforici."
+        },
+        {
+          "id": "E",
+          "testo": "Perché impedisce la sintesi di ATP per fosforilazione a livello del substrato",
+          "spiegazione": "Errata: la permette."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "L'ATP non è l'unico composto ad alto potenziale di trasferimento del fosfato né quello con il valore più alto: PEP, 1,3-bisfosfoglicerato e fosfocreatina hanno potenziali più alti e possono trasferire il fosfato all'ADP per formare ATP (fosforilazione a livello del substrato). L'ATP occupa una posizione intermedia tra i composti fosforilati biologicamente importanti e funziona efficacemente da trasportatore: riceve dai composti «ad alta energia» e dona a quelli «a bassa energia» (glucosio 6-fosfato, glicerolo 3-fosfato).",
+      "pagine": [
+        484
+      ]
+    },
+    {
+      "id": "bio-012",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Nel muscolo a riposo l'ATP è circa 4 mM e la fosfocreatina circa 25 mM. Quante volte la riserva di fosfocreatina supera quella di ATP, e qual è il significato fisiologico?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 0,16 volte; la fosfocreatina è trascurabile",
+          "spiegazione": "Errata: il rapporto è stato invertito."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 6 volte; la fosfocreatina è un tampone di gruppi fosforici che rigenera l'ATP negli sforzi brevi e intensi",
+          "spiegazione": "Corretta: 25/4 ≈ 6; la fosfocreatina è la principale fonte di fosforili per rigenerare ATP nei picchi di attività."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 100 volte; la fosfocreatina sostituisce completamente l'ATP",
+          "spiegazione": "Errata: il calcolo è sbagliato e la fosfocreatina non sostituisce l'ATP."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 6 volte; la fosfocreatina viene ossidata nei mitocondri",
+          "spiegazione": "Errata: la fosfocreatina cede il fosfato all'ADP senza essere ossidata."
+        },
+        {
+          "id": "E",
+          "testo": "Sono equivalenti; la creatinchinasi non è coinvolta",
+          "spiegazione": "Errata: le concentrazioni sono diverse e la creatinchinasi è l'enzima chiave."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il muscolo contiene ATP sufficiente a sostenere la contrazione per meno di un secondo. A riposo l'ATP (4 mM) è molto inferiore alla fosfocreatina (25 mM, circa 6 volte di più). La fosfocreatina, con un alto potenziale di trasferimento, cede il fosfato all'ADP tramite la creatinchinasi: è un tampone di gruppi fosforici molto efficace e la principale fonte di fosfati per rigenerare ATP nelle attività che richiedono picchi di energia o sprint brevi e intensi. Esaurita la fosfocreatina, l'ATP deve essere prodotto dal metabolismo.",
+      "pagine": [
+        485
+      ]
+    },
+    {
+      "id": "bio-013",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui tioesteri come l'acetil-CoA è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La loro idrolisi è endoergonica",
+          "spiegazione": "Errata: è esoergonica, con ΔG°' molto negativo."
+        },
+        {
+          "id": "B",
+          "testo": "Sono composti a bassa energia come il glucosio 6-fosfato",
+          "spiegazione": "Errata: sono composti ad alta energia."
+        },
+        {
+          "id": "C",
+          "testo": "La loro idrolisi ha un ΔG°' grande e negativo, perché il carbossilato prodotto si ionizza e assume più forme di risonanza",
+          "spiegazione": "Corretta: è la motivazione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Si formano tra un acido e un ossidrile",
+          "spiegazione": "Errata: si formano tra un acido e un gruppo –SH."
+        },
+        {
+          "id": "E",
+          "testo": "Non partecipano al metabolismo energetico",
+          "spiegazione": "Errata: l'acetil-CoA è centrale nel metabolismo."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nel metabolismo anche i tioesteri, come l'acetil-coenzima A, hanno energie libere standard di idrolisi grandi e negative: l'idrolisi genera acidi carbossilici che si ionizzano e assumono più forme di risonanza, stabilizzando i prodotti. Il legame C–S degli acil-CoA, formato con l'energia dell'ATP, è ad alto contenuto energetico.",
+      "pagine": [
+        264,
+        486
+      ]
+    },
+    {
+      "id": "bio-014",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sul ruolo dell'ATP nel metabolismo è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È il donatore immediato di energia libera: una molecola viene consumata entro circa 1 minuto dalla sua formazione; la quantità totale è limitata (circa 100 g) e il turnover molto alto",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "È la forma di accumulo a lungo termine dell'energia",
+          "spiegazione": "Errata: è il donatore immediato di energia libera, non una riserva a lungo termine."
+        },
+        {
+          "id": "C",
+          "testo": "L'organismo ne contiene diversi chili come riserva",
+          "spiegazione": "Errata: la quantità totale è limitata (circa 100 g)."
+        },
+        {
+          "id": "D",
+          "testo": "È prodotto solo nell'anabolismo",
+          "spiegazione": "Errata: la sintesi di ATP è uno degli obiettivi principali del catabolismo."
+        },
+        {
+          "id": "E",
+          "testo": "Non serve al trasporto attivo",
+          "spiegazione": "Errata: alimenta trasporto attivo, movimento, biosintesi e amplificazione dei segnali."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "L'ATP è il donatore immediato di energia libera nei sistemi biologici, non una forma di accumulo a lungo termine: nella cellula una molecola di ATP viene consumata entro circa 1 minuto dalla sua formazione. La quantità totale nel corpo è limitata (circa 100 g) e il turnover è altissimo: movimento, trasporto attivo, amplificazione dei segnali e biosintesi sono possibili solo se l'ATP viene rigenerato continuamente dall'ADP. La sintesi di ATP è uno degli obiettivi principali del catabolismo.",
+      "pagine": [
+        481,
+        489
+      ]
+    },
+    {
+      "id": "bio-015",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché i lipidi forniscono più energia per grammo dei carboidrati, secondo il principio enunciato nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché i lipidi contengono più ossigeno",
+          "spiegazione": "Errata: i lipidi sono meno ossigenati, quindi più ridotti."
+        },
+        {
+          "id": "B",
+          "testo": "Perché i lipidi vengono ossidati senza ossigeno",
+          "spiegazione": "Errata: l'ossidazione completa dei lipidi richiede O₂."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il carbonio dei lipidi è più ridotto: più un carbonio è ridotto, più energia libera si libera con la sua ossidazione",
+          "spiegazione": "Corretta: è il principio delle slide (carboidrati ≠ lipidi)."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i lipidi sono più idrosolubili",
+          "spiegazione": "Errata: sono idrofobici."
+        },
+        {
+          "id": "E",
+          "testo": "Perché i lipidi contengono fosfato ad alta energia",
+          "spiegazione": "Errata: i trigliceridi non contengono fosfato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nell'ossidazione delle molecole combustibili (glucosio e acidi grassi) gli atomi di carbonio vengono ossidati completamente a CO₂ e l'energia liberata serve a sintetizzare ATP. Negli aerobi l'accettore finale degli elettroni è l'O₂. Più un carbonio è ridotto, più energia libera si libera con la sua ossidazione: per questo i lipidi (9 kcal/g) rendono più energia dei carboidrati (4 kcal/g).",
+      "pagine": [
+        489,
+        497
+      ]
+    },
+    {
+      "id": "bio-016",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nella glicolisi, l'ossidazione della gliceraldeide 3-fosfato non produce ATP direttamente ma passa per l'1,3-bisfosfoglicerato. Qual è il significato di questo passaggio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'1,3-BPG è un composto a bassa energia che consuma ATP",
+          "spiegazione": "Errata: ha un alto potenziale di trasferimento e cede il fosfato all'ADP."
+        },
+        {
+          "id": "B",
+          "testo": "L'ossidazione della gliceraldeide 3-fosfato è riduttiva",
+          "spiegazione": "Errata: è un'ossidazione, con riduzione del NAD⁺ a NADH."
+        },
+        {
+          "id": "C",
+          "testo": "Il passaggio serve a produrre CO₂",
+          "spiegazione": "Errata: in questa tappa non si libera CO₂."
+        },
+        {
+          "id": "D",
+          "testo": "L'energia dell'ossidazione del carbonio viene conservata temporaneamente in un composto ad alto potenziale di trasferimento (1,3-BPG), che poi la usa per sintetizzare ATP; gli elettroni vanno al NAD⁺",
+          "spiegazione": "Corretta: è l'esempio delle slide di energia di ossidazione convertita in potenziale di trasferimento del fosfato."
+        },
+        {
+          "id": "E",
+          "testo": "Non avviene alcun trasferimento di elettroni",
+          "spiegazione": "Errata: gli elettroni sono trasferiti al NAD⁺."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le tappe 6 e 7 della glicolisi sono esempi di reazioni che liberano energia dall'ossidazione di un composto del carbonio e la usano per sintetizzare ATP. L'ossidazione della gliceraldeide 3-fosfato a 3-fosfoglicerato non avviene direttamente ma in due tappe: l'ossidazione del carbonio forma l'1,3-bisfosfoglicerato e gli elettroni vanno al NAD⁺ (NADH). L'1,3-BPG ha un alto potenziale di trasferimento del fosfato e lo cede all'ADP formando ATP (fosforilazione a livello del substrato); la riossidazione del NADH darà altro ATP (fosforilazione ossidativa).",
+      "pagine": [
+        491,
+        492
+      ]
+    },
+    {
+      "id": "bio-017",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nel mitocondrio, come viene convertita in ATP l'energia del flusso di elettroni verso l'O₂?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Gli elettroni passano direttamente all'ADP",
+          "spiegazione": "Errata: l'energia è prima convertita in un gradiente protonico."
+        },
+        {
+          "id": "B",
+          "testo": "Gli enzimi della membrana mitocondriale interna generano un gradiente di protoni (forza proton-motrice); l'ATP sintasi usa questo gradiente per sintetizzare ATP da ADP e Pi",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "L'ATP viene sintetizzato nella membrana esterna dalla pompa Na⁺/K⁺",
+          "spiegazione": "Errata: la pompa Na⁺/K⁺ consuma ATP."
+        },
+        {
+          "id": "D",
+          "testo": "Il NADH cede il fosfato all'ADP",
+          "spiegazione": "Errata: il NADH cede elettroni, non fosfati."
+        },
+        {
+          "id": "E",
+          "testo": "L'ossigeno fosforila l'ADP",
+          "spiegazione": "Errata: l'ossigeno è l'accettore finale degli elettroni."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nei mitocondri gli enzimi della membrana interna determinano un flusso di elettroni verso l'O₂ (accettore finale) e una differenza di carica e di distribuzione delle specie chimiche tra i compartimenti: il gradiente protonico genera un'energia potenziale, la forza proton-motrice (analoga alla forza elettromotrice). Il complesso ATP sintasi della membrana interna usa questa forza per compiere lavoro chimico, sintetizzando ATP da ADP e Pi.",
+      "pagine": [
+        490,
+        494
+      ]
+    },
+    {
+      "id": "bio-018",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione su catabolismo e anabolismo è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il catabolismo richiede energia per costruire molecole complesse",
+          "spiegazione": "Errata: questo è l'anabolismo."
+        },
+        {
+          "id": "B",
+          "testo": "Anabolismo e catabolismo non sono collegati",
+          "spiegazione": "Errata: le vie sono interconnesse e l'ATP le collega."
+        },
+        {
+          "id": "C",
+          "testo": "Le vie metaboliche producono sempre composti tossici",
+          "spiegazione": "Errata: procedono senza produrre composti dannosi o di scarto."
+        },
+        {
+          "id": "D",
+          "testo": "Le vie cataboliche producono energia dai combustibili; quelle anaboliche richiedono energia per costruire strutture complesse da precursori semplici; l'ATP collega i due",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Gli autotrofi ricavano energia solo dall'ossidazione dei combustibili",
+          "spiegazione": "Errata: gli autotrofi la ricavano dalla luce solare."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Gli organismi viventi richiedono un continuo apporto di energia libera per il lavoro meccanico, il trasporto attivo e la sintesi di macromolecole. Gli autotrofi la ricavano dalla luce solare, gli eterotrofi dall'ossidazione dei combustibili assunti con la dieta. Il metabolismo è la somma delle reazioni che interconvertono le biomolecole lungo vie definite, senza produrre composti dannosi. Le vie si dividono in cataboliche (producono energia dai combustibili) e anaboliche (richiedono energia per costruire strutture complesse); l'ATP fa da valuta energetica tra le due.",
+      "pagine": [
+        481,
+        487,
+        488
+      ]
+    },
+    {
+      "id": "bio-019",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Nell'esempio delle slide, la via metabolica parte dal glucosio e arriva al piruvato. Quali sono i possibili destini del piruvato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "In anaerobiosi diventa acetil-CoA, in aerobiosi lattato",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "B",
+          "testo": "In anaerobiosi viene convertito in lattato, in aerobiosi in acetil-CoA",
+          "spiegazione": "Corretta: sono i due destini citati nell'esempio delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Viene sempre eliminato con le urine",
+          "spiegazione": "Errata: viene metabolizzato."
+        },
+        {
+          "id": "D",
+          "testo": "Viene convertito in glicogeno nel muscolo in anaerobiosi",
+          "spiegazione": "Errata: non è il destino indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Viene trasformato in urea",
+          "spiegazione": "Errata: l'urea deriva dal catabolismo dell'azoto."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le vie metaboliche trasformano le biomolecole da un punto di partenza (es. glucosio) a un punto di arrivo (es. piruvato), senza sottoprodotti di scarto o dannosi. Il piruvato in anaerobiosi viene convertito in lattato (lattato deidrogenasi, con riossidazione del NADH), in aerobiosi in acetil-CoA (piruvato deidrogenasi), che entra nel ciclo di Krebs. Le slide ricordano che in presenza di O₂ l'energia estratta da una molecola di glucosio è circa 15 volte maggiore.",
+      "pagine": [
+        487,
+        662
+      ]
+    },
+    {
+      "id": "bio-020",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Le slide affermano che da una molecola di glucosio si estrae in presenza di O₂ un'energia circa 15 volte maggiore che in sua assenza. Se in anaerobiosi una cellula ricava 2 «unità» di ATP per glucosio, quante ne ricava circa in aerobiosi secondo questo rapporto?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 4",
+          "spiegazione": "Errata: corrisponde a un raddoppio, non a un fattore 15."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 15",
+          "spiegazione": "Errata: 15 è il fattore, non il risultato."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 7,5",
+          "spiegazione": "Errata: 15 è stato diviso per 2 invece di moltiplicare."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 150",
+          "spiegazione": "Errata: errore di un fattore 5."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 30",
+          "spiegazione": "Corretta: 2 × 15 = 30, ordine di grandezza dell'ATP ottenuto dall'ossidazione completa del glucosio."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La transizione dal metabolismo anaerobio a quello aerobico è stata una tappa fondamentale dell'evoluzione, perché ha reso disponibile molta più energia: secondo le slide, da una molecola di glucosio in presenza di O₂ si estrae circa 15 volte l'energia ottenibile in assenza di O₂. Applicando il rapporto: 2 × 15 = 30. Il calcolo serve solo a quantificare il rapporto indicato nelle slide.",
+      "pagine": [
+        662
+      ]
+    },
+    {
+      "id": "bio-021",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "A quali processi endoergonici fornisce energia l'idrolisi dell'ATP, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Solo alla contrazione muscolare",
+          "spiegazione": "Errata: anche ad anabolismo e trasporto attivo."
+        },
+        {
+          "id": "B",
+          "testo": "Solo alla digestione degli alimenti",
+          "spiegazione": "Errata: la digestione è idrolitica e non richiede ATP."
+        },
+        {
+          "id": "C",
+          "testo": "Alla diffusione semplice dei gas",
+          "spiegazione": "Errata: la diffusione semplice non richiede energia."
+        },
+        {
+          "id": "D",
+          "testo": "Alla formazione del legame peptidico per idrolisi",
+          "spiegazione": "Errata: il legame peptidico si forma per condensazione."
+        },
+        {
+          "id": "E",
+          "testo": "All'anabolismo (sintesi di intermedi e macromolecole da precursori più piccoli), al trasporto di sostanze contro gradiente e al movimento meccanico",
+          "spiegazione": "Corretta: sono i tre gruppi di processi indicati nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Le cellule eterotrofe ricavano energia chimica dalle reazioni cataboliche (in genere esoergoniche) dei nutrienti. Questa energia serve a sintetizzare ATP (ADP + Pi), che a sua volta viene idrolizzato con grande liberazione di energia libera per sostenere processi endoergonici: anabolismo, trasporto di sostanze attraverso le membrane contro gradiente e movimento meccanico.",
+      "pagine": [
+        481
+      ]
+    },
+    {
+      "id": "bio-022",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quali categorie di reazioni biochimiche sono elencate nelle slide come tipiche del metabolismo cellulare?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Solo reazioni di idrolisi",
+          "spiegazione": "Errata: le categorie sono più numerose."
+        },
+        {
+          "id": "B",
+          "testo": "Solo reazioni nucleari",
+          "spiegazione": "Errata: non fanno parte della biochimica cellulare."
+        },
+        {
+          "id": "C",
+          "testo": "Solo reazioni non catalizzate",
+          "spiegazione": "Errata: le reazioni del metabolismo sono catalizzate da enzimi."
+        },
+        {
+          "id": "D",
+          "testo": "Solo polimerizzazioni",
+          "spiegazione": "Errata: sono solo una parte delle reazioni."
+        },
+        {
+          "id": "E",
+          "testo": "Trasferimento di gruppi, riarrangiamenti interni/isomerizzazioni/eliminazioni, formazione o rottura di legami C–C, reazioni radicaliche e ossidoriduzioni",
+          "spiegazione": "Corretta: sono le categorie illustrate."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nella cellula avvengono migliaia di reazioni specifiche catalizzate da enzimi: trasformazione dei nutrienti in amminoacidi, nucleotidi o lipidi; estrazione di energia dai combustibili per ossidazione; polimerizzazione di monomeri in macromolecole. Le categorie principali sono: reazioni di trasferimento di gruppi; riarrangiamenti interni, isomerizzazioni ed eliminazioni; reazioni che formano o rompono legami C–C; reazioni radicaliche; ossidoriduzioni.",
+      "pagine": [
+        478
+      ]
+    },
+    {
+      "id": "bio-023",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "L'ossidazione delle molecole combustibili serve, secondo le slide, a due scopi. Quali?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Produrre glucosio e glicogeno",
+          "spiegazione": "Errata: non sono gli scopi indicati."
+        },
+        {
+          "id": "B",
+          "testo": "Produrre O₂ e acqua",
+          "spiegazione": "Errata: l'O₂ viene consumato."
+        },
+        {
+          "id": "C",
+          "testo": "Aumentare l'entropia della cellula senza produrre ATP",
+          "spiegazione": "Errata: lo scopo è produrre ATP."
+        },
+        {
+          "id": "D",
+          "testo": "Ridurre la CO₂ a glucosio",
+          "spiegazione": "Errata: è il contrario, il carbonio viene ossidato a CO₂."
+        },
+        {
+          "id": "E",
+          "testo": "In alcuni casi produrre composti ad alto potenziale di trasferimento del fosfato, in altri creare un gradiente di ioni H⁺; in entrambi i casi il fine è la formazione di ATP",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'ossidazione delle molecole combustibili serve 1) in alcuni casi a produrre composti ad alto potenziale di trasferimento del fosfato (es. 1,3-bisfosfoglicerato, che dà ATP per fosforilazione a livello del substrato) e 2) in altri a creare un gradiente di H⁺ (forza proton-motrice mitocondriale). In entrambi i casi il punto finale è la formazione di ATP.",
+      "pagine": [
+        490,
+        492,
+        494
+      ]
+    },
+    {
+      "id": "bio-024",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nell'analogia delle slide tra un circuito elettrico e il metabolismo aerobico, a cosa corrispondono la «batteria» e la forza elettromotrice?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La batteria corrisponde all'ATP, la forza elettromotrice alla glicolisi",
+          "spiegazione": "Errata: non è l'analogia descritta."
+        },
+        {
+          "id": "B",
+          "testo": "La batteria corrisponde ai combustibili ridotti (fonte di elettroni) e all'O₂ (accettore ad alta affinità); la forza elettromotrice alla spinta del flusso di elettroni, che i trasduttori molecolari convertono in lavoro biologico",
+          "spiegazione": "Corretta: è l'analogia descritta nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "La batteria è il ribosoma",
+          "spiegazione": "Errata: non c'entra."
+        },
+        {
+          "id": "D",
+          "testo": "La forza elettromotrice è il trasporto di glucosio",
+          "spiegazione": "Errata: non è l'analogia descritta."
+        },
+        {
+          "id": "E",
+          "testo": "La batteria è la membrana plasmatica",
+          "spiegazione": "Errata: non è l'analogia descritta."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Per compiere lavoro serve sempre un flusso di elettroni: in una batteria due specie con diversa affinità per gli elettroni generano una forza elettromotrice che, attraverso un trasduttore (lampada, motore), compie lavoro. Nelle cellule aerobiche i combustibili ridotti (glucosio, acidi grassi) sono la fonte di elettroni, che attraverso trasportatori raggiungono l'O₂, più affine; il flusso esoergonico fornisce a enzimi e proteine (trasduttori molecolari) l'energia per il lavoro biologico.",
+      "pagine": [
+        493
+      ]
+    },
+    {
+      "id": "bio-025",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale dei seguenti composti NON ha un potenziale di trasferimento del fosfato superiore a quello dell'ATP?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fosfoenolpiruvato",
+          "spiegazione": "Errata come risposta: ha il potenziale più alto (circa −62 kJ/mol)."
+        },
+        {
+          "id": "B",
+          "testo": "1,3-bisfosfoglicerato",
+          "spiegazione": "Errata come risposta: circa −49 kJ/mol, più dell'ATP."
+        },
+        {
+          "id": "C",
+          "testo": "Glicerolo 3-fosfato",
+          "spiegazione": "Corretta come risposta: è un composto a bassa energia, sotto la soglia dei composti ad alta energia."
+        },
+        {
+          "id": "D",
+          "testo": "Fosfocreatina",
+          "spiegazione": "Errata come risposta: circa −43 kJ/mol, più dell'ATP."
+        },
+        {
+          "id": "E",
+          "testo": "Nessuno: tutti hanno un potenziale superiore all'ATP",
+          "spiegazione": "Errata: glicerolo 3-fosfato e glucosio 6-fosfato hanno un potenziale inferiore."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nel grafico dei ΔG°' di idrolisi: fosfoenolpiruvato circa −62, 1,3-bisfosfoglicerato circa −49, fosfocreatina circa −43, ATP circa −30,5 kJ/mol (composti ad alta energia); glucosio 6-fosfato e glicerolo 3-fosfato tra −20 e −10 kJ/mol (composti a bassa energia). I composti con potenziale superiore all'ATP possono cedere il fosfato all'ADP; l'ATP può fosforilare quelli a bassa energia.",
+      "pagine": [
+        484
+      ]
+    },
+    {
+      "id": "bio-026",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Una reazione A → B ha ΔG°' = +10 kJ/mol. Può comunque procedere verso B nella cellula?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "No, mai: un ΔG°' positivo impedisce sempre la reazione",
+          "spiegazione": "Errata: conta il ΔG nelle condizioni reali; per esempio una reazione successiva che consuma B può spostarla."
+        },
+        {
+          "id": "B",
+          "testo": "Sì, ma solo aggiungendo più enzima",
+          "spiegazione": "Errata: l'enzima non cambia la termodinamica."
+        },
+        {
+          "id": "C",
+          "testo": "Sì: se B viene rapidamente consumato da una reazione successiva (o la reazione è accoppiata a un processo esoergonico come l'idrolisi dell'ATP), il ΔG effettivo può diventare negativo",
+          "spiegazione": "Corretta: è il principio dell'accoppiamento e delle catene di reazioni."
+        },
+        {
+          "id": "D",
+          "testo": "No, perché la Keq è indipendente dalle concentrazioni",
+          "spiegazione": "Errata: la Keq è costante, ma il ΔG reale dipende dalle concentrazioni effettive."
+        },
+        {
+          "id": "E",
+          "testo": "Sì, perché un ΔG°' positivo indica una reazione esoergonica",
+          "spiegazione": "Errata: ΔG°' positivo indica una reazione endoergonica in condizioni standard."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il ΔG°' si riferisce alle condizioni standard (1 M). Nella cellula conta il ΔG reale, che dipende dalle concentrazioni: se il prodotto B viene continuamente consumato da una reazione successiva, la reazione A → B procede (catene enzimatiche). Inoltre le reazioni endoergoniche possono essere accoppiate a processi esoergonici, in primo luogo l'idrolisi dell'ATP, che sostiene anabolismo, trasporto contro gradiente e movimento.",
+      "pagine": [
+        115,
+        475,
+        481
+      ]
+    },
+    {
+      "id": "bio-027",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un velocista corre i 100 metri. Quale fonte rigenera principalmente l'ATP nei primissimi secondi dello sforzo, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'ossidazione degli acidi grassi nei mitocondri",
+          "spiegazione": "Errata: è un processo lento, adatto agli sforzi prolungati."
+        },
+        {
+          "id": "B",
+          "testo": "La gluconeogenesi epatica",
+          "spiegazione": "Errata: produce glucosio, non ATP immediato nel muscolo."
+        },
+        {
+          "id": "C",
+          "testo": "La digestione delle proteine muscolari",
+          "spiegazione": "Errata: non è una fonte rapida di ATP."
+        },
+        {
+          "id": "D",
+          "testo": "La fosfocreatina, tramite la creatinchinasi (sistema anaerobico alattacido)",
+          "spiegazione": "Corretta: è la principale fonte di fosfati per rigenerare ATP negli sforzi brevi e intensi."
+        },
+        {
+          "id": "E",
+          "testo": "L'ATP immagazzinato, sufficiente per diversi minuti",
+          "spiegazione": "Errata: l'ATP muscolare basta per meno di un secondo."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il muscolo contiene ATP sufficiente per meno di un secondo di contrazione. La fosfocreatina (25 mM a riposo), con potenziale di trasferimento superiore a quello dell'ATP, cede direttamente il fosfato all'ADP grazie alla creatinchinasi: è la principale fonte di fosfati per rigenerare ATP nelle attività brevi e intense e garantisce la prosecuzione della contrazione senza ricorrere al metabolismo ossidativo (sistema anaerobico alattacido). Esaurita la fosfocreatina, l'ATP deve essere prodotto dal metabolismo.",
+      "pagine": [
+        99,
+        485
+      ]
+    },
+    {
+      "id": "bio-028",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Il ΔG di una reazione è definito come la differenza tra l'energia libera dei prodotti e quella dei reagenti. Quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "ΔG < 0: i prodotti contengono più energia libera dei reagenti",
+          "spiegazione": "Errata: in questo caso ΔG sarebbe positivo."
+        },
+        {
+          "id": "B",
+          "testo": "ΔG > 0: la reazione è esoergonica",
+          "spiegazione": "Errata: ΔG > 0 indica una reazione endoergonica."
+        },
+        {
+          "id": "C",
+          "testo": "ΔG = 0: la reazione procede rapidamente verso i prodotti",
+          "spiegazione": "Errata: ΔG = 0 indica l'equilibrio."
+        },
+        {
+          "id": "D",
+          "testo": "Il ΔG indica la velocità della reazione",
+          "spiegazione": "Errata: il ΔG non indica la velocità."
+        },
+        {
+          "id": "E",
+          "testo": "ΔG < 0: i prodotti contengono meno energia libera dei reagenti e la reazione procede spontaneamente",
+          "spiegazione": "Corretta: è la definizione di reazione esoergonica spontanea."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "ΔG (o ΔG°') è la differenza tra l'energia libera dei prodotti e quella dei reagenti. ΔG < 0 significa che i prodotti contengono meno energia libera dei reagenti: la reazione procede spontaneamente (esoergonica). ΔG > 0 indica una reazione endoergonica, che richiede un apporto di energia. All'equilibrio ΔG = 0.",
+      "pagine": [
+        474,
+        477
+      ]
+    },
+    {
+      "id": "bio-029",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale coenzima raccoglie gli elettroni liberati nell'ossidazione della gliceraldeide 3-fosfato, e come si ottiene poi ulteriore ATP da quegli elettroni?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il FAD, che li cede direttamente all'ADP",
+          "spiegazione": "Errata: il coenzima della gliceraldeide 3-fosfato deidrogenasi è il NAD⁺ e gli elettroni non vanno all'ADP."
+        },
+        {
+          "id": "B",
+          "testo": "Il NAD⁺, ridotto a NADH; la successiva ossidazione del NADH (catena respiratoria) è accoppiata alla sintesi di ATP",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Il CoA, che forma un tioestere",
+          "spiegazione": "Errata: il CoA trasporta acili, non elettroni."
+        },
+        {
+          "id": "D",
+          "testo": "La biotina, che fissa la CO₂",
+          "spiegazione": "Errata: la biotina serve alle carbossilazioni."
+        },
+        {
+          "id": "E",
+          "testo": "Il PLP, che trasporta gruppi amminici",
+          "spiegazione": "Errata: il PLP serve alle transaminazioni."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nell'ossidazione della gliceraldeide 3-fosfato a 1,3-bisfosfoglicerato gli elettroni liberati vanno al NAD⁺, ridotto a NADH. La successiva ossidazione del NADH (cessione di elettroni e H⁺) è accoppiata alla sintesi di ATP: è la fosforilazione ossidativa, che si aggiunge all'ATP prodotto subito dall'1,3-BPG (fosforilazione a livello del substrato). La gliceraldeide 3-fosfato deidrogenasi è NAD⁺-dipendente.",
+      "pagine": [
+        251,
+        491,
+        492
+      ]
+    },
+    {
+      "id": "bio-030",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa forma il trasferimento di un gruppo fosforico dall'ATP a un alcol e a un acido carbossilico, rispettivamente?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Un'anidride mista e un estere fosforico",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "B",
+          "testo": "Un tioestere in entrambi i casi",
+          "spiegazione": "Errata: i tioesteri si formano con i gruppi –SH."
+        },
+        {
+          "id": "C",
+          "testo": "Un legame glicosidico",
+          "spiegazione": "Errata: si forma tra zuccheri."
+        },
+        {
+          "id": "D",
+          "testo": "Un estere fosforico (con l'alcol) e un'anidride mista (con l'acido carbossilico)",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Un legame peptidico",
+          "spiegazione": "Errata: si forma tra amminoacidi."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "In molte reazioni metaboliche un gruppo fosforico viene trasferito dall'ATP a un alcol, formando un estere fosforico (es. glucosio → glucosio 6-fosfato), oppure a un acido carbossilico, formando un'anidride mista (es. 1,3-bisfosfoglicerato, che contiene un'anidride mista acil-fosfato). Gli enzimi che trasferiscono un fosforile usando l'ATP come donatore sono le chinasi.",
+      "pagine": [
+        479
+      ]
+    },
+    {
+      "id": "bio-031",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Da dove ricavano l'energia libera gli organismi autotrofi e gli eterotrofi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Entrambi dalla luce solare",
+          "spiegazione": "Errata: gli eterotrofi ricavano energia dall'ossidazione dei combustibili."
+        },
+        {
+          "id": "B",
+          "testo": "Gli autotrofi dai lipidi, gli eterotrofi dalla luce",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "C",
+          "testo": "Gli autotrofi dalla luce solare, gli eterotrofi dall'ossidazione dei combustibili del carbonio (carboidrati e lipidi) assunti con i pasti",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Entrambi dall'idrolisi dell'acqua",
+          "spiegazione": "Errata: non è la fonte indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Entrambi dall'ATP presente nell'ambiente",
+          "spiegazione": "Errata: l'ATP è prodotto all'interno delle cellule."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Gli organismi viventi richiedono un continuo apporto di energia libera, derivato dall'ambiente: gli autotrofi la ricavano dalla luce solare, gli eterotrofi dall'ossidazione dei combustibili del carbonio, dopo l'ingestione di carboidrati e lipidi preparati per le cellule dalla digestione e dall'assorbimento. Le slide introduttive ricordano che i sistemi con cui le piante catturano la luce sono simili a quelli con cui gli animali catturano l'energia della demolizione del glucosio.",
+      "pagine": [
+        3,
+        487
+      ]
+    },
+    {
+      "id": "bio-032",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Considerando che ΔG°' = −RT ln Keq e che a 25 °C RT·ln 10 ≈ 5,7 kJ/mol, di quanto cambia la Keq se il ΔG°' di una reazione diventa più negativo di 5,7 kJ/mol?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Raddoppia",
+          "spiegazione": "Errata: un cambiamento di 5,7 kJ/mol corrisponde a un fattore 10."
+        },
+        {
+          "id": "B",
+          "testo": "Aumenta di 5,7 volte",
+          "spiegazione": "Errata: la relazione non è lineare."
+        },
+        {
+          "id": "C",
+          "testo": "Non cambia",
+          "spiegazione": "Errata: ΔG°' e Keq sono strettamente legati."
+        },
+        {
+          "id": "D",
+          "testo": "Aumenta di 10 volte",
+          "spiegazione": "Corretta: ogni −5,7 kJ/mol di ΔG°' corrisponde a un aumento di un fattore 10 della Keq, per la relazione esponenziale."
+        },
+        {
+          "id": "E",
+          "testo": "Diminuisce di 10 volte",
+          "spiegazione": "Errata: un ΔG°' più negativo aumenta la Keq."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "ΔG°' = −RT ln Keq = −RT·ln 10·log Keq ≈ −5,7·log Keq kJ/mol a 25 °C. Ogni variazione di −5,7 kJ/mol aumenta log Keq di 1, cioè moltiplica la Keq per 10. È l'esempio quantitativo della relazione esponenziale tra ΔG°' e Keq sottolineata nelle slide: piccole variazioni di ΔG°' danno grandi variazioni di Keq.",
+      "pagine": [
+        476
+      ]
+    },
+    {
+      "id": "bio-033",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Perché i composti fosforilati come gli intermedi della glicolisi hanno ΔG di idrolisi grandi e negativi, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il fosfato diventa più instabile dopo l'idrolisi",
+          "spiegazione": "Errata: dopo l'idrolisi il Pi è più stabile."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la reazione produce CO₂",
+          "spiegazione": "Errata: l'idrolisi di un estere fosforico non produce CO₂."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il Pi liberato è stabilizzato da più forme di risonanza",
+          "spiegazione": "Corretta: la stabilizzazione del prodotto (Pi) per risonanza rende l'idrolisi favorita."
+        },
+        {
+          "id": "D",
+          "testo": "Perché consumano ATP",
+          "spiegazione": "Errata: la loro idrolisi può servire a produrre ATP."
+        },
+        {
+          "id": "E",
+          "testo": "Perché sono tioesteri",
+          "spiegazione": "Errata: sono composti fosforilati, non tioesteri."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Oltre all'ATP, molti composti fosforilati di importanza biologica hanno ΔG di idrolisi grandi e negativi, grazie alle numerose forme di risonanza disponibili per il gruppo fosforico (Pi), che stabilizzano il prodotto delle reazioni di rilascio del fosfato: è il caso degli intermedi della glicolisi e di altri substrati importanti. In generale i prodotti di queste idrolisi sono più stabili dei reagenti.",
+      "pagine": [
+        483,
+        486
+      ]
+    },
+    {
+      "id": "bio-034",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nel mitocondrio, in quale direzione si muovono spontaneamente i protoni attraverso la membrana interna, alimentando l'ATP sintasi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Dallo spazio intermembrana alla matrice, attraverso l'ATP sintasi",
+          "spiegazione": "Corretta: il ritorno spontaneo secondo gradiente fornisce energia alla sintesi di ATP."
+        },
+        {
+          "id": "B",
+          "testo": "Dalla matrice allo spazio intermembrana",
+          "spiegazione": "Errata: è la direzione in cui vengono pompati dalla catena respiratoria; il ritorno spontaneo è dallo spazio intermembrana alla matrice."
+        },
+        {
+          "id": "C",
+          "testo": "Dal citoplasma al nucleo",
+          "spiegazione": "Errata: non riguarda il mitocondrio."
+        },
+        {
+          "id": "D",
+          "testo": "I protoni non attraversano la membrana interna",
+          "spiegazione": "Errata: il loro flusso attraverso l'ATP sintasi è il meccanismo di sintesi."
+        },
+        {
+          "id": "E",
+          "testo": "Dal lume gastrico alla matrice",
+          "spiegazione": "Errata: non c'entra."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La catena respiratoria della membrana mitocondriale interna trasferisce elettroni all'O₂ e genera un gradiente protonico (forza proton-motrice). Secondo lo schema delle slide, i protoni ritornano spontaneamente dallo spazio intermembrana alla matrice attraverso la membrana interna, passando per l'ATP sintasi, che usa questa energia per sintetizzare ATP da ADP e Pi. L'ATP sintasi è una ATPasi di tipo F che, a differenza delle altre ATPasi, usa il gradiente protonico per sintetizzare ATP.",
+      "pagine": [
+        494,
+        650
+      ]
+    },
+    {
+      "id": "bio-035",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Quale enzima è citato nelle slide come esempio di chinasi che trasferisce un fosforile dall'ATP a un substrato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Esochinasi, che trasferisce il fosforile dall'ATP al glucosio",
+          "spiegazione": "Corretta: è l'esempio riportato."
+        },
+        {
+          "id": "B",
+          "testo": "Lattato deidrogenasi",
+          "spiegazione": "Errata: è un'ossidoreduttasi."
+        },
+        {
+          "id": "C",
+          "testo": "Pepsina",
+          "spiegazione": "Errata: è una proteasi."
+        },
+        {
+          "id": "D",
+          "testo": "Fosfatasi alcalina",
+          "spiegazione": "Errata: le fosfatasi rimuovono i fosfati."
+        },
+        {
+          "id": "E",
+          "testo": "Lattasi",
+          "spiegazione": "Errata: è un'idrolasi dei disaccaridi."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Gli enzimi che catalizzano il trasferimento di gruppi fosforici usando l'ATP come donatore sono chiamati chinasi: l'esempio delle slide è l'esochinasi, che trasferisce un fosforile dall'ATP al glucosio formando glucosio 6-fosfato (con Mg²⁺). Le chinasi sono transferasi nella classificazione IUBMB.",
+      "pagine": [
+        120,
+        479
+      ]
+    },
+    {
+      "id": "bio-036",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il PEP può trasferire il suo fosfato all'ADP, mentre il glucosio 6-fosfato no. Quale principio lo spiega?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il glucosio 6-fosfato non contiene fosfato",
+          "spiegazione": "Errata: è un estere fosforico."
+        },
+        {
+          "id": "B",
+          "testo": "Un composto può cedere il fosfato all'ADP solo se il suo potenziale di trasferimento del fosfato (ΔG°' di idrolisi più negativo) è superiore a quello dell'ATP",
+          "spiegazione": "Corretta: il PEP (circa −62 kJ/mol) supera l'ATP (circa −30,5), il glucosio 6-fosfato (circa −14) no."
+        },
+        {
+          "id": "C",
+          "testo": "Il PEP è un tioestere",
+          "spiegazione": "Errata: è un enol-fosfato."
+        },
+        {
+          "id": "D",
+          "testo": "Il glucosio 6-fosfato è un ossidante più forte",
+          "spiegazione": "Errata: non è una questione redox."
+        },
+        {
+          "id": "E",
+          "testo": "Solo i composti azotati cedono fosfato",
+          "spiegazione": "Errata: il PEP non contiene azoto."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il trasferimento del fosfato è spontaneo dal composto a potenziale più alto a quello a potenziale più basso. PEP, 1,3-BPG e fosfocreatina hanno potenziali superiori all'ATP e possono fosforilare l'ADP (vie importanti per la sintesi di ATP). Glucosio 6-fosfato e glicerolo 3-fosfato hanno potenziali inferiori: per formarli serve l'ATP come donatore.",
+      "pagine": [
+        484
+      ]
+    },
+    {
+      "id": "bio-037",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Riguardo all'ossidazione completa dei combustibili negli organismi aerobi, quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'accettore finale degli elettroni è il NAD⁺ e il prodotto finale del carbonio è il metano",
+          "spiegazione": "Errata: l'accettore finale è l'O₂ e il prodotto è la CO₂."
+        },
+        {
+          "id": "B",
+          "testo": "L'accettore finale degli elettroni è l'O₂ e il prodotto terminale dell'ossidazione del carbonio è la CO₂",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Il carbonio dei combustibili viene ridotto",
+          "spiegazione": "Errata: viene ossidato completamente a CO₂."
+        },
+        {
+          "id": "D",
+          "testo": "L'ossidazione non è accoppiata ad alcuna riduzione",
+          "spiegazione": "Errata: ossidazione e riduzione sono sempre accoppiate."
+        },
+        {
+          "id": "E",
+          "testo": "L'energia liberata viene dispersa senza sintesi di ATP",
+          "spiegazione": "Errata: viene usata per sintetizzare ATP."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nelle molecole combustibili (glucosio e acidi grassi) gli atomi di carbonio vengono completamente ossidati a CO₂ e l'energia liberata viene usata per sintetizzare ATP. Durante le ossidazioni gli elettroni fluiscono dalla molecola ossidata a molecole che si riducono (reazioni redox accoppiate). Negli aerobi l'accettore finale è l'O₂ e il prodotto terminale dell'ossidazione del carbonio è la CO₂.",
+      "pagine": [
+        489
+      ]
+    },
+    {
+      "id": "bio-038",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché l'evoluzione del metabolismo aerobico e di sistemi dedicati al trasporto dell'ossigeno è stata così vantaggiosa per i vertebrati?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché in presenza di O₂ si estrae dal glucosio circa 15 volte più energia; per rifornire tutte le cellule servono un sistema circolatorio e proteine di trasporto e riserva dell'O₂ (emoglobina e mioglobina)",
+          "spiegazione": "Corretta: è il collegamento fatto nelle slide su Hb e Mb."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'O₂ rende il glucosio più solubile",
+          "spiegazione": "Errata: non è il motivo indicato."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'O₂ è necessario alla glicolisi anaerobia",
+          "spiegazione": "Errata: la glicolisi anaerobia non usa O₂."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i vertebrati assorbono O₂ direttamente dall'acqua attraverso tutte le cellule",
+          "spiegazione": "Errata: questo vale per unicellulari e invertebrati semplici."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'O₂ si scioglie molto bene nel plasma",
+          "spiegazione": "Errata: è poco solubile, da cui la necessità dell'emoglobina."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La transizione dal metabolismo esclusivamente anaerobio a quello aerobico ha reso disponibile molta più energia: da una molecola di glucosio, in presenza di O₂, si estrae circa 15 volte l'energia ottenibile senza O₂. Organismi unicellulari e invertebrati assorbono l'O₂ direttamente dall'ambiente; i vertebrati hanno sviluppato un sistema circolatorio e proteine per il trasporto (emoglobina) e l'immagazzinamento (mioglobina) dell'ossigeno, poco solubile nel plasma.",
+      "pagine": [
+        662,
+        681
+      ]
+    }
+  ]
+}

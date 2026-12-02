@@ -1,0 +1,1404 @@
+{
+  "argomento": "carboidrati",
+  "titolo": "Carboidrati: struttura e biochimica clinica (secondo blocco)",
+  "domande": [
+    {
+      "id": "cho-035",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla glicemia fisiologica è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Dopo un pasto supera normalmente i 200 mg/dL",
+          "spiegazione": "Errata: 200 mg/dL è una soglia diagnostica di diabete."
+        },
+        {
+          "id": "B",
+          "testo": "Dopo almeno 8 ore di digiuno è generalmente compresa tra 60(70) e 100(110) mg/dL, e dopo un pasto raramente supera i 140 mg/dL",
+          "spiegazione": "Corretta: sono i valori riportati nelle slide per i soggetti senza alterazioni del metabolismo glucidico."
+        },
+        {
+          "id": "C",
+          "testo": "A digiuno è normalmente superiore a 126 mg/dL",
+          "spiegazione": "Errata: 126 mg/dL a digiuno è la soglia del diabete."
+        },
+        {
+          "id": "D",
+          "testo": "Non è una variabile omeostatica e varia liberamente",
+          "spiegazione": "Errata: l'organismo ne contiene le variazioni."
+        },
+        {
+          "id": "E",
+          "testo": "Si misura solo dopo un pasto",
+          "spiegazione": "Errata: si misura a digiuno (FPG), in modo casuale o con l'OGTT."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nei soggetti senza alterazioni del metabolismo degli zuccheri la glicemia a digiuno (dopo almeno 8 ore) è in genere 60(70)-100(110) mg/dL, mentre dopo un pasto raramente supera i 140 mg/dL. La glicemia è una variabile omeostatica: l'organismo ne limita le variazioni, garantendo un apporto costante di glucosio a tutti i distretti (es. SNC) durante il digiuno e il suo immagazzinamento come glicogeno dopo i pasti.",
+      "pagine": [
+        352
+      ]
+    },
+    {
+      "id": "cho-036",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente con poliuria, polidipsia e calo ponderale inspiegato presenta una glicemia casuale di 245 mg/dL. Come si procede secondo i criteri delle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Serve un OGTT per confermare",
+          "spiegazione": "Errata: in presenza di sintomi una glicemia casuale ≥ 200 mg/dL è sufficiente."
+        },
+        {
+          "id": "B",
+          "testo": "La diagnosi di diabete è posta con questa singola rilevazione, perché in presenza di sintomi basta una glicemia casuale ≥ 200 mg/dL",
+          "spiegazione": "Corretta: sintomi + iperglicemia casuale ≥ 200 mg/dL (11,1 mM) = diabete."
+        },
+        {
+          "id": "C",
+          "testo": "Serve una seconda glicemia casuale nei giorni successivi",
+          "spiegazione": "Errata: con sintomi basta una singola rilevazione ≥ 200 mg/dL."
+        },
+        {
+          "id": "D",
+          "testo": "Il valore indica solo un'alterata glicemia a digiuno",
+          "spiegazione": "Errata: l'IFG riguarda valori a digiuno tra 100 e 125 mg/dL."
+        },
+        {
+          "id": "E",
+          "testo": "La diagnosi richiede obbligatoriamente HbA1c ≥ 8%",
+          "spiegazione": "Errata: la soglia HbA1c è 6,5% ed è uno dei criteri, non un requisito obbligatorio."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "In presenza di sintomi (poliuria, polidipsia, calo ponderale inspiegato, spossatezza) è sufficiente una singola rilevazione di glicemia plasmatica ≥ 200 mg/dL in qualunque momento della giornata (glicemia casuale). In assenza di sintomi serve una doppia rilevazione di: glicemia a digiuno ≥ 126 mg/dL; glicemia ≥ 200 mg/dL a 2 ore dall'OGTT; HbA1c ≥ 6,5%.",
+      "pagine": [
+        352,
+        353
+      ]
+    },
+    {
+      "id": "cho-037",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Un paziente asintomatico ha glicemia a digiuno di 130 mg/dL, ma l'HbA1c ripetuta lo stesso giorno è 5,9%. Cosa prevedono le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si pone diagnosi di diabete sulla base della sola glicemia",
+          "spiegazione": "Errata: in assenza di sintomi un risultato anomalo va confermato."
+        },
+        {
+          "id": "B",
+          "testo": "Si esclude definitivamente il diabete",
+          "spiegazione": "Errata: un test positivo non può essere ignorato."
+        },
+        {
+          "id": "C",
+          "testo": "Si esegue solo una biopsia pancreatica",
+          "spiegazione": "Errata: non è una procedura indicata nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Si ripete solo l'HbA1c",
+          "spiegazione": "Errata: va ripetuto il test risultato positivo."
+        },
+        {
+          "id": "E",
+          "testo": "Si ripete il test risultato positivo (la glicemia a digiuno)",
+          "spiegazione": "Corretta: un test positivo e uno negativo impongono di ripetere il test positivo."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La diagnosi di diabete può basarsi su uno solo dei 4 criteri, ma un risultato anomalo richiede la ripetizione del test. Se due test sono positivi non occorre ripeterli; se uno è positivo e l'altro negativo si ripete il test positivo. Un'HbA1c tra 5,7 e 6,5% indica comunque un rischio aumentato.",
+      "pagine": [
+        353
+      ]
+    },
+    {
+      "id": "cho-038",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale meccanismo è riportato nelle slide per spiegare le complicanze renali e retiniche del diabete?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Carenza di vitamina A nella retina e di vitamina D nel rene",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        },
+        {
+          "id": "B",
+          "testo": "Accumulo di glicogeno nei glomeruli",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        },
+        {
+          "id": "C",
+          "testo": "Glicosilazione enzimatica dell'emoglobina",
+          "spiegazione": "Errata: l'emoglobina è glicata (non enzimaticamente) e non spiega direttamente le lesioni."
+        },
+        {
+          "id": "D",
+          "testo": "Glicazione delle proteine dei tubuli renali (nefropatia) e glicazione con stress ossidativo e infiammazione a carico dell'endotelio retinico (retinopatia)",
+          "spiegazione": "Corretta: è quanto riportato nelle slide sui ruoli fisio-patologici dei carboidrati."
+        },
+        {
+          "id": "E",
+          "testo": "Ipoglicemia cronica",
+          "spiegazione": "Errata: le complicanze sono legate all'iperglicemia."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Glucosio elevato e altre molecole del metabolismo glucidico promuovono la glicazione non enzimatica di proteine cellulari e plasmatiche (albumina, emoglobina, lipoproteine), che ne altera struttura e funzione. L'aumento delle proteine glicate è coinvolto nella patogenesi delle complicanze: l'insufficienza renale (nefropatia diabetica) si spiega con la glicazione delle proteine dei tubuli renali; la retinopatia con glicazione e stress ossidativo (infiammazione) sull'endotelio vascolare della retina.",
+      "pagine": [
+        350
+      ]
+    },
+    {
+      "id": "cho-039",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Come si stabilisce se un aldoesoso appartiene alla serie D o alla serie L?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Dalla posizione dell'–OH sul C2",
+          "spiegazione": "Errata: conta il carbonio asimmetrico più lontano dal gruppo carbonilico (C5 negli esosi)."
+        },
+        {
+          "id": "B",
+          "testo": "Dal senso di rotazione della luce polarizzata",
+          "spiegazione": "Errata: D e L indicano la configurazione relativa alla gliceraldeide, non il potere rotatorio."
+        },
+        {
+          "id": "C",
+          "testo": "Dalla posizione dell'–OH più lontano dal C=O (C5 negli esosi), confrontata con la gliceraldeide: a destra D, a sinistra L",
+          "spiegazione": "Corretta: è la regola indicata nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Dal numero di atomi di carbonio",
+          "spiegazione": "Errata: il numero di atomi determina se è trioso, tetroso, ecc."
+        },
+        {
+          "id": "E",
+          "testo": "Dalla configurazione del carbonio anomerico",
+          "spiegazione": "Errata: il carbonio anomerico determina α o β."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "I monosaccaridi superiori ai triosi si considerano derivati della gliceraldeide (aldosi) o del diidrossiacetone (chetosi). La configurazione D o L è data dalla posizione del gruppo –OH più lontano dal C=O, confrontata con quella della gliceraldeide: nel D-glucosio l'–OH del C5 è a destra. Solo i monosaccaridi della serie D hanno importanza biologica. La designazione α/β si riferisce invece al carbonio anomerico della forma ciclica.",
+      "pagine": [
+        360,
+        361,
+        363
+      ]
+    },
+    {
+      "id": "cho-040",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui monosaccaridi di interesse biologico è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il ribosio è il monosaccaride dell'amido",
+          "spiegazione": "Errata: il ribosio è costituente dei nucleotidi; l'amido è fatto di glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "Il fruttosio con il galattosio forma il saccarosio",
+          "spiegazione": "Errata: il saccarosio è glucosio + fruttosio."
+        },
+        {
+          "id": "C",
+          "testo": "Il D-glucosio entra nella costituzione di amido, glicogeno e cellulosa; il D-ribosio è costituente dei nucleotidi; il galattosio con il glucosio forma il lattosio",
+          "spiegazione": "Corretta: corrisponde allo schema dei monosaccaridi lineari di interesse biologico."
+        },
+        {
+          "id": "D",
+          "testo": "Nell'uomo sono importanti soprattutto i monosaccaridi della serie L",
+          "spiegazione": "Errata: lo sono quelli della serie D."
+        },
+        {
+          "id": "E",
+          "testo": "Il diidrossiacetone è un aldoso",
+          "spiegazione": "Errata: è un chetotrioso."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Tra i monosaccaridi di interesse biologico: il D-glucosio (aldoesoso) entra nella costituzione di amido, glicogeno e cellulosa, tutti gli esseri viventi ne ricavano energia e può essere convertito in lipidi; il D-ribosio (aldopentoso) è costituente dei nucleotidi; galattosio + glucosio = lattosio; glucosio + fruttosio = saccarosio. Tra i chetosi: diidrossiacetone, ribulosio, xilulosio, fruttosio, sedoeptulosio. Solo i monosaccaridi della serie D hanno importanza biologica.",
+      "pagine": [
+        363
+      ]
+    },
+    {
+      "id": "cho-041",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché, a parità di atomi di carbonio, un chetoesoso (fruttosio) ha meno stereoisomeri di un aldoesoso (glucosio)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il fruttosio non ha centri chirali",
+          "spiegazione": "Errata: il fruttosio ha 3 centri chirali in forma aperta."
+        },
+        {
+          "id": "B",
+          "testo": "Perché nel chetoso il gruppo carbonilico è in C2, quindi C1 e C2 non sono centri stereogenici: il fruttosio ha 3 centri (8 stereoisomeri) contro i 4 del glucosio (16)",
+          "spiegazione": "Corretta: nei chetosi il numero di centri stereogenici, e quindi di isomeri, è ridotto."
+        },
+        {
+          "id": "C",
+          "testo": "Perché i chetosi non possono ciclizzare",
+          "spiegazione": "Errata: anche i chetoesosi formano strutture cicliche."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il fruttosio ha meno atomi di ossigeno",
+          "spiegazione": "Errata: glucosio e fruttosio hanno la stessa formula C₆H₁₂O₆."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il fruttosio appartiene alla serie L",
+          "spiegazione": "Errata: il fruttosio biologico è della serie D."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Con n centri stereogenici sono possibili 2ⁿ stereoisomeri. A parità di atomi di carbonio, nei chetosi c'è un centro stereogenico in meno rispetto agli aldosi, perché il carbonile in C2 rende achirale quel carbonio (e il C1 è un CH₂OH). Il glucosio ha 4 centri (C2-C5) e 16 stereoisomeri; il fruttosio 3 centri (C3-C5) e 8 stereoisomeri.",
+      "pagine": [
+        361,
+        362
+      ]
+    },
+    {
+      "id": "cho-042",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il D-galattosio può esistere in forma piranosica (anello a 6) e furanosica (anello a 5). Da che cosa dipende la dimensione dell'anello?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Da quale gruppo ossidrilico attacca il carbonile nell'addizione nucleofila intramolecolare: l'–OH del C5 dà un anello a 6 (piranosio), l'–OH del C4 un anello a 5 (furanosio)",
+          "spiegazione": "Corretta: la ciclizzazione avviene tra un –OH e il carbonile sufficientemente lontani; ciascuna forma esiste come anomero α o β."
+        },
+        {
+          "id": "B",
+          "testo": "Dal numero di gruppi fosfato legati",
+          "spiegazione": "Errata: la ciclizzazione non dipende dai fosfati."
+        },
+        {
+          "id": "C",
+          "testo": "Dalla configurazione D o L",
+          "spiegazione": "Errata: la configurazione D/L non determina la dimensione dell'anello."
+        },
+        {
+          "id": "D",
+          "testo": "Dalla temperatura: sopra 37 °C solo furanosi",
+          "spiegazione": "Errata: non è il criterio."
+        },
+        {
+          "id": "E",
+          "testo": "Dal legame con l'emoglobina",
+          "spiegazione": "Errata: non c'entra."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Aldoesosi, chetoesosi e aldopentosi formano strutture cicliche di 5 o 6 atomi per addizione nucleofila intramolecolare tra un ossidrile e il carbonile, purché sufficientemente lontani. Per il galattosio le slide mostrano α- e β-D-galattofuranosio (anello a 5) e α- e β-D-galattopiranosio (anello a 6), tutti in equilibrio con la forma aperta (C₆H₁₂O₆). In generale non partecipa l'–OH del carbonio terminale, ma non sempre (es. fruttosio).",
+      "pagine": [
+        364,
+        368,
+        369
+      ]
+    },
+    {
+      "id": "cho-043",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione su acidi aldonici e lattoni è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Gli acidi aldonici formano esteri intramolecolari stabili detti lattoni, con il carbossile in C1 legato all'ossidrile in C5",
+          "spiegazione": "Corretta: è quanto riportato per l'acido gluconico."
+        },
+        {
+          "id": "B",
+          "testo": "Gli acidi aldonici derivano dall'ossidazione del C6",
+          "spiegazione": "Errata: derivano dall'ossidazione del C1 (gruppo aldeidico)."
+        },
+        {
+          "id": "C",
+          "testo": "I lattoni sono glicosidi con un azoto",
+          "spiegazione": "Errata: sono esteri intramolecolari."
+        },
+        {
+          "id": "D",
+          "testo": "Gli acidi aldonici sono carichi positivamente a pH neutro",
+          "spiegazione": "Errata: il carbossile dà carica negativa."
+        },
+        {
+          "id": "E",
+          "testo": "L'acido gluconico è un acido uronico",
+          "spiegazione": "Errata: è un acido aldonico; l'acido glucuronico è uronico."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "L'ossidazione del C1 del glucosio produce l'acido gluconico (aldonico); quella del C6 l'acido glucuronico (uronico). Sono zuccheri acidi carichi negativamente a pH neutro (correttamente indicati come carbossilati). Gli acidi aldonici formano esteri intramolecolari stabili, i lattoni, tra il carbossile in C1 e l'ossidrile in C5. Il 6-fosfoglucono-δ-lattone è il prodotto della glucosio 6-fosfato deidrogenasi.",
+      "pagine": [
+        251,
+        372
+      ]
+    },
+    {
+      "id": "cho-044",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale derivato monosaccaridico funge da sito di riconoscimento sulla superficie delle cellule animali, in glicoproteine e glicolipidi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il glucitolo (sorbitolo)",
+          "spiegazione": "Errata: è un alditolo, prodotto di riduzione del glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "Il glucosio 6-fosfato",
+          "spiegazione": "Errata: è un intermedio metabolico intracellulare."
+        },
+        {
+          "id": "C",
+          "testo": "Il 2-desossiribosio",
+          "spiegazione": "Errata: è lo zucchero del DNA."
+        },
+        {
+          "id": "D",
+          "testo": "L'acido gluconico",
+          "spiegazione": "Errata: non è descritto come sito di riconoscimento cellulare."
+        },
+        {
+          "id": "E",
+          "testo": "L'acido N-acetilneuramminico (acido sialico), uno zucchero a 9 atomi di carbonio",
+          "spiegazione": "Corretta: si trova in molte glicoproteine e glicolipidi di superficie, siti di riconoscimento per altre cellule o per proteine che legano carboidrati."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Gli acidi sialici sono una famiglia di zuccheri con scheletro a nove atomi di carbonio. L'acido N-acetilneuramminico («acido sialico») si trova in molte glicoproteine e glicolipidi della superficie delle cellule animali, dove funge da sito di riconoscimento per altre cellule o per proteine che legano carboidrati. È il componente caratteristico dei gangliosidi, carichi negativamente.",
+      "pagine": [
+        373,
+        591,
+        594
+      ]
+    },
+    {
+      "id": "cho-045",
+      "argomento": "carboidrati",
+      "sottoargomento": "Disaccaridi e oligosaccaridi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale riepilogo sui disaccaridi comuni è CORRETTO?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Tutti e tre sono non riducenti",
+          "spiegazione": "Errata: maltosio e lattosio sono riducenti."
+        },
+        {
+          "id": "B",
+          "testo": "Tutti e tre sono riducenti",
+          "spiegazione": "Errata: il saccarosio è non riducente."
+        },
+        {
+          "id": "C",
+          "testo": "Lattosio non riducente; saccarosio riducente",
+          "spiegazione": "Errata: è il contrario."
+        },
+        {
+          "id": "D",
+          "testo": "Il maltosio è non riducente perché ha due glucosi",
+          "spiegazione": "Errata: il maltosio ha un C1 libero ed è riducente."
+        },
+        {
+          "id": "E",
+          "testo": "Saccarosio non riducente; maltosio e lattosio riducenti",
+          "spiegazione": "Corretta: maltosio e lattosio hanno un C1 libero, il saccarosio no."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "I disaccaridi più comuni sono saccarosio, maltosio e lattosio. Il saccarosio è non riducente, perché entrambi i carboni anomerici (C1 del glucosio e C2 del fruttosio) sono impegnati nel legame O-glicosidico. Maltosio [Glc α(1→4) Glc] e lattosio [Gal β(1→4) Glc] hanno invece il C1 anomerico del glucosio libero e sono riducenti. Attenzione: la slide di riepilogo contiene un refuso («ZUCCHERI NON RIDUCENTI» per lattosio e maltosio), smentito dalle slide precedenti e dalla motivazione stessa (carboni anomerici liberi).",
+      "pagine": [
+        378,
+        379,
+        381,
+        383
+      ]
+    },
+    {
+      "id": "cho-046",
+      "argomento": "carboidrati",
+      "sottoargomento": "Disaccaridi e oligosaccaridi",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Qual è la differenza tra probiotici e prebiotici?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "I probiotici sono microrganismi vivi (es. Bifidobacterium, Lactobacillus) benefici se assunti in quantità adeguata; i prebiotici sono sostanze non vive (carboidrati non digeribili come FOS, GOS, inulina) che nutrono la flora intestinale",
+          "spiegazione": "Corretta: è la distinzione dello schema; usati insieme negli integratori prendono il nome di simbiotici."
+        },
+        {
+          "id": "B",
+          "testo": "Sono sinonimi",
+          "spiegazione": "Errata: indicano cose diverse."
+        },
+        {
+          "id": "C",
+          "testo": "I prebiotici sono batteri vivi, i probiotici carboidrati non digeribili",
+          "spiegazione": "Errata: è il contrario."
+        },
+        {
+          "id": "D",
+          "testo": "I probiotici sono enzimi digestivi",
+          "spiegazione": "Errata: sono microrganismi vivi."
+        },
+        {
+          "id": "E",
+          "testo": "I prebiotici sono vitamine liposolubili",
+          "spiegazione": "Errata: sono carboidrati non digeribili e fibre."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Probiotici: microrganismi vivi che, somministrati in quantità adeguata, apportano benefici alla salute (Bifidobacterium, Lactobacillus, S. boulardii, B. coagulans), presenti soprattutto in latte fermentato, yogurt e formaggi fermentati e negli integratori. Prebiotici: non sono organismi vivi ma il «nutrimento» della flora intestinale: carboidrati non digeribili e fibre idrosolubili (FOS, GOS, XOS, inulina, fruttani) presenti in soia, topinambur, cicoria, cereali integrali, latte materno. Caratteristiche dei prebiotici: resistenza alla digestione nel tratto superiore e fermentazione selettiva nel colon.",
+      "pagine": [
+        387,
+        388
+      ]
+    },
+    {
+      "id": "cho-047",
+      "argomento": "carboidrati",
+      "sottoargomento": "Polisaccaridi strutturali",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione generale sui polisaccaridi è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono sempre lineari",
+          "spiegazione": "Errata: possono essere lineari o ramificati."
+        },
+        {
+          "id": "B",
+          "testo": "Sono formati da 2-9 monosaccaridi",
+          "spiegazione": "Errata: questi sono gli oligosaccaridi."
+        },
+        {
+          "id": "C",
+          "testo": "Contengono almeno 10 monosaccaridi; sono omopolisaccaridi se formati da un solo tipo di monosaccaride, eteropolisaccaridi se da più tipi; possono avere funzione strutturale o di riserva",
+          "spiegazione": "Corretta: è la definizione delle slide; possono contenere anche amminoacidi, proteine e lipidi legati covalentemente."
+        },
+        {
+          "id": "D",
+          "testo": "Non possono mai legarsi a proteine o lipidi",
+          "spiegazione": "Errata: possono contenere amminoacidi, proteine e lipidi legati covalentemente."
+        },
+        {
+          "id": "E",
+          "testo": "Ogni residuo può formare legami glicosidici solo attraverso il C4",
+          "spiegazione": "Errata: ogni residuo può potenzialmente legarsi attraverso tutti i suoi ossidrili, da cui le ramificazioni."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "I polisaccaridi (≥ 10 monosaccaridi) sono formati da monosaccaridi e loro derivati: omopolisaccaridi se contengono un solo tipo di monosaccaride, eteropolisaccaridi se più tipi (in genere 2). Possono contenere amminoacidi, proteine e lipidi legati covalentemente; possono essere lineari o ramificati, perché ogni residuo può accettare legami su tutti i suoi ossidrili. Hanno funzione strutturale (cellulosa, chitina) o di riserva (amido, glicogeno, destrano, inulina).",
+      "pagine": [
+        355,
+        389
+      ]
+    },
+    {
+      "id": "cho-048",
+      "argomento": "carboidrati",
+      "sottoargomento": "Polisaccaridi strutturali",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Come riescono i ruminanti e le termiti a ricavare energia dalla cellulosa, che l'uomo non digerisce?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché sintetizzano una propria α-amilasi più potente",
+          "spiegazione": "Errata: l'α-amilasi scinde legami α, non β."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la cellulosa del legno contiene legami α",
+          "spiegazione": "Errata: la cellulosa ha sempre legami β(1→4)."
+        },
+        {
+          "id": "C",
+          "testo": "Perché trasformano la cellulosa in chitina",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "Grazie a microrganismi del rumine o dell'intestino che esprimono cellulasi (β-glicosidasi)",
+          "spiegazione": "Corretta: molti batteri idrolizzano i legami β-glicosidici; termiti e ruminanti li ospitano."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'acido gastrico idrolizza completamente la cellulosa",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La cellulosa è un omopolimero lineare di β-D-glucosio unito da legami β(1→4), fino a circa 3000 unità, organizzato in fibrille insolubili. L'uomo ha enzimi per i legami α-glicosidici ma non per i β, quindi la cellulosa è fibra insolubile non digerita. Molti batteri hanno β-glicosidasi (cellulasi): le termiti ospitano questi microrganismi nell'intestino e crescono nutrendosi di legno, e i ruminanti digeriscono la cellulosa del foraggio grazie ai microrganismi del rumine.",
+      "pagine": [
+        390,
+        391
+      ]
+    },
+    {
+      "id": "cho-049",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sull'amido come nutriente è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È un omopolisaccaride di α-D-glucosio, riserva energetica vegetale e principale fonte di carboidrati disponibili per l'uomo (cereali, legumi, tuberi), accumulato in granuli specifici per ogni specie",
+          "spiegazione": "Corretta: corrisponde alla descrizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "È la riserva glucidica delle cellule animali",
+          "spiegazione": "Errata: è la riserva delle cellule vegetali; quella animale è il glicogeno."
+        },
+        {
+          "id": "C",
+          "testo": "È solubile in acqua fredda",
+          "spiegazione": "Errata: per la struttura polimerica di grandi dimensioni è insolubile in acqua fredda."
+        },
+        {
+          "id": "D",
+          "testo": "È formato da β-D-glucosio come la cellulosa",
+          "spiegazione": "Errata: è formato da α-D-glucosio."
+        },
+        {
+          "id": "E",
+          "testo": "Non contiene acqua all'interno dei granuli",
+          "spiegazione": "Errata: l'acqua è necessaria alla stabilizzazione della molecola nei granuli."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "L'amido è un omopolisaccaride di α-D-glucosio, riserva energetica delle cellule vegetali e la più importante fonte di carboidrati disponibili per l'uomo. Fonti principali: cereali (la cariosside delle Graminacee), legumi, tuberi (patate) e derivati. Si accumula in granuli diversi per ogni specie. Come il glicogeno è insolubile in acqua fredda per le sue grandi dimensioni, ma l'acqua è necessaria a stabilizzarlo nei granuli.",
+      "pagine": [
+        401,
+        403
+      ]
+    },
+    {
+      "id": "cho-050",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'amilopectina non forma eliche come l'amilosio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché le ramificazioni (ogni 25-30 residui) impediscono la formazione dell'elica e favoriscono strutture reticolari disposte radialmente nel granulo",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché contiene legami β",
+          "spiegazione": "Errata: anche l'amilopectina ha legami α."
+        },
+        {
+          "id": "C",
+          "testo": "Perché contiene fruttosio",
+          "spiegazione": "Errata: è formata solo da glucosio."
+        },
+        {
+          "id": "D",
+          "testo": "Perché è più corta dell'amilosio",
+          "spiegazione": "Errata: l'amilopectina ha un grado di polimerizzazione maggiore."
+        },
+        {
+          "id": "E",
+          "testo": "Perché è legata covalentemente a proteine",
+          "spiegazione": "Errata: non è il motivo indicato."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "L'amilosio tende a formare strutture elicoidali (circa 6 residui per giro) che occupano la parte centrale del granulo di amido. Le ramificazioni dell'amilopectina (ogni 25-30 residui) impediscono la formazione dell'elica ma favoriscono strutture reticolari disposte radialmente nel granulo. Questa organizzazione rende l'amido insolubile a temperatura ambiente.",
+      "pagine": [
+        408,
+        409,
+        411
+      ]
+    },
+    {
+      "id": "cho-051",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Confrontando glicogeno e amilopectina, quale differenza strutturale ha un'importante conseguenza funzionale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il glicogeno ha legami β(1→6)",
+          "spiegazione": "Errata: le ramificazioni sono α(1→6)."
+        },
+        {
+          "id": "B",
+          "testo": "L'amilopectina contiene glicogenina",
+          "spiegazione": "Errata: la glicogenina è il nucleo del glicogeno."
+        },
+        {
+          "id": "C",
+          "testo": "L'amilopectina è lineare",
+          "spiegazione": "Errata: è ramificata, anche se meno del glicogeno."
+        },
+        {
+          "id": "D",
+          "testo": "Il glicogeno è più ramificato (ogni 8-12 residui contro 24-30): ha più estremità non riducenti da cui si può staccare glucosio rapidamente quando serve",
+          "spiegazione": "Corretta: la maggiore ramificazione rende il glicogeno compatto e rapidamente mobilizzabile."
+        },
+        {
+          "id": "E",
+          "testo": "Il glicogeno è formato da fruttosio",
+          "spiegazione": "Errata: è formato da α-D-glucosio."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Glicogeno e amilopectina hanno catene α(1→4) con ramificazioni α(1→6). Nell'amilopectina i punti di ramificazione sono ogni 24-30 residui, nel glicogeno ogni 8-10 (o 8-12). La struttura compatta dei granuli di glicogeno permette alle cellule di immagazzinare il glucosio in eccesso e di liberarlo rapidamente quando serve, per esempio al cervello e al muscolo.",
+      "pagine": [
+        395,
+        400,
+        406
+      ]
+    },
+    {
+      "id": "cho-052",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché l'energia immagazzinata come glicogeno è molto minore di quella immagazzinata come trigliceridi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il glicogeno contiene più energia per grammo dei lipidi",
+          "spiegazione": "Errata: i lipidi forniscono circa 9 kcal/g, i carboidrati 4 kcal/g."
+        },
+        {
+          "id": "B",
+          "testo": "Perché le riserve di glicogeno sono quantitativamente piccole (circa 100 g nel fegato e fino a 400 g nel muscolo), circa l'1% dell'energia immagazzinata nei triacilgliceroli, che contengono il doppio di energia per grammo",
+          "spiegazione": "Corretta: è il confronto riportato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il glicogeno si trova solo nel cervello",
+          "spiegazione": "Errata: si trova soprattutto in fegato e muscolo."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il glicogeno è idrofobico",
+          "spiegazione": "Errata: il glicogeno lega molta acqua."
+        },
+        {
+          "id": "E",
+          "testo": "Perché i trigliceridi non possono essere ossidati",
+          "spiegazione": "Errata: sono una delle principali fonti di energia."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Un uomo di 70 kg immagazzina circa 100 g di glicogeno nel fegato e fino a 400 g nel muscolo: l'energia del glicogeno è molto inferiore (circa 1%) a quella dei triacilgliceroli, che a parità di peso contengono circa il doppio di energia (9 contro 4 kcal/g) e sono anidri. Tuttavia l'energia di pronto utilizzo viene preferibilmente dagli zuccheri: il glicogeno è mobilizzato rapidamente e il glucosio può essere usato anche in anaerobiosi.",
+      "pagine": [
+        400,
+        497,
+        523
+      ]
+    },
+    {
+      "id": "cho-053",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Quale condizione è necessaria perché avvenga la gelatinizzazione dell'amido?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una temperatura tra 50 e 70 °C (secondo l'origine dell'amido) e una concentrazione di acqua all'interfaccia superiore a una soglia (circa 30-35%); il processo è più completo con più acqua",
+          "spiegazione": "Corretta: sono le condizioni indicate nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Temperature superiori a 200 °C in assenza di acqua",
+          "spiegazione": "Errata: la gelatinizzazione richiede acqua e avviene tra 50 e 70 °C."
+        },
+        {
+          "id": "C",
+          "testo": "La presenza di amilasi salivare",
+          "spiegazione": "Errata: è un processo fisico, non enzimatico."
+        },
+        {
+          "id": "D",
+          "testo": "Il raffreddamento rapido sotto 0 °C",
+          "spiegazione": "Errata: il raffreddamento favorisce la retrogradazione."
+        },
+        {
+          "id": "E",
+          "testo": "Un pH fortemente acido",
+          "spiegazione": "Errata: non è la condizione indicata."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La gelatinizzazione è la disorganizzazione dei granuli d'amido in ambiente acquoso a una temperatura tra 50 e 70 °C, secondo l'origine vegetale dell'amido. È un processo fisico, non una reazione chimica. Avviene solo se la concentrazione d'acqua all'interfaccia raggiunge una soglia (circa 30-35%) ed è tanto più completa quanta più acqua c'è; procede dalla periferia verso l'interno del granulo. Si verifica nella cottura in acqua di farine, semole, pasta e riso e nella panificazione con impasti umidi.",
+      "pagine": [
+        412,
+        413
+      ]
+    },
+    {
+      "id": "cho-054",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sull'amido retrogradato è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È più digeribile dell'amido gelatinizzato",
+          "spiegazione": "Errata: è resistente alla digestione."
+        },
+        {
+          "id": "B",
+          "testo": "Si forma per riscaldamento in eccesso d'acqua",
+          "spiegazione": "Errata: così si forma l'amido gelatinizzato."
+        },
+        {
+          "id": "C",
+          "testo": "Si forma con il raffreddamento dell'amido gelatinizzato, è resistente alla digestione e può essere nuovamente gelatinizzato riscaldandolo",
+          "spiegazione": "Corretta: corrisponde alla descrizione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Non può più essere gelatinizzato",
+          "spiegazione": "Errata: può essere gelatinizzato di nuovo con il calore."
+        },
+        {
+          "id": "E",
+          "testo": "Ha una struttura identica a quella dell'amido nativo",
+          "spiegazione": "Errata: la struttura ordinata non torna mai identica a quella iniziale."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il raffreddamento dell'amido gelatinizzato favorisce il ripristino di una struttura ordinata, mai identica a quella iniziale: le catene di amilosio e amilopectina si legano escludendo l'acqua e formano una struttura cristallina resistente alla digestione (retrogradazione). L'amido retrogradato rappresenta la frazione di amido resistente di pane, cereali, patate, riso e pasta, e può essere nuovamente gelatinizzato con il calore.",
+      "pagine": [
+        414,
+        416
+      ]
+    },
+    {
+      "id": "cho-055",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Tra le fonti naturali di inulina riportate nelle slide, quale ne contiene la quantità maggiore (circa 16-20 g/100 g)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Banana",
+          "spiegazione": "Errata: la banana ne contiene circa 0,3 g/100 g."
+        },
+        {
+          "id": "B",
+          "testo": "Cipolla",
+          "spiegazione": "Errata: la cipolla ne contiene circa 2-7 g/100 g."
+        },
+        {
+          "id": "C",
+          "testo": "Topinambur",
+          "spiegazione": "Corretta: è la fonte più ricca tra quelle riportate (16-20 g/100 g)."
+        },
+        {
+          "id": "D",
+          "testo": "Asparago",
+          "spiegazione": "Errata: l'asparago ne contiene circa 2-3 g/100 g."
+        },
+        {
+          "id": "E",
+          "testo": "Carciofo",
+          "spiegazione": "Errata: il carciofo ne contiene circa 2-7 g/100 g."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Fonti naturali di inulina (g/100 g) nelle slide: banana 0,3; cipolla 2-7; asparago 2-3; carciofo 2-7; topinambur 16-20. L'inulina naturale (cicoria, topinambur) può essere idrolizzata dalle inulinasi in FOS; esiste anche inulina di sintesi, prodotta dal saccarosio con enzimi fungini. Usi: industria dolciaria, fibra alimentare, sostituto di zucchero e grassi negli alimenti light, prebiotico nei latticini.",
+      "pagine": [
+        418,
+        419,
+        420
+      ]
+    },
+    {
+      "id": "cho-056",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Che differenza c'è tra la glicemia e l'emoglobina glicata come informazioni cliniche?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono equivalenti e si possono sostituire in ogni situazione",
+          "spiegazione": "Errata: valutano periodi diversi."
+        },
+        {
+          "id": "B",
+          "testo": "La glicemia valuta lo stato metabolico al momento del prelievo; l'HbA1c il controllo metabolico delle 4-8 settimane precedenti",
+          "spiegazione": "Corretta: è il confronto riportato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "La glicemia misura il controllo a lungo termine, l'HbA1c quello istantaneo",
+          "spiegazione": "Errata: è il contrario."
+        },
+        {
+          "id": "D",
+          "testo": "L'HbA1c misura la glicosilazione enzimatica",
+          "spiegazione": "Errata: misura la glicazione, non enzimatica."
+        },
+        {
+          "id": "E",
+          "testo": "La glicemia si misura solo nelle urine",
+          "spiegazione": "Errata: la glicemia si misura nel plasma."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La glicemia valuta lo stato metabolico al momento del prelievo. L'emoglobina glicata (HbA1c) valuta il controllo metabolico nelle 4-8 settimane precedenti, tenendo conto della vita media degli eritrociti (90-120 giorni): è un marcatore a lungo termine, utile per monitorare il bilancio glicemico del diabetico. L'albumina glicata è un indicatore a medio-breve termine (15-20 giorni). Fisiologicamente l'Hb è glicata per ≤ 5,7%; HbA1c ≥ 6,5% è uno dei criteri diagnostici del diabete.",
+      "pagine": [
+        351,
+        352
+      ]
+    },
+    {
+      "id": "cho-057",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Nell'OGTT di un paziente, il picco glicemico compare dopo circa 2 ore e la glicemia resta elevata a lungo. Come si interpreta l'andamento della curva rispetto al soggetto sano?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È normale: nel sano il picco è a 2 ore",
+          "spiegazione": "Errata: nel soggetto sano il picco si raggiunge dopo circa 1 ora."
+        },
+        {
+          "id": "B",
+          "testo": "Indica un eccesso di insulina",
+          "spiegazione": "Errata: un eccesso di insulina tenderebbe a ridurre rapidamente la glicemia."
+        },
+        {
+          "id": "C",
+          "testo": "Indica un'ipoglicemia reattiva",
+          "spiegazione": "Errata: la curva mostra valori elevati e persistenti."
+        },
+        {
+          "id": "D",
+          "testo": "È il profilo tipico del paziente diabetico: picco più tardivo e ritorno alla normoglicemia più lento",
+          "spiegazione": "Corretta: nel sano il picco è a circa 1 ora e la normoglicemia torna a 2 ore."
+        },
+        {
+          "id": "E",
+          "testo": "Indica un errore nella preparazione con troppi carboidrati nei giorni precedenti",
+          "spiegazione": "Errata: la dieta normoglucidica (almeno 150 g/die) è richiesta dal protocollo."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nel soggetto sano, dopo l'assunzione di 75 g di glucosio, il picco glicemico si raggiunge dopo circa 1 ora e a 2 ore le condizioni normoglicemiche sono ripristinate. Nel paziente diabetico il picco è più tardivo (circa 2 ore) e il ritorno alla normoglicemia più lungo. La diagnosi si basa sul valore a 2 ore: ≥ 200 mg/dL diabete; 140-199 mg/dL IGT.",
+      "pagine": [
+        353,
+        354
+      ]
+    },
+    {
+      "id": "cho-058",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti caratteristiche chimiche NON è indicata nelle slide come base delle funzioni dei carboidrati?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Esistenza di almeno un centro di asimmetria",
+          "spiegazione": "Errata come risposta: è una delle caratteristiche indicate."
+        },
+        {
+          "id": "B",
+          "testo": "Presenza di un atomo di azoto in tutti i monosaccaridi",
+          "spiegazione": "Corretta come risposta: la formula di base è Cn(H₂O)n; l'azoto è presente solo in derivati come gli amminozuccheri."
+        },
+        {
+          "id": "C",
+          "testo": "Possibilità di esistere sia in forma lineare sia ad anello",
+          "spiegazione": "Errata come risposta: è una delle caratteristiche indicate."
+        },
+        {
+          "id": "D",
+          "testo": "Capacità di formare polimeri mediante legami glicosidici",
+          "spiegazione": "Errata come risposta: è una delle caratteristiche indicate."
+        },
+        {
+          "id": "E",
+          "testo": "Possibilità di formare legami idrogeno multipli con l'acqua",
+          "spiegazione": "Errata come risposta: è una delle caratteristiche indicate."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le funzioni dei carboidrati derivano da caratteristiche chimiche: almeno un centro di asimmetria; esistenza in forma lineare e ad anello; capacità di formare polimeri con legami glicosidici; formazione di legami a idrogeno multipli con l'acqua e altre molecole. La formula di base è Cn(H₂O)n. Si classificano in monosaccaridi, oligosaccaridi (2-9 residui) e polisaccaridi (≥ 10).",
+      "pagine": [
+        355
+      ]
+    },
+    {
+      "id": "cho-059",
+      "argomento": "carboidrati",
+      "sottoargomento": "Disaccaridi e oligosaccaridi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il raffinosio ha la struttura Gal(α1→6)Glc(α1→2β)Fru. Quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È un riducente perché ha il C1 del glucosio libero",
+          "spiegazione": "Errata: il C1 del glucosio è impegnato nel legame con il fruttosio, come nel saccarosio."
+        },
+        {
+          "id": "B",
+          "testo": "È idrolizzato dalla lattasi umana",
+          "spiegazione": "Errata: richiede l'α-galattosidasi, assente nell'uomo."
+        },
+        {
+          "id": "C",
+          "testo": "Contiene al suo interno la struttura del saccarosio (glucosio-fruttosio α1→2β) a cui è legato un galattosio con legame α(1→6)",
+          "spiegazione": "Corretta: il raffinosio è un α-galattoside del saccarosio."
+        },
+        {
+          "id": "D",
+          "testo": "Fa parte dei FOS",
+          "spiegazione": "Errata: fa parte della serie del raffinosio (RFO)."
+        },
+        {
+          "id": "E",
+          "testo": "È un tetrasaccaride",
+          "spiegazione": "Errata: è un trisaccaride; lo stachiosio è il tetrasaccaride."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il raffinosio (barbabietole, miele, legumi) è il principale trisaccaride α-galattoside: D-galattopiranosil-(1α→6)-D-glucopiranosil-(1α→2β)-D-fruttofuranoside, cioè un saccarosio a cui è legato un galattosio. È il più semplice degli oligosaccaridi della serie del raffinosio (RFO), con stachiosio (tetrasaccaride) e verbascosio (pentasaccaride). L'uomo non ha l'α-galattosidasi necessaria per idrolizzarlo.",
+      "pagine": [
+        384,
+        385
+      ]
+    },
+    {
+      "id": "cho-060",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nel modello «a strati» del granulo di glicogeno, quale descrizione è corretta?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il nucleo è un trigliceride",
+          "spiegazione": "Errata: il nucleo è proteico (glicogenina)."
+        },
+        {
+          "id": "B",
+          "testo": "Tutte le catene sono non ramificate",
+          "spiegazione": "Errata: le catene interne B sono ramificate."
+        },
+        {
+          "id": "C",
+          "testo": "Le catene esterne A hanno più ramificazioni delle interne",
+          "spiegazione": "Errata: le esterne A non sono ramificate."
+        },
+        {
+          "id": "D",
+          "testo": "Ogni catena contiene circa 1000 residui",
+          "spiegazione": "Errata: ogni catena ha circa 14 residui."
+        },
+        {
+          "id": "E",
+          "testo": "Il nucleo è un dimero di glicogenina, circondato da strati di catene di circa 14 residui α(1→4) con ramificazioni α(1→6); le catene interne B hanno due punti di ramificazione, le esterne A nessuno",
+          "spiegazione": "Corretta: è il modello del β-granulo descritto nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Tutti i granuli di glicogeno hanno al centro un dimero di glicogenina, primer della sintesi dei polimeri di glucosio. Nel modello a strati del β-granulo il dimero centrale è circondato da strati di catene di circa 14 residui di glucosio uniti α(1→4), con ramificazioni α(1→6): le catene interne (B) hanno due punti di ramificazione, quelle esterne (A) sono non ramificate. Il granulo può contenere fino a circa 30 000 unità di glucosio.",
+      "pagine": [
+        397,
+        399
+      ]
+    },
+    {
+      "id": "cho-061",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Le soglie dell'OGTT sono espresse anche in mM. A quale valore in mg/dL corrisponde la soglia di 11,1 mM a 2 ore (PM glucosio circa 180 g/mol)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 111 mg/dL",
+          "spiegazione": "Errata: non tiene conto del peso molecolare."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 1998 mg/dL",
+          "spiegazione": "Errata: errore di un fattore 10 nella conversione da mg/L a mg/dL."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 62 mg/dL",
+          "spiegazione": "Errata: corrisponde a una divisione invece che a una moltiplicazione per il peso molecolare."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 140 mg/dL",
+          "spiegazione": "Errata: 140 mg/dL corrisponde a 7,8 mM."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 200 mg/dL",
+          "spiegazione": "Corretta: 11,1 mmol/L × 180 mg/mmol = 1998 mg/L ≈ 200 mg/dL."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Per convertire mM in mg/dL si moltiplica per il peso molecolare (mg/mmol) e si divide per 10 (L → dL): 11,1 × 180 = 1998 mg/L ≈ 200 mg/dL, la soglia diagnostica di diabete a 2 ore dall'OGTT e per la glicemia casuale con sintomi. Analogamente 7,8 mM ≈ 140 mg/dL (limite dell'IGT) e 5,6 mM ≈ 100 mg/dL (limite dell'IFG).",
+      "pagine": [
+        352,
+        353
+      ]
+    },
+    {
+      "id": "cho-062",
+      "argomento": "carboidrati",
+      "sottoargomento": "Monosaccaridi, stereochimica e derivati",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Come si ottiene il 2-desossiribosio del DNA a partire dal ribosio dell'RNA, secondo la classificazione delle reazioni dei monosaccaridi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Per ossidazione del gruppo aldeidico",
+          "spiegazione": "Errata: produrrebbe un acido aldonico."
+        },
+        {
+          "id": "B",
+          "testo": "Per fosforilazione del C5",
+          "spiegazione": "Errata: la fosforilazione non rimuove ossigeni."
+        },
+        {
+          "id": "C",
+          "testo": "Per epimerizzazione del C3",
+          "spiegazione": "Errata: produrrebbe un altro aldopentoso, non un desossizucchero."
+        },
+        {
+          "id": "D",
+          "testo": "Per riduzione di un gruppo alcolico (rimozione dell'ossigeno in C2)",
+          "spiegazione": "Corretta: le slide indicano la riduzione del gruppo alcolico come passaggio da ribosio a 2-desossiribosio."
+        },
+        {
+          "id": "E",
+          "testo": "Per formazione di un legame glicosidico",
+          "spiegazione": "Errata: non modifica il C2."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Tra le reazioni di riduzione dei monosaccaridi: riduzione del gruppo aldeidico ad alcolico (formazione di alditoli, es. glucitolo/sorbitolo) e riduzione di un gruppo alcolico, come nel passaggio dal ribosio (RNA) al 2-desossiribosio (DNA), che manca dell'ossigeno in C2.",
+      "pagine": [
+        375
+      ]
+    },
+    {
+      "id": "cho-063",
+      "argomento": "carboidrati",
+      "sottoargomento": "Polisaccaridi strutturali",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale polisaccaride dei pareti batteriche è citato nelle slide come esempio di eteropolisaccaride con ruolo plastico?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Glicogeno",
+          "spiegazione": "Errata: è un omopolisaccaride di riserva animale."
+        },
+        {
+          "id": "B",
+          "testo": "Amilosio",
+          "spiegazione": "Errata: è un omopolisaccaride di riserva vegetale."
+        },
+        {
+          "id": "C",
+          "testo": "Peptidoglicano, formato da NAG e NAM con ponti peptidici",
+          "spiegazione": "Corretta: è citato tra gli eteropolisaccaridi con ruolo plastico; è anche il bersaglio della penicillina."
+        },
+        {
+          "id": "D",
+          "testo": "Inulina",
+          "spiegazione": "Errata: è un omopolisaccaride di fruttosio di riserva vegetale."
+        },
+        {
+          "id": "E",
+          "testo": "Destrano",
+          "spiegazione": "Errata: è un omopolisaccaride di glucosio di lieviti e batteri."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nel ruolo plastico dei carboidrati le slide citano glicoconiugati, omopolisaccaridi (cellulosa, chitina) ed eteropolisaccaridi (peptidoglicano), componenti della parete di piante, animali e batteri. Il peptidoglicano è formato da catene di NAG e NAM unite da ponti oligopeptidici sintetizzati dalla transpeptidasi, bersaglio della penicillina. NAG e NAM sono amminozuccheri acetilati.",
+      "pagine": [
+        196,
+        349,
+        371
+      ]
+    },
+    {
+      "id": "cho-064",
+      "argomento": "carboidrati",
+      "sottoargomento": "Disaccaridi e oligosaccaridi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla fermentazione lattica del lattosio è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È svolta da lieviti e produce etanolo",
+          "spiegazione": "Errata: la fermentazione alcolica produce etanolo; quella lattica produce acido lattico."
+        },
+        {
+          "id": "B",
+          "testo": "Avviene nell'intestino tenue umano grazie alla lattasi",
+          "spiegazione": "Errata: la lattasi idrolizza il lattosio ma non lo fermenta."
+        },
+        {
+          "id": "C",
+          "testo": "Aumenta il pH del latte",
+          "spiegazione": "Errata: lo acidifica."
+        },
+        {
+          "id": "D",
+          "testo": "È svolta da batteri lattici (Streptococcus, Lactobacillus): il lattosio dà glucosio e galattosio, convertiti in acido lattico che acidifica il latte, base della produzione di formaggi e yogurt",
+          "spiegazione": "Corretta: corrisponde allo schema delle slide (lattosio → 2 glucosio → 4 acido lattico)."
+        },
+        {
+          "id": "E",
+          "testo": "Produce soprattutto CO₂ e metano",
+          "spiegazione": "Errata: produce acido lattico."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il lattosio è usato da numerosi batteri come substrato di una fermentazione lattica, alla base della produzione dei derivati del latte (formaggi, yogurt). I batteri lattici (Streptococcus e Lactobacillus) idrolizzano il lattosio in glucosio e galattosio (convertito in glucosio): 1 lattosio → 2 glucosio → 4 acido lattico, che acidifica il latte.",
+      "pagine": [
+        380
+      ]
+    },
+    {
+      "id": "cho-065",
+      "argomento": "carboidrati",
+      "sottoargomento": "Ruoli, glicazione, glicemia e diagnosi di diabete",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché la glicazione viene distinta dalla glicosilazione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché la glicazione è una reazione non enzimatica, proporzionale alla concentrazione di glucosio, che altera le proteine; la glicosilazione è un processo enzimatico controllato che forma glicoproteine funzionali",
+          "spiegazione": "Corretta: è la distinzione indicata nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la glicazione è enzimatica e regolata",
+          "spiegazione": "Errata: è non enzimatica."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la glicazione riguarda solo i lipidi",
+          "spiegazione": "Errata: riguarda soprattutto le proteine."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la glicosilazione avviene solo nel sangue",
+          "spiegazione": "Errata: la glicosilazione è un processo cellulare enzimatico."
+        },
+        {
+          "id": "E",
+          "testo": "Sono sinonimi",
+          "spiegazione": "Errata: le slide le distinguono esplicitamente."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "L'elevata glicemia promuove la glicazione delle proteine, che è non enzimatica; la glicosilazione invece è enzimatica. La glicosilazione produce glicoproteine funzionali (legami O-glicosidici su serina, treonina, tirosina; N-glicosidici su asparagina), con ruoli in gruppi sanguigni, coagulazione e immunità. La glicazione genera proteine alterate (HbA1c, albumina glicata) coinvolte nelle complicanze del diabete.",
+      "pagine": [
+        79,
+        350,
+        351
+      ]
+    },
+    {
+      "id": "cho-066",
+      "argomento": "carboidrati",
+      "sottoargomento": "Glicogeno e amido",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle Graminacee e sull'amido dei cereali è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La cariosside è ricca di glicogeno",
+          "spiegazione": "Errata: è ricca di amido."
+        },
+        {
+          "id": "B",
+          "testo": "Le Graminacee (Poacee) producono un frutto-seme secco indeiscente ricco di amido, la cariosside",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "L'amido dei cereali è formato da fruttosio",
+          "spiegazione": "Errata: è formato da glucosio."
+        },
+        {
+          "id": "D",
+          "testo": "La cariosside si apre spontaneamente a maturità",
+          "spiegazione": "Errata: è indeiscente, cioè non si apre da sola."
+        },
+        {
+          "id": "E",
+          "testo": "I cereali non sono fonti di amido",
+          "spiegazione": "Errata: sono tra le principali fonti alimentari di amido."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le piante della famiglia delle Graminacee (o Poacee) generano un frutto-seme secco indeiscente (che non si apre da solo) ricco di amido, chiamato cariosside. Le principali fonti alimentari di amido sono cereali, leguminose e tuberi (patate) e loro derivati; l'amido si accumula in granuli diversi per ogni specie vegetale.",
+      "pagine": [
+        401,
+        403
+      ]
+    },
+    {
+      "id": "cho-067",
+      "argomento": "carboidrati",
+      "sottoargomento": "Disaccaridi e oligosaccaridi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Il maltosio si ottiene industrialmente dai cereali con il processo di maltaggio. Su cosa si basa?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sulla fermentazione lattica del lattosio",
+          "spiegazione": "Errata: il lattosio non dà maltosio."
+        },
+        {
+          "id": "B",
+          "testo": "Sull'idrolisi acida della cellulosa",
+          "spiegazione": "Errata: la cellulosa ha legami β e non dà maltosio."
+        },
+        {
+          "id": "C",
+          "testo": "Sulla condensazione di glucosio e fruttosio",
+          "spiegazione": "Errata: così si forma il saccarosio."
+        },
+        {
+          "id": "D",
+          "testo": "Sulla retrogradazione dell'amido",
+          "spiegazione": "Errata: la retrogradazione forma amido resistente, non maltosio."
+        },
+        {
+          "id": "E",
+          "testo": "Sulla germinazione controllata e successiva essiccazione dei cereali, che attiva enzimi capaci di trasformare gli amidi in zuccheri semplici come il maltosio",
+          "spiegazione": "Corretta: il maltosio si forma in uno degli stadi dell'idrolisi dell'amido catalizzata dagli enzimi del malto."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il maltosio si forma in uno degli stadi dell'idrolisi dell'amido catalizzata dagli enzimi del malto e può quindi essere ottenuto per parziale idrolisi dell'amido. Il maltaggio consiste nella germinazione controllata e successiva essiccazione dei cereali, che attiva enzimi capaci di trasformare gli amidi in zuccheri semplici. Anche l'α-amilasi digestiva produce maltosio, maltotriosio e destrine limite.",
+      "pagine": [
+        377,
+        427
+      ]
+    },
+    {
+      "id": "cho-068",
+      "argomento": "carboidrati",
+      "sottoargomento": "Polisaccaridi strutturali",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché l'insolubilità della cellulosa è vantaggiosa per la cellula vegetale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché permette di usarla come riserva di energia rapida",
+          "spiegazione": "Errata: la cellulosa ha funzione strutturale."
+        },
+        {
+          "id": "B",
+          "testo": "Perché le sue fibrille compatte e insolubili conferiscono alla parete cellulare resistenza, anche allo shock osmotico",
+          "spiegazione": "Corretta: è il vantaggio indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Perché viene digerita facilmente dagli erbivori senza microrganismi",
+          "spiegazione": "Errata: gli erbivori la digeriscono grazie ai microrganismi del rumine."
+        },
+        {
+          "id": "D",
+          "testo": "Perché trasporta l'acqua nelle foglie",
+          "spiegazione": "Errata: non è la funzione indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Perché si trasforma in amido durante la notte",
+          "spiegazione": "Errata: la cellulosa non si converte in amido."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La cellulosa è il polimero naturale più abbondante e costituisce la parete della cellula vegetale: catene lineari fino a circa 3000 unità di β-D-glucosio si dispongono parallelamente e sono stabilizzate da legami a idrogeno, formando fibrille. La cellulosa non è idrosolubile, e questo garantisce resistenza allo shock osmotico; nell'alimentazione umana è una componente importante della fibra insolubile.",
+      "pagine": [
+        390,
+        402
+      ]
+    }
+  ]
+}

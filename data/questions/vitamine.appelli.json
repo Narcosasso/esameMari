@@ -1,0 +1,44 @@
+{
+  "argomento": "vitamine",
+  "titolo": "Vitamine e coenzimi — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "vit-901",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamine E e D",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni sulla vitamina E è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "L'α-tocoferolo è la forma predominante nel plasma grazie alla selezione operata dall'α-TBP", "spiegazione": "Corretta: nel fegato l'α-tocopherol binding protein (α-TBP) lega selettivamente l'α-tocoferolo (biodiscriminazione); per questo nel plasma l'80-90% della vitamina E è α-tocoferolo." },
+        { "id": "B", "testo": "I tocotrienoli sono le forme predominanti nelle LDL", "spiegazione": "Errata: l'α-tocoferolo, selezionato dall'α-TBP, è la forma associata alle lipoproteine (VLDL, LDL, HDL) e predominante nel plasma." },
+        { "id": "C", "testo": "Tutte le forme di vitamina E vengono metabolizzate con la stessa velocità", "spiegazione": "Errata: nell'assorbimento intestinale non c'è discriminazione, ma nel fegato l'α-TBP seleziona l'α-tocoferolo, quindi le diverse forme non hanno lo stesso destino." },
+        { "id": "D", "testo": "L'80-90% della vitamina E plasmatica è rappresentato da γ-tocoferolo", "spiegazione": "Errata: l'80-90% è α-tocoferolo; il γ-tocoferolo costituisce essenzialmente la quota rimanente." },
+        { "id": "E", "testo": "I tocotrienoli vengono trattenuti più efficientemente dell'α-tocoferolo dal fegato", "spiegazione": "Errata: è l'α-tocoferolo a essere trattenuto selettivamente dal fegato grazie all'α-TBP." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Con il termine vitamina E si indicano tocoferoli e tocotrienoli con attività biologica dell'α-tocoferolo. L'assorbimento (sali biliari, enzimi pancreatici, chilomicroni, linfa) non discrimina tra le forme, che arrivano tutte al fegato. Qui avviene la biodiscriminazione: l'α-TBP lega selettivamente l'α-tocoferolo, che viene associato alle lipoproteine (VLDL, LDL, HDL), mentre le altre forme vengono in parte eliminate con la bile. Nel plasma quindi l'80-90% è α-tocoferolo e il resto è soprattutto γ-tocoferolo.",
+      "pagine": [302, 303],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "vit-902",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni riguardanti i coenzimi è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Il NAD⁺ trasporta gruppi acilici nel corso delle reazioni redox", "spiegazione": "Errata: il NAD⁺ trasferisce equivalenti riducenti, accettando uno ione idruro (H⁻) sull'anello piridinico; non trasporta gruppi acilici." },
+        { "id": "B", "testo": "Il coenzima A forma legami tioestere con gruppi acilici", "spiegazione": "Corretta: il CoA attiva e trasporta gli acili formando un tioestere tra il –COOH dell'acido e il suo gruppo –SH; il legame C–S è ad alto contenuto energetico." },
+        { "id": "C", "testo": "Il THF trasporta gruppi acilici costituiti da due atomi di carbonio", "spiegazione": "Errata: il tetraidrofolato trasferisce unità monocarboniose (metile, idrossimetile, formile)." },
+        { "id": "D", "testo": "Il FAD è il principale trasportatore di gruppi acilici nelle reazioni redox", "spiegazione": "Errata: il FAD è un coenzima flavinico che trasferisce atomi di idrogeno (elettroni e protoni), non gruppi acilici." },
+        { "id": "E", "testo": "Il PLP trasporta gruppi acilici durante le transaminazioni", "spiegazione": "Errata: nelle transaminazioni il piridossal fosfato trasporta gruppi amminici, passando a piridossamina fosfato." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Ogni coenzima ha un gruppo specifico che trasporta. NAD⁺/NADP⁺ e FAD/FMN sono trasportatori di equivalenti riducenti (idruro, o atomi di idrogeno). Il coenzima A (dall'acido pantotenico, B5) attiva e trasporta gruppi acile/acetile formando tioesteri ad alta energia con il proprio –SH, utilizzando l'energia dell'ATP per formare il legame. Il PLP (B6) trasporta gruppi amminici nelle transaminazioni, il THF (B9) unità monocarboniose, la biotina la CO₂ attivata e la TPP (B1) frammenti aldeidici/bicarboniosi.",
+      "pagine": [237, 245, 264, 270, 275],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

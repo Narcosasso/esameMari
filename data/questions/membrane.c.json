@@ -1,0 +1,1068 @@
+{
+  "argomento": "membrane",
+  "titolo": "Membrane e trasporto (terzo blocco)",
+  "domande": [
+    {
+      "id": "mem-053",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione distingue correttamente trasporto attivo primario e secondario?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il primario usa direttamente l'idrolisi di ATP; il secondario usa il movimento secondo gradiente di un'altra specie chimica (gradiente precostituito)",
+          "spiegazione": "Corretta: è la distinzione indicata nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Il primario non richiede energia",
+          "spiegazione": "Errata: il trasporto attivo richiede sempre energia."
+        },
+        {
+          "id": "C",
+          "testo": "Il secondario idrolizza direttamente GTP",
+          "spiegazione": "Errata: sfrutta un gradiente ionico."
+        },
+        {
+          "id": "D",
+          "testo": "Il secondario muove entrambe le specie contro gradiente",
+          "spiegazione": "Errata: una specie si muove secondo gradiente."
+        },
+        {
+          "id": "E",
+          "testo": "Il primario è sempre un simporto",
+          "spiegazione": "Errata: la pompa Na⁺/K⁺ è un antiporto."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nel trasporto passivo i soluti si muovono secondo gradiente fino all'equilibrio; nel trasporto attivo il soluto si accumula oltre l'equilibrio. È termodinamicamente sfavorito (endoergonico) e deve essere sostenuto da energia: 1) idrolisi di ATP (primario); 2) movimento secondo gradiente di un'altra specie chimica (secondario), che sfrutta un gradiente precostituito.",
+      "pagine": [
+        647,
+        658
+      ]
+    },
+    {
+      "id": "mem-054",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come si definiscono uniporto, simporto e antiporto?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Simporto: due specie in direzioni opposte",
+          "spiegazione": "Errata: questo è l'antiporto."
+        },
+        {
+          "id": "B",
+          "testo": "Uniporto: due specie nella stessa direzione",
+          "spiegazione": "Errata: l'uniporto trasporta una sola specie."
+        },
+        {
+          "id": "C",
+          "testo": "Antiporto: trasporto di una sola specie senza energia",
+          "spiegazione": "Errata: l'antiporto coinvolge due specie."
+        },
+        {
+          "id": "D",
+          "testo": "Sono sinonimi di trasporto passivo",
+          "spiegazione": "Errata: possono essere attivi o passivi."
+        },
+        {
+          "id": "E",
+          "testo": "Uniporto: una sola specie in una direzione; simporto: due specie nella stessa direzione; antiporto: due specie in direzioni opposte",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Alcune proteine di trasporto (attivo o passivo) trasferiscono più di un composto: 1) uniporto, una sola molecola in una direzione; 2) simporto, due specie diverse nella stessa direzione; 3) antiporto, due specie in direzioni opposte. Simporto e antiporto sono due tipi di cotrasporto.",
+      "pagine": [
+        648
+      ]
+    },
+    {
+      "id": "mem-055",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla pompa Na⁺/K⁺-ATPasi è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Pompa 2 Na⁺ fuori e 3 K⁺ dentro",
+          "spiegazione": "Errata: pompa 3 Na⁺ fuori e 2 K⁺ dentro."
+        },
+        {
+          "id": "B",
+          "testo": "È un trasporto passivo",
+          "spiegazione": "Errata: è un trasporto attivo primario."
+        },
+        {
+          "id": "C",
+          "testo": "È un'ATPasi di tipo F",
+          "spiegazione": "Errata: è un'ATPasi di tipo P."
+        },
+        {
+          "id": "D",
+          "testo": "È stimolata dai glicosidi digitalici",
+          "spiegazione": "Errata: è inibita."
+        },
+        {
+          "id": "E",
+          "testo": "È una proteina integrale che, idrolizzando ATP, pompa 3 Na⁺ fuori e 2 K⁺ dentro; consuma circa il 20% dell'energia di una cellula a riposo",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La pompa Na⁺/K⁺ (Na⁺/K⁺-ATPasi) è una proteina integrale che usa l'energia dell'idrolisi dell'ATP per pompare 3 Na⁺ fuori e 2 K⁺ dentro la cellula (trasporto attivo primario, ATPasi di tipo P). Circa il 20% dell'energia chimica di una cellula a riposo è spesa per mantenere questi gradienti, importanti per la pressione oncotica e per i meccanismi di trasporto attivo secondario.",
+      "pagine": [
+        650,
+        651
+      ]
+    },
+    {
+      "id": "mem-056",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale associazione tipo di ATPasi – caratteristica è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "ATPasi F: pompe del Ca²⁺ fosforilate",
+          "spiegazione": "Errata: sono le ATPasi P."
+        },
+        {
+          "id": "B",
+          "testo": "ATPasi V: sintetizzano ATP nei mitocondri",
+          "spiegazione": "Errata: è la funzione delle ATPasi F."
+        },
+        {
+          "id": "C",
+          "testo": "ATPasi P: canali per il cloruro",
+          "spiegazione": "Errata: il CFTR è un ABC."
+        },
+        {
+          "id": "D",
+          "testo": "Tutte le ATPasi idrolizzano ATP senza eccezioni",
+          "spiegazione": "Errata: le ATPasi F sintetizzano ATP."
+        },
+        {
+          "id": "E",
+          "testo": "ATPasi P: rimangono temporaneamente legate a un gruppo fosfato (es. pompe Ca²⁺, Na⁺/K⁺); ATPasi V: pompe protoniche; ATPasi F: sfruttano il gradiente protonico per sintetizzare ATP",
+          "spiegazione": "Corretta: è la classificazione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Le ATPasi sono pompe che trasportano ioni contro gradiente con l'energia dell'idrolisi dell'ATP: 1) ATPasi P (pompe Ca²⁺, Na⁺/K⁺), che restano temporaneamente legate a un fosfato; 2) ATPasi V (pompe protoniche); 3) ATPasi F (pompe protoniche di accoppiamento energetico), che a differenza delle altre sfruttano il gradiente protonico per sintetizzare ATP (es. ATP sintasi mitocondriale). Si aggiungono i trasportatori ABC.",
+      "pagine": [
+        650
+      ]
+    },
+    {
+      "id": "mem-057",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Come aumentano i glicosidi cardioattivi (digitale) la forza di contrazione del cuore?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Stimolano la pompa Na⁺/K⁺, riducendo il Na⁺ intracellulare",
+          "spiegazione": "Errata: la inibiscono."
+        },
+        {
+          "id": "B",
+          "testo": "Inibiscono la pompa Na⁺/K⁺ → aumenta il Na⁺ intracellulare → si inibisce lo scambiatore Na⁺/Ca²⁺ (antiporto) → aumenta il Ca²⁺ intracellulare → aumenta la forza di contrazione",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Aprono i canali del cloruro",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "Riducono il Ca²⁺ intracellulare",
+          "spiegazione": "Errata: lo aumentano."
+        },
+        {
+          "id": "E",
+          "testo": "Bloccano l'ATP sintasi",
+          "spiegazione": "Errata: non è il meccanismo."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La Digitalis purpurea, descritta da William Withering a fine '700 per scompenso cardiaco e aritmie sopraventricolari (fibrillazione e flutter atriale), contiene steroidi cardiotonici che inibiscono la pompa Na⁺/K⁺. L'aumento di Na⁺ intracellulare inibisce lo scambiatore Na⁺/Ca²⁺ (antiporto), con aumento del Ca²⁺ intracellulare e quindi della forza di contrazione (effetto inotropo positivo); rallentano inoltre il battito.",
+      "pagine": [
+        652,
+        653
+      ]
+    },
+    {
+      "id": "mem-058",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché lo scambiatore Na⁺/Ca²⁺ smette di estrudere Ca²⁺ quando la pompa Na⁺/K⁺ è inibita dalla digitale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché la digitale si lega direttamente allo scambiatore",
+          "spiegazione": "Errata: la digitale inibisce la pompa Na⁺/K⁺."
+        },
+        {
+          "id": "B",
+          "testo": "Perché lo scambiatore idrolizza ATP",
+          "spiegazione": "Errata: sfrutta il gradiente di Na⁺."
+        },
+        {
+          "id": "C",
+          "testo": "Perché lo scambiatore è un trasporto attivo secondario che usa il gradiente di Na⁺ (Na⁺ che entra secondo gradiente): se il Na⁺ intracellulare aumenta, il gradiente si riduce e manca la forza motrice",
+          "spiegazione": "Corretta: il collegamento è il gradiente di Na⁺ generato dalla pompa."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il K⁺ intracellulare aumenta",
+          "spiegazione": "Errata: l'inibizione della pompa riduce il K⁺ intracellulare."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il Ca²⁺ diventa liposolubile",
+          "spiegazione": "Errata: non è corretto."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Lo scambiatore Na⁺/Ca²⁺ è un antiporto: il Na⁺ entra secondo gradiente e fornisce l'energia per espellere il Ca²⁺ contro gradiente (trasporto attivo secondario). Il gradiente di Na⁺ è mantenuto dalla pompa Na⁺/K⁺. Inibendo la pompa, la digitale fa accumulare Na⁺ dentro la cellula: il gradiente si riduce, lo scambiatore rallenta e il Ca²⁺ intracellulare aumenta.",
+      "pagine": [
+        636,
+        651,
+        653
+      ]
+    },
+    {
+      "id": "mem-059",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come avviene l'ingresso del glucosio nell'enterocita dalla membrana apicale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Per diffusione semplice",
+          "spiegazione": "Errata: il glucosio è polare e richiede un trasportatore."
+        },
+        {
+          "id": "B",
+          "testo": "Tramite un carrier Na⁺-dipendente (SGLT1) che lega insieme Na⁺ e glucosio: il Na⁺ entra secondo gradiente trascinando il glucosio (simporto); il Na⁺ intracellulare è mantenuto basso dalla pompa Na⁺/K⁺ basolaterale",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Tramite GLUT4 regolato dall'insulina",
+          "spiegazione": "Errata: non è il trasportatore apicale intestinale."
+        },
+        {
+          "id": "D",
+          "testo": "Tramite una pompa che idrolizza direttamente ATP per il glucosio",
+          "spiegazione": "Errata: è un trasporto attivo secondario."
+        },
+        {
+          "id": "E",
+          "testo": "Tramite antiporto con il K⁺",
+          "spiegazione": "Errata: è un simporto con Na⁺."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'entrata del glucosio negli enterociti avviene tramite un carrier Na⁺-dipendente sulla membrana apicale (SGLT1), che lega contemporaneamente Na⁺ e glucosio: il Na⁺ entra per gradiente e con esso entra il glucosio (simporto, trasporto attivo secondario). La concentrazione intracellulare di Na⁺ è mantenuta bassa dalla pompa Na⁺/K⁺ (che richiede ATP) sulla membrana basale.",
+      "pagine": [
+        637,
+        658
+      ]
+    },
+    {
+      "id": "mem-060",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Quale vantaggio fisiologico offre il cotrasporto Na⁺/glucosio (SGLT) nell'intestino e nei tubuli renali?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Permette di recuperare il glucosio anche quando la sua concentrazione extracellulare è inferiore a quella intracellulare, evitando che venga sprecato",
+          "spiegazione": "Corretta: è il vantaggio indicato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Permette di eliminare il glucosio con le urine",
+          "spiegazione": "Errata: serve a riassorbirlo."
+        },
+        {
+          "id": "C",
+          "testo": "Non richiede alcun gradiente",
+          "spiegazione": "Errata: sfrutta il gradiente di Na⁺."
+        },
+        {
+          "id": "D",
+          "testo": "È regolato dall'insulina",
+          "spiegazione": "Errata: l'SGLT non è sensibile all'insulina."
+        },
+        {
+          "id": "E",
+          "testo": "Trasporta il glucosio solo secondo gradiente",
+          "spiegazione": "Errata: lo trasporta anche contro gradiente."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I cotrasportatori SGLT (Sodium-GLUcose Transporter) sono presenti nell'epitelio dell'intestino tenue (SGLT1) e dei tubuli renali (SGLT2). Il movimento favorevole del Na⁺ verso l'interno consente il trasporto contro gradiente del glucosio nella stessa direzione: in questi tessuti il recupero del glucosio è possibile anche quando la sua concentrazione extracellulare è inferiore a quella intracellulare, e si evita che venga sprecato.",
+      "pagine": [
+        659
+      ]
+    },
+    {
+      "id": "mem-061",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui trasportatori ABC (ATP-Binding Cassette) è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Non usano ATP",
+          "spiegazione": "Errata: usano l'energia dell'idrolisi dell'ATP."
+        },
+        {
+          "id": "B",
+          "testo": "Hanno 2 domini transmembrana che formano il canale e 2 domini di legame e idrolisi dell'ATP (NBD); nei batteri comprendono permeasi e pompe di efflusso di antibiotici",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Hanno lo stesso meccanismo delle ATPasi P",
+          "spiegazione": "Errata: struttura diversa e meccanismo simile ma non coincidente."
+        },
+        {
+          "id": "D",
+          "testo": "Esistono solo nei batteri",
+          "spiegazione": "Errata: esistono anche nell'uomo (MDR, CFTR, ABCG5/G8)."
+        },
+        {
+          "id": "E",
+          "testo": "Sono tutti canali passivi",
+          "spiegazione": "Errata: la maggior parte sono pompe; il CFTR è un'eccezione."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I trasportatori ABC sfruttano l'energia dell'idrolisi dell'ATP per muovere selettivamente molecole attraverso le membrane; hanno struttura diversa e meccanismo simile, ma non coincidente, con le ATPasi P. Hanno 2 domini transmembrana (canale di passaggio) e 2 domini di legame e idrolisi dell'ATP (NBD). Nei batteri comprendono permeasi per i nutrienti e pompe di efflusso di molecole tossiche (antibiotici).",
+      "pagine": [
+        654,
+        655
+      ]
+    },
+    {
+      "id": "mem-062",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un tumore inizialmente sensibile alla chemioterapia diventa resistente a più farmaci diversi. L'analisi mostra amplificazione del gene MDR1. Qual è il meccanismo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "MDR1 codifica un enzima che inattiva tutti i farmaci",
+          "spiegazione": "Errata: è un trasportatore di efflusso."
+        },
+        {
+          "id": "B",
+          "testo": "MDR1 riduce l'ingresso di glucosio",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "C",
+          "testo": "La glicoproteina P è un canale per il cloruro",
+          "spiegazione": "Errata: è il CFTR."
+        },
+        {
+          "id": "D",
+          "testo": "L'amplificazione di MDR1 riduce l'espressione della glicoproteina P",
+          "spiegazione": "Errata: la aumenta."
+        },
+        {
+          "id": "E",
+          "testo": "Il prodotto di MDR1 (glicoproteina P) è un trasportatore ABC che agisce da pompa di efflusso, espellendo i chemioterapici e riducendone l'efficacia",
+          "spiegazione": "Corretta: è il meccanismo di chemioresistenza descritto nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Alcuni trasportatori ABC, particolarmente ricorrenti nelle cellule tumorali, agiscono come pompe di efflusso dei chemioterapici, rendendo i trattamenti meno efficaci (chemioresistenza). Il più studiato è la Multi-Drug Resistance (MDR o glicoproteina P), codificata dal gene MDR1: in molti tumori il gene è amplificato (presente in copie multiple), aumentando la capacità della cellula di espellere i farmaci antitumorali.",
+      "pagine": [
+        654,
+        655
+      ]
+    },
+    {
+      "id": "mem-063",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il CFTR appartiene alla famiglia ABC ma non è una pompa. Come funziona?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Pompa Cl⁻ contro gradiente usando ATP",
+          "spiegazione": "Errata: il Cl⁻ si muove secondo il suo gradiente elettrochimico."
+        },
+        {
+          "id": "B",
+          "testo": "Trasporta glucosio con Na⁺",
+          "spiegazione": "Errata: è l'SGLT."
+        },
+        {
+          "id": "C",
+          "testo": "Espelle farmaci dalla cellula",
+          "spiegazione": "Errata: è la glicoproteina P."
+        },
+        {
+          "id": "D",
+          "testo": "È un canale per il Cl⁻: l'idrolisi di ATP causa cambiamenti conformazionali che aprono il canale, attraverso cui gli ioni passano secondo il loro gradiente elettrochimico (trasporto passivo)",
+          "spiegazione": "Corretta: è il funzionamento descritto nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Sintetizza ATP",
+          "spiegazione": "Errata: è l'ATPasi F."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Della famiglia ABC fanno parte anche proteine che fungono da canali ionici (non pompe), che permettono il movimento secondo gradiente (trasporto passivo). Il CFTR (Cystic Fibrosis Transmembrane Regulator) è un canale per il Cl⁻: l'idrolisi di ATP consente cambiamenti conformazionali che aprono il canale per il passaggio degli ioni secondo il gradiente elettrochimico. Struttura: 2 domini transmembrana (MSD), 2 domini che legano ATP (NBD) e 1 dominio regolatore (R) con siti di fosforilazione.",
+      "pagine": [
+        656,
+        657
+      ]
+    },
+    {
+      "id": "mem-064",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "In un bambino con fibrosi cistica, perché il muco delle vie aeree è denso e viscoso?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il CFTR difettoso fa uscire poco Cl⁻ mentre il Na⁺ continua a entrare: esce poca acqua e lo strato di liquido si assottiglia (da 5-10 µm a circa 50 µm di muco denso)",
+          "spiegazione": "Corretta: è la patogenesi descritta nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il CFTR iperattivo secerne troppa acqua",
+          "spiegazione": "Errata: il difetto riduce la secrezione di Cl⁻ e acqua."
+        },
+        {
+          "id": "C",
+          "testo": "Perché manca la pompa Na⁺/K⁺",
+          "spiegazione": "Errata: il difetto riguarda il CFTR."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il muco contiene troppo glucosio",
+          "spiegazione": "Errata: non è la patogenesi."
+        },
+        {
+          "id": "E",
+          "testo": "Perché gli eritrociti non trasportano ossigeno",
+          "spiegazione": "Errata: non riguarda la fibrosi cistica."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nell'epitelio polmonare sano il Na⁺ entra e il Cl⁻ esce tramite il CFTR: l'acqua esce e il muco è fluido. Nel soggetto malato il CFTR difettoso fa uscire poco Cl⁻ mentre il Na⁺ entra: esce poca acqua e il muco diventa denso e viscoso (mucoviscidosi). Numerose mutazioni del gene CFTR causano la fibrosi cistica e sono raggruppate in 6 classi in base alla disfunzione.",
+      "pagine": [
+        656,
+        657
+      ]
+    },
+    {
+      "id": "mem-065",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché il test del sudore è usato nella diagnosi di fibrosi cistica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché nelle ghiandole sudoripare il CFTR difettoso impedisce il riassorbimento di NaCl dal sudore primario isotonico: Na⁺ e Cl⁻ nel sudore sono elevati",
+          "spiegazione": "Corretta: è la patogenesi nelle ghiandole sudoripare descritta nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il sudore contiene glucosio in eccesso",
+          "spiegazione": "Errata: non è il parametro."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il sudore è privo di sali",
+          "spiegazione": "Errata: è ricco di sali."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i pazienti non sudano",
+          "spiegazione": "Errata: sudano, ma con sudore ricco di NaCl."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il CFTR è assente solo nelle ghiandole sudoripare",
+          "spiegazione": "Errata: il difetto riguarda più distretti."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nelle ghiandole sudoripare il CFTR serve a riassorbire NaCl dal sudore primario isotonico. Se è difettoso, Na⁺ e Cl⁻ restano elevati nel sudore, con disidratazione e perdita di sali tipiche della malattia: la diagnosi può essere fatta con il test del sudore, utile anche per le patologie CFTR-correlate con sintomi più sfumati. Sono colpiti anche pancreas, fegato e apparato digerente.",
+      "pagine": [
+        657
+      ]
+    },
+    {
+      "id": "mem-066",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sul trasporto attivo è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Può avvenire senza trasportatore",
+          "spiegazione": "Errata: richiede sempre un trasportatore."
+        },
+        {
+          "id": "B",
+          "testo": "È termodinamicamente favorito (esoergonico)",
+          "spiegazione": "Errata: è endoergonico."
+        },
+        {
+          "id": "C",
+          "testo": "Richiede sempre spesa energetica e l'intervento di un trasportatore, e muove le molecole contro il loro gradiente di concentrazione",
+          "spiegazione": "Corretta: sono le caratteristiche indicate nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Si ferma all'equilibrio",
+          "spiegazione": "Errata: accumula il soluto oltre l'equilibrio."
+        },
+        {
+          "id": "E",
+          "testo": "Usa solo l'ATP, mai gradienti ionici",
+          "spiegazione": "Errata: il secondario usa gradienti ionici."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "A differenza del trasporto passivo, nel trasporto attivo è sempre richiesta una spesa energetica ed è sempre necessario un trasportatore; le molecole si muovono contro gradiente e si accumulano oltre l'equilibrio. È un processo endoergonico, sostenuto dall'idrolisi di ATP (primario) o dal movimento secondo gradiente di un'altra specie (secondario).",
+      "pagine": [
+        647,
+        650
+      ]
+    },
+    {
+      "id": "mem-067",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "In un cotrasporto, come può il movimento di un soluto fornire energia al trasporto di un altro?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il primo soluto viene idrolizzato liberando energia",
+          "spiegazione": "Errata: non viene idrolizzato."
+        },
+        {
+          "id": "B",
+          "testo": "Il secondo soluto si muove sempre secondo gradiente",
+          "spiegazione": "Errata: si muove contro gradiente."
+        },
+        {
+          "id": "C",
+          "testo": "Il movimento di un soluto secondo gradiente (esoergonico) fornisce l'energia per trasportare contemporaneamente un secondo soluto contro gradiente (endoergonico)",
+          "spiegazione": "Corretta: è il principio del trasporto attivo secondario."
+        },
+        {
+          "id": "D",
+          "testo": "I due soluti formano un legame covalente",
+          "spiegazione": "Errata: non c'è legame covalente."
+        },
+        {
+          "id": "E",
+          "testo": "Il trasportatore consuma GTP",
+          "spiegazione": "Errata: non è il meccanismo."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il movimento di un soluto secondo gradiente fornisce l'energia necessaria per trasportare contemporaneamente un secondo soluto contro gradiente. I meccanismi di trasporto attivo secondario «accoppiano» il trasporto termodinamicamente favorevole di una specie a quello sfavorevole di un'altra; il gradiente precostituito (es. Na⁺) è mantenuto da una pompa primaria.",
+      "pagine": [
+        636,
+        658
+      ]
+    },
+    {
+      "id": "mem-068",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Se la pompa Na⁺/K⁺ basolaterale dell'enterocita fosse bloccata, che cosa accadrebbe all'assorbimento del glucosio tramite SGLT1?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumenterebbe, perché più Na⁺ resterebbe nella cellula",
+          "spiegazione": "Errata: l'accumulo di Na⁺ riduce il gradiente."
+        },
+        {
+          "id": "B",
+          "testo": "Si ridurrebbe, perché il Na⁺ intracellulare aumenterebbe, annullando il gradiente di Na⁺ che fornisce l'energia al simporto",
+          "spiegazione": "Corretta: l'SGLT1 dipende dal gradiente mantenuto dalla pompa."
+        },
+        {
+          "id": "C",
+          "testo": "Non cambierebbe, perché l'SGLT1 usa ATP direttamente",
+          "spiegazione": "Errata: l'SGLT1 è un trasporto attivo secondario."
+        },
+        {
+          "id": "D",
+          "testo": "Passerebbe a diffusione semplice",
+          "spiegazione": "Errata: il glucosio non diffonde liberamente."
+        },
+        {
+          "id": "E",
+          "testo": "Aumenterebbe il trasporto di fruttosio con Na⁺",
+          "spiegazione": "Errata: il fruttosio entra tramite GLUT5."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nell'enterocita l'SGLT1 apicale fa entrare il glucosio insieme al Na⁺, che si muove secondo gradiente. La concentrazione intracellulare di Na⁺ è mantenuta bassa dalla pompa Na⁺/K⁺ basolaterale, che consuma ATP. Bloccando la pompa, il Na⁺ si accumula, il gradiente si dissipa e viene meno la forza motrice del simporto: l'assorbimento di glucosio si riduce.",
+      "pagine": [
+        637,
+        651,
+        658
+      ]
+    },
+    {
+      "id": "mem-069",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale tipo di molecola NON può attraversare il doppio strato senza proteine di membrana?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "CO₂",
+          "spiegazione": "Errata: diffonde liberamente."
+        },
+        {
+          "id": "B",
+          "testo": "N₂",
+          "spiegazione": "Errata: diffonde liberamente."
+        },
+        {
+          "id": "C",
+          "testo": "Etanolo",
+          "spiegazione": "Errata: piccola molecola polare senza carica, diffonde."
+        },
+        {
+          "id": "D",
+          "testo": "Ioni come K⁺, Ca²⁺ e HCO₃⁻",
+          "spiegazione": "Corretta: gli ioni richiedono proteine di trasporto o canali."
+        },
+        {
+          "id": "E",
+          "testo": "H₂O (in piccola quota)",
+          "spiegazione": "Errata: lo schema la indica tra le molecole che diffondono."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Secondo lo schema delle slide: piccole molecole idrofobiche (O₂, CO₂, N₂, benzene) e piccole molecole polari prive di carica (H₂O, glicerolo, etanolo) diffondono attraverso il bilayer. Grandi molecole polari prive di carica (glucosio, amminoacidi, nucleotidi) e ioni (H⁺, K⁺, Na⁺, Mg²⁺, Ca²⁺, HCO₃⁻, Cl⁻) non possono attraversarlo senza proteine di membrana, per trasporto passivo (diffusione facilitata) o attivo.",
+      "pagine": [
+        633,
+        642
+      ]
+    },
+    {
+      "id": "mem-070",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale proteina di membrana dei mitocondri, appartenente alle ATPasi di tipo F, lavora «al contrario» rispetto alle altre ATPasi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La pompa Na⁺/K⁺",
+          "spiegazione": "Errata: è un'ATPasi P della membrana plasmatica."
+        },
+        {
+          "id": "B",
+          "testo": "La glicoproteina P",
+          "spiegazione": "Errata: è un trasportatore ABC."
+        },
+        {
+          "id": "C",
+          "testo": "Il CFTR",
+          "spiegazione": "Errata: è un canale ABC per il cloruro."
+        },
+        {
+          "id": "D",
+          "testo": "L'ATP sintasi, che usa il gradiente protonico (forza proton-motrice) per sintetizzare ATP invece di idrolizzarlo",
+          "spiegazione": "Corretta: è la peculiarità delle ATPasi F."
+        },
+        {
+          "id": "E",
+          "testo": "L'SGLT1",
+          "spiegazione": "Errata: è un cotrasportatore."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le ATPasi F sono pompe protoniche di accoppiamento energetico che, a differenza delle altre ATPasi, sfruttano l'energia del gradiente protonico per sintetizzare ATP. Nei mitocondri l'ATP sintasi della membrana interna usa la forza proton-motrice generata dalla catena respiratoria per sintetizzare ATP da ADP e Pi.",
+      "pagine": [
+        494,
+        650
+      ]
+    },
+    {
+      "id": "mem-071",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Il cotrasporto Na⁺/glucosio (SGLT) appartiene a quale categoria di trasporto?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Trasporto attivo primario, antiporto",
+          "spiegazione": "Errata: non idrolizza ATP e le specie vanno nella stessa direzione."
+        },
+        {
+          "id": "B",
+          "testo": "Diffusione semplice",
+          "spiegazione": "Errata: richiede un trasportatore."
+        },
+        {
+          "id": "C",
+          "testo": "Trasporto attivo secondario, simporto",
+          "spiegazione": "Corretta: Na⁺ e glucosio vanno nella stessa direzione e il Na⁺ fornisce l'energia."
+        },
+        {
+          "id": "D",
+          "testo": "Diffusione facilitata uniporto",
+          "spiegazione": "Errata: è il caso dei GLUT."
+        },
+        {
+          "id": "E",
+          "testo": "Trasporto ABC",
+          "spiegazione": "Errata: non è un trasportatore ABC."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Un esempio di trasporto attivo secondario con meccanismo di simporto è il trasporto accoppiato di glucosio e Na⁺ dall'ambiente extracellulare al citosol (SGLT). Il Na⁺ entra secondo gradiente e fornisce l'energia per l'ingresso del glucosio anche contro gradiente. Nella tabella: SGLT, trasporto attivo secondario, non sensibile all'insulina.",
+      "pagine": [
+        646,
+        658
+      ]
+    },
+    {
+      "id": "mem-072",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Un batterio cresciuto a bassa temperatura modifica la composizione dei fosfolipidi della propria membrana. Quale modifica è coerente con il mantenimento della fluidità?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumentare la proporzione di acidi grassi insaturi e/o a catena più corta",
+          "spiegazione": "Corretta: insaturazioni e catene corte aumentano la fluidità, compensando la bassa temperatura."
+        },
+        {
+          "id": "B",
+          "testo": "Aumentare gli acidi grassi saturi a catena lunga",
+          "spiegazione": "Errata: ridurrebbe ulteriormente la fluidità."
+        },
+        {
+          "id": "C",
+          "testo": "Aumentare il colesterolo",
+          "spiegazione": "Errata: i batteri come E. coli non contengono colesterolo."
+        },
+        {
+          "id": "D",
+          "testo": "Aumentare le proteine di membrana",
+          "spiegazione": "Errata: le proteine diminuiscono la fluidità."
+        },
+        {
+          "id": "E",
+          "testo": "Non modificare nulla",
+          "spiegazione": "Errata: alle basse temperature la fluidità si ridurrebbe."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Secondo lo schema dei fattori di fluidità: minore temperatura = minore fluidità; maggiore lunghezza delle catene = minore fluidità; maggiore insaturazione = maggiore fluidità. Per compensare la bassa temperatura una membrana deve aumentare insaturazioni e/o accorciare le catene. La tabella delle slide indica che la membrana di E. coli non contiene colesterolo.",
+      "pagine": [
+        608,
+        610,
+        614
+      ]
+    },
+    {
+      "id": "mem-073",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "La proteina chinasi C (PKC) richiede due lipidi di membrana per la sua attivazione, secondo le slide. Quali, e dove si trovano?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Colesterolo e sfingomielina del foglietto esterno",
+          "spiegazione": "Errata: la PKC agisce sul lato citosolico."
+        },
+        {
+          "id": "B",
+          "testo": "Cardiolipina e plasmalogeni",
+          "spiegazione": "Errata: non sono indicati."
+        },
+        {
+          "id": "C",
+          "testo": "Gangliosidi e cerebrosidi",
+          "spiegazione": "Errata: sono sul lato esterno."
+        },
+        {
+          "id": "D",
+          "testo": "Il diacilglicerolo (DAG), prodotto dalla PLC dal PIP₂, e la fosfatidilserina, concentrata nella faccia citosolica della membrana plasmatica",
+          "spiegazione": "Corretta: è il collegamento tra trasduzione del segnale e asimmetria di membrana."
+        },
+        {
+          "id": "E",
+          "testo": "IP₃ e cAMP",
+          "spiegazione": "Errata: non sono lipidi di membrana."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La fosfolipasi C idrolizza il PIP₂ in IP₃ e diacilglicerolo (DAG), che attiva la proteina chinasi C. Molte proteine citosoliche si legano a specifiche teste lipidiche del monostrato citosolico: la PKC, attivata in risposta a segnali extracellulari, si lega alla faccia citosolica della membrana plasmatica, dove è concentrata la fosfatidilserina carica negativamente, necessaria per la sua attività.",
+      "pagine": [
+        597,
+        598,
+        613
+      ]
+    },
+    {
+      "id": "mem-074",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché la cellula non è un sistema isolato, e come conciliare questa apertura con il mantenimento della propria composizione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Le membrane permettono il passaggio di particelle tramite sistemi di trasporto efficienti, ma la permeabilità è altamente selettiva: passano solo determinate molecole",
+          "spiegazione": "Corretta: è il concetto delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "La cellula è un sistema isolato perché la membrana è impermeabile",
+          "spiegazione": "Errata: la membrana non è impermeabile."
+        },
+        {
+          "id": "C",
+          "testo": "Tutte le molecole passano liberamente",
+          "spiegazione": "Errata: la permeabilità è selettiva."
+        },
+        {
+          "id": "D",
+          "testo": "Passano solo gli ioni",
+          "spiegazione": "Errata: passano anche gas, acqua, nutrienti tramite vari meccanismi."
+        },
+        {
+          "id": "E",
+          "testo": "Il passaggio avviene solo per endocitosi",
+          "spiegazione": "Errata: le slide descrivono diffusione e trasporto mediato."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le membrane biologiche non sono barriere impermeabili: la cellula non è un sistema isolato ma aperto, e permette il passaggio di particelle mediante sistemi di trasporto molto efficienti. Tuttavia la permeabilità è altamente selettiva: passano determinate molecole e non altre. Circa il 65% dell'energia metabolica della cellula eucariotica è impiegata nel trasporto attivo.",
+      "pagine": [
+        632
+      ]
+    },
+    {
+      "id": "mem-075",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "A quali indicazioni cliniche fu inizialmente applicata la Digitalis purpurea, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fibrosi cistica",
+          "spiegazione": "Errata: non è l'indicazione indicata."
+        },
+        {
+          "id": "B",
+          "testo": "Ipercolesterolemia",
+          "spiegazione": "Errata: non è l'indicazione indicata."
+        },
+        {
+          "id": "C",
+          "testo": "Diabete",
+          "spiegazione": "Errata: non è l'indicazione indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Scompenso cardiaco e aritmie sopraventricolari (fibrillazione e flutter atriale)",
+          "spiegazione": "Corretta: è quanto descritto da William Withering."
+        },
+        {
+          "id": "E",
+          "testo": "Chemioresistenza tumorale",
+          "spiegazione": "Errata: non è l'indicazione indicata."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Verso la fine del XVIII secolo il medico inglese William Withering descrisse l'uso della Digitalis purpurea nello scompenso cardiaco e nelle aritmie sopraventricolari (fibrillazione e flutter atriale). La pianta contiene steroidi cardiotonici che inibiscono la pompa Na⁺/K⁺: farmaci inotropi positivi, che aumentano la forza di contrazione e rallentano il battito.",
+      "pagine": [
+        652
+      ]
+    },
+    {
+      "id": "mem-076",
+      "argomento": "membrane",
+      "sottoargomento": "Steroli, colesterolo e fitosteroli",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale relazione esiste tra il trasporto di colesterolo e fitosteroli e la famiglia dei trasportatori ABC?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il CFTR trasporta colesterolo",
+          "spiegazione": "Errata: il CFTR è un canale per il Cl⁻."
+        },
+        {
+          "id": "B",
+          "testo": "La glicoproteina P sintetizza colesterolo",
+          "spiegazione": "Errata: è una pompa di efflusso di farmaci."
+        },
+        {
+          "id": "C",
+          "testo": "I trasportatori ABC importano colesterolo nel fegato",
+          "spiegazione": "Errata: ABCG5/G8 lo pompano fuori."
+        },
+        {
+          "id": "D",
+          "testo": "Non esiste alcuna relazione",
+          "spiegazione": "Errata: ABCG5/G8 sono trasportatori ABC."
+        },
+        {
+          "id": "E",
+          "testo": "ABCG5 e ABCG8, indotti da LXR, pompano colesterolo e fitosteroli fuori dalle cellule, aumentandone l'escrezione biliare e intestinale",
+          "spiegazione": "Corretta: è il collegamento indicato nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "ABCG5 e ABCG8 sono trasportatori ABC i cui geni sono trascritti sotto il controllo del recettore LXR, attivato dagli ossisteroli. Pompano colesterolo e fitosteroli fuori dalle cellule, aumentandone l'escrezione biliare e intestinale: è uno dei meccanismi con cui i fitosteroli riducono la colesterolemia. Altri ABC sono la glicoproteina P (MDR) e il CFTR.",
+      "pagine": [
+        630,
+        654
+      ]
+    },
+    {
+      "id": "mem-077",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto passivo",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nello schema dei tipi di trasporto, quale trasporto avviene secondo il gradiente elettrochimico grazie a molecole che rendono la membrana permeabile agli ioni (ionofori)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Trasporto attivo primario",
+          "spiegazione": "Errata: lo schema indica gli ionofori come trasporto secondo gradiente."
+        },
+        {
+          "id": "B",
+          "testo": "Trasporto ionico mediato da ionofori: è passivo (secondo gradiente elettrochimico)",
+          "spiegazione": "Corretta: è indicato nello schema."
+        },
+        {
+          "id": "C",
+          "testo": "Trasporto attivo secondario",
+          "spiegazione": "Errata: non è accoppiato a un altro gradiente."
+        },
+        {
+          "id": "D",
+          "testo": "Diffusione semplice di composti non polari",
+          "spiegazione": "Errata: gli ioni non diffondono liberamente."
+        },
+        {
+          "id": "E",
+          "testo": "Endocitosi",
+          "spiegazione": "Errata: non è indicata nello schema."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nello schema «Tipi di trasporto attraverso la membrana»: diffusione semplice (solo composti non polari, secondo gradiente di concentrazione); diffusione facilitata (secondo gradiente elettrochimico); trasporto attivo primario (contro gradiente, ATP); trasporto ionico mediato da ionofori (secondo gradiente elettrochimico); canale ionico (secondo gradiente, aperto da un ligando o da uno ione); trasporto attivo secondario (contro gradiente, guidato dal movimento di uno ione secondo gradiente).",
+      "pagine": [
+        638
+      ]
+    },
+    {
+      "id": "mem-078",
+      "argomento": "membrane",
+      "sottoargomento": "Trasporto attivo, ABC e CFTR",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Per ogni ATP idrolizzato, la pompa Na⁺/K⁺ sposta 3 Na⁺ e 2 K⁺. Qual è il trasferimento netto di cariche positive per ciclo e in che direzione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "1 carica positiva netta verso l'esterno",
+          "spiegazione": "Corretta: escono 3 cariche positive, ne entrano 2: netto +1 verso l'esterno."
+        },
+        {
+          "id": "B",
+          "testo": "5 cariche positive verso l'esterno",
+          "spiegazione": "Errata: il K⁺ entra, non esce."
+        },
+        {
+          "id": "C",
+          "testo": "1 carica positiva netta verso l'interno",
+          "spiegazione": "Errata: la direzione è invertita."
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna carica netta",
+          "spiegazione": "Errata: il numero di ioni nei due sensi è diverso."
+        },
+        {
+          "id": "E",
+          "testo": "2 cariche positive verso l'esterno",
+          "spiegazione": "Errata: 3 − 2 = 1."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La pompa Na⁺/K⁺ pompa 3 Na⁺ fuori e 2 K⁺ dentro per ogni ATP idrolizzato: escono 3 cariche positive ed entrano 2, con un trasferimento netto di 1 carica positiva verso l'esterno per ciclo. La pompa mantiene così i gradienti di Na⁺ e K⁺ usati dal trasporto attivo secondario, consumando circa il 20% dell'energia della cellula a riposo.",
+      "pagine": [
+        651
+      ]
+    }
+  ]
+}

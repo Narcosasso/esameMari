@@ -1,0 +1,44 @@
+{
+  "argomento": "digestione-proteine",
+  "titolo": "Digestione delle proteine — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "dig-901",
+      "argomento": "digestione-proteine",
+      "sottoargomento": "Enzimi pancreatici e zimogeni",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "La tripsina idrolizza preferenzialmente legami peptidici compresi tra:",
+      "opzioni": [
+        { "id": "A", "testo": "Glicina e alanina", "spiegazione": "Errata: la tripsina non riconosce piccoli residui apolari come glicina e alanina." },
+        { "id": "B", "testo": "Lisina e arginina", "spiegazione": "Corretta: la tripsina taglia dopo gli amminoacidi basici (lisina e arginina), grazie alla tasca di specificità del suo sito attivo, che ospita un acido aspartico." },
+        { "id": "C", "testo": "Prolina e lisina", "spiegazione": "Errata: i di- e tripeptidi contenenti prolina e lisina sono anzi tra i prodotti più resistenti agli enzimi digestivi e possono essere assorbiti come tali." },
+        { "id": "D", "testo": "Triptofano e prolina", "spiegazione": "Errata: il triptofano è un amminoacido aromatico, bersaglio preferenziale della chimotripsina, non della tripsina." },
+        { "id": "E", "testo": "Fenilalanina e tirosina", "spiegazione": "Errata: i residui aromatici (fenilalanina, tirosina, triptofano) sono il bersaglio della chimotripsina." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le serina-proteasi pancreatiche (tripsina, chimotripsina, elastasi) condividono la triade catalitica serina-istidina-aspartato, ma differiscono per la tasca di specificità: la tripsina taglia dopo amminoacidi basici (lisina e arginina), la chimotripsina dopo amminoacidi aromatici (tirosina, triptofano, fenilalanina), l'elastasi agisce sull'elastina. La tripsina deriva dal tripsinogeno attivato dall'enterochinasi dell'orletto a spazzola e attiva a sua volta tutti gli altri zimogeni pancreatici.",
+      "pagine": [337, 338, 339],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "dig-902",
+      "argomento": "digestione-proteine",
+      "sottoargomento": "Pepsina e secrezione gastrica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni riguardanti la regolazione della secrezione gastrica è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "La secrezione è indipendente dal sistema nervoso", "spiegazione": "Errata: il rilascio di gastrina è determinato da uno stimolo nervoso che si genera con la distensione dello stomaco all'arrivo del cibo." },
+        { "id": "B", "testo": "La fase gastrica è stimolata da distensione dello stomaco", "spiegazione": "Corretta: la distensione dello stomaco all'arrivo del cibo genera lo stimolo che porta le cellule G a liberare gastrina, la quale controlla la secrezione di HCl e pepsinogeno." },
+        { "id": "C", "testo": "La fase intestinale è la principale", "spiegazione": "Errata: quando il chimo arriva nel duodeno prevalgono segnali inibitori sullo stomaco (la secretina inibisce la produzione di HCl e rallenta lo svuotamento gastrico)." },
+        { "id": "D", "testo": "La fase cefalica inizia dopo il pasto", "spiegazione": "Errata: la fase cefalica è per definizione quella che precede l'arrivo del cibo nello stomaco (stimoli legati alla vista, all'odore e al pensiero del cibo)." },
+        { "id": "E", "testo": "Tutte le fasi hanno uguale importanza", "spiegazione": "Errata: le fasi non sono equivalenti; quella gastrica, legata alla distensione e alla gastrina, è centrale nella stimolazione della secrezione." }
+      ],
+      "corretta": "B",
+      "spiegazione": "La liberazione di HCl e pepsinogeno è controllata dalla gastrina, un ormone peptidico di 17 amminoacidi prodotto dalle cellule G dello stomaco. Il suo rilascio è determinato da uno stimolo nervoso generato dalla distensione dello stomaco all'arrivo del cibo (fase gastrica). Nel duodeno, invece, il chimo acido stimola colecistochinina e secretina: la secretina inibisce la produzione di HCl e rallenta lo svuotamento gastrico. L'HCl avvia l'attivazione del pepsinogeno a pepsina, che poi prosegue in modo autocatalitico.",
+      "pagine": [332, 335, 567],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}
