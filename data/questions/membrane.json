@@ -1,0 +1,1063 @@
+{
+  "argomento": "membrane",
+  "titolo": "Membrane e trasporto",
+  "domande": [
+    {
+      "id": "mem-001",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla struttura generale dei fosfolipidi è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Lo scheletro è sempre costituito dal glicerolo",
+          "spiegazione": "Errata: può essere glicerolo o sfingosina."
+        },
+        {
+          "id": "B",
+          "testo": "Contengono tre acidi grassi come i trigliceridi",
+          "spiegazione": "Errata: nei glicerofosfolipidi un acido grasso è sostituito dal fosfato."
+        },
+        {
+          "id": "C",
+          "testo": "Costituiscono circa il 90% delle membrane",
+          "spiegazione": "Errata: circa il 40%; il restante 60% sono proteine."
+        },
+        {
+          "id": "D",
+          "testo": "Lo scheletro è glicerolo o sfingosina, a cui sono uniti 1 o 2 acidi grassi a catena lunga e un gruppo che costituisce la testa polare",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Non hanno porzioni polari",
+          "spiegazione": "Errata: hanno una testa polare e sono anfipatici."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "I fosfolipidi costituiscono circa il 40% delle membrane cellulari (il restante 60% sono proteine) e sono fondamentali per integrità cellulare, controllo degli scambi e permeabilità. Si distinguono in fosfogliceridi (glicerofosfolipidi) e sfingolipidi (sfingofosfolipidi). Lo scheletro è glicerolo o sfingosina, a cui sono uniti 1 o 2 acidi grassi a catena lunga e un gruppo che costituisce la testa polare.",
+      "pagine": [
+        583
+      ]
+    },
+    {
+      "id": "mem-002",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Qual è il più semplice dei fosfogliceridi, da cui derivano gli altri per esterificazione del fosfato con un alcol?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fosfatidilcolina",
+          "spiegazione": "Errata: deriva dall'acido fosfatidico esterificato con colina."
+        },
+        {
+          "id": "B",
+          "testo": "Acido fosfatidico (glicerolo + 2 acidi grassi + fosfato)",
+          "spiegazione": "Corretta: è il più semplice dei fosfogliceridi."
+        },
+        {
+          "id": "C",
+          "testo": "Sfingomielina",
+          "spiegazione": "Errata: è uno sfingolipide."
+        },
+        {
+          "id": "D",
+          "testo": "Ceramide",
+          "spiegazione": "Errata: è la base degli sfingolipidi e non è un fosfolipide."
+        },
+        {
+          "id": "E",
+          "testo": "Cardiolipina",
+          "spiegazione": "Errata: contiene due unità di acido fosfatidico."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Glicerolo + 2 acidi grassi + fosfato = acido fosfatidico, il più semplice dei fosfogliceridi. Nei glicerofosfolipidi un acido grasso del trigliceride è sostituito da un gruppo fosfato, esterificato con il gruppo alcolico di un componente variabile: amminoalcoli (etanolammina, serina, colina), un poliolo (glicerolo, inositolo) o un'altra unità di acido fosfatidico (cardiolipina o difosfatidilglicerolo).",
+      "pagine": [
+        584,
+        586
+      ]
+    },
+    {
+      "id": "mem-003",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale associazione glicerofosfolipide – gruppo X esterificato al fosfato è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fosfatidilserina – colina",
+          "spiegazione": "Errata: la fosfatidilserina contiene serina."
+        },
+        {
+          "id": "B",
+          "testo": "Fosfatidiletanolammina – inositolo",
+          "spiegazione": "Errata: contiene etanolammina."
+        },
+        {
+          "id": "C",
+          "testo": "Cardiolipina – fosfatidilglicerolo",
+          "spiegazione": "Corretta: la cardiolipina (difosfatidilglicerolo) ha come X un fosfatidilglicerolo."
+        },
+        {
+          "id": "D",
+          "testo": "Fosfatidilcolina – serina",
+          "spiegazione": "Errata: contiene colina."
+        },
+        {
+          "id": "E",
+          "testo": "Fosfatidilinositolo 4,5-bisfosfato – glicerolo",
+          "spiegazione": "Errata: contiene mio-inositolo 4,5-bisfosfato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Tabella delle slide: acido fosfatidico (X = H); fosfatidiletanolammina (etanolammina); fosfatidilcolina (colina); fosfatidilserina (serina); fosfatidilglicerolo (glicerolo); fosfatidilinositolo 4,5-bisfosfato (mio-inositolo 4,5-bisfosfato); cardiolipina (X = fosfatidilglicerolo). Le lecitine sono miscele di fosfolipidi anfipatici capaci di solubilizzare i lipidi in micelle (emulsione).",
+      "pagine": [
+        585,
+        586
+      ]
+    },
+    {
+      "id": "mem-004",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui plasmalogeni è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Hanno entrambe le catene legate al glicerolo con legame estereo",
+          "spiegazione": "Errata: una catena è legata con legame etere."
+        },
+        {
+          "id": "B",
+          "testo": "Una delle due catene è legata al glicerolo con legame etere; costituiscono circa il 18% dei fosfolipidi delle membrane umane, abbondano nel tessuto cardiaco e nei neuroni e difendono dallo stress ossidativo",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Sono sfingolipidi",
+          "spiegazione": "Errata: sono glicerofosfolipidi (lipidi-eteri)."
+        },
+        {
+          "id": "D",
+          "testo": "Sono assenti nel muscolo",
+          "spiegazione": "Errata: sono presenti in neuroni, cardiomiociti e cellule muscolari."
+        },
+        {
+          "id": "E",
+          "testo": "Coincidono con il fattore tissutale",
+          "spiegazione": "Errata: il fattore tissutale è una proteina."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nei plasmalogeni (lipidi-eteri alchilici) una delle due catene aciliche è legata al glicerolo con un legame etere. Costituiscono circa il 18% dei fosfolipidi delle membrane umane (neuroni, cardiomiociti, cellule muscolari), sono particolarmente abbondanti nel tessuto cardiaco e svolgono funzione di difesa dallo stress ossidativo e di sostegno della funzionalità sinaptica.",
+      "pagine": [
+        587
+      ]
+    },
+    {
+      "id": "mem-005",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sul fattore di attivazione piastrinica (PAF) è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È una proteina che avvia la coagulazione, come il fattore tissutale",
+          "spiegazione": "Errata: il PAF è un fosfolipide; il fattore tissutale è una proteina."
+        },
+        {
+          "id": "B",
+          "testo": "È uno sfingolipide della mielina",
+          "spiegazione": "Errata: è un glicerofosfolipide etere."
+        },
+        {
+          "id": "C",
+          "testo": "Inibisce l'aggregazione piastrinica",
+          "spiegazione": "Errata: la stimola."
+        },
+        {
+          "id": "D",
+          "testo": "È secreto dagli eritrociti",
+          "spiegazione": "Errata: è secreto dai basofili."
+        },
+        {
+          "id": "E",
+          "testo": "È un lipide-etere secreto dai basofili che stimola l'aggregazione piastrinica e la secrezione di serotonina; ha ruoli in infiammazione e risposta allergica",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il fattore di attivazione piastrinica (PAF) è un particolare lipide-etere (catena alchilica legata con legame etere in C1, gruppo acetile in C2, fosfocolina in C3). È secreto dai basofili e stimola l'aggregazione delle piastrine e la secrezione di serotonina (vasocostrittore); ha funzioni rilevanti in infiammazione e risposta allergica. Non va confuso con il fattore tissutale (TF), che è una proteina: PAF e TF regolano rispettivamente infiammazione e formazione del coagulo.",
+      "pagine": [
+        587
+      ]
+    },
+    {
+      "id": "mem-006",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché la ceramide NON è considerata un fosfolipide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché non contiene acidi grassi",
+          "spiegazione": "Errata: contiene un acido grasso legato con legame amidico."
+        },
+        {
+          "id": "B",
+          "testo": "Perché è formata da sfingosina + acido grasso (legame amidico) e manca la testa idrofila con il fosfato",
+          "spiegazione": "Corretta: senza gruppo fosfato/testa polare non è un fosfolipide."
+        },
+        {
+          "id": "C",
+          "testo": "Perché contiene glicerolo",
+          "spiegazione": "Errata: contiene sfingosina."
+        },
+        {
+          "id": "D",
+          "testo": "Perché è uno steroide",
+          "spiegazione": "Errata: è la base degli sfingolipidi."
+        },
+        {
+          "id": "E",
+          "testo": "Perché è solubile in acqua",
+          "spiegazione": "Errata: è idrofobica."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Alla sfingosina (amminoalcol insaturo a catena lunga) si lega un acido grasso con legame amidico al gruppo –NH₂, formando la ceramide, da cui derivano tutti gli sfingolipidi. La ceramide non è un fosfolipide perché manca la testa idrofila (fosfato esterificato). Aggiungendo fosfocolina all'ossidrile primario si ottiene la sfingomielina; aggiungendo zuccheri i glicosfingolipidi.",
+      "pagine": [
+        588,
+        589,
+        590
+      ]
+    },
+    {
+      "id": "mem-007",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come è costituita la sfingomielina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sfingosina + acido grasso legato con legame amidico (insieme ceramide) + fosforilcolina legata con legame estereo all'ossidrile primario",
+          "spiegazione": "Corretta: è la struttura descritta nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Glicerolo + 2 acidi grassi + fosfocolina",
+          "spiegazione": "Errata: è la fosfatidilcolina."
+        },
+        {
+          "id": "C",
+          "testo": "Ceramide + glucosio",
+          "spiegazione": "Errata: è un glucocerebroside."
+        },
+        {
+          "id": "D",
+          "testo": "Ceramide + acido sialico",
+          "spiegazione": "Errata: descrive un ganglioside."
+        },
+        {
+          "id": "E",
+          "testo": "Colesterolo + acido grasso",
+          "spiegazione": "Errata: è un estere del colesterolo."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La sfingomielina contiene lo scheletro della sfingosina, al cui gruppo amminico si lega un acido grasso (es. palmitico) con legame amidico, mentre all'ossidrile primario si lega una fosforilcolina con legame estereo. Sfingosina + acido grasso = ceramide. Gli sfingolipidi sono particolarmente abbondanti nel tessuto nervoso, dove partecipano alla costituzione delle guaine degli assoni.",
+      "pagine": [
+        588,
+        589
+      ]
+    },
+    {
+      "id": "mem-008",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale classificazione dei glicosfingolipidi è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Cerebrosidi = ceramide + oligosaccaride con acido sialico",
+          "spiegazione": "Errata: questi sono i gangliosidi."
+        },
+        {
+          "id": "B",
+          "testo": "Cerebrosidi = ceramide + un monosaccaride (glucosio o galattosio); globosidi = ceramide + oligosaccaride neutro; gangliosidi = ceramide + oligosaccaride con una o più unità di acido sialico",
+          "spiegazione": "Corretta: è la classificazione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Globosidi = ceramide + fosfocolina",
+          "spiegazione": "Errata: è la sfingomielina."
+        },
+        {
+          "id": "D",
+          "testo": "Gangliosidi = ceramide + un solo galattosio",
+          "spiegazione": "Errata: è un galattocerebroside."
+        },
+        {
+          "id": "E",
+          "testo": "Tutti i glicolipidi sono carichi negativamente",
+          "spiegazione": "Errata: cerebrosidi e globosidi sono neutri."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I glicolipidi (glicosfingolipidi) derivano dagli sfingolipidi per formazione di un legame O-glicosidico tra l'–OH terminale della ceramide e uno zucchero o una catena di zuccheri. Cerebrosidi: ceramide + monosaccaride (glucosio o galattosio). Globosidi: ceramide + oligosaccaride di zuccheri o amminozuccheri (N-acetilgalattosammina). Cerebrosidi e globosidi sono neutri. Gangliosidi: ceramide + oligosaccaride con una o più unità di acido sialico (carichi negativamente).",
+      "pagine": [
+        591,
+        592
+      ]
+    },
+    {
+      "id": "mem-009",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "La tossina colerica deve legarsi alla membrana delle cellule epiteliali intestinali per agire. Quale classe di lipidi di membrana funge da recettore, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Gangliosidi",
+          "spiegazione": "Corretta: agiscono da recettori per neurotrasmettitori, ormoni e tossine batteriche come la tossina colerica."
+        },
+        {
+          "id": "B",
+          "testo": "Trigliceridi",
+          "spiegazione": "Errata: non sono lipidi di membrana."
+        },
+        {
+          "id": "C",
+          "testo": "Plasmalogeni",
+          "spiegazione": "Errata: non sono indicati come recettori di tossine."
+        },
+        {
+          "id": "D",
+          "testo": "Cardiolipina",
+          "spiegazione": "Errata: è un lipide mitocondriale."
+        },
+        {
+          "id": "E",
+          "testo": "Colesterolo",
+          "spiegazione": "Errata: non è indicato come recettore della tossina."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I gangliosidi sono presenti sulle membrane dei neuroni e delle cellule epiteliali, dove agiscono da recettori per neurotrasmettitori, ormoni e tossine batteriche (es. tossina colerica): partecipano attivamente a comunicazione e riconoscimento cellulare. Sono glicosfingolipidi acidi (carichi negativamente) per la presenza di acido sialico (acido N-acetilneuramminico); ne sono esempi GM1, GM2, GM3.",
+      "pagine": [
+        592,
+        594
+      ]
+    },
+    {
+      "id": "mem-010",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa sono i solfatidi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fosfolipidi con un gruppo tiolico",
+          "spiegazione": "Errata: contengono un estere solforico sullo zucchero."
+        },
+        {
+          "id": "B",
+          "testo": "Gangliosidi con acido sialico solforato",
+          "spiegazione": "Errata: derivano dai galattocerebrosidi."
+        },
+        {
+          "id": "C",
+          "testo": "Steroidi solforati",
+          "spiegazione": "Errata: sono glicosfingolipidi."
+        },
+        {
+          "id": "D",
+          "testo": "Esteri del colesterolo con acido solforico",
+          "spiegazione": "Errata: non è la definizione."
+        },
+        {
+          "id": "E",
+          "testo": "Galattocerebrosidi in cui l'–OH in C3 (più raramente C6) del galattosio è esterificato con acido solforico; abbondano nella sostanza bianca cerebrale",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nel galattocerebroside il galattosio è unito alla ceramide con legame β-glicosidico. Il gruppo –OH in C3 (più raramente in C6) del galattosio può essere esterificato con acido solforico: si ottengono i cerebrosidi solfati o solfatidi, abbondanti nella sostanza bianca cerebrale.",
+      "pagine": [
+        593
+      ]
+    },
+    {
+      "id": "mem-011",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Come si spiega a livello molecolare la differenza tra gruppi sanguigni A, B e 0?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono determinati da diversi fosfolipidi di membrana",
+          "spiegazione": "Errata: sono glicosfingolipidi."
+        },
+        {
+          "id": "B",
+          "testo": "Il gruppo 0 ha un enzima che rimuove gli zuccheri",
+          "spiegazione": "Errata: nel gruppo 0 manca l'enzima che aggiunge lo zucchero terminale."
+        },
+        {
+          "id": "C",
+          "testo": "L'antigene A contiene acido sialico",
+          "spiegazione": "Errata: contiene N-acetilgalattosammina terminale."
+        },
+        {
+          "id": "D",
+          "testo": "L'antigene H (globoside) è la base; l'enzima A aggiunge N-acetilgalattosammina (antigene A), l'enzima B aggiunge galattosio (antigene B); nel gruppo 0 nessun enzima modifica l'antigene H",
+          "spiegazione": "Corretta: è lo schema delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Sono determinati dalla quantità di colesterolo",
+          "spiegazione": "Errata: dipendono dagli zuccheri terminali."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "I determinanti antigenici del sistema AB0 sono glicosfingolipidi. L'antigene H, presente sugli eritrociti e altre cellule, è un globoside (globo-H), con fucosio. Il gene A codifica una N-acetilgalattosamminil transferasi che aggiunge N-acetilgalattosammina (antigene A); il gene B una galattosil transferasi che aggiunge galattosio (antigene B); il gene 0 non produce un enzima attivo e resta l'antigene H.",
+      "pagine": [
+        595,
+        596
+      ]
+    },
+    {
+      "id": "mem-012",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Come genera la fosfolipasi C due secondi messaggeri a partire da un fosfolipide di membrana?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Idrolizzando la fosfatidilcolina in colina e acido fosfatidico",
+          "spiegazione": "Errata: è l'azione della PLD."
+        },
+        {
+          "id": "B",
+          "testo": "Idrolizzando l'acido grasso in C2",
+          "spiegazione": "Errata: è l'azione della PLA2."
+        },
+        {
+          "id": "C",
+          "testo": "Producendo cAMP",
+          "spiegazione": "Errata: il cAMP è prodotto dall'adenilato ciclasi."
+        },
+        {
+          "id": "D",
+          "testo": "Idrolizzando il fosfatidilinositolo 4,5-bisfosfato (PIP₂) in inositolo trisfosfato (IP₃) e diacilglicerolo (DAG), che attiva la proteina chinasi C",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Idrolizzando la sfingomielina in ceramide",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Quando il fosfatidilinositolo (PI) viene fosforilato a PIP₂, può essere attaccato dalla fosfolipasi C (PLC), che libera i secondi messaggeri IP₃ e DAG. Schema: ormone (primo messaggero) → recettore → enzima effettore → secondo messaggero. Il DAG attiva la proteina chinasi C (come il cAMP attiva la PKA e il cGMP la PKG). Anche l'acido fosfatidico può fungere da secondo messaggero.",
+      "pagine": [
+        597,
+        598
+      ]
+    },
+    {
+      "id": "mem-013",
+      "argomento": "membrane",
+      "sottoargomento": "Fosfolipidi, sfingolipidi e glicolipidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Riguardo al ricambio dei fosfolipidi di membrana, quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "I fosfolipidi di membrana non vengono mai rinnovati",
+          "spiegazione": "Errata: sono soggetti a continuo ricambio."
+        },
+        {
+          "id": "B",
+          "testo": "Sono soggetti a continuo ricambio: la sintesi controbilancia la demolizione, che avviene nei lisosomi ad opera di fosfolipasi molto specifiche",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Vengono degradati nel nucleo",
+          "spiegazione": "Errata: la degradazione avviene nei lisosomi."
+        },
+        {
+          "id": "D",
+          "testo": "Vengono degradati solo dalla lipasi pancreatica",
+          "spiegazione": "Errata: la lipasi pancreatica agisce nell'intestino."
+        },
+        {
+          "id": "E",
+          "testo": "La degradazione è sempre più veloce della sintesi",
+          "spiegazione": "Errata: normalmente le due velocità si bilanciano."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I fosfolipidi di membrana sono soggetti a un continuo ricambio metabolico: la velocità di sintesi normalmente controbilancia quella di demolizione. La degradazione avviene nei lisosomi ad opera di fosfolipasi estremamente specifiche. Altre fosfolipasi agiscono su specifici fosfolipidi (es. PIP₂) per liberare secondi messaggeri nella segnalazione ormonale.",
+      "pagine": [
+        597
+      ]
+    },
+    {
+      "id": "mem-014",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come si comportano spontaneamente i fosfolipidi in ambiente acquoso?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si sciolgono completamente come monomeri",
+          "spiegazione": "Errata: si aggregano."
+        },
+        {
+          "id": "B",
+          "testo": "Formano strutture (micelle, liposomi, doppi strati) che espongono all'acqua le teste idrofile e nascondono le code idrofobiche",
+          "spiegazione": "Corretta: è il comportamento descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Espongono le code idrofobiche all'acqua",
+          "spiegazione": "Errata: le nascondono."
+        },
+        {
+          "id": "D",
+          "testo": "Formano polimeri covalenti",
+          "spiegazione": "Errata: le interazioni sono non covalenti."
+        },
+        {
+          "id": "E",
+          "testo": "Precipitano come cristalli",
+          "spiegazione": "Errata: formano aggregati organizzati."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "In ambiente acquoso i fosfolipidi (anfipatici) tendono a organizzarsi spontaneamente in strutture sferiche o piane che espongono all'acqua le teste idrofile e nascondono le code idrofobiche: micelle (sfere), liposomi (vescicole sferiche con doppio strato) e doppi strati; all'interfaccia aria-acqua formano un monostrato.",
+      "pagine": [
+        599
+      ]
+    },
+    {
+      "id": "mem-015",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale proprietà NON è comune a tutte le membrane biologiche secondo il modello a mosaico fluido?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Lipidi e proteine uniti da legami covalenti",
+          "spiegazione": "Corretta come risposta: lipidi e proteine sono tenuti insieme da legami non covalenti."
+        },
+        {
+          "id": "B",
+          "testo": "Doppio strato di fosfolipidi anfipatici",
+          "spiegazione": "Errata come risposta: è una proprietà comune."
+        },
+        {
+          "id": "C",
+          "testo": "Presenza di proteine intrinseche ed estrinseche",
+          "spiegazione": "Errata come risposta: è una proprietà comune."
+        },
+        {
+          "id": "D",
+          "testo": "Asimmetria tra lato esterno e interno",
+          "spiegazione": "Errata come risposta: è una proprietà comune."
+        },
+        {
+          "id": "E",
+          "testo": "Permeabilità selettiva",
+          "spiegazione": "Errata come risposta: è una proprietà comune."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Modello a mosaico fluido (Singer e Nicolson, 1972): la membrana è una barriera dinamica e fluida, un'impalcatura su cui si muovono i tasselli di un mosaico. Proprietà comuni: doppio strato di fosfolipidi anfipatici, proteine intrinseche ed estrinseche, fluidità e dinamicità, permeabilità selettiva, asimmetria (lato esterno ≠ interno). Proteine e lipidi sono tenuti insieme da legami non covalenti.",
+      "pagine": [
+        602
+      ]
+    },
+    {
+      "id": "mem-016",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché il movimento trasversale (flip-flop) dei fosfolipidi da un foglietto all'altro è raro, e quale conseguenza ha?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché i fosfolipidi sono legati covalentemente alle proteine",
+          "spiegazione": "Errata: i legami sono non covalenti."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la diffusione laterale è impossibile",
+          "spiegazione": "Errata: la diffusione laterale è rapida."
+        },
+        {
+          "id": "C",
+          "testo": "Perché le flippasi lo impediscono",
+          "spiegazione": "Errata: le flippasi lo catalizzano."
+        },
+        {
+          "id": "D",
+          "testo": "Il flip-flop è frequente e rende le membrane simmetriche",
+          "spiegazione": "Errata: è raro e le membrane sono asimmetriche."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la testa polare dovrebbe attraversare il core idrofobico del doppio strato (energeticamente dispendioso); ciò contribuisce all'asimmetria delle membrane, mantenuta anche da flippasi (ATPasi)",
+          "spiegazione": "Corretta: è la spiegazione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Le membrane hanno struttura liquido-cristallina: i lipidi mantengono una disposizione ordinata ma si muovono rapidamente per diffusione laterale. Il salto da uno strato all'altro (flip-flop) è raro ed energeticamente dispendioso per l'anfipaticità dei fosfolipidi, e contribuisce all'asimmetria delle membrane. Le flippasi, enzimi transmembrana con attività ATPasica, spostano i fosfolipidi dal foglietto esterno a quello citosolico.",
+      "pagine": [
+        604
+      ]
+    },
+    {
+      "id": "mem-017",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Qual è l'effetto del colesterolo sulla fluidità della membrana al variare della temperatura?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Ad alte temperature riduce la fluidità, a basse temperature la aumenta impedendo la cristallizzazione: è un modulatore della fluidità",
+          "spiegazione": "Corretta: è l'effetto descritto nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Aumenta sempre la fluidità",
+          "spiegazione": "Errata: l'effetto dipende dalla temperatura."
+        },
+        {
+          "id": "C",
+          "testo": "Riduce sempre la fluidità",
+          "spiegazione": "Errata: alle basse temperature la aumenta."
+        },
+        {
+          "id": "D",
+          "testo": "Non ha effetti sulla fluidità",
+          "spiegazione": "Errata: la modula."
+        },
+        {
+          "id": "E",
+          "testo": "Aumenta la fluidità ad alte temperature",
+          "spiegazione": "Errata: ad alte temperature la riduce."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il colesterolo si intercala tra i fosfolipidi: il nucleo steroideo planare e rigido è a contatto con le catene alifatiche, l'–OH in C3 vicino alle teste polari. Effetti: stabilizza il doppio strato ottimizzando la funzione di barriera; modula la fluidità (colma gli spazi generati dalle catene insature): ad alte temperature (es. ambiente) riduce la fluidità, a basse temperature la aumenta impedendo la cristallizzazione; favorisce l'ancoraggio di molecole di superficie.",
+      "pagine": [
+        606,
+        607
+      ]
+    },
+    {
+      "id": "mem-018",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale dei seguenti fattori AUMENTA la fluidità del doppio strato lipidico?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Maggiore lunghezza delle catene aciliche",
+          "spiegazione": "Errata: catene più lunghe riducono la fluidità."
+        },
+        {
+          "id": "B",
+          "testo": "Minore temperatura",
+          "spiegazione": "Errata: temperature più basse riducono la fluidità."
+        },
+        {
+          "id": "C",
+          "testo": "Maggiore contenuto di proteine",
+          "spiegazione": "Errata: le proteine diminuiscono la fluidità."
+        },
+        {
+          "id": "D",
+          "testo": "Maggiore contenuto di colesterolo (a temperatura fisiologica)",
+          "spiegazione": "Errata: secondo lo schema, più colesterolo = minore fluidità."
+        },
+        {
+          "id": "E",
+          "testo": "Maggiore insaturazione degli acidi grassi",
+          "spiegazione": "Corretta: i doppi legami (nodi) aumentano la fluidità."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Schema dei fattori che influenzano la fluidità: temperatura (minore T = minore fluidità); lunghezza delle catene aciliche (maggiore lunghezza = minore fluidità; catene da 14 a 24 C, le più corte danno meno interazioni); insaturazione (più doppi legami = maggiore fluidità); colesterolo (più colesterolo = minore fluidità); proteine (diminuiscono la fluidità). Stretto impacchettamento = minore fluidità.",
+      "pagine": [
+        608,
+        610
+      ]
+    },
+    {
+      "id": "mem-019",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché è necessario che la membrana sia fluida?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Per renderla permeabile a tutte le molecole",
+          "spiegazione": "Errata: la permeabilità resta selettiva."
+        },
+        {
+          "id": "B",
+          "testo": "Per impedire il movimento delle proteine",
+          "spiegazione": "Errata: la fluidità lo permette."
+        },
+        {
+          "id": "C",
+          "testo": "Per sciogliere il citoscheletro",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Per permettere la rapida diffusione laterale di lipidi e proteine (interazioni, comunicazione), la loro distribuzione ad altre regioni della cellula e il rimodellamento della membrana (fusione e distacco)",
+          "spiegazione": "Corretta: sono le ragioni elencate nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Per eliminare l'asimmetria",
+          "spiegazione": "Errata: l'asimmetria è mantenuta."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La fluidità della membrana è fondamentale per la sua funzione: permette la rapida diffusione laterale di lipidi e proteine all'interno di un singolo strato, favorendo le interazioni (comunicazione cellulare); facilita la distribuzione di lipidi e proteine dal sito di inserimento ad altre regioni della cellula; permette il rimodellamento delle membrane (fusione e distacco).",
+      "pagine": [
+        609
+      ]
+    },
+    {
+      "id": "mem-020",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Nella membrana dell'eritrocita, come sono distribuiti i fosfolipidi tra i due foglietti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La fosfatidilserina è soprattutto nel foglietto esterno",
+          "spiegazione": "Errata: è confinata nel foglietto citosolico."
+        },
+        {
+          "id": "B",
+          "testo": "La distribuzione è perfettamente simmetrica",
+          "spiegazione": "Errata: la membrana è asimmetrica."
+        },
+        {
+          "id": "C",
+          "testo": "Sfingomielina e fosfatidilcolina prevalgono nel foglietto esterno; fosfatidilserina e fosfatidiletanolammina (e PIP₂) prevalgono nel foglietto citosolico",
+          "spiegazione": "Corretta: è la distribuzione asimmetrica mostrata nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "I glicolipidi sono sul lato citosolico",
+          "spiegazione": "Errata: sono sul lato esterno."
+        },
+        {
+          "id": "E",
+          "testo": "La sfingomielina è solo nel foglietto interno",
+          "spiegazione": "Errata: prevale nel foglietto esterno."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nel globulo rosso: sfingomielina, fosfatidilcolina e glicolipidi prevalgono nel foglietto esterno; fosfatidilserina (carica negativamente), fosfatidiletanolammina e fosfatidilinositolo/PIP₂ prevalgono nel foglietto citosolico. Il colesterolo è presente in entrambi. Poiché la fosfatidilserina è nel foglietto interno, esiste una differenza di carica significativa tra le due metà del doppio strato.",
+      "pagine": [
+        611,
+        612,
+        613
+      ]
+    },
+    {
+      "id": "mem-021",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Come viene sfruttata l'asimmetria della fosfatidilserina per riconoscere le cellule apoptotiche?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Nell'apoptosi la fosfatidilserina viene degradata",
+          "spiegazione": "Errata: viene traslocata all'esterno."
+        },
+        {
+          "id": "B",
+          "testo": "Le cellule vive espongono fosfatidilserina all'esterno",
+          "spiegazione": "Errata: nelle cellule vive è confinata all'interno."
+        },
+        {
+          "id": "C",
+          "testo": "La sfingomielina migra all'interno e attiva la PKC",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        },
+        {
+          "id": "D",
+          "testo": "Il colesterolo esce dalla membrana",
+          "spiegazione": "Errata: non è il segnale indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Nell'apoptosi la fosfatidilserina, normalmente confinata nel foglietto citosolico, viene rapidamente traslocata al foglietto esterno, e segnala ai macrofagi di fagocitare la cellula",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Gli animali sfruttano l'asimmetria dei fosfolipidi della membrana plasmatica per distinguere cellule vive e morte. Nell'apoptosi la fosfatidilserina, normalmente confinata nel monostrato citosolico, viene rapidamente traslocata al monostrato extracellulare: esposta sulla superficie, segnala alle cellule vicine (es. macrofagi) di fagocitare e digerire la cellula morta. Inoltre la PKC si lega alla faccia citosolica dove è concentrata la fosfatidilserina, che le serve per l'attività.",
+      "pagine": [
+        613
+      ]
+    },
+    {
+      "id": "mem-022",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Secondo la tabella delle slide sulla composizione lipidica delle membrane, quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La cardiolipina (DPG) è abbondante nella membrana mitocondriale interna (circa 18%) e assente in mielina, eritrocita ed epatocita",
+          "spiegazione": "Corretta: è il dato della tabella."
+        },
+        {
+          "id": "B",
+          "testo": "La membrana mitocondriale interna è ricca di colesterolo (circa 30%)",
+          "spiegazione": "Errata: ne contiene circa il 3%."
+        },
+        {
+          "id": "C",
+          "testo": "La mielina contiene soprattutto proteine (79%)",
+          "spiegazione": "Errata: contiene 79% di lipidi e 18% di proteine."
+        },
+        {
+          "id": "D",
+          "testo": "E. coli contiene molto colesterolo",
+          "spiegazione": "Errata: ne è privo."
+        },
+        {
+          "id": "E",
+          "testo": "I glicolipidi abbondano nella membrana mitocondriale interna",
+          "spiegazione": "Errata: sono assenti; abbondano nella mielina (12%)."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Composizione chimica (%): mielina 18 proteine / 79 lipidi / 3 carboidrati; eritrocita 49/43/8; epatocita 44/52/4; mitocondriale interna 76/24/0. Composizione lipidica: colesterolo 22% mielina, 24% eritrocita, 30% epatocita, 3% mitocondriale interna, 0 in E. coli; cardiolipina (DPG) 18% nella mitocondriale interna e 5% in E. coli, assente nelle altre; glicolipidi 12% nella mielina; PE 80% in E. coli.",
+      "pagine": [
+        614
+      ]
+    },
+    {
+      "id": "mem-023",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione distingue correttamente proteine di membrana intrinseche ed estrinseche?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Le estrinseche attraversano sempre il doppio strato",
+          "spiegazione": "Errata: si legano solo superficialmente."
+        },
+        {
+          "id": "B",
+          "testo": "Le intrinseche sono facilmente estraibili con soluzioni saline",
+          "spiegazione": "Errata: richiedono detergenti che disgregano il doppio strato."
+        },
+        {
+          "id": "C",
+          "testo": "I canali ionici sono proteine estrinseche",
+          "spiegazione": "Errata: sono intrinseche."
+        },
+        {
+          "id": "D",
+          "testo": "Le intrinseche sono immerse nel doppio strato (anche transmembrana) e si estraggono solo con detergenti; le estrinseche sono legate superficialmente e si rimuovono con trattamenti blandi",
+          "spiegazione": "Corretta: è la distinzione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Le estrinseche sono solo sul lato esterno",
+          "spiegazione": "Errata: possono essere su entrambi i lati."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Proteine intrinseche o integrali: immerse nel doppio strato con regioni idrofobiche, attraversano parzialmente o totalmente la membrana (transmembrana, una o più volte); si estraggono solo con trattamenti che disgregano il doppio strato (detergenti): trasportatori, recettori, canali ionici. Proteine estrinseche o periferiche: legate superficialmente su entrambi i lati senza attraversare la membrana; si rimuovono con trattamenti blandi: proteine di supporto strutturale (citoscheletro), di segnalazione ed enzimi.",
+      "pagine": [
+        616,
+        617
+      ]
+    },
+    {
+      "id": "mem-024",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale percentuale delle proteine espresse nelle cellule animali è costituita da proteine di membrana, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 3%",
+          "spiegazione": "Errata: la quota è molto più alta."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 60%",
+          "spiegazione": "Errata: 60% è la quota proteica della membrana (vs 40% fosfolipidi), non delle proteine cellulari."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 30%",
+          "spiegazione": "Corretta: è il valore indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 90%",
+          "spiegazione": "Errata: non è il valore indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 10%",
+          "spiegazione": "Errata: non è il valore indicato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La membrana plasmatica per funzionare richiede un numero molto elevato di proteine diverse: circa il 30% delle proteine espresse nelle cellule animali sono proteine di membrana (trasportatori e canali ionici, ancoraggio intra- ed extracellulare, enzimi, recettori). Funzioni: ancoraggio cellulare, trasporto attivo e passivo, attività enzimatica, ricezione e trasduzione di segnali, riconoscimento cellulare, giunzioni cellulari.",
+      "pagine": [
+        583,
+        618,
+        619,
+        620
+      ]
+    },
+    {
+      "id": "mem-025",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui carboidrati di membrana è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si trovano sulla faccia citosolica",
+          "spiegazione": "Errata: si trovano sulla superficie esterna."
+        },
+        {
+          "id": "B",
+          "testo": "Sono liberi nel doppio strato",
+          "spiegazione": "Errata: sono legati covalentemente."
+        },
+        {
+          "id": "C",
+          "testo": "Sono legati covalentemente a lipidi (glicolipidi) o proteine (glicoproteine) sulla superficie esterna e formano il glicocalice, una sorta di «codice a barre» per il riconoscimento cellulare",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Non partecipano al riconoscimento self/non-self",
+          "spiegazione": "Errata: vi partecipano."
+        },
+        {
+          "id": "E",
+          "testo": "Sono solo monosaccaridi",
+          "spiegazione": "Errata: possono essere catene lineari o ramificate."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Catene più o meno lunghe, lineari o ramificate, di carboidrati si trovano sulla superficie esterna delle membrane, legate covalentemente a lipidi (glicolipidi) o proteine (glicoproteine). Costituiscono un «codice a barre» (documento d'identità) delle cellule: il glicocalice serve al riconoscimento tra cellule dei tessuti, alla distinzione self/non-self del sistema immunitario e ai gruppi sanguigni AB0.",
+      "pagine": [
+        621
+      ]
+    },
+    {
+      "id": "mem-026",
+      "argomento": "membrane",
+      "sottoargomento": "Struttura e fluidità delle membrane",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle funzioni delle membrane biologiche è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Definiscono i confini della cellula, regolano il traffico di molecole, compartimentano lo spazio interno negli eucarioti, sono resistenti, fluide e autosigillanti e hanno un ruolo nella conservazione dell'energia",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Sono barriere passive e impermeabili",
+          "spiegazione": "Errata: sono sedi di processi di trasporto a permeabilità selettiva."
+        },
+        {
+          "id": "C",
+          "testo": "Esistono solo come membrana plasmatica",
+          "spiegazione": "Errata: esistono anche membrane di nucleo, Golgi, RE, mitocondri, lisosomi."
+        },
+        {
+          "id": "D",
+          "testo": "Sono rigide e non autosigillanti",
+          "spiegazione": "Errata: sono flessibili e autosigillanti."
+        },
+        {
+          "id": "E",
+          "testo": "Non contengono proteine",
+          "spiegazione": "Errata: le proteine sono circa il 60%."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le membrane plasmatiche definiscono i confini esterni delle cellule e regolano il traffico di molecole in entrata e in uscita («mura e porte»). Negli eucarioti le membrane interne (nucleo, Golgi, RE, mitocondri, lisosomi) dividono lo spazio in compartimenti. Hanno un ruolo determinante nella conservazione dell'energia, sono resistenti, flessibili e autosigillanti, e non sono barriere passive ma sedi di trasporto a permeabilità selettiva.",
+      "pagine": [
+        601
+      ]
+    }
+  ]
+}
