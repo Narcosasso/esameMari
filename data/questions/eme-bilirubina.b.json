@@ -1,0 +1,1191 @@
+{
+  "argomento": "eme-bilirubina",
+  "titolo": "Eme: sintesi, catabolismo e bilirubina (secondo blocco)",
+  "domande": [
+    {
+      "id": "eme-031",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale associazione tetrapirrolo – ione metallico è CORRETTA secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Clorofille – Fe²⁺",
+          "spiegazione": "Errata: le clorofille legano Mg²⁺."
+        },
+        {
+          "id": "B",
+          "testo": "Vitamina B12 – Mg²⁺",
+          "spiegazione": "Errata: la B12 lega Co²⁺."
+        },
+        {
+          "id": "C",
+          "testo": "Bilirubina – Fe²⁺",
+          "spiegazione": "Errata: la bilirubina è un bilano lineare e non lega metalli."
+        },
+        {
+          "id": "D",
+          "testo": "Ficobiline – Co²⁺",
+          "spiegazione": "Errata: sono pigmenti accessori, non indicati con Co²⁺."
+        },
+        {
+          "id": "E",
+          "testo": "Clorofille – Mg²⁺; vitamina B12 – Co²⁺; emoproteine – Fe²⁺",
+          "spiegazione": "Corretta: sono le associazioni indicate."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "I tetrapirroli entrano nella costituzione di: emoproteine e catalasi (Fe²⁺), citocromi (Fe²⁺ o Cu²⁺), clorofille (Mg²⁺), vitamina B12 o cobalamina (Co²⁺); pigmenti accessori di alghe e cianobatteri (ficobiline: ficoeritrina, ficocianina); bilirubina e biliverdina, prodotti di degradazione dell'eme, tetrapirroli lineari (bilani) che non legano metalli.",
+      "pagine": [
+        717
+      ]
+    },
+    {
+      "id": "eme-032",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "La sintesi dell'eme è paragonata nelle slide al ciclo dell'urea e alla gluconeogenesi epatica. Quale caratteristica le accomuna?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono tutte vie cataboliche",
+          "spiegazione": "Errata: sono vie anaboliche."
+        },
+        {
+          "id": "B",
+          "testo": "Avvengono tutte nel nucleo",
+          "spiegazione": "Errata: non coinvolgono il nucleo."
+        },
+        {
+          "id": "C",
+          "testo": "Producono tutte ATP",
+          "spiegazione": "Errata: non è la caratteristica indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Sono vie con reazioni distribuite tra mitocondrio e citoplasma",
+          "spiegazione": "Corretta: è il paragone fatto nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Usano tutte il glucosio come unico substrato",
+          "spiegazione": "Errata: la sintesi dell'eme parte da succinil-CoA e glicina."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La sintesi dell'eme è una via anabolica con reazioni a cavallo tra mitocondrio e citoplasma, come il ciclo dell'urea o la gluconeogenesi epatica. L'ALA si forma nel mitocondrio, viene esportato nel citosol per le tappe intermedie, e il coproporfirinogeno III rientra nel mitocondrio per le ultime tappe.",
+      "pagine": [
+        718
+      ]
+    },
+    {
+      "id": "eme-033",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Quante molecole di glicina e di succinil-CoA servono per sintetizzare una molecola di eme, sapendo che l'ALA sintasi usa 1 glicina + 1 succinil-CoA per ALA, servono 2 ALA per un porfobilinogeno e 4 porfobilinogeni per l'anello?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "4 glicine e 4 succinil-CoA",
+          "spiegazione": "Errata: servono 8 ALA, non 4."
+        },
+        {
+          "id": "B",
+          "testo": "2 glicine e 2 succinil-CoA",
+          "spiegazione": "Errata: corrisponde a un solo PBG."
+        },
+        {
+          "id": "C",
+          "testo": "16 glicine e 8 succinil-CoA",
+          "spiegazione": "Errata: il rapporto glicina:succinil-CoA è 1:1."
+        },
+        {
+          "id": "D",
+          "testo": "8 glicine e nessun succinil-CoA",
+          "spiegazione": "Errata: ogni ALA richiede un succinil-CoA."
+        },
+        {
+          "id": "E",
+          "testo": "8 glicine e 8 succinil-CoA",
+          "spiegazione": "Corretta: 4 PBG × 2 ALA = 8 ALA, ciascuno da 1 glicina + 1 succinil-CoA."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "ALA sintasi: succinil-CoA + glicina → ALA + CoA + CO₂. ALA deidratasi: 2 ALA → PBG. PBG deaminasi: 4 PBG → idrossimetilbilano (tetrapirrolo). Quindi 4 PBG × 2 = 8 ALA, ognuno da 1 glicina e 1 succinil-CoA: 8 glicine e 8 succinil-CoA. Coerentemente, tutti gli N dell'eme (4) derivano dalla glicina.",
+      "pagine": [
+        718,
+        720,
+        721,
+        722
+      ]
+    },
+    {
+      "id": "eme-034",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Nella condensazione di 4 molecole di porfobilinogeno a idrossimetilbilano, quante molecole di NH₃ vengono eliminate secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "4, perché vengono eliminati tutti e 4 i gruppi amminici, compreso quello del pirrolo terminale",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "3, una per ogni unione tra pirroli",
+          "spiegazione": "Errata: va considerato anche il gruppo amminico del pirrolo terminale."
+        },
+        {
+          "id": "C",
+          "testo": "8",
+          "spiegazione": "Errata: ogni PBG ha un solo gruppo amminico."
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna",
+          "spiegazione": "Errata: la reazione è una deaminazione."
+        },
+        {
+          "id": "E",
+          "testo": "2",
+          "spiegazione": "Errata: non è il numero indicato."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La porfobilinogeno deaminasi condensa 4 molecole di PBG testa-coda: ogni volta che due unità pirroliche si uniscono viene eliminata una molecola di NH₃ e si forma un ponte metilenico. L'eliminazione di tutti e 4 i gruppi amminici, compreso quello del pirrolo terminale, porta all'idrossimetilbilano: in totale 4 NH₃.",
+      "pagine": [
+        722
+      ]
+    },
+    {
+      "id": "eme-035",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Che differenza c'è tra i ponti che uniscono i pirroli nell'uroporfirinogeno e quelli nella protoporfirina IX?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono uguali in tutti gli intermedi",
+          "spiegazione": "Errata: cambiano con l'ossidazione finale."
+        },
+        {
+          "id": "B",
+          "testo": "I ponti metinici si formano già nella PBG deaminasi",
+          "spiegazione": "Errata: la PBG deaminasi forma ponti metilenici."
+        },
+        {
+          "id": "C",
+          "testo": "La protoporfirina ha ponti disolfuro",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Negli intermedi «-ogeni» i ponti sono metilenici (–CH₂–); la protoporfirinogeno ossidasi rimuove idrogeni formando ponti metinici (–CH=) e un sistema stabilizzato per risonanza",
+          "spiegazione": "Corretta: è la trasformazione descritta nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "L'uroporfirinogeno ha ponti metinici",
+          "spiegazione": "Errata: ha ponti metilenici."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La PBG deaminasi forma ponti metilenici (–CH₂–) tra i pirroli. La protoporfirinogeno IX ossidasi rimuove 4 idrogeni periferici (da cui si formano i ponti metinici, –CH=) e 2 idrogeni interni: la protoporfirina IX è stabilizzata per risonanza. Nell'eme, la protoporfirina presenta 4 anelli pirrolici uniti da ponti metinici.",
+      "pagine": [
+        669,
+        722,
+        727
+      ]
+    },
+    {
+      "id": "eme-036",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché la ferrochelatasi richiede glutatione ridotto (GSH)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Per ossidare il ferro a Fe³⁺",
+          "spiegazione": "Errata: lo mantiene ridotto."
+        },
+        {
+          "id": "B",
+          "testo": "Per decarbossilare la protoporfirina",
+          "spiegazione": "Errata: non è il suo ruolo."
+        },
+        {
+          "id": "C",
+          "testo": "Per mantenere il ferro nello stato ferroso (Fe²⁺) impedendone l'ossidazione e per favorire il corretto ripiegamento dell'enzima tramite glutationilazione reversibile delle cisteine",
+          "spiegazione": "Corretta: sono i due ruoli indicati nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Come donatore di glicina",
+          "spiegazione": "Errata: non è il ruolo indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Per trasportare l'eme fuori dal mitocondrio",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La ferrochelatasi, nella membrana mitocondriale interna, inserisce Fe²⁺ nella protoporfirina IX. Richiede un agente riducente come il GSH, che funge da cofattore: 1) mantiene il ferro nello stato ferroso (Fe²⁺), impedendone l'ossidazione a Fe³⁺; 2) favorisce il corretto ripiegamento dell'enzima, modulando in modo reversibile lo stato redox delle sue cisteine (glutationilazione).",
+      "pagine": [
+        728
+      ]
+    },
+    {
+      "id": "eme-037",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Regolazione della sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale forma dell'eme agisce come inibitore allosterico dell'ALA sintasi nel fegato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La protoporfirina IX senza ferro",
+          "spiegazione": "Errata: non è indicata."
+        },
+        {
+          "id": "B",
+          "testo": "L'eme ossidato (emina, Fe³⁺)",
+          "spiegazione": "Corretta: è la forma indicata nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "La bilirubina",
+          "spiegazione": "Errata: non è indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Il porfobilinogeno",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "L'uroporfirinogeno I",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'ALA sintasi è il regolatore dell'intero processo (tappa limitante). L'eme ossidato (emina, Fe³⁺) è un inibitore allosterico dell'ALA sintasi (inibizione a feedback). Inoltre l'eme blocca il trasporto dell'ALA sintasi dal citoplasma al mitocondrio e riduce l'emivita del suo mRNA.",
+      "pagine": [
+        731
+      ]
+    },
+    {
+      "id": "eme-038",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Regolazione della sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché il blocco del trasporto dell'ALA sintasi dal citoplasma al mitocondrio è un meccanismo efficace di inibizione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'ALA sintasi lavora nel citosol",
+          "spiegazione": "Errata: è un enzima mitocondriale."
+        },
+        {
+          "id": "B",
+          "testo": "Perché nel citoplasma l'ALA sintasi produce bilirubina",
+          "spiegazione": "Errata: non è corretto."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il succinil-CoA è citosolico",
+          "spiegazione": "Errata: la reazione è mitocondriale."
+        },
+        {
+          "id": "D",
+          "testo": "Non è un meccanismo di regolazione",
+          "spiegazione": "Errata: è uno dei tre meccanismi indicati."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'ALA sintasi è sintetizzata nel citoplasma ma catalizza la reazione nel mitocondrio, dove si trova il succinil-CoA: se non entra nel mitocondrio non può formare ALA",
+          "spiegazione": "Corretta: l'enzima è mitocondriale e il suo import è un punto di controllo."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'ALA sintasi è un enzima mitocondriale: condensa succinil-CoA e glicina nel mitocondrio. Come proteina codificata nel nucleo, viene sintetizzata nel citoplasma e importata nel mitocondrio. L'eme blocca questo trasporto: l'enzima resta nel citoplasma, dove non può catalizzare la reazione. È uno dei tre meccanismi di regolazione, insieme all'inibizione allosterica (emina) e alla riduzione dell'emivita dell'mRNA.",
+      "pagine": [
+        720,
+        731
+      ]
+    },
+    {
+      "id": "eme-039",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Regolazione della sintesi dell'eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "In quali cellule eritroidi è attiva la sintesi dell'eme?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Soprattutto negli eritrociti maturi",
+          "spiegazione": "Errata: negli eritrociti maturi è assente."
+        },
+        {
+          "id": "B",
+          "testo": "Nelle piastrine",
+          "spiegazione": "Errata: non sono indicate."
+        },
+        {
+          "id": "C",
+          "testo": "Negli eritroblasti e in parte nei reticolociti; è assente negli eritrociti maturi",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Nei linfociti",
+          "spiegazione": "Errata: non sono cellule eritroidi."
+        },
+        {
+          "id": "E",
+          "testo": "Nei macrofagi del sistema reticolo-endoteliale",
+          "spiegazione": "Errata: questi degradano l'eme."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La sintesi dell'eme è attiva solo nelle cellule eritroidi non ancora differenziate: negli eritroblasti (nucleati) e in parte nei reticolociti (eritrociti giovani), mentre è del tutto assente negli eritrociti maturi, trascrizionalmente inattivi e privi di mitocondri. Fa parte dell'eritropoiesi.",
+      "pagine": [
+        676,
+        732
+      ]
+    },
+    {
+      "id": "eme-040",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Regolazione della sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale differenza principale distingue la regolazione della sintesi dell'eme nel fegato da quella nelle cellule eritroidi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Nel fegato non c'è regolazione",
+          "spiegazione": "Errata: l'ALA sintasi è regolata dall'eme."
+        },
+        {
+          "id": "B",
+          "testo": "Nelle cellule eritroidi l'eme serve al citocromo P450",
+          "spiegazione": "Errata: serve all'emoglobina."
+        },
+        {
+          "id": "C",
+          "testo": "Nel fegato l'eme regola l'ALA sintasi a feedback (per il P450); nelle cellule eritroidi la sintesi è coordinata con quella delle globine e regolata dal ferro (traduzione dell'ALA sintasi, attività della ferrochelatasi)",
+          "spiegazione": "Corretta: è il confronto tra le due slide di regolazione."
+        },
+        {
+          "id": "D",
+          "testo": "Nel fegato il ferro regola la sintesi delle globine",
+          "spiegazione": "Errata: le globine sono sintetizzate nelle cellule eritroidi."
+        },
+        {
+          "id": "E",
+          "testo": "Le due regolazioni sono identiche",
+          "spiegazione": "Errata: le slide le descrivono separatamente."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nel fegato l'eme è gruppo prostetico del citocromo P450 e la sintesi è regolata dall'eme sull'ALA sintasi (feedback allosterico dell'emina, blocco del trasporto mitocondriale, riduzione dell'emivita dell'mRNA). Nelle cellule eritroidi l'eme è gruppo prostetico dell'emoglobina: la sua sintesi regola quella delle globine, e il ferro (portato dalla transferrina) controlla la traduzione dell'ALA sintasi e l'attività della ferrochelatasi, per evitare l'accumulo tossico di intermedi.",
+      "pagine": [
+        731,
+        732
+      ]
+    },
+    {
+      "id": "eme-041",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Il catabolismo dell'eme produce monossido di carbonio. Quale collegamento si può fare con il legame del CO all'emoglobina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il CO prodotto viene usato per sintetizzare nuovo eme",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "B",
+          "testo": "Il CO non lega l'emoglobina",
+          "spiegazione": "Errata: la lega con alta affinità."
+        },
+        {
+          "id": "C",
+          "testo": "Il CO viene prodotto dalla biliverdina reduttasi",
+          "spiegazione": "Errata: è prodotto dall'eme ossigenasi."
+        },
+        {
+          "id": "D",
+          "testo": "L'eme ossigenasi libera CO endogeno; il CO lega l'eme con affinità molto maggiore dell'O₂ (circa 200 volte nella globina), per cui un eccesso di CO riduce il trasporto e la cessione di O₂",
+          "spiegazione": "Corretta: collega la reazione dell'eme ossigenasi alla tossicità del CO."
+        },
+        {
+          "id": "E",
+          "testo": "Il CO ossida il ferro a Fe³⁺",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "L'eme ossigenasi apre l'anello dell'eme liberando biliverdina, Fe²⁺, H₂O e CO. Il CO lega il ferro dell'eme con un'affinità intrinseca 20000 volte quella dell'O₂, ridotta a circa 200 volte nella globina dall'His distale; il CO legato a una subunità aumenta inoltre l'affinità delle altre per l'O₂, riducendone la cessione ai tessuti.",
+      "pagine": [
+        672,
+        735
+      ]
+    },
+    {
+      "id": "eme-042",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale destino ha il ferro liberato dal catabolismo dell'eme?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Viene eliminato con la bile",
+          "spiegazione": "Errata: viene riciclato."
+        },
+        {
+          "id": "B",
+          "testo": "Resta legato alla bilirubina",
+          "spiegazione": "Errata: la bilirubina non lega metalli."
+        },
+        {
+          "id": "C",
+          "testo": "Viene riciclato legandosi alla transferrina",
+          "spiegazione": "Corretta: è il destino indicato nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Viene escreto con le urine",
+          "spiegazione": "Errata: viene riciclato."
+        },
+        {
+          "id": "E",
+          "testo": "Viene ossidato e accumulato nella cute",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nell'eritrocateresi, dal gruppo eme viene rimosso l'atomo di ferro, che viene riciclato legandosi alla transferrina; l'eme ossigenasi rilascia Fe²⁺. La transferrina porta il ferro alle cellule eritroidi, dove regola la sintesi dell'eme. L'anello porfirinico invece non è riciclabile e viene smaltito come bilirubina.",
+      "pagine": [
+        732,
+        734,
+        735
+      ]
+    },
+    {
+      "id": "eme-043",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Secondo le slide, la bilirubina coniugata è per il 30% monoglucuronide e per il 70% diglucuronide. Su 100 molecole di bilirubina coniugata, quante molecole di acido glucuronico sono state trasferite?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "100",
+          "spiegazione": "Errata: le diglucuronidi ne contengono due."
+        },
+        {
+          "id": "B",
+          "testo": "200",
+          "spiegazione": "Errata: le monoglucuronidi ne contengono una."
+        },
+        {
+          "id": "C",
+          "testo": "130",
+          "spiegazione": "Errata: le percentuali sono state invertite."
+        },
+        {
+          "id": "D",
+          "testo": "70",
+          "spiegazione": "Errata: conta solo le diglucuronidi come una ciascuna."
+        },
+        {
+          "id": "E",
+          "testo": "170",
+          "spiegazione": "Corretta: 30 × 1 + 70 × 2 = 170."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Negli epatociti la bilirubina indiretta è coniugata con una o due molecole di acido glucuronico dall'UGT1A1, formando monoglucuronide (30%) o diglucuronide (70%). Su 100 molecole: 30 × 1 + 70 × 2 = 30 + 140 = 170 molecole di acido glucuronico trasferite.",
+      "pagine": [
+        738,
+        739
+      ]
+    },
+    {
+      "id": "eme-044",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Un deficit dell'enzima bilirubina UDP-glucuronosiltransferasi (UGT1A1) quale forma di bilirubina farebbe aumentare nel sangue?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La bilirubina indiretta (non coniugata), perché non viene convertita in diretta",
+          "spiegazione": "Corretta: l'UGT1A1 trasforma l'indiretta in diretta."
+        },
+        {
+          "id": "B",
+          "testo": "La bilirubina diretta",
+          "spiegazione": "Errata: la diretta si forma proprio grazie all'UGT1A1."
+        },
+        {
+          "id": "C",
+          "testo": "La stercobilina",
+          "spiegazione": "Errata: è un pigmento fecale."
+        },
+        {
+          "id": "D",
+          "testo": "L'urobilina",
+          "spiegazione": "Errata: deriva dall'urobilinogeno."
+        },
+        {
+          "id": "E",
+          "testo": "La biliverdina",
+          "spiegazione": "Errata: è a monte e viene ridotta a bilirubina."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "L'UGT1A1, nei microsomi epatici, trasferisce una o due molecole di acido glucuronico alla bilirubina indiretta, convertendola in bilirubina diretta (idrosolubile). Un suo deficit impedisce la coniugazione: la bilirubina indiretta, legata all'albumina, si accumula nel sangue. Anche nell'ittero epatocellulare l'aumento dell'indiretta è attribuito a un difetto di glucuronazione.",
+      "pagine": [
+        739,
+        744
+      ]
+    },
+    {
+      "id": "eme-045",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali pigmenti conferiscono il colore alle feci e alle urine?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Feci: urobilina; urine: stercobilina",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "B",
+          "testo": "Feci: stercobilina (marrone); urine: urobilina (giallo)",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Feci: biliverdina; urine: bilirubina indiretta",
+          "spiegazione": "Errata: non sono i pigmenti indicati."
+        },
+        {
+          "id": "D",
+          "testo": "Feci: emoglobina; urine: mioglobina",
+          "spiegazione": "Errata: non sono i pigmenti indicati."
+        },
+        {
+          "id": "E",
+          "testo": "Feci: bilirubina diretta; urine: bilirubina diretta",
+          "spiegazione": "Errata: in condizioni fisiologiche nelle urine non c'è bilirubina."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'urobilinogeno intestinale (80%) è trasformato in stercobilinogeno e ossidato a stercobilina: stercobilina e una piccola quota di bilirubina conferiscono alle feci il tipico colore marrone. Una piccola parte di urobilinogeno riassorbito è filtrata dal rene, ossidata a urobilina ed escreta con le urine, cui conferisce il colore giallo.",
+      "pagine": [
+        740
+      ]
+    },
+    {
+      "id": "eme-046",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché una terapia antibiotica ad ampio spettro prolungata potrebbe ridurre la stercobilina fecale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché gli antibiotici inibiscono l'eme ossigenasi",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la deconiugazione (β-glucuronidasi) e la riduzione della bilirubina a urobilinogeno e stercobilinogeno sono operate dalla flora batterica intestinale",
+          "spiegazione": "Corretta: le trasformazioni intestinali dipendono dalla flora."
+        },
+        {
+          "id": "C",
+          "testo": "Perché gli antibiotici bloccano l'UGT1A1",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la stercobilina è prodotta dal fegato",
+          "spiegazione": "Errata: deriva dalla flora intestinale."
+        },
+        {
+          "id": "E",
+          "testo": "Perché gli antibiotici aumentano l'emolisi",
+          "spiegazione": "Errata: non è il meccanismo."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nello schema delle slide la bilirubina coniugata è deconiugata dalla β-glucuronidasi della flora batterica, poi ridotta dalla flora (riduzione dei gruppi vinilici) a urobilinogeno e stercobilinogeno; lo stercobilinogeno si ossida a stercobilina. Le feci contengono piccole quantità di stercobilinogeno non convertito dalla flora. Riducendo la flora, si riducono queste trasformazioni.",
+      "pagine": [
+        740,
+        742,
+        743
+      ]
+    },
+    {
+      "id": "eme-047",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Itteri",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché nell'ittero emolitico l'urobilinogeno urinario aumenta?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché la bilirubina indiretta viene filtrata dal rene",
+          "spiegazione": "Errata: è legata all'albumina e non filtra."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la bile non arriva all'intestino",
+          "spiegazione": "Errata: è il quadro ostruttivo."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il fegato non coniuga la bilirubina",
+          "spiegazione": "Errata: nell'emolisi il fegato è sano ma sovraccarico."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'emoglobina si trasforma in urobilinogeno nel rene",
+          "spiegazione": "Errata: non è il percorso."
+        },
+        {
+          "id": "E",
+          "testo": "Perché più bilirubina coniugata arriva all'intestino, si forma più urobilinogeno, ne viene riassorbita una quota maggiore che, filtrata dal rene, non riesce a essere tutta convertita in urobilina",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nell'ittero emolitico l'iperafflusso di emoglobina supera la soglia metabolica del fegato: aumenta la bilirubina indiretta nel sangue, ma il fegato coniuga e secerne comunque grandi quantità di bilirubina diretta nell'intestino. Si forma un eccesso di urobilinogeno, in parte escreto con le feci e in parte riassorbito, filtrato dal rene ed escreto con le urine perché non riesce a essere tutto convertito in urobilina.",
+      "pagine": [
+        744
+      ]
+    },
+    {
+      "id": "eme-048",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Itteri",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale reperto distingue l'ittero ostruttivo dagli altri due tipi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'aumento isolato della bilirubina indiretta",
+          "spiegazione": "Errata: è tipico dell'emolitico."
+        },
+        {
+          "id": "B",
+          "testo": "L'assenza di urobilinogeno in feci e urine, perché la bilirubina non raggiunge l'intestino",
+          "spiegazione": "Corretta: è il reperto caratteristico indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "L'aumento dell'urobilinogeno urinario",
+          "spiegazione": "Errata: si osserva negli itteri emolitico ed epatico."
+        },
+        {
+          "id": "D",
+          "testo": "La presenza di bilirubina indiretta nelle urine",
+          "spiegazione": "Errata: l'indiretta non filtra."
+        },
+        {
+          "id": "E",
+          "testo": "La stercobilina fecale aumentata",
+          "spiegazione": "Errata: nell'ostruzione si riduce."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nell'ittero ostruttivo (post-epatico) la bile è riassorbita dal fegato: aumenta la bilirubina diretta nel sangue e nelle urine, mentre l'indiretta non varia. Poiché la bilirubina non raggiunge l'intestino, l'urobilinogeno non si forma e non si rileva né nelle feci né nelle urine. Negli itteri emolitico ed epatico l'urobilinogeno urinario è invece aumentato.",
+      "pagine": [
+        744
+      ]
+    },
+    {
+      "id": "eme-049",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Itteri",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Esami di un paziente: bilirubina indiretta plasmatica molto alta, bilirubina diretta normale, assenza di bilirubina urinaria, urobilinogeno urinario aumentato, feci scure. Quale tipo di ittero?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Ostruttivo (post-epatico)",
+          "spiegazione": "Errata: avrebbe diretta aumentata, bilirubina nelle urine e urobilinogeno assente."
+        },
+        {
+          "id": "B",
+          "testo": "Epatocellulare",
+          "spiegazione": "Errata: avrebbe anche la diretta aumentata, con bilirubina nelle urine."
+        },
+        {
+          "id": "C",
+          "testo": "Nessun ittero",
+          "spiegazione": "Errata: la bilirubina indiretta è molto alta."
+        },
+        {
+          "id": "D",
+          "testo": "Emolitico (pre-epatico)",
+          "spiegazione": "Corretta: aumento isolato dell'indiretta con urobilinogeno aumentato è tipico dell'emolisi."
+        },
+        {
+          "id": "E",
+          "testo": "Metaemoglobinemia",
+          "spiegazione": "Errata: non riguarda la bilirubina."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nell'ittero emolitico aumenta la bilirubina indiretta nel sangue; essendo legata all'albumina non compare nelle urine. Il fegato, sano, coniuga e secerne molta bilirubina: aumenta l'urobilinogeno, escreto con le feci e in parte nelle urine. Nell'ittero epatocellulare aumentano anche la diretta e la bilirubina urinaria; nell'ostruttivo la diretta aumenta e l'urobilinogeno è assente.",
+      "pagine": [
+        743,
+        744
+      ]
+    },
+    {
+      "id": "eme-050",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Itteri",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali cause dell'ittero ostruttivo sono elencate nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Epatite e cirrosi",
+          "spiegazione": "Errata: sono cause di ittero epatocellulare."
+        },
+        {
+          "id": "B",
+          "testo": "Emolisi massiva",
+          "spiegazione": "Errata: è causa di ittero emolitico."
+        },
+        {
+          "id": "C",
+          "testo": "Deficit di ALA sintasi",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Litiasi delle vie biliari, colangiocarcinoma e adenocarcinoma pancreatico",
+          "spiegazione": "Corretta: sono le cause elencate."
+        },
+        {
+          "id": "E",
+          "testo": "Anemia falciforme soltanto",
+          "spiegazione": "Errata: causa emolisi."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le slide elencano: ittero epatocellulare da epatite, fibrosi, cirrosi e carcinoma epatocellulare; ittero ostruttivo da ostruzione delle vie biliari per litiasi, colangiocarcinoma e adenocarcinoma pancreatico; l'ittero emolitico deriva da massiva emolisi intravascolare.",
+      "pagine": [
+        744
+      ]
+    },
+    {
+      "id": "eme-051",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale analogia esiste tra il circolo entero-epatico dei sali biliari e quello dell'urobilinogeno/bilirubina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Entrambi derivano dal colesterolo",
+          "spiegazione": "Errata: l'urobilinogeno deriva dall'eme."
+        },
+        {
+          "id": "B",
+          "testo": "In entrambi una parte dei composti secreti con la bile nell'intestino viene riassorbita dalla mucosa, torna al fegato tramite il sangue e viene reimmessa nelle vie biliari",
+          "spiegazione": "Corretta: è il principio comune ai due circoli."
+        },
+        {
+          "id": "C",
+          "testo": "In entrambi il 100% viene eliminato con le feci",
+          "spiegazione": "Errata: una parte viene riassorbita."
+        },
+        {
+          "id": "D",
+          "testo": "Entrambi sono riassorbiti nello stomaco",
+          "spiegazione": "Errata: il riassorbimento è intestinale."
+        },
+        {
+          "id": "E",
+          "testo": "Non esistono circoli entero-epatici",
+          "spiegazione": "Errata: le slide li descrivono entrambi."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Circolazione entero-epatica dei sali biliari: secreti con la bile, riassorbiti in gran parte nell'ileo distale e riportati al fegato tramite la vena porta (2-4 g riciclati circa 10 volte al giorno). Analogamente, circa il 20% dell'urobilinogeno e una parte della bilirubina indiretta vengono riassorbiti dalla mucosa intestinale, riversati nel sangue, captati dagli epatociti e reimmessi nelle vie biliari.",
+      "pagine": [
+        573,
+        574,
+        740
+      ]
+    },
+    {
+      "id": "eme-052",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nella malattia di Günther si forma coproporfirinogeno I. Perché, anche se si accumula l'isomero I, la sintesi di eme funzionale risulta compromessa?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'isomero I viene trasformato in eme più velocemente",
+          "spiegazione": "Errata: non porta all'eme."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la via biologica richiede l'isomero III (asimmetrico): l'isomero I è biologicamente inattivo e il coproporfirinogeno I non porta all'eme",
+          "spiegazione": "Corretta: solo l'isomero III è biologicamente attivo."
+        },
+        {
+          "id": "C",
+          "testo": "Perché manca la glicina",
+          "spiegazione": "Errata: il difetto è nella UROS."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la ferrochelatasi è assente",
+          "spiegazione": "Errata: il difetto è nella UROS."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'isomero I è identico all'isomero III",
+          "spiegazione": "Errata: l'isomero I è simmetrico, il III asimmetrico."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Senza uroporfirinogeno III cosintasi l'idrossimetilbilano cicliizza spontaneamente in uroporfirinogeno I, isomero simmetrico e biologicamente non attivo. L'uroporfirinogeno decarbossilasi agisce anche su di esso formando coproporfirinogeno I, la cui funzione non è nota: la via verso l'eme richiede invece l'isomero III. L'isomero I si accumula in tessuti, ossa e denti.",
+      "pagine": [
+        723,
+        725
+      ]
+    },
+    {
+      "id": "eme-053",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "In quali strutture è principalmente contenuto il gruppo eme destinato al catabolismo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Citocromi, emoglobina e mioglobina, enzimi come catalasi e perossidasi",
+          "spiegazione": "Corretta: sono le strutture elencate nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Solo nei trigliceridi",
+          "spiegazione": "Errata: i trigliceridi non contengono eme."
+        },
+        {
+          "id": "C",
+          "testo": "Nel DNA",
+          "spiegazione": "Errata: non contiene eme."
+        },
+        {
+          "id": "D",
+          "testo": "Nell'albumina",
+          "spiegazione": "Errata: l'albumina trasporta la bilirubina, non contiene eme."
+        },
+        {
+          "id": "E",
+          "testo": "Nella transferrina",
+          "spiegazione": "Errata: trasporta ferro, non eme."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il gruppo eme è contenuto principalmente in citocromi, emoglobina e mioglobina, ed enzimi (catalasi e perossidasi). L'anello porfirinico non può essere riciclato e deve essere smaltito: il catabolismo dell'eme fa parte dell'eritrocateresi, che elimina i globuli rossi senescenti.",
+      "pagine": [
+        734
+      ]
+    },
+    {
+      "id": "eme-054",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché la bilirubina deve essere coniugata prima di essere eliminata?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Per renderla più liposolubile",
+          "spiegazione": "Errata: la coniugazione la rende idrosolubile."
+        },
+        {
+          "id": "B",
+          "testo": "Per legarla all'albumina",
+          "spiegazione": "Errata: l'albumina lega la forma non coniugata."
+        },
+        {
+          "id": "C",
+          "testo": "Per trasformarla in eme",
+          "spiegazione": "Errata: l'eme non si riforma dalla bilirubina."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la bilirubina non coniugata è tossica e idrofobica: la glucuronazione la rende idrosolubile, permettendone la secrezione nei canalicoli biliari e l'eliminazione",
+          "spiegazione": "Corretta: è la ragione indicata nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Per renderla volatile",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La bilirubina è destinata all'eliminazione fecale, ma prima deve essere metabolizzata dal fegato. La bilirubina derivata dalla biliverdina è tossica e idrofobica, e circola legata all'albumina. Nell'epatocita la coniugazione con acido glucuronico (UGT1A1) la trasforma in bilirubina diretta, idrosolubile, che può essere riversata nei canalicoli biliari e raggiungere l'intestino con la bile.",
+      "pagine": [
+        738,
+        739
+      ]
+    },
+    {
+      "id": "eme-055",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono i coenzimi/cosubstrati richiesti nel catabolismo dell'eme fino a bilirubina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "NADPH e O₂ per l'eme ossigenasi; NADPH per la riduzione della biliverdina a bilirubina",
+          "spiegazione": "Corretta: sono i cosubstrati indicati nelle reazioni."
+        },
+        {
+          "id": "B",
+          "testo": "NAD⁺ e FAD",
+          "spiegazione": "Errata: le reazioni usano NADPH."
+        },
+        {
+          "id": "C",
+          "testo": "ATP e GTP",
+          "spiegazione": "Errata: non sono indicati."
+        },
+        {
+          "id": "D",
+          "testo": "Biotina e CO₂",
+          "spiegazione": "Errata: servono alle carbossilazioni."
+        },
+        {
+          "id": "E",
+          "testo": "Nessun cofattore",
+          "spiegazione": "Errata: servono NADPH e O₂."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Eme ossigenasi: eme + NADPH + H⁺ + O₂ → biliverdina + Fe²⁺ + CO + NADP⁺ + H₂O (ossidazione). Biliverdina + NADPH + H⁺ → bilirubina + NADP⁺ (riduzione di un ponte metinico e idrogenazione di un azoto pirrolico).",
+      "pagine": [
+        735,
+        736
+      ]
+    },
+    {
+      "id": "eme-056",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Itteri",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché nell'ittero epatocellulare l'urobilinogeno aumenta nel sangue e nelle urine?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché la bile non arriva all'intestino",
+          "spiegazione": "Errata: in tal caso l'urobilinogeno sarebbe assente."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il fegato produce urobilinogeno",
+          "spiegazione": "Errata: l'urobilinogeno si forma nell'intestino."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il fegato danneggiato non ricapta efficacemente l'urobilinogeno riassorbito dall'intestino, che resta in circolo e viene filtrato dal rene",
+          "spiegazione": "Corretta: il circolo entero-epatico dell'urobilinogeno passa per il fegato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la bilirubina indiretta viene filtrata",
+          "spiegazione": "Errata: è legata all'albumina."
+        },
+        {
+          "id": "E",
+          "testo": "Perché aumenta l'emolisi",
+          "spiegazione": "Errata: il danno è epatico."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Normalmente circa il 20% dell'urobilinogeno intestinale è riassorbito, captato dagli epatociti e reimmesso nella bile; solo una piccola parte raggiunge il rene. Nell'ittero epatocellulare il fegato danneggiato non riesce a ricaptarlo: l'urobilinogeno aumenta nel sangue ed è filtrato in maggior quantità nelle urine (mentre nelle feci non aumenta). Contemporaneamente aumentano bilirubina indiretta e diretta.",
+      "pagine": [
+        740,
+        744
+      ]
+    },
+    {
+      "id": "eme-057",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Itteri",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché le urine diventano scure (color «coca-cola») negli itteri epatocellulare e ostruttivo ma non in quello emolitico puro?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché nell'emolitico non c'è bilirubina nel sangue",
+          "spiegazione": "Errata: c'è molta bilirubina indiretta."
+        },
+        {
+          "id": "B",
+          "testo": "Perché nell'ostruttivo aumenta l'urobilina",
+          "spiegazione": "Errata: nell'ostruttivo l'urobilinogeno è assente."
+        },
+        {
+          "id": "C",
+          "testo": "Perché in questi due casi aumenta la bilirubina diretta, idrosolubile, che viene filtrata dal rene; nell'emolitico aumenta l'indiretta, legata all'albumina e non filtrabile",
+          "spiegazione": "Corretta: la differenza è la solubilità delle due forme."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la bilirubina indiretta è idrosolubile",
+          "spiegazione": "Errata: è idrofobica."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il rene produce bilirubina",
+          "spiegazione": "Errata: non è corretto."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La bilirubina diretta (coniugata) è idrosolubile e, quando aumenta nel sangue, viene filtrata ed escreta con le urine: accade nell'ittero epatocellulare (non viene accumulata nella bile) e in quello ostruttivo (la bile è riassorbita). Nell'ittero emolitico aumenta invece la bilirubina indiretta, legata all'albumina e non filtrabile; le urine contengono più urobilinogeno ma non bilirubina.",
+      "pagine": [
+        738,
+        743,
+        744
+      ]
+    },
+    {
+      "id": "eme-058",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Sintesi dell'eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa indica la lettera δ nell'acido δ-amminolevulinico?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Che il gruppo amminico è sul carbonio in posizione 5 della catena",
+          "spiegazione": "Corretta: nella catena dell'acido amminolevulinico δ = 5."
+        },
+        {
+          "id": "B",
+          "testo": "Che contiene 4 doppi legami",
+          "spiegazione": "Errata: non indica doppi legami."
+        },
+        {
+          "id": "C",
+          "testo": "Che è un isomero D",
+          "spiegazione": "Errata: non indica la configurazione."
+        },
+        {
+          "id": "D",
+          "testo": "Che deriva dalla glicina δ",
+          "spiegazione": "Errata: non esiste glicina δ."
+        },
+        {
+          "id": "E",
+          "testo": "Che è un acido grasso ω",
+          "spiegazione": "Errata: non è un acido grasso."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le slide precisano che nella catena dell'acido amminolevulinico δ = 5: il gruppo amminico è legato al carbonio in posizione 5 (contando con le lettere greche a partire dal Cα adiacente al carbossile). L'ALA si forma nel mitocondrio da succinil-CoA e glicina ed è poi esportato nel citoplasma.",
+      "pagine": [
+        720
+      ]
+    },
+    {
+      "id": "eme-059",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Dove avviene la glucuronazione della bilirubina e qual è il collegamento con l'emolisi massiva?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Nei microsomi epatici (UGT1A1); nell'emolisi massiva la quantità di bilirubina supera la soglia metabolica di questo sistema e la bilirubina indiretta si accumula nel sangue",
+          "spiegazione": "Corretta: collega la sede della coniugazione con la patogenesi dell'ittero emolitico."
+        },
+        {
+          "id": "B",
+          "testo": "Nei mitocondri del rene",
+          "spiegazione": "Errata: avviene nei microsomi epatici."
+        },
+        {
+          "id": "C",
+          "testo": "Nel lume intestinale",
+          "spiegazione": "Errata: lì avviene la deconiugazione."
+        },
+        {
+          "id": "D",
+          "testo": "Negli eritrociti",
+          "spiegazione": "Errata: non è la sede indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Nell'emolisi la glucuronazione aumenta senza limiti",
+          "spiegazione": "Errata: le slide parlano di superamento della soglia metabolica."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La glucuronazione della bilirubina avviene nei microsomi epatici ed è catalizzata dalla bilirubina UDP-glucuronosiltransferasi (UGT1A1). Nell'ittero emolitico l'iperafflusso di emoglobina da emolisi massiva determina il superamento della soglia metabolica del fegato per la bilirubina: aumenta la bilirubina indiretta nel sangue, mentre quella coniugata che raggiunge l'intestino è comunque aumentata.",
+      "pagine": [
+        739,
+        744
+      ]
+    }
+  ]
+}

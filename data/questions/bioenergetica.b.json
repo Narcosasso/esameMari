@@ -1,0 +1,502 @@
+{
+  "argomento": "bioenergetica",
+  "titolo": "Bioenergetica (secondo blocco)",
+  "domande": [
+    {
+      "id": "bio-039",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Una reazione ha ΔH > 0 (endotermica) ma avviene spontaneamente. Quale combinazione di grandezze può spiegarlo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una diminuzione di entropia",
+          "spiegazione": "Errata: renderebbe il ΔG ancora più positivo."
+        },
+        {
+          "id": "B",
+          "testo": "La presenza di un enzima che rende ΔH negativo",
+          "spiegazione": "Errata: gli enzimi non modificano le grandezze termodinamiche."
+        },
+        {
+          "id": "C",
+          "testo": "Un ΔG positivo",
+          "spiegazione": "Errata: una reazione spontanea ha ΔG negativo."
+        },
+        {
+          "id": "D",
+          "testo": "Un aumento di entropia (ΔS > 0) sufficiente a rendere ΔG negativo, come quando i prodotti sono meno complessi e più disordinati dei reagenti",
+          "spiegazione": "Corretta: la spontaneità dipende dal ΔG, che combina entalpia ed entropia."
+        },
+        {
+          "id": "E",
+          "testo": "Non è possibile: le reazioni endotermiche non sono mai spontanee",
+          "spiegazione": "Errata: possono esserlo se l'aumento di entropia prevale."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La spontaneità di una reazione è determinata dal ΔG (energia libera), che dipende sia dall'entalpia (H, contenuto di calore: ΔH > 0 per le reazioni endotermiche) sia dall'entropia (S, misura del disordine: ΔS > 0 quando i prodotti sono meno complessi e più disordinati). Se l'aumento di entropia è sufficiente, il ΔG diventa negativo e la reazione è esoergonica anche se assorbe calore.",
+      "pagine": [
+        474
+      ]
+    },
+    {
+      "id": "bio-040",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "In quali condizioni sono definite le «condizioni standard» a cui si riferisce il ΔG°' di una reazione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Concentrazioni di tutti i componenti pari a zero",
+          "spiegazione": "Errata: non è la definizione."
+        },
+        {
+          "id": "B",
+          "testo": "Concentrazioni iniziali di tutti i componenti pari a 1 M",
+          "spiegazione": "Corretta: è la definizione riportata nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Assenza di acqua",
+          "spiegazione": "Errata: non è la definizione."
+        },
+        {
+          "id": "D",
+          "testo": "Temperatura di 100 °C",
+          "spiegazione": "Errata: non è la definizione."
+        },
+        {
+          "id": "E",
+          "testo": "Presenza dell'enzima a saturazione",
+          "spiegazione": "Errata: l'enzima non entra nella definizione termodinamica."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "In condizioni standard tutti i componenti di una reazione hanno concentrazione iniziale 1 M; in queste condizioni e all'equilibrio si possono mettere in relazione la costante di equilibrio Keq e il ΔG°' (ΔG°' = −RT ln Keq). Nella cellula le concentrazioni reali differiscono e determinano il ΔG effettivo.",
+      "pagine": [
+        475,
+        476
+      ]
+    },
+    {
+      "id": "bio-041",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Il ΔG°' di idrolisi della fosfocreatina è circa −43 kJ/mol, quello dell'ATP circa −30,5 kJ/mol. Qual è il ΔG°' circa della reazione fosfocreatina + ADP → creatina + ATP?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa −12,5 kJ/mol: la reazione è favorita verso la formazione di ATP",
+          "spiegazione": "Corretta: −43 − (−30,5) = −12,5 kJ/mol."
+        },
+        {
+          "id": "B",
+          "testo": "Circa +12,5 kJ/mol",
+          "spiegazione": "Errata: il segno è invertito."
+        },
+        {
+          "id": "C",
+          "testo": "Circa −73,5 kJ/mol",
+          "spiegazione": "Errata: i due valori sono stati sommati."
+        },
+        {
+          "id": "D",
+          "testo": "Circa −30,5 kJ/mol",
+          "spiegazione": "Errata: è il ΔG°' di idrolisi dell'ATP."
+        },
+        {
+          "id": "E",
+          "testo": "Zero",
+          "spiegazione": "Errata: i potenziali sono diversi."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La reazione è la somma dell'idrolisi della fosfocreatina (−43 kJ/mol) e della sintesi di ATP da ADP + Pi (+30,5 kJ/mol): ΔG°' ≈ −12,5 kJ/mol. È favorita: la fosfocreatina, con potenziale di trasferimento più alto dell'ATP, cede il fosfato all'ADP tramite la creatinchinasi, rigenerando ATP nel muscolo.",
+      "pagine": [
+        484,
+        485
+      ]
+    },
+    {
+      "id": "bio-042",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Il fosfoenolpiruvato ha ΔG°' di idrolisi circa −62 kJ/mol. Quanto vale circa il ΔG°' del trasferimento del suo fosfato all'ADP (PEP + ADP → piruvato + ATP)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa +31,5 kJ/mol",
+          "spiegazione": "Errata: il segno è invertito."
+        },
+        {
+          "id": "B",
+          "testo": "Circa −92,5 kJ/mol",
+          "spiegazione": "Errata: i valori sono stati sommati con lo stesso segno."
+        },
+        {
+          "id": "C",
+          "testo": "Circa −62 kJ/mol",
+          "spiegazione": "Errata: non tiene conto della sintesi di ATP."
+        },
+        {
+          "id": "D",
+          "testo": "Circa −12,5 kJ/mol",
+          "spiegazione": "Errata: è il valore per la fosfocreatina."
+        },
+        {
+          "id": "E",
+          "testo": "Circa −31,5 kJ/mol",
+          "spiegazione": "Corretta: −62 + 30,5 ≈ −31,5 kJ/mol."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il PEP ha il potenziale di trasferimento del fosfato più alto della scala (circa −62 kJ/mol). Accoppiando la sua idrolisi alla sintesi di ATP (+30,5 kJ/mol): ΔG°' ≈ −62 + 30,5 = −31,5 kJ/mol. La reazione, fosforilazione a livello del substrato catalizzata dalla piruvato chinasi, è quindi fortemente favorita.",
+      "pagine": [
+        484
+      ]
+    },
+    {
+      "id": "bio-043",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa si intende per fosforilazione a livello del substrato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La sintesi di ATP tramite il gradiente protonico e l'ATP sintasi",
+          "spiegazione": "Errata: è la fosforilazione ossidativa."
+        },
+        {
+          "id": "B",
+          "testo": "La sintesi di ATP per trasferimento diretto di un fosfato da un composto ad alto potenziale (es. 1,3-BPG, PEP) all'ADP",
+          "spiegazione": "Corretta: è la definizione coerente con le slide."
+        },
+        {
+          "id": "C",
+          "testo": "La fosforilazione delle proteine da parte delle chinasi",
+          "spiegazione": "Errata: non è la definizione."
+        },
+        {
+          "id": "D",
+          "testo": "L'idrolisi dell'ATP",
+          "spiegazione": "Errata: è il processo opposto."
+        },
+        {
+          "id": "E",
+          "testo": "La fosforilazione del glucosio a glucosio 6-fosfato",
+          "spiegazione": "Errata: consuma ATP invece di produrlo."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "PEP, 1,3-bisfosfoglicerato e fosfocreatina hanno potenziali di trasferimento del fosfato superiori all'ATP e possono cedere il fosfato direttamente all'ADP: è la fosforilazione a livello del substrato (es. 1,3-BPG → 3-fosfoglicerato nella glicolisi). La fosforilazione ossidativa usa invece l'energia del flusso di elettroni e del gradiente protonico tramite l'ATP sintasi.",
+      "pagine": [
+        484,
+        491,
+        492,
+        494
+      ]
+    },
+    {
+      "id": "bio-044",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'ATP, pur essendo il donatore immediato di energia, non può fungere da riserva energetica a lungo termine?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'ATP è insolubile in acqua",
+          "spiegazione": "Errata: non è il motivo."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'ATP ha un potenziale di trasferimento molto basso",
+          "spiegazione": "Errata: ha un potenziale intermedio-alto."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la quantità totale nel corpo è limitata (circa 100 g) e il turnover è altissimo: ogni molecola è consumata entro circa un minuto e deve essere continuamente rigenerata; la riserva a lungo termine è affidata ai trigliceridi",
+          "spiegazione": "Corretta: è il ragionamento coerente con le slide."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'ATP viene immagazzinato negli adipociti",
+          "spiegazione": "Errata: negli adipociti si accumulano i trigliceridi."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'idrolisi dell'ATP è endoergonica",
+          "spiegazione": "Errata: è fortemente esoergonica."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "L'ATP non è una forma di accumulo a lungo termine dell'energia libera ma il donatore immediato: una molecola è consumata entro circa 1 minuto dalla formazione, la quantità totale nell'organismo è limitata (circa 100 g) e il turnover è molto elevato. La riserva energetica a lungo termine è costituita dai trigliceridi del tessuto adiposo (9 kcal/g).",
+      "pagine": [
+        481,
+        497
+      ]
+    },
+    {
+      "id": "bio-045",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti reazioni è un esempio di trasferimento di gruppo catalizzato da una chinasi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Glucosio + MgATP²⁻ → glucosio 6-fosfato + MgADP⁻",
+          "spiegazione": "Corretta: l'esochinasi trasferisce il fosforile dall'ATP al glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "Gliceraldeide 3-fosfato + NAD⁺ → 1,3-BPG + NADH",
+          "spiegazione": "Errata: è un'ossidoriduzione (deidrogenasi)."
+        },
+        {
+          "id": "C",
+          "testo": "Eme + O₂ → biliverdina",
+          "spiegazione": "Errata: è un'ossidazione catalizzata dall'eme ossigenasi."
+        },
+        {
+          "id": "D",
+          "testo": "Trigliceride + H₂O → monogliceride + acidi grassi",
+          "spiegazione": "Errata: è un'idrolisi (lipasi)."
+        },
+        {
+          "id": "E",
+          "testo": "CO₂ + H₂O → H₂CO₃",
+          "spiegazione": "Errata: è un'idratazione (anidrasi carbonica)."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le reazioni di trasferimento di gruppi sono tra le più comuni del metabolismo. Le chinasi trasferiscono un gruppo fosforico usando l'ATP (in realtà il complesso MgATP²⁻) come donatore: l'esochinasi forma glucosio 6-fosfato dal glucosio. Le deidrogenasi catalizzano invece ossidoriduzioni, le lipasi idrolisi.",
+      "pagine": [
+        478,
+        479,
+        483
+      ]
+    },
+    {
+      "id": "bio-046",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale analogia lega il gradiente protonico mitocondriale al gradiente di Na⁺ usato dai cotrasportatori di membrana?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Entrambi idrolizzano direttamente ATP",
+          "spiegazione": "Errata: sfruttano gradienti, non l'idrolisi diretta di ATP."
+        },
+        {
+          "id": "B",
+          "testo": "Entrambi trasportano glucosio",
+          "spiegazione": "Errata: l'ATP sintasi non trasporta glucosio."
+        },
+        {
+          "id": "C",
+          "testo": "In entrambi un gradiente ionico precostituito è una forma di energia potenziale: il ritorno degli ioni secondo gradiente fornisce energia per un lavoro (sintesi di ATP nell'ATP sintasi, trasporto contro gradiente nel simporto)",
+          "spiegazione": "Corretta: entrambi sfruttano un gradiente come forza motrice."
+        },
+        {
+          "id": "D",
+          "testo": "Entrambi funzionano contro il gradiente dello ione",
+          "spiegazione": "Errata: lo ione si muove secondo gradiente."
+        },
+        {
+          "id": "E",
+          "testo": "Non c'è analogia",
+          "spiegazione": "Errata: entrambi convertono l'energia di un gradiente in lavoro."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nei mitocondri il gradiente protonico genera la forza proton-motrice, usata dall'ATP sintasi per compiere lavoro chimico (sintesi di ATP). Nel trasporto attivo secondario il gradiente di Na⁺, mantenuto dalla pompa Na⁺/K⁺, fornisce l'energia per trasportare contro gradiente un altro soluto (es. glucosio nell'SGLT). In entrambi i casi un gradiente ionico è energia potenziale convertita in lavoro.",
+      "pagine": [
+        494,
+        636,
+        658
+      ]
+    },
+    {
+      "id": "bio-047",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Termodinamica ed energia libera",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Usando ΔG°' = −5,7 · log Keq (kJ/mol, a 25 °C), quale Keq corrisponde a un ΔG°' di −17,1 kJ/mol?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "10⁻³",
+          "spiegazione": "Errata: un ΔG°' negativo corrisponde a Keq > 1."
+        },
+        {
+          "id": "B",
+          "testo": "10³ (1000)",
+          "spiegazione": "Corretta: −17,1 / −5,7 = 3, quindi Keq = 10³."
+        },
+        {
+          "id": "C",
+          "testo": "3",
+          "spiegazione": "Errata: 3 è il logaritmo, non la Keq."
+        },
+        {
+          "id": "D",
+          "testo": "17,1",
+          "spiegazione": "Errata: non è il calcolo corretto."
+        },
+        {
+          "id": "E",
+          "testo": "10¹⁷",
+          "spiegazione": "Errata: non è stato diviso per 5,7."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "ΔG°' = −RT ln Keq ≈ −5,7 · log Keq kJ/mol a 25 °C. Con ΔG°' = −17,1 kJ/mol: log Keq = 17,1 / 5,7 = 3, quindi Keq = 10³. È un esempio della relazione esponenziale tra ΔG°' e Keq sottolineata nelle slide.",
+      "pagine": [
+        475,
+        476
+      ]
+    },
+    {
+      "id": "bio-048",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Metabolismo e ossidazione dei combustibili",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle vie metaboliche è CORRETTA secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono sequenze di reazioni enzimatiche che interconvertono le biomolecole da un punto di partenza a un punto di arrivo senza produrre composti dannosi o di scarto",
+          "spiegazione": "Corretta: è la definizione riportata nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Sono reazioni non catalizzate",
+          "spiegazione": "Errata: sono catalizzate da enzimi."
+        },
+        {
+          "id": "C",
+          "testo": "Producono sempre sottoprodotti tossici",
+          "spiegazione": "Errata: procedono senza produrre composti dannosi."
+        },
+        {
+          "id": "D",
+          "testo": "Sono esclusivamente cataboliche",
+          "spiegazione": "Errata: esistono vie cataboliche e anaboliche."
+        },
+        {
+          "id": "E",
+          "testo": "Non sono collegate tra loro",
+          "spiegazione": "Errata: sono interconnesse."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il metabolismo è la somma delle reazioni che interconvertono le biomolecole: le vie metaboliche trasformano i composti da un punto di partenza (es. glucosio) a uno di arrivo (es. piruvato) attraverso reazioni enzimatiche, senza produrre composti dannosi o di scarto. Si distinguono vie cataboliche (producono energia) e anaboliche (la consumano).",
+      "pagine": [
+        487,
+        488
+      ]
+    },
+    {
+      "id": "bio-049",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'ATP viene definito «valuta energetica» della cellula?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché è la molecola più abbondante della cellula",
+          "spiegazione": "Errata: la quantità totale è limitata."
+        },
+        {
+          "id": "B",
+          "testo": "Perché ha il potenziale di trasferimento più alto in assoluto",
+          "spiegazione": "Errata: PEP, 1,3-BPG e fosfocreatina lo superano."
+        },
+        {
+          "id": "C",
+          "testo": "Perché viene accumulato nel tessuto adiposo",
+          "spiegazione": "Errata: non viene accumulato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché viene «guadagnato» nelle reazioni cataboliche esoergoniche e «speso» nei processi endoergonici (biosintesi, trasporto attivo, movimento), collegando i due tipi di processi",
+          "spiegazione": "Corretta: è il ruolo di accoppiamento energetico descritto nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la sua idrolisi è endoergonica",
+          "spiegazione": "Errata: è esoergonica."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le cellule ricavano energia chimica dalle reazioni cataboliche, in genere esoergoniche, e la usano per sintetizzare ATP da ADP + Pi. L'ATP viene poi idrolizzato per sostenere processi endoergonici: anabolismo, trasporto contro gradiente, movimento. Fa quindi da «valuta» tra vie cataboliche e anaboliche, grazie anche alla sua posizione intermedia nella scala dei potenziali di trasferimento del fosfato.",
+      "pagine": [
+        481,
+        484,
+        488
+      ]
+    },
+    {
+      "id": "bio-050",
+      "argomento": "bioenergetica",
+      "sottoargomento": "Reazioni biochimiche",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale reazione della glicolisi è un esempio di ossidoriduzione in cui un coenzima vitaminico accetta gli elettroni?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La fosforilazione del glucosio da parte dell'esochinasi",
+          "spiegazione": "Errata: è un trasferimento di gruppo, non una redox."
+        },
+        {
+          "id": "B",
+          "testo": "Il trasferimento del fosfato dal PEP all'ADP",
+          "spiegazione": "Errata: è un trasferimento di gruppo."
+        },
+        {
+          "id": "C",
+          "testo": "L'idratazione della CO₂",
+          "spiegazione": "Errata: non è una reazione della glicolisi."
+        },
+        {
+          "id": "D",
+          "testo": "La formazione di 2,3-BPG",
+          "spiegazione": "Errata: è un'isomerizzazione, non una redox."
+        },
+        {
+          "id": "E",
+          "testo": "L'ossidazione della gliceraldeide 3-fosfato a 1,3-BPG, con riduzione del NAD⁺ (derivato della niacina) a NADH",
+          "spiegazione": "Corretta: collega ossidoriduzioni e coenzimi vitaminici."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Le ossidazioni biologiche sono deidrogenazioni catalizzate da deidrogenasi, sempre accoppiate alla riduzione di un accettore. Nella glicolisi la gliceraldeide 3-fosfato è ossidata a 1,3-bisfosfoglicerato e gli elettroni vanno al NAD⁺, coenzima derivato dalla niacina (vitamina B3), ridotto a NADH; la successiva ossidazione del NADH è accoppiata alla sintesi di ATP.",
+      "pagine": [
+        251,
+        480,
+        491
+      ]
+    }
+  ]
+}
