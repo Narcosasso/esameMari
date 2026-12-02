@@ -333,7 +333,7 @@ function Esame({ s, domande }: { s: Sessione; domande: Domanda[] }) {
     (auto = false) => {
       if (consegnata.current) return;
       const mancanti = domande.length - domande.filter((x) => s.risposte[x.id]).length;
-      if (!auto && !window.confirm(mancanti ? `Hai ancora ${mancanti} domande senza risposta. Consegnare comunque?` : "Consegnare la simulazione?")) return;
+      if (!auto && !window.confirm(mancanti ? `Hai ancora ${mancanti} ${mancanti === 1 ? "domanda" : "domande"} senza risposta. Consegnare comunque?` : "Consegnare la simulazione?")) return;
       consegnata.current = true;
       accumula();
       const fine = Date.now();
