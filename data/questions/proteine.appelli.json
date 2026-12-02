@@ -1,0 +1,63 @@
+{
+  "argomento": "proteine",
+  "titolo": "Amminoacidi e proteine — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "pro-901",
+      "argomento": "proteine",
+      "sottoargomento": "Classificazione degli amminoacidi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Tra le seguenti affermazioni, solo una risulta CORRETTA. Quale?",
+      "opzioni": [
+        { "id": "A", "testo": "Il legame peptidico si forma sempre tra gruppi amminici e carbossilici legati esclusivamente all'atomo di carbonio asimmetrico", "spiegazione": "Errata: il legame si forma tra il gruppo carbossilico di un amminoacido e il gruppo amminico del successivo, entrambi legati al Cα; ma la glicina, che partecipa normalmente ai legami peptidici, non ha un Cα asimmetrico." },
+        { "id": "B", "testo": "La fenilalanina è sintetizzata a partire dall'alanina", "spiegazione": "Errata: la fenilalanina è un amminoacido essenziale (indispensabile), quindi non viene sintetizzata dall'organismo e va introdotta con la dieta." },
+        { "id": "C", "testo": "La tirosina è sintetizzata a partire dalla fenilalanina", "spiegazione": "Corretta: la tirosina è un amminoacido semi-indispensabile, sintetizzato a partire dalla fenilalanina; per questo la sua disponibilità «risparmia» la fenilalanina." },
+        { "id": "D", "testo": "La metionina è sintetizzata a partire dalla cisteina", "spiegazione": "Errata: è il contrario; la cisteina (semi-indispensabile) è sintetizzata a partire dalla metionina, che è essenziale." },
+        { "id": "E", "testo": "Il legame peptidico va incontro al fenomeno della tautomeria cheto-amminica", "spiegazione": "Errata: il legame peptidico presenta risonanza tra due forme limite (delocalizzazione tra il doppio legame C=O e il doppietto dell'azoto), che gli conferisce parziale carattere di doppio legame; non si tratta di tautomeria, che implicherebbe lo spostamento di un atomo di idrogeno." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nella classificazione nutrizionale gli amminoacidi si dividono in indispensabili (lisina, metionina, treonina, leucina, isoleucina, valina, fenilalanina, triptofano, istidina), semi-indispensabili (tirosina, sintetizzata dalla fenilalanina, e cisteina, sintetizzata dalla metionina) e non indispensabili. Il legame peptidico è un legame amidico tra il carbossile di un amminoacido e l'ammino del successivo, con parziale carattere di doppio legame dovuto alla risonanza: è rigido, planare e in configurazione trans.",
+      "pagine": [29, 30, 33, 34],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "pro-902",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura degli amminoacidi, chiralità e punto isoelettrico",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni riguardanti il punto isoelettrico (pI) di un amminoacido è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Al punto isoelettrico l'amminoacido possiede la massima capacità tampone", "spiegazione": "Errata: la capacità tampone è massima in corrispondenza dei pKa dei gruppi ionizzabili (zone piatte della curva di titolazione), non al pI, che cade a metà tra due pKa." },
+        { "id": "B", "testo": "Al punto isoelettrico l'amminoacido presenta carica netta zero ed è prevalentemente presente come zwitterione", "spiegazione": "Corretta: il pI è il pH al quale la carica netta totale è zero e prevale la forma zwitterionica (–COO⁻ e –NH₃⁺)." },
+        { "id": "C", "testo": "Al punto isoelettrico la concentrazione della forma completamente protonata è uguale a quella della forma completamente deprotonata", "spiegazione": "Errata secondo la correzione d'esame: le slide definiscono il pI come il pH di carica netta nulla con prevalenza dello zwitterione (la risposta corretta). Attenzione però: in senso chimico stretto, per un amminoacido semplice le piccole quote di forma cationica e anionica al pI si equivalgono; l'affermazione non è la definizione richiesta." },
+        { "id": "D", "testo": "Al punto isoelettrico l'amminoacido migra più velocemente in un campo elettrico", "spiegazione": "Errata: con carica netta zero l'amminoacido non migra in un campo elettrico; è proprio il principio della separazione per punto isoelettrico." },
+        { "id": "E", "testo": "Al punto isoelettrico l'amminoacido è completamente privo di cariche", "spiegazione": "Errata: lo zwitterione porta due cariche opposte (–COO⁻ e –NH₃⁺); è la carica netta a essere zero, non il numero di cariche." }
+      ],
+      "corretta": "B",
+      "spiegazione": "In acqua un amminoacido è uno ione dipolare (zwitterione): a pH acido prevale la forma completamente protonata (carica positiva), a pH basico quella deprotonata (carica negativa). Il punto isoelettrico è il pH a cui la carica netta è zero e prevale lo zwitterione; per un amminoacido senza catena laterale ionizzabile si calcola come media dei pKa del carbossile e dell'ammino (alanina: (2,34 + 9,69)/2 = 6,02). Non essendoci carica netta, al pI l'amminoacido non migra in un campo elettrico.",
+      "pagine": [15, 16],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "pro-903",
+      "argomento": "proteine",
+      "sottoargomento": "Struttura primaria, secondaria, terziaria e quaternaria",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Per quale motivo i residui idrofobici degli amminoacidi costituenti le proteine globulari sono generalmente localizzati all'interno della molecola?",
+      "opzioni": [
+        { "id": "A", "testo": "Per aumentare il numero di ponti disolfuro", "spiegazione": "Errata: i ponti disolfuro si formano per ossidazione dei gruppi –SH di due cisteine e non dipendono dalla collocazione dei residui idrofobici." },
+        { "id": "B", "testo": "Per facilitare il legame con il DNA", "spiegazione": "Errata: la disposizione interna dei residui apolari è una proprietà generale delle proteine globulari solubili, non legata al legame con il DNA." },
+        { "id": "C", "testo": "Per aumentare la carica superficiale", "spiegazione": "Errata: la carica superficiale dipende dai residui polari e carichi, che sono esposti all'esterno; i residui idrofobici sono apolari e privi di carica." },
+        { "id": "D", "testo": "Per favorire la glicosilazione", "spiegazione": "Errata: la glicosilazione avviene su residui polari (serina, treonina, tirosina per la O-glicosilazione, asparagina per la N-glicosilazione)." },
+        { "id": "E", "testo": "Per minimizzare l'interazione con l'acqua", "spiegazione": "Corretta: le catene laterali apolari tendono a raccogliersi all'interno della molecola, protette dal contatto con l'acqua (interazioni idrofobiche), mentre i residui polari restano in superficie, solvatati." }
+      ],
+      "corretta": "E",
+      "spiegazione": "La struttura terziaria delle proteine globulari è stabilizzata da interazioni idrofobiche, ioniche, legami a idrogeno e ponti disolfuro. Le catene laterali apolari si localizzano all'interno, dove si associano tra loro lontano dall'acqua, mentre quelle polari sono esposte in superficie e solvatate: ne derivano strutture compatte e solubili in acqua. Fanno eccezione le proteine integrali di membrana, che espongono residui apolari verso il doppio strato lipidico.",
+      "pagine": [17, 46, 70, 71],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

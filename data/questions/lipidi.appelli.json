@@ -1,0 +1,25 @@
+{
+  "argomento": "lipidi",
+  "titolo": "Lipidi — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "lip-901",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "La notazione 18:3 (ω3) si riferisce a un acido grasso costituito da:",
+      "opzioni": [
+        { "id": "A", "testo": "18 atomi di carbonio e 3 doppi legami, il primo sul carbonio 3 partendo dal gruppo carbossilico", "spiegazione": "Errata: la notazione ω conta le posizioni a partire dal carbonio metilico terminale (carbonio ω), non dal carbossile; la numerazione dal carbossile è quella della notazione Δ." },
+        { "id": "B", "testo": "18 atomi di carbonio e 3 doppi legami in configurazione trans", "spiegazione": "Errata: la notazione 18:3 (ω3) non indica la configurazione; gli acidi grassi insaturi naturali hanno generalmente doppi legami cis." },
+        { "id": "C", "testo": "18 atomi di carbonio e 3 gruppi carbossilici", "spiegazione": "Errata: gli acidi grassi sono acidi monocarbossilici; il numero dopo i due punti indica i doppi legami." },
+        { "id": "D", "testo": "18 atomi di carbonio e 3 doppi legami, il primo sul carbonio 3 partendo dall'estremità terminale della catena alifatica", "spiegazione": "Corretta: 18 indica gli atomi di C, 3 i doppi legami, e ω3 indica che il primo doppio legame si trova sul terzo carbonio contando dal metile terminale (carbonio ω)." },
+        { "id": "E", "testo": "18 atomi di carbonio e 3 doppi legami in configurazione cis", "spiegazione": "Errata: anche se nell'acido α-linolenico i doppi legami sono cis, la notazione non dice nulla sulla configurazione; manca invece l'informazione che ω3 fornisce, cioè la posizione del primo doppio legame dal metile terminale." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nella notazione abbreviata il primo numero indica gli atomi di carbonio e il secondo, dopo i due punti, il numero di doppi legami. Le posizioni dei doppi legami si possono indicare con Δ (numerando dal carbossile, che è il C1) oppure, per i PUFA, con ω: il carbonio metilico terminale è il carbonio ω, che diventa il nuovo C1. 18:3 ω3 è l'acido α-linolenico (ALA), acido grasso essenziale, con il primo doppio legame al terzo carbonio dall'estremità metilica.",
+      "pagine": [508, 516, 518],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

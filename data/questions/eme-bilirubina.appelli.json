@@ -1,0 +1,25 @@
+{
+  "argomento": "eme-bilirubina",
+  "titolo": "Eme e bilirubina — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "eme-901",
+      "argomento": "eme-bilirubina",
+      "sottoargomento": "Catabolismo dell'eme e bilirubina",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni sul circolo enteroepatico dell'urobilinogeno è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "L'urobilinogeno viene convertito in bilirubina nel rene", "spiegazione": "Errata: la piccola quota di urobilinogeno filtrata dal rene viene ossidata a urobilina ed escreta con le urine, non riconvertita in bilirubina." },
+        { "id": "B", "testo": "L'urobilinogeno viene prodotto dal rene", "spiegazione": "Errata: l'urobilinogeno si forma nell'intestino (ileo e colon) per riduzione della bilirubina da parte della flora batterica." },
+        { "id": "C", "testo": "L'urobilinogeno è sintetizzato dagli epatociti", "spiegazione": "Errata: gli epatociti coniugano la bilirubina con l'acido glucuronico; la trasformazione in urobilinogeno avviene a opera dei batteri intestinali." },
+        { "id": "D", "testo": "Una quota dell'urobilinogeno viene riassorbita e ritorna al fegato", "spiegazione": "Corretta: circa il 20% dell'urobilinogeno intestinale è riassorbito dalla mucosa, raggiunge il fegato con il sangue ed è reimmesso nella bile; una piccola parte sfugge al fegato ed è eliminata dal rene come urobilina." },
+        { "id": "E", "testo": "Tutto l'urobilinogeno viene eliminato con le feci", "spiegazione": "Errata: l'80% circa diventa stercobilinogeno e poi stercobilina (feci), ma il 20% è riassorbito e una piccola quota compare nelle urine." }
+      ],
+      "corretta": "D",
+      "spiegazione": "La bilirubina coniugata (diretta) arriva con la bile nell'intestino, dove nell'ileo e nel colon la flora batterica la deconiuga e la riduce a urobilinogeno. Circa l'80% dell'urobilinogeno viene trasformato in stercobilinogeno e ossidato a stercobilina, che colora le feci; circa il 20% è riassorbito dalla mucosa, raggiunge il fegato ed è reimmesso nella bile (circolo enteroepatico). Una piccola parte filtra nel rene, viene ossidata a urobilina ed escreta con le urine, a cui conferisce il colore giallo.",
+      "pagine": [740, 742, 743],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

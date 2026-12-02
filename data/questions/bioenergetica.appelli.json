@@ -1,0 +1,44 @@
+{
+  "argomento": "bioenergetica",
+  "titolo": "Bioenergetica — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "bio-901",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "L'idrolisi del legame fosfoamidico della fosfocreatina è:",
+      "opzioni": [
+        { "id": "A", "testo": "Termodinamicamente favorita rispetto a quella del fosfoenolpiruvato", "spiegazione": "Errata: il fosfoenolpiruvato ha il ΔG°' di idrolisi più negativo della serie (circa −62 kJ/mol), più della fosfocreatina (circa −43 kJ/mol)." },
+        { "id": "B", "testo": "Termodinamicamente favorita rispetto a quella dell'ATP", "spiegazione": "Corretta: la fosfocreatina ha un potenziale di trasferimento del fosfato più alto dell'ATP (circa −43 contro −30,5 kJ/mol) e può quindi cedere il fosfato all'ADP (creatinchinasi)." },
+        { "id": "C", "testo": "Termodinamicamente sfavorita rispetto a quella del fruttosio 6-fosfato", "spiegazione": "Errata: gli esteri fosforici degli zuccheri come il fruttosio 6-fosfato sono composti a bassa energia, con ΔG°' di idrolisi molto meno negativo di quello della fosfocreatina." },
+        { "id": "D", "testo": "Termodinamicamente favorita rispetto a quella dell'1,3-bisfosfoglicerato", "spiegazione": "Errata: l'1,3-bisfosfoglicerato (circa −49 kJ/mol) ha un ΔG°' di idrolisi più negativo della fosfocreatina." },
+        { "id": "E", "testo": "Termodinamicamente sfavorita rispetto a quella del glucosio 6-fosfato", "spiegazione": "Errata: il glucosio 6-fosfato è un composto a bassa energia (circa −14 kJ/mol); l'idrolisi della fosfocreatina è molto più favorita." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Confrontando i ΔG°' di idrolisi dei composti fosforilati: fosfoenolpiruvato (circa −62 kJ/mol) > 1,3-bisfosfoglicerato (circa −49) > fosfocreatina (circa −43) > ATP (circa −30,5) > glucosio 6-fosfato e altri esteri degli zuccheri (−14/−16). L'ATP occupa una posizione intermedia, che gli permette di fare da trasportatore di gruppi fosforici. Fosfocreatina, PEP e 1,3-BPG hanno un potenziale di trasferimento più alto dell'ATP e possono cedere il fosfato all'ADP: nel muscolo a riposo la fosfocreatina (25 mM, contro 4 mM di ATP) fa da tampone di gruppi fosforici negli sforzi brevi e intensi.",
+      "pagine": [484, 485],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "bio-902",
+      "argomento": "bioenergetica",
+      "sottoargomento": "ATP e composti ad alta energia",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale composto possiede il più elevato potenziale di trasferimento del gruppo fosfato?",
+      "opzioni": [
+        { "id": "A", "testo": "AMP", "spiegazione": "Errata: l'AMP contiene un solo fosfato legato con legame estere al ribosio; la sua idrolisi libera poca energia." },
+        { "id": "B", "testo": "Fosfoenolpiruvato", "spiegazione": "Corretta: tra i composti fosforilati biologici il PEP ha il ΔG°' di idrolisi più negativo (circa −62 kJ/mol), superiore a 1,3-BPG, fosfocreatina e ATP." },
+        { "id": "C", "testo": "ATP", "spiegazione": "Errata: l'ATP ha un potenziale di trasferimento intermedio, inferiore a PEP, 1,3-bisfosfoglicerato e fosfocreatina; per questo può ricevere fosfato da questi composti e cederlo a quelli a bassa energia." },
+        { "id": "D", "testo": "ADP", "spiegazione": "Errata: l'ADP è l'accettore del fosfato nella fosforilazione a livello del substrato; il suo potenziale di trasferimento non supera quello dell'ATP." },
+        { "id": "E", "testo": "Glucosio 6-fosfato", "spiegazione": "Errata: il glucosio 6-fosfato è un estere fosforico a bassa energia (circa −14 kJ/mol), sotto la soglia dei composti ad alta energia." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il potenziale di trasferimento del gruppo fosfato riflette quanto è negativo il ΔG°' di idrolisi. Nel grafico di confronto il PEP occupa la posizione più alta (circa −62 kJ/mol), seguito da 1,3-bisfosfoglicerato e fosfocreatina; l'ATP (circa −30,5 kJ/mol) è in posizione intermedia, sopra glucosio 6-fosfato e glicerolo 3-fosfato. Grazie a questa posizione intermedia l'ATP funziona da trasportatore: riceve fosfato dai composti a potenziale più alto (formazione di ATP) e lo cede a quelli a potenziale più basso.",
+      "pagine": [484],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

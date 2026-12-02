@@ -1,0 +1,44 @@
+{
+  "argomento": "digestione-carboidrati",
+  "titolo": "Digestione dei carboidrati e fibra — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "cdg-901",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Assorbimento e trasportatori del glucosio",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale trasportatore è specifico per l'assorbimento intestinale del fruttosio?",
+      "opzioni": [
+        { "id": "A", "testo": "SGLT2", "spiegazione": "Errata: SGLT2 è il cotrasportatore Na⁺/glucosio dell'epitelio dei tubuli renali; nell'intestino opera SGLT1, per glucosio e galattosio." },
+        { "id": "B", "testo": "GLUT5", "spiegazione": "Corretta: GLUT5 è espresso nelle cellule dell'intestino tenue e funziona da trasportatore del fruttosio, per diffusione facilitata." },
+        { "id": "C", "testo": "GLUT1", "spiegazione": "Errata: GLUT1 è ubiquitario e garantisce l'ingresso basale di glucosio nelle cellule (Km circa 1 mM)." },
+        { "id": "D", "testo": "GLUT4", "spiegazione": "Errata: GLUT4 è il trasportatore insulino-sensibile del muscolo e del tessuto adiposo." },
+        { "id": "E", "testo": "GLUT2", "spiegazione": "Errata: GLUT2 è espresso in fegato e cellule β e, nell'enterocita, trasporta tutti e tre i monosaccaridi verso i capillari; non è però il trasportatore specifico per l'ingresso del fruttosio dal lume." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nell'enterocita glucosio e galattosio entrano dal lume con il simporto Na⁺-dipendente SGLT1 (trasporto attivo secondario), mentre il fruttosio entra per diffusione facilitata tramite GLUT5. Dal versante basolaterale tutti e tre i monosaccaridi passano nei capillari mesenterici tramite GLUT2, secondo gradiente. Le altre isoforme hanno ruoli diversi: GLUT1 e GLUT3 ubiquitari ad alta affinità, GLUT2 a bassa affinità in fegato e cellule β, GLUT4 insulino-dipendente in muscolo e adipe, SGLT2 nel rene.",
+      "pagine": [442, 444, 445, 659],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "cdg-902",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale dei seguenti fattori tende a ridurre l'aumento della glicemia post-prandiale?",
+      "opzioni": [
+        { "id": "A", "testo": "Presenza di fibra alimentare", "spiegazione": "Corretta: componenti della fibra come pectine e arabinoxilani, assunti durante il pasto, riducono l'aumento del glucosio post-prandiale; la fibra migliora in generale il metabolismo dei carboidrati." },
+        { "id": "B", "testo": "Nessuna delle precedenti", "spiegazione": "Errata: una delle opzioni (la fibra alimentare) riduce effettivamente il picco glicemico." },
+        { "id": "C", "testo": "Gelatinizzazione completa dell'amido", "spiegazione": "Errata: la gelatinizzazione rende le catene di amido molto più accessibili agli enzimi digestivi, aumentando la digeribilità e quindi la risposta glicemica." },
+        { "id": "D", "testo": "Raffinazione industriale", "spiegazione": "Errata: la raffinazione impoverisce gli alimenti della fibra (per questo si raccomandano cereali integrali) e ne aumenta l'impatto glicemico." },
+        { "id": "E", "testo": "Elevato contenuto di zuccheri semplici", "spiegazione": "Errata: gli zuccheri semplici sono rapidamente digeriti e assorbiti e aumentano il picco glicemico." }
+      ],
+      "corretta": "A",
+      "spiegazione": "La fibra alimentare (carboidrati e analoghi resistenti alla digestione nel tenue) ha numerosi effetti metabolici, tra cui effetti positivi sul metabolismo dei carboidrati e prevenzione del diabete; in particolare arabinoxilani e pectine, assunti durante il pasto, riducono l'aumento del glucosio post-prandiale. Al contrario, la gelatinizzazione dell'amido in cottura lo rende più esposto agli enzimi digestivi e quindi più rapidamente assorbibile, mentre gli zuccheri semplici e gli alimenti raffinati, poveri di fibra, aumentano il picco glicemico.",
+      "pagine": [413, 454, 460, 461, 470],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

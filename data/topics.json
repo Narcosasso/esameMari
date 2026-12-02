@@ -1,0 +1,176 @@
+{
+  "fonte": "materiale/biochimica-generale.pdf",
+  "totalePagine": 744,
+  "argomenti": [
+    {
+      "id": "proteine",
+      "prefisso": "pro",
+      "titolo": "Amminoacidi e proteine",
+      "breve": "Proteine",
+      "pagine": [1, 103],
+      "sottoargomenti": [
+        { "titolo": "Introduzione e nutrizione", "pagine": [1, 7] },
+        { "titolo": "Struttura degli amminoacidi, chiralità e punto isoelettrico", "pagine": [13, 16] },
+        { "titolo": "Classificazione degli amminoacidi", "pagine": [17, 30] },
+        { "titolo": "Legame peptidico", "pagine": [31, 37] },
+        { "titolo": "Composizione e classificazione delle proteine", "pagine": [38, 53] },
+        { "titolo": "Struttura primaria, secondaria, terziaria e quaternaria", "pagine": [54, 78] },
+        { "titolo": "Glicoproteine e proteine di membrana", "pagine": [79, 87] },
+        { "titolo": "Actina e miosina", "pagine": [88, 95] },
+        { "titolo": "Derivati degli amminoacidi", "pagine": [96, 103] },
+        { "titolo": "Filtrazione glomerulare e clearance", "pagine": [421, 423] }
+      ]
+    },
+    {
+      "id": "enzimi",
+      "prefisso": "enz",
+      "titolo": "Enzimi",
+      "breve": "Enzimi",
+      "pagine": [104, 230],
+      "sottoargomenti": [
+        { "titolo": "Catalisi ed energia di attivazione", "pagine": [104, 116] },
+        { "titolo": "Classificazione e nomenclatura", "pagine": [117, 124] },
+        { "titolo": "Struttura, sito attivo e specificità", "pagine": [125, 142] },
+        { "titolo": "Cinetica enzimatica", "pagine": [143, 153] },
+        { "titolo": "Isoenzimi e diagnostica", "pagine": [154, 170] },
+        { "titolo": "Inibizione enzimatica e farmaci", "pagine": [171, 207] },
+        { "titolo": "Regolazione dell'attività enzimatica", "pagine": [208, 230] }
+      ]
+    },
+    {
+      "id": "vitamine",
+      "prefisso": "vit",
+      "titolo": "Vitamine e coenzimi",
+      "breve": "Vitamine",
+      "pagine": [231, 324],
+      "sottoargomenti": [
+        { "titolo": "Generalità e classificazione", "pagine": [231, 239] },
+        { "titolo": "Coenzimi piridinici e flavinici (B3, B2)", "pagine": [240, 258] },
+        { "titolo": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)", "pagine": [259, 273] },
+        { "titolo": "Folati, B12 e omocisteina", "pagine": [274, 280] },
+        { "titolo": "Vitamina C", "pagine": [281, 284] },
+        { "titolo": "Vitamina K", "pagine": [285, 301] },
+        { "titolo": "Vitamine E e D", "pagine": [302, 313] },
+        { "titolo": "Carotenoidi e vitamina A", "pagine": [314, 324] }
+      ]
+    },
+    {
+      "id": "digestione-proteine",
+      "prefisso": "dig",
+      "titolo": "Digestione delle proteine e destino degli amminoacidi",
+      "breve": "Digestione proteine",
+      "pagine": [325, 346],
+      "sottoargomenti": [
+        { "titolo": "Pepsina e secrezione gastrica", "pagine": [325, 336] },
+        { "titolo": "Enzimi pancreatici e zimogeni", "pagine": [337, 340] },
+        { "titolo": "Assorbimento e destino degli amminoacidi", "pagine": [341, 346] }
+      ]
+    },
+    {
+      "id": "carboidrati",
+      "prefisso": "cho",
+      "titolo": "Carboidrati: struttura e biochimica clinica",
+      "breve": "Carboidrati",
+      "pagine": [347, 420],
+      "sottoargomenti": [
+        { "titolo": "Ruoli, glicazione, glicemia e diagnosi di diabete", "pagine": [347, 354] },
+        { "titolo": "Monosaccaridi, stereochimica e derivati", "pagine": [355, 375] },
+        { "titolo": "Disaccaridi e oligosaccaridi", "pagine": [376, 388] },
+        { "titolo": "Polisaccaridi strutturali", "pagine": [389, 394] },
+        { "titolo": "Glicogeno e amido", "pagine": [395, 420] }
+      ]
+    },
+    {
+      "id": "digestione-carboidrati",
+      "prefisso": "cdg",
+      "titolo": "Carboidrati: digestione, assorbimento e fibra",
+      "breve": "Digestione carboidrati",
+      "pagine": [424, 472],
+      "sottoargomenti": [
+        { "titolo": "Fabbisogno e digestione dei carboidrati", "pagine": [424, 431] },
+        { "titolo": "Lattosio e intolleranza", "pagine": [432, 437] },
+        { "titolo": "Assorbimento e trasportatori del glucosio", "pagine": [438, 446] },
+        { "titolo": "Metabolismo di galattosio e fruttosio", "pagine": [447, 451] },
+        { "titolo": "Fibra alimentare e SCFA", "pagine": [452, 472] }
+      ]
+    },
+    {
+      "id": "bioenergetica",
+      "prefisso": "bio",
+      "titolo": "Bioenergetica",
+      "breve": "Bioenergetica",
+      "pagine": [473, 494],
+      "sottoargomenti": [
+        { "titolo": "Termodinamica ed energia libera", "pagine": [473, 477] },
+        { "titolo": "Reazioni biochimiche", "pagine": [478, 480] },
+        { "titolo": "ATP e composti ad alta energia", "pagine": [481, 486] },
+        { "titolo": "Metabolismo e ossidazione dei combustibili", "pagine": [487, 494] }
+      ]
+    },
+    {
+      "id": "lipidi",
+      "prefisso": "lip",
+      "titolo": "Lipidi: struttura e dieta",
+      "breve": "Lipidi",
+      "pagine": [495, 554],
+      "sottoargomenti": [
+        { "titolo": "Funzioni e classificazione", "pagine": [495, 505] },
+        { "titolo": "Acidi grassi", "pagine": [506, 519] },
+        { "titolo": "Trigliceridi e idrogenazione", "pagine": [520, 532] },
+        { "titolo": "Lipidi nella dieta, ω3/ω6, DHA e CLA", "pagine": [533, 554] }
+      ]
+    },
+    {
+      "id": "digestione-lipidi",
+      "prefisso": "ldg",
+      "titolo": "Lipidi: digestione e assorbimento",
+      "breve": "Digestione lipidi",
+      "pagine": [555, 581],
+      "sottoargomenti": [
+        { "titolo": "Lipasi e fasi della digestione", "pagine": [555, 567] },
+        { "titolo": "Sali biliari e circolazione entero-epatica", "pagine": [568, 574] },
+        { "titolo": "Assorbimento, chilomicroni e lipoproteina lipasi", "pagine": [575, 581] }
+      ]
+    },
+    {
+      "id": "membrane",
+      "prefisso": "mem",
+      "titolo": "Lipidi di membrana e trasporto",
+      "breve": "Membrane",
+      "pagine": [582, 659],
+      "sottoargomenti": [
+        { "titolo": "Fosfolipidi, sfingolipidi e glicolipidi", "pagine": [582, 598] },
+        { "titolo": "Struttura e fluidità delle membrane", "pagine": [599, 621] },
+        { "titolo": "Steroli, colesterolo e fitosteroli", "pagine": [622, 630] },
+        { "titolo": "Trasporto passivo", "pagine": [631, 646] },
+        { "titolo": "Trasporto attivo, ABC e CFTR", "pagine": [647, 659] }
+      ]
+    },
+    {
+      "id": "emoglobina",
+      "prefisso": "hb",
+      "titolo": "Emoglobina e mioglobina",
+      "breve": "Emoglobina",
+      "pagine": [660, 716],
+      "sottoargomenti": [
+        { "titolo": "Struttura di Hb, Mb ed eme", "pagine": [660, 679] },
+        { "titolo": "Curve di legame e cooperatività", "pagine": [680, 688] },
+        { "titolo": "Effetto Bohr, temperatura e 2,3-BPG", "pagine": [689, 705] },
+        { "titolo": "Varianti ed emoglobinopatie", "pagine": [706, 716] }
+      ]
+    },
+    {
+      "id": "eme-bilirubina",
+      "prefisso": "eme",
+      "titolo": "Sintesi dell'eme e metabolismo della bilirubina",
+      "breve": "Eme e bilirubina",
+      "pagine": [717, 744],
+      "sottoargomenti": [
+        { "titolo": "Sintesi dell'eme", "pagine": [717, 730] },
+        { "titolo": "Regolazione della sintesi dell'eme", "pagine": [731, 732] },
+        { "titolo": "Catabolismo dell'eme e bilirubina", "pagine": [733, 743] },
+        { "titolo": "Itteri", "pagine": [744, 744] }
+      ]
+    }
+  ]
+}

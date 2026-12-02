@@ -1,0 +1,25 @@
+{
+  "argomento": "emoglobina",
+  "titolo": "Emoglobina e mioglobina — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "hb-901",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni, in merito ai legami di coordinazione del Fe²⁺ nell'emoglobina ossigenata, risulta CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Il ferro lega quattro atomi di azoto della porfirina e due molecole di O₂", "spiegazione": "Errata: ogni gruppo eme lega una sola molecola di O₂; il quinto legame di coordinazione è occupato dall'istidina prossimale." },
+        { "id": "B", "testo": "Il ferro lega esclusivamente sei atomi della porfirina", "spiegazione": "Errata: la porfirina fornisce solo quattro atomi di azoto, tutti sul piano dell'anello; gli altri due legami sono perpendicolari al piano." },
+        { "id": "C", "testo": "Il ferro lega quattro atomi di azoto della porfirina, un'istidina distale e una molecola di O₂", "spiegazione": "Errata: l'istidina distale (E7, His 64) non è coordinata al ferro; stabilizza l'O₂ con un legame a idrogeno e, per ingombro sterico, lo costringe a legarsi in modo angolato." },
+        { "id": "D", "testo": "Il ferro lega quattro atomi di azoto della porfirina, un'istidina prossimale e una molecola di O₂", "spiegazione": "Corretta: i sei legami di coordinazione del Fe²⁺ sono 4 con gli azoti pirrolici, 1 con l'azoto dell'anello imidazolico dell'istidina prossimale (F8) e 1 con l'O₂." },
+        { "id": "E", "testo": "Il ferro lega quattro atomi di azoto della porfirina e due istidine, una prossimale e una distale", "spiegazione": "Errata: in questo caso non resterebbe alcun legame libero per l'O₂; l'istidina distale non coordina il ferro." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nel gruppo eme lo ione ferroso Fe²⁺ (ibridazione sp³d², geometria ottaedrica) forma 6 legami di coordinazione: 4 con gli atomi di azoto sul piano della protoporfirina IX e 2 perpendicolari al piano. Uno è con l'azoto imidazolico dell'istidina prossimale F8 dell'elica F della globina, l'altro con l'O₂ quando l'emoglobina è ossigenata. L'istidina distale E7 non lega il ferro: stabilizza l'O₂ con un legame a idrogeno e ne impone un legame angolato, che riduce anche l'affinità per il CO.",
+      "pagine": [101, 670, 671, 677],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}

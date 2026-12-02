@@ -1,0 +1,63 @@
+{
+  "argomento": "enzimi",
+  "titolo": "Enzimi — domande dalle prove d'esame",
+  "domande": [
+    {
+      "id": "enz-901",
+      "argomento": "enzimi",
+      "sottoargomento": "Inibizione enzimatica e farmaci",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale combinazione identifica correttamente le caratteristiche dell'inibizione non-competitiva?",
+      "opzioni": [
+        { "id": "A", "testo": "Km invariata, Vmax ↓", "spiegazione": "Corretta: l'inibitore non competitivo si lega a un sito diverso dal sito attivo e interferisce con la catalisi; l'affinità per il substrato (Km) non cambia, mentre la Vmax diminuisce perché una quota di enzima è resa non funzionante e nessun eccesso di substrato può recuperarla." },
+        { "id": "B", "testo": "Km ↓, Vmax ↓", "spiegazione": "Errata: la diminuzione di entrambi i parametri è tipica dell'inibizione incompetitiva, in cui l'inibitore si lega solo al complesso ES." },
+        { "id": "C", "testo": "Km ↑, Vmax ↓", "spiegazione": "Errata: nel modello presentato nelle slide l'inibitore non competitivo lascia inalterata la Km; un aumento della Km è il segno distintivo dell'inibizione competitiva (che però lascia invariata la Vmax)." },
+        { "id": "D", "testo": "Km ↑, Vmax ↑", "spiegazione": "Errata: nessun tipo di inibizione aumenta la Vmax; un inibitore per definizione riduce la velocità della reazione o, al massimo (competitivo), la lascia invariata ad alte [S]." },
+        { "id": "E", "testo": "Km invariata, Vmax ↑", "spiegazione": "Errata: un aumento della Vmax non è compatibile con la presenza di un inibitore." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nell'inibizione non competitiva inibitore e substrato si legano all'enzima in siti differenti: l'inibitore induce una modifica conformazionale che altera il sito attivo e interferisce con la catalisi. Nei grafici di Michaelis-Menten e Lineweaver-Burk la Vmax diminuisce (l'intercetta 1/Vmax sull'asse y aumenta) mentre la Km resta inalterata (stessa intercetta −1/Km sull'asse x). Riassumendo i tre tipi reversibili: competitiva Km↑ Vmax=; non competitiva Km= Vmax↓; incompetitiva Km↓ Vmax↓.",
+      "pagine": [182, 189, 193],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "enz-902",
+      "argomento": "enzimi",
+      "sottoargomento": "Isoenzimi e diagnostica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti affermazioni sugli isoenzimi è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "LDH e CPK sono esempi di enzimi monomerici", "spiegazione": "Errata: la LDH è un tetramero (catene H e M, 5 isoenzimi) e la CK/CPK è un dimero (subunità M e B, 3 isoenzimi)." },
+        { "id": "B", "testo": "Due geni che codificano due differenti subunità polipeptidiche possono generare un solo isoenzima", "spiegazione": "Errata: due subunità diverse si combinano in più modi; per un enzima dimerico si ottengono 3 isoenzimi (AA, AB, BB), per uno tetramerico 5 (da AAAA a BBBB)." },
+        { "id": "C", "testo": "Gli isoenzimi differiscono per struttura e catalizzano reazioni differenti", "spiegazione": "Errata: per definizione gli isoenzimi catalizzano la stessa reazione; differiscono nella parte proteica e quindi in proprietà come carica, optimum di pH e affinità per il substrato." },
+        { "id": "D", "testo": "Gli isoenzimi sono codificati da geni differenti ma catalizzano la stessa reazione", "spiegazione": "Corretta: è la definizione data nelle slide; una delle origini delle forme molecolari multiple è l'espressione di geni strutturali distinti, e tutte le forme catalizzano la stessa reazione." },
+        { "id": "E", "testo": "La presenza di isoenzimi non ha alcun significato fisiologico", "spiegazione": "Errata: gli isoenzimi hanno distribuzione tessuto-specifica, che ne giustifica anche l'uso diagnostico (es. LDH1 nel miocardio, LDH5 in fegato e muscolo)." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Gli isoenzimi sono enzimi che catalizzano la stessa reazione ma differiscono nella parte proteica, e quindi in carica, solubilità, optimum di pH e affinità per il substrato. Possono originare da geni strutturali distinti, da modificazioni post-traduzionali o dall'assemblaggio alternativo di subunità diverse: per la LDH tetramerica (H e M) si hanno 5 isoenzimi, per la CK dimerica (M e B) 3. La distribuzione tissutale diversa consente, separandoli (es. elettroforesi), di risalire al tessuto da cui deriva un aumento di attività nel siero.",
+      "pagine": [155, 157, 158, 159],
+      "fonte": "Appello 29/06/2026"
+    },
+    {
+      "id": "enz-903",
+      "argomento": "enzimi",
+      "sottoargomento": "Cinetica enzimatica",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "A quale valore corrisponde l'intercetta sull'asse y del grafico di Lineweaver-Burk?",
+      "opzioni": [
+        { "id": "A", "testo": "Vmax/Km", "spiegazione": "Errata: Vmax/Km è la costante che lega v a [S] a basse concentrazioni di substrato (v = (Vmax/Km)[S]), non un'intercetta del grafico dei doppi reciproci." },
+        { "id": "B", "testo": "Km/Vmax", "spiegazione": "Errata: Km/Vmax è la pendenza della retta di Lineweaver-Burk, non l'intercetta." },
+        { "id": "C", "testo": "Nessuna delle opzioni precedenti", "spiegazione": "Errata: una delle opzioni elencate (1/Vmax) è corretta." },
+        { "id": "D", "testo": "1/Km", "spiegazione": "Errata: l'intercetta sull'asse x vale −1/Km; sull'asse y si legge invece 1/Vmax." },
+        { "id": "E", "testo": "1/Vmax", "spiegazione": "Corretta: nella forma dei doppi reciproci 1/v = (Km/Vmax)·(1/[S]) + 1/Vmax, per 1/[S] = 0 si ottiene 1/v = 1/Vmax." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il metodo di Lineweaver-Burk usa la forma reciproca dell'equazione di Michaelis-Menten, ottenendo una retta y = mx + q con variabili 1/v e 1/[S]: 1/v = (Km/Vmax)·(1/[S]) + 1/Vmax. La pendenza vale Km/Vmax, l'intercetta sull'asse y vale 1/Vmax e l'intercetta sull'asse x vale −1/Km. In questo modo Km e Vmax diventano intercette e non più asintoti, e sono più facili da determinare.",
+      "pagine": [150],
+      "fonte": "Appello 29/06/2026"
+    }
+  ]
+}
