@@ -554,7 +554,7 @@
         { "id": "B", "testo": "La tiamina pirofosfato", "spiegazione": "Errata: la TPP deriva dalla B1." },
         { "id": "C", "testo": "Il tetraidrofolato", "spiegazione": "Errata: deriva dai folati e trasporta unità monocarboniose." },
         { "id": "D", "testo": "Il FAD", "spiegazione": "Errata: deriva dalla riboflavina." },
-        { "id": "E", "testo": "Il piridossal fosfato", "spiegazione": "Errata: deriva dalla B6." }
+        { "id": "E", "testo": "Il piridossal fosfato", "spiegazione": "Errata: il piridossal fosfato deriva dalla vitamina B6 e trasporta gruppi amminici." }
       ],
       "corretta": "A",
       "spiegazione": "Dall'acido pantotenico (B5) derivano due coenzimi trasportatori di acili: il coenzima A e la 4'-fosfopanteteina legata all'Acyl Carrier Protein (ACP). Entrambi formano tioesteri tramite il gruppo –SH della β-mercaptoetilammina. Nel CoA la 4'-fosfopanteteina è unita all'adenosina 3'-fosfato 5'-difosfato.",
