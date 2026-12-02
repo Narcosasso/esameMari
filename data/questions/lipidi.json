@@ -1,0 +1,1232 @@
+{
+  "argomento": "lipidi",
+  "titolo": "Lipidi: struttura e dieta",
+  "domande": [
+    {
+      "id": "lip-001",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale proprietà accomuna tutte le classi di lipidi, nonostante la loro eterogeneità chimica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono tutti polimeri di unità ripetute",
+          "spiegazione": "Errata: i lipidi non danno reazioni di polimerizzazione (a differenza dei terpeni) e hanno dimensioni ridotte."
+        },
+        {
+          "id": "B",
+          "testo": "Contengono tutti fosforo e azoto",
+          "spiegazione": "Errata: solo i lipidi complessi contengono P e N."
+        },
+        {
+          "id": "C",
+          "testo": "Sono sostanzialmente insolubili in acqua ed estraibili con solventi organici non polari (cloroformio, etere, benzene)",
+          "spiegazione": "Corretta: l'idrofobicità, dovuta alla natura idrocarburica di gran parte della struttura, è la proprietà comune."
+        },
+        {
+          "id": "D",
+          "testo": "Sono tutti saponificabili",
+          "spiegazione": "Errata: terpeni, steroidi e prostaglandine non sono saponificabili."
+        },
+        {
+          "id": "E",
+          "testo": "Sono tutti solidi a temperatura ambiente",
+          "spiegazione": "Errata: possono essere solidi (grassi) o liquidi (oli)."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "I lipidi sono biomolecole molto eterogenee dal punto di vista chimico-strutturale, accomunate da una proprietà fisica: la sostanziale insolubilità in acqua e la solubilità in solventi organici non polari (cloroformio, etere, benzene), con cui possono essere isolati da cellule e tessuti. Tutti traggono le proprietà caratteristiche dalla natura idrocarburica di una grossa parte della loro struttura. Non polimerizzano (a differenza dei terpeni) e hanno quindi dimensioni ridotte rispetto a carboidrati, proteine e acidi nucleici; a temperatura ambiente possono essere solidi (grassi) o liquidi (oli).",
+      "pagine": [
+        497,
+        499
+      ]
+    },
+    {
+      "id": "lip-002",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti NON è una funzione dei lipidi nell'organismo umano indicata nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Riserva energetica (9 kcal/g) sotto forma di trigliceridi nel tessuto adiposo",
+          "spiegazione": "Errata come risposta: è la funzione energetica."
+        },
+        {
+          "id": "B",
+          "testo": "Catalisi delle reazioni metaboliche come enzimi",
+          "spiegazione": "Corretta come risposta: la catalisi enzimatica è svolta dalle proteine, non dai lipidi."
+        },
+        {
+          "id": "C",
+          "testo": "Componenti strutturali delle membrane (glicerofosfolipidi, sfingofosfolipidi, colesterolo)",
+          "spiegazione": "Errata come risposta: è la funzione plastica."
+        },
+        {
+          "id": "D",
+          "testo": "Veicolo di vitamine liposolubili e antiossidanti",
+          "spiegazione": "Errata come risposta: è una funzione indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Precursori di eicosanoidi (prostaglandine, trombossani, leucotrieni) dall'acido arachidonico",
+          "spiegazione": "Errata come risposta: è una funzione indicata."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nell'organismo umano i lipidi svolgono: funzione energetica (riserva di 9 kcal/g come trigliceridi negli adipociti); funzione plastica (glicerofosfolipidi, sfingofosfolipidi e colesterolo delle membrane); veicolo di vitamine e fattori liposolubili e antiossidanti (vitamina E, A, carotenoidi); gli acidi grassi essenziali (acido arachidonico) sono precursori di sostanze biologicamente attive (prostaglandine, trombossani, leucotrieni) che regolano sistema cardiovascolare, coagulazione, funzione renale e immunitaria. La catalisi è propria degli enzimi proteici.",
+      "pagine": [
+        497,
+        498
+      ]
+    },
+    {
+      "id": "lip-003",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale criterio distingue i lipidi saponificabili da quelli non saponificabili?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La presenza di fosforo",
+          "spiegazione": "Errata: è il criterio che distingue lipidi semplici e complessi."
+        },
+        {
+          "id": "B",
+          "testo": "Lo stato fisico a temperatura ambiente",
+          "spiegazione": "Errata: distingue grassi e oli, non saponificabilità."
+        },
+        {
+          "id": "C",
+          "testo": "La presenza di acidi grassi esterificati, che in ambiente basico (NaOH) vengono liberati come saponi",
+          "spiegazione": "Corretta: i saponificabili contengono acidi grassi in forma esterificata."
+        },
+        {
+          "id": "D",
+          "testo": "La lunghezza della catena",
+          "spiegazione": "Errata: non è il criterio di saponificabilità."
+        },
+        {
+          "id": "E",
+          "testo": "La presenza di un anello steroideo",
+          "spiegazione": "Errata: gli steroidi sono un esempio di non saponificabili, ma il criterio è l'assenza di acidi grassi esterificati."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "I lipidi saponificabili contengono acidi grassi in forma esterificata: in ambiente basico (NaOH) l'idrolisi dell'estere (saponificazione) libera gli acidi grassi sotto forma di saponi. Sono saponificabili acilgliceroli, fosfogliceridi, sfingolipidi e cere. I non saponificabili non contengono acidi grassi e non danno saponificazione: terpeni, steroidi, prostaglandine. L'altro criterio distingue lipidi semplici (solo C, H, O) e complessi (anche P e N).",
+      "pagine": [
+        499,
+        501,
+        502
+      ]
+    },
+    {
+      "id": "lip-004",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale dei seguenti gruppi contiene SOLO lipidi non saponificabili?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Acilgliceroli, cere, sfingolipidi",
+          "spiegazione": "Errata: sono tutti saponificabili."
+        },
+        {
+          "id": "B",
+          "testo": "Fosfogliceridi, steroidi, terpeni",
+          "spiegazione": "Errata: i fosfogliceridi sono saponificabili."
+        },
+        {
+          "id": "C",
+          "testo": "Cere, terpeni, prostaglandine",
+          "spiegazione": "Errata: le cere sono saponificabili."
+        },
+        {
+          "id": "D",
+          "testo": "Terpeni, steroidi, prostaglandine",
+          "spiegazione": "Corretta: non contengono acidi grassi esterificati."
+        },
+        {
+          "id": "E",
+          "testo": "Trigliceridi, colesterolo, prostaglandine",
+          "spiegazione": "Errata: i trigliceridi sono saponificabili."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Secondo la classificazione delle slide: saponificabili (formano saponi per idrolisi alcalina) = acilgliceroli, fosfogliceridi, sfingolipidi, cere; non saponificabili (non contengono acidi grassi) = terpeni, steroidi, prostaglandine. Le prostaglandine derivano dall'acido arachidonico ma non contengono acidi grassi esterificati.",
+      "pagine": [
+        502
+      ]
+    },
+    {
+      "id": "lip-005",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 2,
+      "tipo": "calcolo",
+      "testo": "I grassi alimentari sono per il 95-97% saponificabili. Un alimento contiene 20 g di grassi: quanti grammi, al massimo, sono rappresentati dalla frazione non saponificabile (steroli, vitamine liposolubili ecc.)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "0,6 g",
+          "spiegazione": "Errata: corrisponde al 3%, il minimo, non al massimo."
+        },
+        {
+          "id": "B",
+          "testo": "19,4 g",
+          "spiegazione": "Errata: è la frazione saponificabile massima."
+        },
+        {
+          "id": "C",
+          "testo": "1 g",
+          "spiegazione": "Corretta: la frazione non saponificabile è al massimo il 5%: 20 × 0,05 = 1 g."
+        },
+        {
+          "id": "D",
+          "testo": "5 g",
+          "spiegazione": "Errata: corrisponde al 25%."
+        },
+        {
+          "id": "E",
+          "testo": "0,1 g",
+          "spiegazione": "Errata: corrisponde allo 0,5%."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nei grassi alimentari il 95-97% è saponificabile (soprattutto trigliceridi) e il 3-5% non saponificabile (steroli come colesterolo libero ed esterificato e fitosteroli, vitamine liposolubili A, D, E, K, carotenoidi, altri composti liposolubili). Su 20 g, la frazione non saponificabile è tra 0,6 g (3%) e 1 g (5%).",
+      "pagine": [
+        503
+      ]
+    },
+    {
+      "id": "lip-006",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sugli acidi grassi è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono acidi monocarbossilici con catena alifatica in genere a numero pari di C; i più abbondanti hanno 16-18 atomi di C; nei fluidi biologici sono per lo più esterificati",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Sono acidi bicarbossilici a catena corta",
+          "spiegazione": "Errata: sono acidi monocarbossilici a catena lunga."
+        },
+        {
+          "id": "C",
+          "testo": "Hanno generalmente un numero dispari di atomi di carbonio",
+          "spiegazione": "Errata: in genere hanno un numero pari."
+        },
+        {
+          "id": "D",
+          "testo": "I doppi legami degli acidi grassi naturali sono prevalentemente trans",
+          "spiegazione": "Errata: sono generalmente cis."
+        },
+        {
+          "id": "E",
+          "testo": "Nei fluidi biologici si trovano soprattutto in forma libera",
+          "spiegazione": "Errata: sono per lo più esterificati."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Gli acidi grassi sono acidi monocarbossilici a catena lunga, CH₃(CH₂)ₙCOOH, con catena alifatica in genere a numero pari di atomi di C, che conferisce spiccata idrofobicità. In piante e animali prevalgono quelli con 14-24 atomi di C; i più abbondanti ne hanno 16-18. Possono essere liberi o esterificati (legati ad alcol), ma nei fluidi biologici esistono per lo più in forma esterificata. I doppi legami degli insaturi sono generalmente cis.",
+      "pagine": [
+        506,
+        507
+      ]
+    },
+    {
+      "id": "lip-007",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Secondo la classificazione delle slide, un acido grasso con 8 atomi di carbonio è:",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "A catena corta",
+          "spiegazione": "Errata: catena corta = 4-6 atomi di C."
+        },
+        {
+          "id": "B",
+          "testo": "A catena lunga",
+          "spiegazione": "Errata: catena lunga = più di 10 atomi di C."
+        },
+        {
+          "id": "C",
+          "testo": "A catena molto lunga, come il DHA",
+          "spiegazione": "Errata: il DHA ha 22 atomi di C."
+        },
+        {
+          "id": "D",
+          "testo": "Non è un acido grasso perché ha meno di 12 atomi di C",
+          "spiegazione": "Errata: anche gli acidi a 4-10 C sono acidi grassi."
+        },
+        {
+          "id": "E",
+          "testo": "A catena media",
+          "spiegazione": "Corretta: catena media = 6-10 atomi di C."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "In base alla lunghezza della catena idrocarburica: catena corta 4-6 atomi di C; catena media 6-10; catena lunga più di 10. Un acido grasso a 8 C è quindi a catena media. In piante e animali prevalgono quelli con 14-24 C (i più abbondanti 16-18).",
+      "pagine": [
+        507
+      ]
+    },
+    {
+      "id": "lip-008",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Come si scrive in notazione abbreviata l'acido linoleico (acido cis,cis-9,12-ottadecadienoico)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "18:2 (Δ9,12)",
+          "spiegazione": "Corretta: 18 atomi di C, 2 doppi legami in posizione 9 e 12 contando dal carbossile."
+        },
+        {
+          "id": "B",
+          "testo": "18:1 (Δ9)",
+          "spiegazione": "Errata: è l'acido oleico."
+        },
+        {
+          "id": "C",
+          "testo": "18:3 (Δ9,12,15)",
+          "spiegazione": "Errata: è l'acido α-linolenico."
+        },
+        {
+          "id": "D",
+          "testo": "20:4 (Δ5,8,11,14)",
+          "spiegazione": "Errata: è l'acido arachidonico."
+        },
+        {
+          "id": "E",
+          "testo": "16:0",
+          "spiegazione": "Errata: è l'acido palmitico."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nella notazione abbreviata IUPAC si indica il numero di atomi di C e il numero di doppi legami separati da «:»; le posizioni dei doppi legami si indicano con Δ seguito, in apice, dal numero del carbonio (contando dal carbossile, C1). Acido linoleico = cis,cis-9,12-ottadecadienoico = 18:2 (Δ9,12). L'oleico è 18:1 (Δ9), l'α-linolenico 18:3 (Δ9,12,15), l'arachidonico 20:4 (Δ5,8,11,14).",
+      "pagine": [
+        508,
+        517
+      ]
+    },
+    {
+      "id": "lip-009",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché le catene di acidi grassi saturi si impaccano in strutture compatte, mentre quelle insature cis no?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché i saturi non hanno libera rotazione attorno ai legami C–C",
+          "spiegazione": "Errata: la rotazione è libera, ma la conformazione preferita è quella distesa."
+        },
+        {
+          "id": "B",
+          "testo": "Perché le catene sature mantengono un assetto disteso (conformazione sfalsata) con molte interazioni tra catene, mentre i doppi legami cis introducono ripiegamenti «a gomito» che impediscono l'allineamento",
+          "spiegazione": "Corretta: è la spiegazione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Perché i saturi sono carichi positivamente",
+          "spiegazione": "Errata: non c'entra la carica."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i doppi legami cis rendono la catena più lineare",
+          "spiegazione": "Errata: la rendono ripiegata; è il trans a mantenere la catena lineare."
+        },
+        {
+          "id": "E",
+          "testo": "Perché gli insaturi sono più lunghi",
+          "spiegazione": "Errata: la lunghezza non è il fattore determinante."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le catene sature tendono a mantenere un assetto completamente disteso (conformazione sfalsata), nonostante la libera rotazione attorno ai legami C–C: si formano strutture compatte con molte interazioni tra le catene. I doppi legami cis determinano ripiegamenti «a gomito» che impediscono l'allineamento compatto e riducono le interazioni. Per questo i grassi animali ricchi di saturi (burro, strutto) sono solidi e gli oli vegetali ricchi di insaturi sono liquidi a temperatura ambiente.",
+      "pagine": [
+        509,
+        510
+      ]
+    },
+    {
+      "id": "lip-010",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Ordina dal punto di fusione più alto al più basso gli acidi grassi C18: stearico, elaidico, oleico, linoleico, linolenico.",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Oleico > stearico > elaidico > linoleico > linolenico",
+          "spiegazione": "Errata: lo stearico (saturo) ha il punto di fusione più alto."
+        },
+        {
+          "id": "B",
+          "testo": "Stearico > oleico > elaidico > linoleico > linolenico",
+          "spiegazione": "Errata: l'elaidico (trans) fonde più in alto dell'oleico (cis)."
+        },
+        {
+          "id": "C",
+          "testo": "Linolenico > linoleico > oleico > elaidico > stearico",
+          "spiegazione": "Errata: è l'ordine inverso."
+        },
+        {
+          "id": "D",
+          "testo": "Elaidico > stearico > oleico > linolenico > linoleico",
+          "spiegazione": "Errata: lo stearico supera l'elaidico e il linoleico supera il linolenico."
+        },
+        {
+          "id": "E",
+          "testo": "Stearico > elaidico > oleico > linoleico > linolenico",
+          "spiegazione": "Corretta: circa +70, ~44, ~16, −5 e circa −11 °C."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nel grafico dei punti di fusione degli acidi C18: stearico (18:0) circa +70 °C; elaidico (18:1 trans) circa 44 °C; oleico (18:1 cis) circa 16 °C; linoleico (18:2) circa −5 °C; linolenico (18:3) circa −11 °C. Più doppi legami cis = più ripiegamenti = minori interazioni = punto di fusione più basso. Il doppio legame trans mantiene la catena lineare come nei saturi, quindi l'elaidico fonde molto più in alto dell'oleico.",
+      "pagine": [
+        514,
+        527,
+        528
+      ]
+    },
+    {
+      "id": "lip-011",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che relazione c'è tra acido oleico e acido elaidico?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono isomeri geometrici: entrambi 18:1 Δ9, l'oleico cis e l'elaidico trans",
+          "spiegazione": "Corretta: differiscono solo per la configurazione del doppio legame."
+        },
+        {
+          "id": "B",
+          "testo": "L'elaidico è saturo, l'oleico insaturo",
+          "spiegazione": "Errata: entrambi hanno un doppio legame; il saturo è lo stearico."
+        },
+        {
+          "id": "C",
+          "testo": "Differiscono per la posizione del doppio legame",
+          "spiegazione": "Errata: entrambi hanno il doppio legame in Δ9."
+        },
+        {
+          "id": "D",
+          "testo": "L'elaidico è un ω3, l'oleico un ω6",
+          "spiegazione": "Errata: l'oleico è ω9."
+        },
+        {
+          "id": "E",
+          "testo": "L'elaidico ha una catena ripiegata, l'oleico lineare",
+          "spiegazione": "Errata: è il contrario."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Acido oleico = cis-Δ9-ottadecenoico; acido elaidico = trans-Δ9-ottadecenoico: stessi atomi, stessa posizione del doppio legame, diversa configurazione. Il doppio legame cis causa un ripiegamento della molecola; quello trans mantiene la struttura lineare, come nei grassi saturi (acido stearico). Per questo l'elaidico ha un punto di fusione molto più alto dell'oleico.",
+      "pagine": [
+        513,
+        514
+      ]
+    },
+    {
+      "id": "lip-012",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché gli acidi linoleico e α-linolenico sono essenziali per l'uomo, mentre l'acido oleico no?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'uomo non sa allungare le catene oltre i 16 C",
+          "spiegazione": "Errata: l'acido palmitico viene allungato."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'oleico è saturo",
+          "spiegazione": "Errata: l'oleico è monoinsaturo."
+        },
+        {
+          "id": "C",
+          "testo": "Perché linoleico e α-linolenico contengono azoto",
+          "spiegazione": "Errata: non contengono azoto."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'uomo non sintetizza alcun acido grasso",
+          "spiegazione": "Errata: sintetizza l'acido palmitico e lo modifica."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il corredo enzimatico umano non sa inserire doppi legami oltre la posizione 9: l'oleico (Δ9) è sintetizzabile, linoleico (Δ9,12) e α-linolenico (Δ9,12,15) no",
+          "spiegazione": "Corretta: è il limite delle desaturasi umane indicato nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'organismo sintetizza gli acidi grassi inizialmente come acido palmitico (16:0), poi li allunga e introduce insaturazioni; il corredo enzimatico umano è però incapace di inserire doppi legami oltre la posizione 9 della catena. L'acido oleico, 18:1 (Δ9), è quindi sintetizzabile; l'acido linoleico (18:2 ω6) e l'α-linolenico (18:3 ω3) devono essere assunti con la dieta (essenziali). Piante e pesci grassi possiedono desaturasi capaci di introdurre doppi legami in punti distali dal carbossile.",
+      "pagine": [
+        516,
+        517
+      ]
+    },
+    {
+      "id": "lip-013",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "L'acido arachidonico 20:4 (Δ5,8,11,14) è definito semiessenziale. Perché?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché è sintetizzato solo nei pesci",
+          "spiegazione": "Errata: l'uomo lo può sintetizzare dal linoleico."
+        },
+        {
+          "id": "B",
+          "testo": "Perché è un acido grasso saturo",
+          "spiegazione": "Errata: ha 4 doppi legami."
+        },
+        {
+          "id": "C",
+          "testo": "Perché può essere sintetizzato dall'acido linoleico (ω6); in assenza di linoleico nella dieta diventa essenziale",
+          "spiegazione": "Corretta: l'uomo può allungarlo a 20 C ma non inserire da solo i doppi legami in 11 e 14, che derivano dal linoleico."
+        },
+        {
+          "id": "D",
+          "testo": "Perché è un ω3",
+          "spiegazione": "Errata: è un ω6."
+        },
+        {
+          "id": "E",
+          "testo": "Perché non ha funzioni biologiche",
+          "spiegazione": "Errata: è precursore degli eicosanoidi."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "L'acido arachidonico 20:4 (Δ5,8,11,14) è precursore degli eicosanoidi (prostaglandine, trombossani, leucotrieni), messaggeri coinvolti in infiammazione e coagulazione. L'uomo può raggiungere la lunghezza di 20 C, ma non i doppi legami in posizione 11 e 14: può quindi sintetizzarlo solo a partire dall'acido linoleico (ω6), 18:2 (Δ9,12). In assenza di linoleico l'arachidonico diventa (semi)essenziale. Lo schema delle slide: LA → (Δ6-desaturasi) GLA → (elongasi) DGLA → (Δ5-desaturasi) AA.",
+      "pagine": [
+        517,
+        544
+      ]
+    },
+    {
+      "id": "lip-014",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "L'acido α-linolenico è 18:3 (Δ9,12,15). Perché è classificato come ω3?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché ha 3 doppi legami",
+          "spiegazione": "Errata: ω3 indica la posizione del primo doppio legame dal metile, non il numero."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il primo doppio legame è in Δ3 dal carbossile",
+          "spiegazione": "Errata: il primo doppio legame dal carbossile è in Δ9."
+        },
+        {
+          "id": "C",
+          "testo": "Perché ha 3 carboni in meno dello stearico",
+          "spiegazione": "Errata: ha anch'esso 18 C."
+        },
+        {
+          "id": "D",
+          "testo": "Perché deriva dall'acido oleico",
+          "spiegazione": "Errata: l'oleico è un ω9 e l'uomo non può convertirlo in ω3."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il primo doppio legame dall'estremità metilica (carbonio ω) inizia al terzo carbonio: 18 − 15 = 3",
+          "spiegazione": "Corretta: contando dal metile terminale (ω = C1), il doppio legame Δ15 cade in posizione 3."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nei PUFA i doppi legami sono più vicini all'estremità metilica che a quella carbossilica, per cui si usa anche un sistema di notazione alternativo: il carbonio metilico è detto ω e diventa il nuovo C1. Le posizioni dei doppi legami si indicano rispetto a ω. Per l'α-linolenico 18:3 (Δ9,12,15): 18 − 15 = 3 → ω3. Per il linoleico 18:2 (Δ9,12): 18 − 12 = 6 → ω6. Per l'oleico 18:1 (Δ9): 18 − 9 = 9 → ω9. Nella numerazione dal carbossile il C1 è il carbossilico e il C2 è il Cα.",
+      "pagine": [
+        518
+      ]
+    },
+    {
+      "id": "lip-015",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Secondo lo schema delle slide, quale associazione acido grasso / serie / essenzialità è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Acido oleico (18:1) – ω6 – essenziale",
+          "spiegazione": "Errata: l'oleico è ω9 e non essenziale."
+        },
+        {
+          "id": "B",
+          "testo": "Acido palmitico (16:0) – ω3 – essenziale",
+          "spiegazione": "Errata: è saturo e non essenziale."
+        },
+        {
+          "id": "C",
+          "testo": "Acido γ-linolenico (18:3) – ω3 – essenziale",
+          "spiegazione": "Errata: il GLA è un ω6 non essenziale."
+        },
+        {
+          "id": "D",
+          "testo": "DHA (22:6) – ω6 – essenziale",
+          "spiegazione": "Errata: il DHA è un ω3."
+        },
+        {
+          "id": "E",
+          "testo": "EPA (20:5) – ω3 – non essenziale (sintetizzabile da ALA)",
+          "spiegazione": "Corretta: nello schema EPA e DHA sono ω3 non essenziali."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nello schema: saturi = miristico 14:0, palmitico 16:0, stearico 18:0; ω9 = oleico 18:1 (non essenziale); ω6 = linoleico 18:2 (essenziale), γ-linolenico (GLA, 18:3) e arachidonico (ARA, 20:4) non essenziali; ω3 = α-linolenico (ALA, 18:3, essenziale), EPA (20:5) e DHA (22:6) non essenziali, perché sintetizzabili dall'ALA. Essenziali in senso stretto sono quindi linoleico e α-linolenico.",
+      "pagine": [
+        519
+      ]
+    },
+    {
+      "id": "lip-016",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché la membrana plasmatica necessita di acidi grassi insaturi nei suoi fosfolipidi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché gli insaturi rendono la membrana impermeabile all'acqua",
+          "spiegazione": "Errata: la funzione indicata è la fluidità."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la membrana deve trovarsi nella fase liquido-cristallina: soli acidi grassi saturi la renderebbero troppo rigida, gli insaturi garantiscono fluidità",
+          "spiegazione": "Corretta: è il collegamento fatto nelle slide tra struttura degli acidi grassi e funzione di membrana."
+        },
+        {
+          "id": "C",
+          "testo": "Perché i saturi non si legano al glicerolo",
+          "spiegazione": "Errata: anche i saturi si esterificano al glicerolo."
+        },
+        {
+          "id": "D",
+          "testo": "Perché gli insaturi sono più lunghi",
+          "spiegazione": "Errata: la lunghezza non è il motivo."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la membrana deve essere solida",
+          "spiegazione": "Errata: deve essere fluida."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La membrana plasmatica, per svolgere correttamente le sue funzioni, deve trovarsi nella fase liquido-cristallina. La presenza di soli acidi grassi saturi, con catene distese che si impaccano strettamente, determinerebbe un'eccessiva rigidità; l'introduzione di acidi grassi insaturi cis, con i loro ripiegamenti, riduce le interazioni tra catene e garantisce fluidità.",
+      "pagine": [
+        509,
+        510
+      ]
+    },
+    {
+      "id": "lip-017",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui triacilgliceroli è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono ammidi del glicerolo",
+          "spiegazione": "Errata: il legame è estereo."
+        },
+        {
+          "id": "B",
+          "testo": "Sono anfipatici e solubili in acqua",
+          "spiegazione": "Errata: sono altamente idrofobici e insolubili."
+        },
+        {
+          "id": "C",
+          "testo": "Mono- e digliceridi sono le principali forme di riserva",
+          "spiegazione": "Errata: sono intermedi di biosintesi e degradazione."
+        },
+        {
+          "id": "D",
+          "testo": "Sono esteri del glicerolo (trialcol) con tre acidi grassi; sono semplici se i tre acidi grassi sono uguali, misti se almeno uno è diverso",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Contengono fosforo",
+          "spiegazione": "Errata: i trigliceridi contengono solo C, H, O."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "I triacilgliceroli si formano per esterificazione (condensazione) del glicerolo con 1 (monogliceride), 2 (digliceride) o 3 (trigliceride) acidi grassi: sono altamente idrofobici e completamente insolubili in acqua. Sono i lipidi più semplici contenenti acidi grassi e i più rappresentati nell'organismo. Possono essere semplici (R = R' = R'') o misti (almeno un R diverso). Mono- e digliceridi sono intermedi della biosintesi e della degradazione dei trigliceridi.",
+      "pagine": [
+        520,
+        522,
+        525
+      ]
+    },
+    {
+      "id": "lip-018",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Che cosa si ottiene trattando un trigliceride con NaOH, e perché il prodotto ha proprietà detergenti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Glicerolo e saponi (sali degli acidi grassi), molecole anfipatiche che inglobano lo sporco idrofobico con la parte apolare e interagiscono con l'acqua con quella polare",
+          "spiegazione": "Corretta: è la saponificazione descritta nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Colesterolo e acidi biliari",
+          "spiegazione": "Errata: non sono prodotti della saponificazione."
+        },
+        {
+          "id": "C",
+          "testo": "Glucosio e acidi grassi liberi",
+          "spiegazione": "Errata: lo scheletro è il glicerolo."
+        },
+        {
+          "id": "D",
+          "testo": "Glicerolo e acidi grassi completamente idrofobici",
+          "spiegazione": "Errata: i saponi sono anfipatici."
+        },
+        {
+          "id": "E",
+          "testo": "Nessuna reazione: i trigliceridi sono stabili in ambiente basico",
+          "spiegazione": "Errata: subiscono idrolisi del legame estereo."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "In ambiente basico (NaOH) i trigliceridi subiscono idrolisi del legame estereo con formazione di glicerolo e acidi grassi in forma salificata, i saponi. I saponi hanno struttura anfipatica (porzione idrofila e porzione idrofoba): inglobano le sostanze idrofobiche (lo sporco) mentre la parte idrofila interagisce con l'acqua, e lo sporco viene «lavato via».",
+      "pagine": [
+        521
+      ]
+    },
+    {
+      "id": "lip-019",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "I trigliceridi contengono circa il doppio dell'energia dei carboidrati per grammo. Perché allora l'energia di pronto utilizzo viene ricavata preferenzialmente dal glucosio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il glucosio contiene più energia per grammo",
+          "spiegazione": "Errata: ne contiene circa la metà."
+        },
+        {
+          "id": "B",
+          "testo": "Perché i trigliceridi non possono essere ossidati",
+          "spiegazione": "Errata: vengono ossidati tramite beta-ossidazione degli acidi grassi."
+        },
+        {
+          "id": "C",
+          "testo": "Perché i trigliceridi sono tossici",
+          "spiegazione": "Errata: non è il motivo."
+        },
+        {
+          "id": "D",
+          "testo": "Per motivi legati alla solubilità in ambiente acquoso: il glucosio è idrosolubile e subito disponibile, i trigliceridi sono idrofobici e stoccati negli adipociti",
+          "spiegazione": "Corretta: è la motivazione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il glucosio non richiede ossigeno per essere ossidato completamente",
+          "spiegazione": "Errata: anche l'ossidazione completa del glucosio richiede O₂."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "I trigliceridi sono stati selezionati dall'evoluzione per immagazzinare energia: a parità di peso contengono circa il doppio dell'energia dei carboidrati (9 vs 4 kcal/g, con carbonio più ridotto). L'energia di pronto utilizzo viene però ricavata preferenzialmente dal glucosio, per motivi di solubilità in ambiente acquoso; solo in assenza di glucosio si ricorre ai trigliceridi (beta-ossidazione degli acidi grassi). In normoglicemia i trigliceridi restano immagazzinati negli adipociti come gocce lipidiche.",
+      "pagine": [
+        489,
+        523
+      ]
+    },
+    {
+      "id": "lip-020",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sul ruolo dei trigliceridi nell'organismo è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Costituiscono il 20-25% del peso corporeo, sono immagazzinati negli adipociti come gocce lipidiche e contribuiscono all'isolamento termico (tessuto adiposo sottocutaneo)",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Costituiscono circa il 2% del peso corporeo",
+          "spiegazione": "Errata: costituiscono il 20-25% del peso corporeo."
+        },
+        {
+          "id": "C",
+          "testo": "Sono immagazzinati nel fegato come granuli di glicogeno",
+          "spiegazione": "Errata: il glicogeno è un polisaccaride."
+        },
+        {
+          "id": "D",
+          "testo": "Non hanno ruolo nell'omeostasi termica",
+          "spiegazione": "Errata: contribuiscono all'isolamento termico."
+        },
+        {
+          "id": "E",
+          "testo": "Sono la forma di trasporto degli acidi grassi nelle membrane",
+          "spiegazione": "Errata: non è la funzione indicata."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I trigliceridi costituiscono il 20-25% del peso corporeo totale. In condizioni normoglicemiche, essendo altamente idrofobici, restano immagazzinati negli adipociti sotto forma di gocce lipidiche. Contribuiscono all'omeostasi termica tramite l'isolamento del tessuto adiposo sottocutaneo. Sono una delle principali riserve di energia insieme al glucosio: oli nei tessuti vegetali, grassi negli adipociti.",
+      "pagine": [
+        522,
+        523
+      ]
+    },
+    {
+      "id": "lip-021",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Che cosa avviene durante l'idrogenazione industriale degli oli vegetali, e quale sottoprodotto indesiderato può formarsi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si rimuove H₂ trasformando grassi in oli",
+          "spiegazione": "Errata: l'idrogenazione aggiunge idrogeno."
+        },
+        {
+          "id": "B",
+          "testo": "Si formano doppi legami cis aggiuntivi",
+          "spiegazione": "Errata: i doppi legami vengono saturati."
+        },
+        {
+          "id": "C",
+          "testo": "Si aggiunge H₂ ai doppi legami (catalizzatore Ni) trasformando oli in grassi semisolidi (margarine); per effetto del calore parte dei doppi legami cis può isomerizzarsi a trans (es. acido elaidico)",
+          "spiegazione": "Corretta: è lo schema delle slide (oleico → stearico per idrogenazione; oleico → elaidico per calore)."
+        },
+        {
+          "id": "D",
+          "testo": "Si idrolizzano i trigliceridi in glicerolo e saponi",
+          "spiegazione": "Errata: questa è la saponificazione."
+        },
+        {
+          "id": "E",
+          "testo": "Si ossidano gli acidi grassi a CO₂",
+          "spiegazione": "Errata: l'idrogenazione è una riduzione."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "L'idrogenazione è il processo chimico usato per ottenere grassi semisolidi a partire da oli: l'H₂, con un catalizzatore metallico (Ni), satura i doppi legami (es. acido oleico → acido stearico); è alla base della produzione delle margarine. Nel processo, per effetto del calore, parte dei doppi legami cis può isomerizzarsi a trans (acido oleico → acido elaidico). Gli acidi grassi trans di origine industriale aumentano il rischio cardiovascolare.",
+      "pagine": [
+        526,
+        530,
+        531,
+        548
+      ]
+    },
+    {
+      "id": "lip-022",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Riguardo al meccanismo dell'idrogenazione catalitica degli alcheni, quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'H₂ viene trasferito come ione idruro in un'unica tappa",
+          "spiegazione": "Errata: gli atomi di H vengono trasferiti in sequenza."
+        },
+        {
+          "id": "B",
+          "testo": "Il meccanismo è ionico e non richiede catalizzatore",
+          "spiegazione": "Errata: richiede un catalizzatore metallico ed è simile a quello radicalico."
+        },
+        {
+          "id": "C",
+          "testo": "Il catalizzatore viene consumato nella reazione",
+          "spiegazione": "Errata: viene rigenerato."
+        },
+        {
+          "id": "D",
+          "testo": "H₂ si scinde in due atomi di H adsorbiti sul metallo (Ni, Pt o Pd); anche l'alchene si adsorbe tramite gli elettroni π, e i due H vengono trasferiti in sequenza formando l'alcano e rigenerando il catalizzatore",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Si forma un alchino come prodotto",
+          "spiegazione": "Errata: si forma un alcano (saturo)."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nell'idrogenazione catalitica H₂ si scinde in 2 atomi di H adsorbiti sulla superficie del catalizzatore metallico (Ni, Pt o Pd). Anche l'alchene si adsorbe: gli elettroni π del C=C servono a legarlo alla superficie e a legare il primo H. L'intermedio parzialmente ridotto ha un legame σ C–H e un legame σ carbonio-metallo; poi il secondo H viene trasferito, si forma l'alcano e il catalizzatore si rigenera. Il trasferimento è sequenziale e il meccanismo è simile a quello radicalico (non ionico).",
+      "pagine": [
+        532
+      ]
+    },
+    {
+      "id": "lip-023",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Il burro è solido a temperatura ambiente, l'olio d'oliva è liquido. Qual è la spiegazione biochimica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il burro contiene più glicerolo",
+          "spiegazione": "Errata: ogni trigliceride contiene un solo glicerolo."
+        },
+        {
+          "id": "B",
+          "testo": "L'olio contiene fosfolipidi, il burro no",
+          "spiegazione": "Errata: non è il motivo."
+        },
+        {
+          "id": "C",
+          "testo": "Il burro contiene acidi grassi a catena più corta",
+          "spiegazione": "Errata: la catena corta abbasserebbe il punto di fusione; il fattore indicato è la saturazione."
+        },
+        {
+          "id": "D",
+          "testo": "Il burro contiene trigliceridi ricchi di acidi grassi saturi (punto di fusione alto), l'olio trigliceridi ricchi di acidi grassi insaturi cis (punto di fusione basso)",
+          "spiegazione": "Corretta: lo stato fisico dipende dal contenuto di saturi e insaturi."
+        },
+        {
+          "id": "E",
+          "testo": "L'olio contiene acidi grassi trans",
+          "spiegazione": "Errata: gli oli vegetali naturali contengono soprattutto cis."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Lo stato fisico dei trigliceridi alimentari dipende dal contenuto in acidi grassi saturi e insaturi: gli oli sono ricchi di trigliceridi di origine vegetale ad alto contenuto di insaturi (punto di fusione basso → liquidi a temperatura ambiente); i grassi sono ricchi di trigliceridi di origine animale a basso contenuto di insaturi (punto di fusione alto → solidi). Burro e strutto sono grassi animali ricchi di saturi.",
+      "pagine": [
+        509,
+        526,
+        529
+      ]
+    },
+    {
+      "id": "lip-024",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Secondo le raccomandazioni riportate nelle slide, quale quota del fabbisogno calorico giornaliero dovrebbe provenire dagli acidi grassi monoinsaturi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "7-10%",
+          "spiegazione": "Errata: è la quota per saturi e polinsaturi."
+        },
+        {
+          "id": "B",
+          "testo": "12-15%",
+          "spiegazione": "Corretta: è la quota indicata per i monoinsaturi."
+        },
+        {
+          "id": "C",
+          "testo": "< 1%",
+          "spiegazione": "Errata: è il limite per gli acidi grassi trans."
+        },
+        {
+          "id": "D",
+          "testo": "2,5-3%",
+          "spiegazione": "Errata: è la quota per gli acidi grassi essenziali."
+        },
+        {
+          "id": "E",
+          "testo": "30-35%",
+          "spiegazione": "Errata: non è la quota indicata per i monoinsaturi."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Fabbisogno di lipidi in % rispetto al fabbisogno calorico giornaliero: saturi 7-10%; monoinsaturi 12-15%; polinsaturi 7-10%, di cui 2,5-3% essenziali (linoleico 2-2,5% e α-linolenico 0,2-0,5%). Acidi grassi trans < 1% delle calorie; colesterolo 300 mg al giorno.",
+      "pagine": [
+        535
+      ]
+    },
+    {
+      "id": "lip-025",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Una persona ha un fabbisogno di 2000 kcal/die. Quanti grammi di acidi grassi saturi corrispondono al limite superiore raccomandato (10% delle calorie)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 50 g",
+          "spiegazione": "Errata: corrisponde a usare 4 kcal/g, valore dei carboidrati."
+        },
+        {
+          "id": "B",
+          "testo": "200 g",
+          "spiegazione": "Errata: 200 sono le kcal, non i grammi."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 22 g",
+          "spiegazione": "Corretta: 10% di 2000 = 200 kcal; 200/9 ≈ 22 g."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 2,2 g",
+          "spiegazione": "Errata: errore di un fattore 10."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 67 g",
+          "spiegazione": "Errata: corrisponde al 30% delle calorie."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Gli acidi grassi saturi dovrebbero fornire il 7-10% delle calorie. Con 2000 kcal: 10% = 200 kcal. I lipidi forniscono 9 kcal/g: 200/9 ≈ 22 g di saturi al massimo. Usare 4 kcal/g (valore dei carboidrati) darebbe un risultato errato di 50 g.",
+      "pagine": [
+        497,
+        535
+      ]
+    },
+    {
+      "id": "lip-026",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui grassi saturi della dieta è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Riducono il colesterolo LDL",
+          "spiegazione": "Errata: lo aumentano."
+        },
+        {
+          "id": "B",
+          "testo": "Il loro consumo è fortemente associato a livelli elevati di colesterolo totale e LDL e a un aumento del rischio coronarico; fonti principali sono latticini, derivati della carne, olio di cocco e di palma",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Si trovano soprattutto nell'olio d'oliva",
+          "spiegazione": "Errata: l'olio d'oliva è ricco di monoinsaturi."
+        },
+        {
+          "id": "D",
+          "testo": "Proteggono dalla malattia coronarica",
+          "spiegazione": "Errata: aumentano il rischio."
+        },
+        {
+          "id": "E",
+          "testo": "Sono assenti negli oli vegetali",
+          "spiegazione": "Errata: oli di cocco e di palma ne sono ricchi."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I trigliceridi con acidi grassi prevalentemente privi di doppi legami sono detti grassi saturi. Il loro consumo mostra una forte associazione con elevati livelli di colesterolo totale e LDL e con un aumento del rischio di malattia coronarica. Fonti principali: prodotti caseari, derivati della carne e alcuni oli vegetali come olio di cocco e di palma (usati in alcuni prodotti da forno).",
+      "pagine": [
+        537
+      ]
+    },
+    {
+      "id": "lip-027",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Sostituire nella dieta i grassi saturi con grassi monoinsaturi (es. olio d'oliva) produce quale effetto sulle lipoproteine?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumenta LDL e riduce HDL",
+          "spiegazione": "Errata: è l'effetto opposto a quello descritto."
+        },
+        {
+          "id": "B",
+          "testo": "Riduce sia LDL sia HDL",
+          "spiegazione": "Errata: è l'effetto descritto per gli ω6 (acido linoleico)."
+        },
+        {
+          "id": "C",
+          "testo": "Nessun effetto sul colesterolo",
+          "spiegazione": "Errata: riduce colesterolo totale e LDL."
+        },
+        {
+          "id": "D",
+          "testo": "Riduce colesterolo totale e LDL, mentre le HDL aumentano o restano costanti",
+          "spiegazione": "Corretta: è l'effetto descritto nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Aumenta solo i trigliceridi",
+          "spiegazione": "Errata: non è l'effetto descritto."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "I grassi monoinsaturi (trigliceridi con acidi grassi a un doppio legame) derivano soprattutto da alimenti vegetali (olio d'oliva) e dal pesce. Sostituendo nella dieta i grassi saturi con i monoinsaturi si riducono colesterolo totale e LDL, mentre le HDL aumentano o restano costanti. Gli ω6 (linoleico) invece riducono sia LDL sia HDL.",
+      "pagine": [
+        538,
+        539
+      ]
+    },
+    {
+      "id": "lip-028",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Quale effetto distingue gli acidi grassi ω3 dagli ω6 nella prevenzione cardiovascolare, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Gli ω3 aumentano i trigliceridi, gli ω6 li riducono",
+          "spiegazione": "Errata: sono gli ω3 a ridurre i trigliceridi."
+        },
+        {
+          "id": "B",
+          "testo": "Gli ω3 riducono soprattutto i trigliceridi sierici e la tendenza alla trombosi (effetto modesto sul colesterolo); gli ω6 (linoleico) abbassano il colesterolo riducendo sia LDL sia HDL",
+          "spiegazione": "Corretta: è la distinzione riportata nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Gli ω3 aumentano la tendenza alla trombosi",
+          "spiegazione": "Errata: la riducono."
+        },
+        {
+          "id": "D",
+          "testo": "Gli ω6 riducono selettivamente solo le LDL, aumentando le HDL",
+          "spiegazione": "Errata: riducono sia LDL sia HDL."
+        },
+        {
+          "id": "E",
+          "testo": "Non ci sono differenze",
+          "spiegazione": "Errata: le slide indicano effetti diversi."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'effetto dei PUFA sulle malattie cardiovascolari dipende dalla posizione dei doppi legami. ω6: il consumo, soprattutto di acido linoleico degli oli vegetali, abbassa il colesterolo, riducendo sia le LDL sia le HDL (fonti: frutta secca, avocado, olive, soia, oli di sesamo, cotone, girasole, mais). ω3: riducono i trigliceridi sierici, diminuiscono la tendenza alla trombosi e riducono in modo sostanziale la mortalità cardiovascolare, pur con effetto modesto sul colesterolo.",
+      "pagine": [
+        539,
+        540
+      ]
+    },
+    {
+      "id": "lip-029",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono le fonti alimentari di acidi grassi ω3 indicate nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Burro e strutto",
+          "spiegazione": "Errata: sono grassi animali ricchi di saturi."
+        },
+        {
+          "id": "B",
+          "testo": "Olio di cocco e di palma",
+          "spiegazione": "Errata: sono ricchi di saturi."
+        },
+        {
+          "id": "C",
+          "testo": "Margarine idrogenate",
+          "spiegazione": "Errata: sono fonti di grassi saturi e trans."
+        },
+        {
+          "id": "D",
+          "testo": "Zucchero e farine raffinate",
+          "spiegazione": "Errata: non contengono ω3."
+        },
+        {
+          "id": "E",
+          "testo": "Oli di semi di lino e di colza e alcuni semi (ALA); oli di pesce (EPA e DHA); tra la frutta secca, le noci sono le più ricche di ALA",
+          "spiegazione": "Corretta: sono le fonti indicate nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'acido α-linolenico (ALA) si trova soprattutto negli oli di piante come semi di lino e colza e in alcuni semi; tra la frutta secca, le noci ne contengono di più (6,64 g/100 g, contro 1,00 delle noci pecan e 0,45 delle arachidi). Gli oli di pesce contengono gli ω3 a lunga catena EPA e DHA. Si raccomandano 2 pasti a settimana a base di pesce azzurro (alici) o grasso (salmone).",
+      "pagine": [
+        540,
+        541
+      ]
+    },
+    {
+      "id": "lip-030",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Il rapporto ω6:ω3 nella dieta moderna è circa 20-25:1, quello ottimale 5-6:1. Mantenendo costante l'apporto di ω6, di quante volte circa bisognerebbe aumentare l'apporto di ω3 per passare da 20:1 a 5:1?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "4 volte",
+          "spiegazione": "Corretta: 20/5 = 4; quadruplicando gli ω3 il rapporto scende da 20:1 a 5:1."
+        },
+        {
+          "id": "B",
+          "testo": "2 volte",
+          "spiegazione": "Errata: il rapporto 20:1 diventerebbe 10:1."
+        },
+        {
+          "id": "C",
+          "testo": "15 volte",
+          "spiegazione": "Errata: 15 è la differenza tra i rapporti, non il fattore."
+        },
+        {
+          "id": "D",
+          "testo": "10 volte",
+          "spiegazione": "Errata: il rapporto diventerebbe 2:1, quello del paleolitico."
+        },
+        {
+          "id": "E",
+          "testo": "Non serve modificare gli ω3",
+          "spiegazione": "Errata: a ω6 costanti si devono aumentare gli ω3."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La dieta paleolitica aveva un rapporto ω6 (carne, oli vegetali) : ω3 (pesce) di circa 2:1; nella dieta moderna è salito a 20-25:1; il rapporto ottimale sarebbe 5-6:1. A ω6 costanti, per passare da 20:1 a 5:1 gli ω3 devono aumentare di 20/5 = 4 volte. Aumentarli di 10 volte riporterebbe al rapporto paleolitico 2:1.",
+      "pagine": [
+        542
+      ]
+    }
+  ]
+}

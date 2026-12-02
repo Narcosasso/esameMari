@@ -1,0 +1,1189 @@
+{
+  "argomento": "lipidi",
+  "titolo": "Lipidi: struttura e dieta (secondo blocco)",
+  "domande": [
+    {
+      "id": "lip-031",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nello schema delle slide, che cosa distingue gli eicosanoidi derivati dall'acido arachidonico (ω6) da quelli derivati da EPA e DHA (ω3)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Quelli dall'arachidonico sono antinfiammatori, quelli da EPA/DHA pro-infiammatori",
+          "spiegazione": "Errata: è il contrario."
+        },
+        {
+          "id": "B",
+          "testo": "Gli ω3 non danno origine ad alcun mediatore",
+          "spiegazione": "Errata: danno origine a eicosanoidi minimamente infiammatori, resolvine e protectine."
+        },
+        {
+          "id": "C",
+          "testo": "Dall'arachidonico, tramite cicloossigenasi e lipossigenasi, derivano eicosanoidi pro-infiammatori (prostaglandine, leucotrieni, trombossani); da EPA e DHA eicosanoidi minimamente infiammatori e mediatori della risoluzione dell'infiammazione (resolvine, protectine)",
+          "spiegazione": "Corretta: è quanto mostrato nello schema."
+        },
+        {
+          "id": "D",
+          "testo": "Gli eicosanoidi derivano solo dagli acidi grassi saturi",
+          "spiegazione": "Errata: derivano da PUFA a 20 C."
+        },
+        {
+          "id": "E",
+          "testo": "Le cicloossigenasi agiscono solo sugli ω3",
+          "spiegazione": "Errata: nello schema agiscono sull'arachidonico."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nello schema delle slide la via ω6 va da acido linoleico (LA, 18:2 n6) → Δ6-desaturasi → γ-linolenico (GLA, 18:3 n6) → elongasi → diomo-γ-linolenico (20:3 n6) → Δ5-desaturasi → acido arachidonico (AA, 20:4 n6), che tramite cicloossigenasi e lipossigenasi dà eicosanoidi pro-infiammatori (prostaglandine, leucotrieni, trombossani). La via ω3 (con gli stessi enzimi) va da ALA (18:3 n3) → stearidonico (18:4) → ETA (20:4 n3) → EPA e DHA, da cui derivano eicosanoidi minimamente infiammatori e mediatori della risoluzione (resolvine, protectine).",
+      "pagine": [
+        544
+      ]
+    },
+    {
+      "id": "lip-032",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Le vie ω6 e ω3 usano le stesse desaturasi (Δ6 e Δ5) ed elongasi. Quale conseguenza ha un rapporto ω6:ω3 di 20-25:1 nella dieta moderna?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si producono più resolvine",
+          "spiegazione": "Errata: le resolvine derivano dagli ω3, sfavoriti."
+        },
+        {
+          "id": "B",
+          "testo": "Gli ω6 vengono convertiti in ω3",
+          "spiegazione": "Errata: le due serie non sono interconvertibili nell'uomo."
+        },
+        {
+          "id": "C",
+          "testo": "Non ci sono effetti, perché le vie sono indipendenti",
+          "spiegazione": "Errata: condividono gli stessi enzimi."
+        },
+        {
+          "id": "D",
+          "testo": "Gli enzimi comuni vengono usati prevalentemente dagli ω6, favorendo la produzione di acido arachidonico ed eicosanoidi pro-infiammatori rispetto a EPA e DHA",
+          "spiegazione": "Corretta: è la conseguenza della condivisione degli enzimi mostrata nello schema."
+        },
+        {
+          "id": "E",
+          "testo": "Si riduce la sintesi di acido arachidonico",
+          "spiegazione": "Errata: un eccesso di ω6 la favorisce."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Lo schema delle slide mostra che le serie ω6 e ω3 vengono elaborate dalle stesse Δ6-desaturasi, elongasi e Δ5-desaturasi. Se gli ω6 prevalgono di 20-25 volte (rapporto moderno, contro 2:1 nel paleolitico e 5-6:1 ottimale), le vie enzimatiche producono soprattutto acido arachidonico, precursore di eicosanoidi pro-infiammatori, a scapito di EPA e DHA, precursori di mediatori minimamente infiammatori e della risoluzione dell'infiammazione.",
+      "pagine": [
+        542,
+        544
+      ]
+    },
+    {
+      "id": "lip-033",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sul ruolo del DHA è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È un ω6 presente soprattutto nell'olio di girasole",
+          "spiegazione": "Errata: è un ω3 degli oli di pesce."
+        },
+        {
+          "id": "B",
+          "testo": "Non attraversa la placenta",
+          "spiegazione": "Errata: i LC-PUFA preformati sono trasferiti dalla madre al feto per via placentare."
+        },
+        {
+          "id": "C",
+          "testo": "È un acido grasso saturo a 22 C",
+          "spiegazione": "Errata: ha 6 doppi legami (22:6)."
+        },
+        {
+          "id": "D",
+          "testo": "È uno dei principali acidi grassi delle membrane neuronali ed è il principale costituente delle membrane dei fotorecettori della retina",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Non ha ruolo nello sviluppo del SNC",
+          "spiegazione": "Errata: è importante per lo sviluppo del SNC."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il DHA (acido docosaesaenoico, 22:6 ω3) è uno dei principali acidi grassi delle membrane nervose: il 60% delle membrane dei neuroni è costituito da fosfolipidi, una quota rilevante (20%) rappresentata dal DHA, che svolge ruoli chiave nel SNC. È anche il principale costituente delle membrane dei fotorecettori della retina, quindi importante per la visione. Un apporto adeguato in gravidanza e allattamento favorisce il corretto sviluppo del SNC.",
+      "pagine": [
+        545,
+        546
+      ]
+    },
+    {
+      "id": "lip-034",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Una donna incinta chiede perché le è stato consigliato di consumare pesce grasso due volte a settimana. Quale motivazione è coerente con le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il pesce fornisce acidi grassi saturi necessari al feto",
+          "spiegazione": "Errata: il beneficio è legato agli ω3 a lunga catena."
+        },
+        {
+          "id": "B",
+          "testo": "Il pesce fornisce colesterolo per la placenta",
+          "spiegazione": "Errata: non è la motivazione indicata."
+        },
+        {
+          "id": "C",
+          "testo": "Il feto riceve per via placentare LC-PUFA preformati (DHA e ARA) dalla madre; il DHA è essenziale per lo sviluppo del SNC (circa il 60% del peso secco del cervello è grasso) e della retina",
+          "spiegazione": "Corretta: è la motivazione indicata nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Il feto sintetizza autonomamente tutto il DHA necessario",
+          "spiegazione": "Errata: dipende dal trasferimento placentare."
+        },
+        {
+          "id": "E",
+          "testo": "Il pesce aumenta l'apporto di acidi grassi trans",
+          "spiegazione": "Errata: i trans sono dannosi."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Gli acidi grassi polinsaturi a catena lunga (LC-PUFA), in particolare DHA (ω3) e acido arachidonico (ARA, ω6), sono importanti per crescita e sviluppo del feto e del bambino, soprattutto del sistema nervoso centrale. Gravidanza e allattamento impongono esigenze nutrizionali particolari: i LC-PUFA richiesti dal feto sono forniti dal trasferimento placentare di LC-PUFA preformati materni. Circa il 60% del peso secco del cervello è grasso, e il DHA è il principale costituente delle membrane dei fotorecettori retinici. Le slide raccomandano 2 pasti a settimana di pesce azzurro o grasso.",
+      "pagine": [
+        540,
+        545
+      ]
+    },
+    {
+      "id": "lip-035",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Confrontando la composizione in acidi grassi del latte umano e di quello vaccino intero (grafico delle slide), quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il latte vaccino contiene più polinsaturi del latte umano",
+          "spiegazione": "Errata: il latte umano ne contiene di più."
+        },
+        {
+          "id": "B",
+          "testo": "I due latti hanno composizione identica",
+          "spiegazione": "Errata: il grafico mostra differenze marcate."
+        },
+        {
+          "id": "C",
+          "testo": "Il latte umano contiene più saturi",
+          "spiegazione": "Errata: contiene meno saturi (circa 1,8 vs 2,5 g/100 g)."
+        },
+        {
+          "id": "D",
+          "testo": "Il latte umano contiene meno saturi e più monoinsaturi e polinsaturi del latte vaccino",
+          "spiegazione": "Corretta: è quanto mostra il grafico."
+        },
+        {
+          "id": "E",
+          "testo": "Il latte umano non contiene polinsaturi",
+          "spiegazione": "Errata: ne contiene circa 0,5 g/100 g."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nel grafico (g/100 g): saturi circa 2,5 nel latte vaccino intero vs 1,8 in quello umano; monoinsaturi circa 1 vs 1,6; polinsaturi circa 0,1 vs 0,5. Il latte umano è quindi più ricco di mono- e polinsaturi e più povero di saturi, coerentemente con l'importanza dei LC-PUFA per lo sviluppo del neonato.",
+      "pagine": [
+        547
+      ]
+    },
+    {
+      "id": "lip-036",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti NON è indicata nelle slide come fonte di acidi grassi trans?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Olio extravergine di oliva crudo",
+          "spiegazione": "Corretta come risposta: non è indicato come fonte di trans; è ricco di monoinsaturi cis."
+        },
+        {
+          "id": "B",
+          "testo": "Carne e altri alimenti ottenuti da ruminanti",
+          "spiegazione": "Errata come risposta: è una fonte indicata."
+        },
+        {
+          "id": "C",
+          "testo": "Grassi di origine industriale ottenuti per idrogenazione",
+          "spiegazione": "Errata come risposta: è una fonte indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Grassi sottoposti a ripetuti cicli di esposizione a temperature elevate",
+          "spiegazione": "Errata come risposta: è una fonte indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Margarine prodotte per idrogenazione parziale",
+          "spiegazione": "Errata come risposta: rientrano nei grassi industriali idrogenati."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Una dieta ricca di acidi grassi trans aumenta il rischio cardiovascolare. Le fonti indicate sono: carne e altri alimenti da ruminanti (i microbi del rumine convertono LA e ALA in CLA e trans 18:1); grassi industriali ottenuti per idrogenazione (es. margarine); grassi sottoposti a ripetuti cicli di riscaldamento ad alte temperature. Il limite raccomandato è meno dell'1% delle calorie.",
+      "pagine": [
+        535,
+        548,
+        549
+      ]
+    },
+    {
+      "id": "lip-037",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Riguardo al rapporto tra dieta e malattia cardiovascolare, quale affermazione è CORRETTA secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sostituire i saturi con i polinsaturi, in particolare ω3 (ALA, EPA, DHA), diminuisce il rischio cardiovascolare",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Sostituire i saturi con i monoinsaturi aumenta il rischio cardiovascolare",
+          "spiegazione": "Errata: lo diminuisce."
+        },
+        {
+          "id": "C",
+          "testo": "Una dieta ricca di acidi grassi trans riduce il rischio",
+          "spiegazione": "Errata: lo aumenta."
+        },
+        {
+          "id": "D",
+          "testo": "Il colesterolo alimentare non influisce sul rischio",
+          "spiegazione": "Errata: una dieta ricca di saturi e colesterolo aumenta il rischio."
+        },
+        {
+          "id": "E",
+          "testo": "I saturi sono protettivi se assunti con il colesterolo",
+          "spiegazione": "Errata: aumentano il rischio."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le slide riassumono: una dieta ricca di acidi grassi saturi e colesterolo aumenta il rischio di malattia cardiovascolare; una dieta ricca di trans aumenta il rischio; sostituire i saturi con i monoinsaturi diminuisce il rischio; sostituire i saturi con i polinsaturi diminuisce il rischio, in particolare assumendo ω3 (ALA, EPA e DHA).",
+      "pagine": [
+        548
+      ]
+    },
+    {
+      "id": "lip-038",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sull'acido linoleico coniugato (CLA) è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È un acido grasso saturo a 16 C",
+          "spiegazione": "Errata: ha 18 C e due doppi legami."
+        },
+        {
+          "id": "B",
+          "testo": "Ha doppi legami in posizione 9 e 12 come il linoleico",
+          "spiegazione": "Errata: differisce proprio per la posizione dei doppi legami (9-11 o 10-12)."
+        },
+        {
+          "id": "C",
+          "testo": "Esiste in un'unica forma isomerica",
+          "spiegazione": "Errata: sono possibili sedici isomeri."
+        },
+        {
+          "id": "D",
+          "testo": "È sintetizzato dall'uomo a partire dall'acido oleico",
+          "spiegazione": "Errata: l'uomo non ha gli enzimi per sintetizzarlo."
+        },
+        {
+          "id": "E",
+          "testo": "È un isomero dell'acido linoleico (18 C, 2 doppi legami) con doppi legami coniugati; in natura prevalgono gli isomeri 9cis-11trans e 10cis-12trans",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'acido linoleico coniugato (CLA) è un isomero dell'acido linoleico (LA): stessa costituzione carboniosa (18 C, due doppi legami) ma doppi legami in posizioni diverse, tra il C9 e l'C11 o tra il C10 e il C12 (coniugati). La struttura definisce sedici possibili isomeri, ma in natura prevalgono il 9cis-11trans e il 10cis-12trans, la cui abbondanza è correlata alla funzionalità biologica.",
+      "pagine": [
+        550,
+        551
+      ]
+    },
+    {
+      "id": "lip-039",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché carne e latte dei ruminanti sono fonti principali di CLA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché i ruminanti sintetizzano CLA dal glucosio",
+          "spiegazione": "Errata: il CLA deriva dalla bioidrogenazione microbica di LA e ALA."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'erba contiene CLA preformato in grandi quantità",
+          "spiegazione": "Errata: l'erba fornisce LA e ALA."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il latte viene idrogenato industrialmente",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i microbi del rumine convertono l'acido linoleico (18:2) e l'α-linolenico (18:3) introdotti con l'erba in CLA e acidi grassi trans 18:1",
+          "spiegazione": "Corretta: è lo schema delle slide sulla bovina."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'intestino umano lo produce dal latte",
+          "spiegazione": "Errata: nello schema la conversione avviene nel rumine."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Lo schema delle slide mostra che i microbi del rumine convertono LA (18:2) e ALA (18:3) dell'erba in CLA e in trans 18:1, fino ad arrivare a 18:0 (stearico). CLA e trans 18:1 si ritrovano in carne e latte. Per questo una delle principali fonti di CLA è la carne animale, con il latte e i derivati; per gli integratori si estrae preferibilmente da oli di cartamo e girasole. L'apporto con una sana alimentazione è stimato tra 20 e 170 mg/die.",
+      "pagine": [
+        549,
+        552
+      ]
+    },
+    {
+      "id": "lip-040",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il CLA è usato come integratore nella dietetica sportiva per migliorare la composizione corporea. Quale valutazione è coerente con le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Nell'uomo produce perdite di peso di diversi chili a settimana",
+          "spiegazione": "Errata: la perdita stimata è circa 90 g a settimana."
+        },
+        {
+          "id": "B",
+          "testo": "Gli effetti (riduzione della massa grassa a favore di quella muscolare) sono evidenti soprattutto nei modelli animali a dosaggi molto superiori a quelli applicabili all'uomo; nell'uomo la perdita stimata è circa 90 g a settimana",
+          "spiegazione": "Corretta: è la valutazione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Il CLA aumenta la massa grassa",
+          "spiegazione": "Errata: gli studi indicano una riduzione."
+        },
+        {
+          "id": "D",
+          "testo": "Gli effetti nell'uomo sono identici a quelli negli animali",
+          "spiegazione": "Errata: negli animali i dosaggi sono molto più alti."
+        },
+        {
+          "id": "E",
+          "testo": "Il CLA non ha alcun effetto biologico dimostrato in nessun modello",
+          "spiegazione": "Errata: effetti sono dimostrati in vitro e in modelli sperimentali."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Al CLA sono attribuiti ruoli anti-cancerogeno, anti-trombotico, immunomodulante, anti-obesogeno e anti-diabetico, dimostrati in vitro e in modelli sperimentali; nell'uomo resta un punto interrogativo. Nella dietetica sportiva è usato per migliorare la composizione corporea (meno massa grassa, più muscolare): l'effetto è evidente soprattutto negli animali, con dosaggi molto superiori a quelli applicabili all'uomo, in cui la perdita di peso con supplementazione sarebbe intorno ai 90 g a settimana.",
+      "pagine": [
+        552,
+        553
+      ]
+    },
+    {
+      "id": "lip-041",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Secondo lo schema delle slide sul destino dei lipidi alimentari, in quale forma i lipidi assorbiti nell'intestino entrano in circolo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Come acidi grassi liberi direttamente nella vena porta",
+          "spiegazione": "Errata: lo schema indica l'assemblaggio in chilomicroni immessi nella linfa."
+        },
+        {
+          "id": "B",
+          "testo": "Assemblati nei chilomicroni, immessi nella linfa; il fegato sintetizza poi lipidi endogeni e nel sangue i lipidi circolano assemblati in lipoproteine",
+          "spiegazione": "Corretta: è il percorso indicato nello schema."
+        },
+        {
+          "id": "C",
+          "testo": "Come trigliceridi liberi nel plasma",
+          "spiegazione": "Errata: i trigliceridi sono insolubili e circolano nelle lipoproteine."
+        },
+        {
+          "id": "D",
+          "testo": "Legati all'emoglobina",
+          "spiegazione": "Errata: l'emoglobina trasporta O₂."
+        },
+        {
+          "id": "E",
+          "testo": "Come saponi solubili",
+          "spiegazione": "Errata: non è la forma di trasporto."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Lo schema delle slide: i lipidi alimentari (trigliceridi, fosfolipidi, colesterolo e derivati, fitosteroli, vitamine liposolubili A, E, K, D, carotenoidi) vengono digeriti e assorbiti nell'intestino, assemblati nei chilomicroni e immessi nella linfa. Il fegato sintetizza lipidi endogeni. Nel sangue acidi grassi liberi, trigliceridi, colesterolo e fosfolipidi circolano assemblati nelle lipoproteine, che li distribuiscono a tessuti e organi.",
+      "pagine": [
+        504
+      ]
+    },
+    {
+      "id": "lip-042",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale coppia distingue correttamente lipidi semplici e complessi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Semplici: solidi; complessi: liquidi",
+          "spiegazione": "Errata: lo stato fisico non definisce questa classificazione."
+        },
+        {
+          "id": "B",
+          "testo": "Semplici: solo C, H e O; complessi: contengono anche P e N",
+          "spiegazione": "Corretta: è il criterio chimico indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Semplici: non saponificabili; complessi: saponificabili",
+          "spiegazione": "Errata: è un criterio diverso; i trigliceridi sono semplici e saponificabili."
+        },
+        {
+          "id": "D",
+          "testo": "Semplici: di origine vegetale; complessi: di origine animale",
+          "spiegazione": "Errata: non è il criterio."
+        },
+        {
+          "id": "E",
+          "testo": "Semplici: catene corte; complessi: catene lunghe",
+          "spiegazione": "Errata: non è il criterio."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Data l'estrema eterogeneità dei lipidi esistono due principali criteri di classificazione: semplici (formati solo da C, H e O, es. trigliceridi) e complessi (C, H, O ma anche P e N, es. fosfolipidi), sistema che considera aspetti chimici; oppure saponificabili e non saponificabili, in base alla presenza di acidi grassi esterificati.",
+      "pagine": [
+        498,
+        499
+      ]
+    },
+    {
+      "id": "lip-043",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale è il nome IUPAC dell'acido grasso saturo a 12 atomi di carbonio (acido laurico)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Acido esadecanoico",
+          "spiegazione": "Errata: corrisponde a 16 C (palmitico)."
+        },
+        {
+          "id": "B",
+          "testo": "Acido ottadecanoico",
+          "spiegazione": "Errata: corrisponde a 18 C (stearico)."
+        },
+        {
+          "id": "C",
+          "testo": "Acido tetradecanoico",
+          "spiegazione": "Errata: corrisponde a 14 C (miristico)."
+        },
+        {
+          "id": "D",
+          "testo": "Acido dodecenoico",
+          "spiegazione": "Errata: la desinenza -enoico indica un doppio legame."
+        },
+        {
+          "id": "E",
+          "testo": "Acido dodecanoico",
+          "spiegazione": "Corretta: acido + radice dell'idrocarburo a 12 C + desinenza -oico."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La nomenclatura IUPAC (poco usata) prevede: acido + radice dell'idrocarburo con lo stesso numero di atomi di C + desinenza -oico; l'acido grasso saturo a 12 C è l'acido dodecanoico. La nomenclatura tradizionale (molto usata) deriva il nome dai prodotti naturali in cui l'acido è abbondante (acido + radice + -ico): laurico (12:0), miristico (14:0), palmitico (16:0), stearico (18:0).",
+      "pagine": [
+        507,
+        508
+      ]
+    },
+    {
+      "id": "lip-044",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Una membrana artificiale preparata con fosfolipidi contenenti acido elaidico (18:1 trans) si comporterebbe in modo più simile a una con acido stearico o con acido oleico?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Con acido oleico, perché entrambi hanno un doppio legame",
+          "spiegazione": "Errata: conta la configurazione, non solo il numero di doppi legami."
+        },
+        {
+          "id": "B",
+          "testo": "Con nessuno dei due, perché l'elaidico non si incorpora nelle membrane",
+          "spiegazione": "Errata: non è indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Con acido linoleico, perché è polinsaturo",
+          "spiegazione": "Errata: l'elaidico è monoinsaturo."
+        },
+        {
+          "id": "D",
+          "testo": "Con acido stearico, perché il doppio legame trans mantiene la catena lineare, permettendo un impaccamento compatto simile a quello dei saturi",
+          "spiegazione": "Corretta: il trans si comporta come un saturo dal punto di vista della forma."
+        },
+        {
+          "id": "E",
+          "testo": "Con acido oleico, perché i trans aumentano la fluidità",
+          "spiegazione": "Errata: i trans riducono la fluidità rispetto ai cis."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il doppio legame cis causa un ripiegamento della molecola, mentre il doppio legame trans mantiene la struttura lineare, come nei saturi. L'elaidico (18:1 trans) ha infatti un punto di fusione di circa 44 °C, molto più vicino allo stearico (~70 °C) che all'oleico (~16 °C). Una membrana con elaidico sarebbe quindi più rigida, simile a una ricca di saturi.",
+      "pagine": [
+        514,
+        515,
+        528
+      ]
+    },
+    {
+      "id": "lip-045",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono gli acidi grassi più rappresentati nel mondo vivente, secondo la tabella delle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Laurico e miristico",
+          "spiegazione": "Errata: non sono indicati come i più rappresentati."
+        },
+        {
+          "id": "B",
+          "testo": "Palmitico, stearico e oleico",
+          "spiegazione": "Corretta: sono evidenziati come i più rappresentati."
+        },
+        {
+          "id": "C",
+          "testo": "EPA e DHA",
+          "spiegazione": "Errata: sono ω3 a lunga catena meno abbondanti."
+        },
+        {
+          "id": "D",
+          "testo": "Butirrico e caproico",
+          "spiegazione": "Errata: sono a catena corta."
+        },
+        {
+          "id": "E",
+          "testo": "CLA e acido elaidico",
+          "spiegazione": "Errata: non sono i più rappresentati."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nella tabella delle slide sono evidenziati come acidi grassi più rappresentati nel mondo vivente il palmitico (16:0), lo stearico (18:0) e l'oleico (18:1); linoleico, linolenico e arachidonico sono invece indicati come acidi grassi essenziali (AGE) nell'uomo. Coerentemente, i più abbondanti hanno 16-18 atomi di C.",
+      "pagine": [
+        507,
+        508
+      ]
+    },
+    {
+      "id": "lip-046",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali benefici sono attribuiti nelle slide all'acido α-linolenico (ALA, 18:3 ω3)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumento del colesterolo LDL",
+          "spiegazione": "Errata: non è un beneficio."
+        },
+        {
+          "id": "B",
+          "testo": "Attività pro-trombotica",
+          "spiegazione": "Errata: gli ω3 riducono la tendenza alla trombosi."
+        },
+        {
+          "id": "C",
+          "testo": "Proprietà antinfiammatorie e protezione cardiovascolare (ridotto rischio di ipertensione, infarto e ipercolesterolemia)",
+          "spiegazione": "Corretta: sono i benefici indicati."
+        },
+        {
+          "id": "D",
+          "testo": "Fonte principale di energia per il cervello",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Precursore diretto dell'acido arachidonico",
+          "spiegazione": "Errata: l'arachidonico deriva dal linoleico (ω6)."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Alcuni acidi grassi sono essenziali perché non sintetizzati dall'organismo. Acido linoleico (C18:2 ω6): mantenimento dell'elasticità cutanea, sviluppo nervoso e muscolare, riduzione del colesterolo. Acido α-linolenico (C18:3 ω3, ALA): proprietà antinfiammatorie e protezione cardiovascolare (ridotto rischio di ipertensione, infarto e ipercolesterolemia).",
+      "pagine": [
+        516
+      ]
+    },
+    {
+      "id": "lip-047",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Un paziente ha una ridotta attività della Δ6-desaturasi. Quale conseguenza è prevedibile secondo lo schema delle vie ω6/ω3?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumento della sintesi di acido arachidonico",
+          "spiegazione": "Errata: la tappa a monte è ridotta."
+        },
+        {
+          "id": "B",
+          "testo": "Impossibilità di sintetizzare acido palmitico",
+          "spiegazione": "Errata: la sintesi del palmitico non dipende da questo enzima."
+        },
+        {
+          "id": "C",
+          "testo": "Accumulo di acido stearidonico",
+          "spiegazione": "Errata: lo stearidonico è il prodotto della Δ6-desaturasi sulla serie ω3, quindi diminuisce."
+        },
+        {
+          "id": "D",
+          "testo": "Nessun effetto sugli ω3",
+          "spiegazione": "Errata: la stessa desaturasi agisce su entrambe le serie."
+        },
+        {
+          "id": "E",
+          "testo": "Ridotta conversione di linoleico in γ-linolenico e di α-linolenico in acido stearidonico, quindi minore sintesi endogena sia di acido arachidonico sia di EPA/DHA",
+          "spiegazione": "Corretta: la Δ6-desaturasi è la prima tappa comune alle due serie."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nello schema delle slide la Δ6-desaturasi converte LA (18:2 n6) in GLA (18:3 n6) e ALA (18:3 n3) in acido stearidonico (18:4 n3); seguono elongasi e Δ5-desaturasi, fino ad acido arachidonico (ω6) ed EPA/DHA (ω3). Una ridotta attività della Δ6-desaturasi limita la sintesi endogena di entrambe le serie a lunga catena, rendendo più importante il loro apporto preformato con la dieta (es. EPA e DHA dal pesce).",
+      "pagine": [
+        544
+      ]
+    },
+    {
+      "id": "lip-048",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa sono monogliceridi e digliceridi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Forme di riserva principali negli adipociti",
+          "spiegazione": "Errata: la forma di riserva sono i trigliceridi."
+        },
+        {
+          "id": "B",
+          "testo": "Esteri del glicerolo con uno o due acidi grassi, intermedi della biosintesi e della degradazione dei trigliceridi",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Fosfolipidi di membrana",
+          "spiegazione": "Errata: non contengono fosfato."
+        },
+        {
+          "id": "D",
+          "testo": "Acidi grassi con uno o due doppi legami",
+          "spiegazione": "Errata: confonde con MUFA e PUFA."
+        },
+        {
+          "id": "E",
+          "testo": "Steroidi derivati dal colesterolo",
+          "spiegazione": "Errata: sono acilgliceroli."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il glicerolo (trialcol) si esterifica con 1 (monogliceride o monoacilglicerolo), 2 (digliceride o diacilglicerolo) o 3 (trigliceride o triacilglicerolo) acidi grassi. Mono- e digliceridi sono intermedi della biosintesi e della degradazione dei trigliceridi, mentre i trigliceridi sono i lipidi più rappresentati nell'organismo e diffusi in natura.",
+      "pagine": [
+        522
+      ]
+    },
+    {
+      "id": "lip-049",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Una margarina ottenuta per idrogenazione parziale di un olio vegetale contiene acido stearico e acido elaidico. Quale processo ha generato ciascuno?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Entrambi per ossidazione dell'oleico",
+          "spiegazione": "Errata: l'idrogenazione è una riduzione."
+        },
+        {
+          "id": "B",
+          "testo": "Lo stearico per isomerizzazione, l'elaidico per idrogenazione",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "C",
+          "testo": "Entrambi per saponificazione",
+          "spiegazione": "Errata: la saponificazione libera acidi grassi senza modificarli."
+        },
+        {
+          "id": "D",
+          "testo": "L'elaidico era già presente nell'olio vegetale",
+          "spiegazione": "Errata: gli oli vegetali contengono soprattutto cis."
+        },
+        {
+          "id": "E",
+          "testo": "Lo stearico per idrogenazione (H₂, Ni) del doppio legame dell'oleico; l'elaidico per isomerizzazione cis → trans dell'oleico indotta dal calore",
+          "spiegazione": "Corretta: è lo schema della slide (oleico → stearico; oleico → elaidico)."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nello schema della slide: acido oleico (cis insaturo) → idrogenazione (H₂, Ni) → acido stearico (saturo); acido oleico → calore → acido elaidico (trans insaturo). L'idrogenazione parziale trasforma oli in grassi semisolidi (margarine) ma può generare acidi grassi trans, dannosi per il rischio cardiovascolare.",
+      "pagine": [
+        530,
+        531
+      ]
+    },
+    {
+      "id": "lip-050",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali caratteristiche strutturali degli acidi grassi della dieta influenzano maggiormente i lipidi circolanti, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La presenza e il numero di doppi legami, la loro posizione e la loro configurazione cis o trans",
+          "spiegazione": "Corretta: sono le tre caratteristiche elencate."
+        },
+        {
+          "id": "B",
+          "testo": "Il colore e l'odore dell'alimento",
+          "spiegazione": "Errata: non sono caratteristiche strutturali."
+        },
+        {
+          "id": "C",
+          "testo": "Solo la lunghezza della catena",
+          "spiegazione": "Errata: le slide elencano doppi legami, posizione e configurazione."
+        },
+        {
+          "id": "D",
+          "testo": "La presenza di azoto",
+          "spiegazione": "Errata: gli acidi grassi non contengono azoto."
+        },
+        {
+          "id": "E",
+          "testo": "Il contenuto di glicerolo",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Quantitativamente i trigliceridi sono la classe di grassi più importante della dieta, e la loro influenza sui lipidi circolanti dipende dalla natura chimica degli acidi grassi che li costituiscono. Le caratteristiche più rilevanti sono: assenza o presenza (e numero) di doppi legami; posizione dei doppi legami (ω3, ω6); configurazione cis o trans degli insaturi.",
+      "pagine": [
+        536
+      ]
+    },
+    {
+      "id": "lip-051",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Con una dieta da 2000 kcal/die, quanti grammi circa di acido α-linolenico corrispondono al limite superiore raccomandato (0,5% delle calorie)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "10 g",
+          "spiegazione": "Errata: 10 sono le kcal, non i grammi."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 2,5 g",
+          "spiegazione": "Errata: corrisponde a usare 4 kcal/g."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 1,1 g",
+          "spiegazione": "Corretta: 0,5% di 2000 = 10 kcal; 10/9 ≈ 1,1 g."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 11 g",
+          "spiegazione": "Errata: corrisponde al 5% delle calorie."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 0,1 g",
+          "spiegazione": "Errata: errore di un fattore 10."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Le raccomandazioni indicano acido α-linolenico 0,2-0,5% e linoleico 2-2,5% delle calorie (in totale 2,5-3% di acidi grassi essenziali). Con 2000 kcal: 0,5% = 10 kcal; a 9 kcal/g corrispondono circa 1,1 g. Per confronto, 100 g di noci secche ne contengono 6,64 g.",
+      "pagine": [
+        535,
+        541
+      ]
+    },
+    {
+      "id": "lip-052",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Secondo il grafico storico delle slide, come è cambiato nell'ultimo secolo il contributo energetico dei diversi acidi grassi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "I grassi totali sono diminuiti",
+          "spiegazione": "Errata: sono aumentati in modo marcato."
+        },
+        {
+          "id": "B",
+          "testo": "Gli ω3 sono aumentati più degli ω6",
+          "spiegazione": "Errata: gli ω3 sono diminuiti."
+        },
+        {
+          "id": "C",
+          "testo": "Sono aumentati grassi totali, saturi, ω6 e trans, mentre gli ω3 sono diminuiti",
+          "spiegazione": "Corretta: è l'andamento mostrato nel grafico."
+        },
+        {
+          "id": "D",
+          "testo": "Gli acidi grassi trans sono scomparsi",
+          "spiegazione": "Errata: sono comparsi e aumentati nel '900."
+        },
+        {
+          "id": "E",
+          "testo": "Nessun cambiamento rispetto al paleolitico",
+          "spiegazione": "Errata: le variazioni sono marcate."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il grafico «Percentuale di energia derivata dal consumo di acidi grassi nel corso della storia» mostra che, dopo una lunga stabilità, a partire dal 1800-1900 sono aumentati i grassi totali (fino a circa il 40% dell'energia), i saturi e gli ω6; gli acidi grassi trans compaiono e crescono nel '900, mentre gli ω3 diminuiscono. Ne deriva lo squilibrio del rapporto ω6:ω3 (da 2:1 a 20-25:1).",
+      "pagine": [
+        542,
+        543
+      ]
+    },
+    {
+      "id": "lip-053",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale limite giornaliero di colesterolo alimentare è riportato nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "30 mg",
+          "spiegazione": "Errata: errore di un fattore 10."
+        },
+        {
+          "id": "B",
+          "testo": "300 mg",
+          "spiegazione": "Corretta: è il valore indicato."
+        },
+        {
+          "id": "C",
+          "testo": "3 g",
+          "spiegazione": "Errata: errore di un fattore 10."
+        },
+        {
+          "id": "D",
+          "testo": "1% delle calorie",
+          "spiegazione": "Errata: è il limite per gli acidi grassi trans."
+        },
+        {
+          "id": "E",
+          "testo": "Nessun limite",
+          "spiegazione": "Errata: le slide indicano 300 mg al giorno."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nella tabella dei fabbisogni lipidici: acidi grassi trans meno dell'1% delle calorie; colesterolo 300 mg al giorno. Le slide ricordano che una dieta ricca di saturi e colesterolo aumenta il rischio di malattia cardiovascolare.",
+      "pagine": [
+        535,
+        548
+      ]
+    },
+    {
+      "id": "lip-054",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché i pesci grassi sono ricchi di EPA e DHA, mentre l'uomo dipende in larga parte dalla dieta per questi acidi grassi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché i pesci grassi (come le piante) possiedono desaturasi capaci di introdurre doppi legami in punti distali dal carbossile, mentre l'uomo non sa inserire doppi legami oltre la posizione 9",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché i pesci non hanno desaturasi",
+          "spiegazione": "Errata: le slide indicano che ne sono provvisti."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'uomo degrada rapidamente EPA e DHA",
+          "spiegazione": "Errata: non è la motivazione indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'uomo sintetizza solo acidi grassi trans",
+          "spiegazione": "Errata: non è corretto."
+        },
+        {
+          "id": "E",
+          "testo": "Perché EPA e DHA sono saturi",
+          "spiegazione": "Errata: sono polinsaturi."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il corredo enzimatico umano non sa introdurre doppi legami oltre la posizione 9: per questo gli ω3 e gli ω6 devono essere introdotti con la dieta, oppure sintetizzati a partire dai precursori essenziali (ALA per gli ω3). Gli organismi vegetali e i pesci grassi sono invece provvisti di desaturasi in grado di introdurre doppi legami in punti distali dal carbossile: per questo gli oli di pesce contengono EPA e DHA preformati.",
+      "pagine": [
+        517,
+        540
+      ]
+    },
+    {
+      "id": "lip-055",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente con ipertrigliceridemia e rischio trombotico elevato chiede quale modifica dietetica sia più mirata, tra quelle descritte nelle slide.",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumentare olio di cocco e di palma",
+          "spiegazione": "Errata: sono ricchi di saturi, che aumentano il rischio."
+        },
+        {
+          "id": "B",
+          "testo": "Aumentare le margarine idrogenate",
+          "spiegazione": "Errata: contengono trans, che aumentano il rischio."
+        },
+        {
+          "id": "C",
+          "testo": "Aumentare solo gli ω6 per abbassare i trigliceridi",
+          "spiegazione": "Errata: l'effetto descritto per gli ω6 riguarda il colesterolo (LDL e HDL), non i trigliceridi."
+        },
+        {
+          "id": "D",
+          "testo": "Aumentare burro e strutto",
+          "spiegazione": "Errata: sono ricchi di saturi."
+        },
+        {
+          "id": "E",
+          "testo": "Aumentare gli acidi grassi ω3 (pesce grasso, oli di lino e colza), che riducono i trigliceridi sierici e la tendenza alla trombosi",
+          "spiegazione": "Corretta: è l'effetto specifico degli ω3 indicato nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Secondo le slide gli ω3 introdotti con gli alimenti riducono i trigliceridi sierici, diminuiscono la tendenza alla trombosi e riducono in modo sostanziale la mortalità cardiovascolare, pur con effetto modesto sul colesterolo. Fonti: oli di semi di lino e colza (ALA), oli di pesce (EPA e DHA); si raccomandano 2 pasti a settimana di pesce azzurro o grasso. Gli ω6 abbassano il colesterolo; saturi e trans aumentano il rischio.",
+      "pagine": [
+        540,
+        548
+      ]
+    },
+    {
+      "id": "lip-056",
+      "argomento": "lipidi",
+      "sottoargomento": "Funzioni e classificazione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché i lipidi, a differenza di carboidrati, proteine e acidi nucleici, sono molecole di dimensioni ridotte?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché non danno luogo a reazioni di polimerizzazione",
+          "spiegazione": "Corretta: è la motivazione delle slide (a differenza dei terpeni)."
+        },
+        {
+          "id": "B",
+          "testo": "Perché contengono solo atomi di carbonio",
+          "spiegazione": "Errata: contengono anche H, O e talvolta P e N."
+        },
+        {
+          "id": "C",
+          "testo": "Perché sono sempre carichi",
+          "spiegazione": "Errata: molti lipidi sono neutri."
+        },
+        {
+          "id": "D",
+          "testo": "Perché vengono subito ossidati",
+          "spiegazione": "Errata: non è la ragione delle dimensioni."
+        },
+        {
+          "id": "E",
+          "testo": "Perché sono idrosolubili",
+          "spiegazione": "Errata: sono sostanzialmente insolubili in acqua."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I lipidi non danno luogo a reazioni di polimerizzazione (a differenza dei terpeni, che derivano dall'unione di unità isopreniche): per questo le loro molecole hanno dimensioni ridotte rispetto a carboidrati, proteine e acidi nucleici, che sono polimeri. Le loro funzioni sono diverse: riserva energetica, ruolo strutturale e mediatori di segnali intracellulari.",
+      "pagine": [
+        499
+      ]
+    },
+    {
+      "id": "lip-057",
+      "argomento": "lipidi",
+      "sottoargomento": "Acidi grassi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale dei seguenti NON è un criterio di classificazione degli acidi grassi elencato nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Presenza di un gruppo amminico sul carbonio α",
+          "spiegazione": "Corretta come risposta: gli acidi grassi non contengono gruppi amminici; è una caratteristica degli amminoacidi."
+        },
+        {
+          "id": "B",
+          "testo": "Lunghezza della catena idrocarburica",
+          "spiegazione": "Errata come risposta: è un criterio elencato."
+        },
+        {
+          "id": "C",
+          "testo": "Presenza, assenza e numero di doppi legami",
+          "spiegazione": "Errata come risposta: è un criterio elencato."
+        },
+        {
+          "id": "D",
+          "testo": "Configurazione e posizione del doppio legame",
+          "spiegazione": "Errata come risposta: sono criteri elencati."
+        },
+        {
+          "id": "E",
+          "testo": "Importanza nutrizionale (essenziali e non essenziali)",
+          "spiegazione": "Errata come risposta: è un criterio elencato."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Criteri di classificazione degli acidi grassi: lunghezza della catena; presenza o assenza e numero di doppi legami (saturi, mono- e polinsaturi); configurazione del doppio legame (cis o trans); posizione del doppio legame (ω3 e ω6); importanza nutrizionale (essenziali e non essenziali). Il gruppo amminico sul Cα caratterizza gli amminoacidi.",
+      "pagine": [
+        506
+      ]
+    },
+    {
+      "id": "lip-058",
+      "argomento": "lipidi",
+      "sottoargomento": "Lipidi nella dieta, ω3/ω6, DHA e CLA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle fonti di acido linoleico (ω6) è CORRETTA secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si trova soprattutto in oli di pesce",
+          "spiegazione": "Errata: gli oli di pesce sono fonti di EPA e DHA (ω3)."
+        },
+        {
+          "id": "B",
+          "testo": "È assente negli oli vegetali",
+          "spiegazione": "Errata: gli oli vegetali ne sono la fonte principale."
+        },
+        {
+          "id": "C",
+          "testo": "Frutta secca, avocado, olive, semi di soia e oli di sesamo, cotone, girasole e mais sono fonti di ω6",
+          "spiegazione": "Corretta: sono le fonti elencate nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Si trova solo nella carne di ruminanti",
+          "spiegazione": "Errata: le fonti indicate sono soprattutto vegetali."
+        },
+        {
+          "id": "E",
+          "testo": "È prodotto dall'uomo a partire dall'oleico",
+          "spiegazione": "Errata: è un acido grasso essenziale."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il consumo di ω6, principalmente acido linoleico (18:2, Δ9,12) degli oli vegetali, abbassa i livelli di colesterolo (riducendo sia LDL sia HDL). Fonti: frutta secca, avocado, olive, semi di soia e vari oli, tra cui sesamo, cotone, girasole e mais. Essendo essenziale, deve essere assunto con la dieta.",
+      "pagine": [
+        516,
+        539
+      ]
+    },
+    {
+      "id": "lip-059",
+      "argomento": "lipidi",
+      "sottoargomento": "Trigliceridi e idrogenazione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Due trigliceridi hanno lo stesso numero di atomi di C: uno contiene tre residui di acido stearico, l'altro tre residui di acido linoleico. Quale dei due è liquido a temperatura ambiente, e quale è un trigliceride «semplice»?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È liquido il tristearato; solo il trilinoleato è semplice",
+          "spiegazione": "Errata: lo stearato è saturo e fonde ad alta temperatura; entrambi sono semplici."
+        },
+        {
+          "id": "B",
+          "testo": "Sono entrambi solidi e misti",
+          "spiegazione": "Errata: contengono acidi grassi uguali (semplici) e il trilinoleato è liquido."
+        },
+        {
+          "id": "C",
+          "testo": "È liquido il trilinoleato; entrambi sono misti",
+          "spiegazione": "Errata: misti = almeno un acido grasso diverso."
+        },
+        {
+          "id": "D",
+          "testo": "È liquido il trilinoleato; entrambi sono semplici perché contengono tre acidi grassi uguali",
+          "spiegazione": "Corretta: i doppi legami cis abbassano il punto di fusione; semplice = R uguali."
+        },
+        {
+          "id": "E",
+          "testo": "Sono entrambi liquidi e semplici",
+          "spiegazione": "Errata: il tristearato, saturo, è solido a temperatura ambiente."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "I trigliceridi sono semplici quando i tre acidi grassi sono uguali (R = R' = R''), misti quando almeno uno è diverso: entrambi gli esempi sono quindi semplici. Lo stato fisico dipende dagli acidi grassi: lo stearico (18:0) fonde a circa +70 °C, il linoleico (18:2 cis) a circa −5 °C; il trigliceride con linoleico, ricco di ripiegamenti cis, è liquido (olio), quello con stearico è solido (grasso).",
+      "pagine": [
+        522,
+        525,
+        527,
+        528
+      ]
+    }
+  ]
+}
