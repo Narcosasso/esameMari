@@ -10,15 +10,39 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sull'attivazione del pepsinogeno è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È attivato dall'enterochinasi dell'orletto a spazzola", "spiegazione": "Errata: l'enterochinasi attiva il tripsinogeno nel duodeno." },
-        { "id": "B", "testo": "È attivato inizialmente dall'HCl e poi in modo autocatalitico dalla pepsina, con il distacco di un peptide che libera l'accesso al sito attivo", "spiegazione": "Corretta: l'HCl avvia l'attivazione, che si autosostiene; la pepsina attiva il pepsinogeno ma non attacca sé stessa." },
-        { "id": "C", "testo": "È attivato dalla tripsina nello stomaco", "spiegazione": "Errata: la tripsina agisce nell'intestino, non nello stomaco." },
-        { "id": "D", "testo": "È attivato per fosforilazione da parte di una chinasi", "spiegazione": "Errata: l'attivazione è proteolitica (distacco di un peptide)." },
-        { "id": "E", "testo": "È secreto dalle cellule parietali insieme all'HCl", "spiegazione": "Errata: il pepsinogeno è secreto dalle cellule principali; le parietali secernono HCl." }
+        {
+          "id": "A",
+          "testo": "È attivato dall'enterochinasi dell'orletto a spazzola",
+          "spiegazione": "Errata: l'enterochinasi attiva il tripsinogeno nel duodeno."
+        },
+        {
+          "id": "B",
+          "testo": "È attivato dalla tripsina nello stomaco",
+          "spiegazione": "Errata: la tripsina agisce nell'intestino, non nello stomaco."
+        },
+        {
+          "id": "C",
+          "testo": "È attivato inizialmente dall'HCl e poi in modo autocatalitico dalla pepsina, con il distacco di un peptide che libera l'accesso al sito attivo",
+          "spiegazione": "Corretta: l'HCl avvia l'attivazione, che si autosostiene; la pepsina attiva il pepsinogeno ma non attacca sé stessa."
+        },
+        {
+          "id": "D",
+          "testo": "È attivato per fosforilazione da parte di una chinasi",
+          "spiegazione": "Errata: l'attivazione è proteolitica (distacco di un peptide)."
+        },
+        {
+          "id": "E",
+          "testo": "È secreto dalle cellule parietali insieme all'HCl",
+          "spiegazione": "Errata: il pepsinogeno è secreto dalle cellule principali; le parietali secernono HCl."
+        }
       ],
-      "corretta": "B",
+      "corretta": "C",
       "spiegazione": "La pepsina è prodotta dalla mucosa gastrica come zimogeno inattivo, il pepsinogeno (cellule principali). L'attivazione avviene inizialmente ad opera dell'HCl delle cellule parietali e si autosostiene con un meccanismo autocatalitico: la pepsina attiva altro pepsinogeno ma non attacca sé stessa. L'attivazione consiste nel distacco di un peptide, che rende libero l'accesso al sito attivo.",
-      "pagine": [332, 333, 334]
+      "pagine": [
+        332,
+        333,
+        334
+      ]
     },
     {
       "id": "dig-002",
@@ -28,15 +52,37 @@
       "tipo": "ragionamento",
       "testo": "Nella cellula parietale gastrica, quale sequenza descrive correttamente la secrezione di HCl?",
       "opzioni": [
-        { "id": "A", "testo": "Cl⁻ e H⁺ vengono secreti insieme da un unico canale passivo", "spiegazione": "Errata: H⁺ è pompato attivamente con consumo di ATP in scambio con K⁺; il Cl⁻ diffonde nel lume." },
-        { "id": "B", "testo": "L'HCl viene sintetizzato nel citoplasma e secreto per esocitosi", "spiegazione": "Errata: H⁺ e Cl⁻ raggiungono il lume separatamente e formano l'HCl nel lume." },
-        { "id": "C", "testo": "L'H⁺ deriva dalla scissione dell'ATP e il Cl⁻ dal sangue tramite la pompa Na⁺/K⁺", "spiegazione": "Errata: l'H⁺ deriva dalla ionizzazione dell'acido carbonico." },
-        { "id": "D", "testo": "CO₂ + H₂O → H₂CO₃ (anidrasi carbonica) → H⁺ + HCO₃⁻; l'H⁺ è pompato nel lume in scambio con K⁺ consumando ATP; l'HCO₃⁻ esce verso il sangue in cambio di Cl⁻, che diffonde nel lume", "spiegazione": "Corretta: è il meccanismo illustrato; nel lume H⁺ e Cl⁻ formano l'HCl." },
-        { "id": "E", "testo": "Il bicarbonato viene secreto nel lume per neutralizzare l'acido", "spiegazione": "Errata: nella cellula parietale l'HCO₃⁻ esce dal lato basolaterale, verso il sangue." }
+        {
+          "id": "A",
+          "testo": "CO₂ + H₂O → H₂CO₃ (anidrasi carbonica) → H⁺ + HCO₃⁻; l'H⁺ è pompato nel lume in scambio con K⁺ consumando ATP; l'HCO₃⁻ esce verso il sangue in cambio di Cl⁻, che diffonde nel lume",
+          "spiegazione": "Corretta: è il meccanismo illustrato; nel lume H⁺ e Cl⁻ formano l'HCl."
+        },
+        {
+          "id": "B",
+          "testo": "Cl⁻ e H⁺ vengono secreti insieme da un unico canale passivo",
+          "spiegazione": "Errata: H⁺ è pompato attivamente con consumo di ATP in scambio con K⁺; il Cl⁻ diffonde nel lume."
+        },
+        {
+          "id": "C",
+          "testo": "L'HCl viene sintetizzato nel citoplasma e secreto per esocitosi",
+          "spiegazione": "Errata: H⁺ e Cl⁻ raggiungono il lume separatamente e formano l'HCl nel lume."
+        },
+        {
+          "id": "D",
+          "testo": "L'H⁺ deriva dalla scissione dell'ATP e il Cl⁻ dal sangue tramite la pompa Na⁺/K⁺",
+          "spiegazione": "Errata: l'H⁺ deriva dalla ionizzazione dell'acido carbonico."
+        },
+        {
+          "id": "E",
+          "testo": "Il bicarbonato viene secreto nel lume per neutralizzare l'acido",
+          "spiegazione": "Errata: nella cellula parietale l'HCO₃⁻ esce dal lato basolaterale, verso il sangue."
+        }
       ],
-      "corretta": "D",
+      "corretta": "A",
       "spiegazione": "Nelle cellule parietali la CO₂ si combina con l'acqua grazie all'anidrasi carbonica; l'H₂CO₃ si ionizza in H⁺ e HCO₃⁻. Gli H⁺ sono trasportati attivamente nel lume da pompe che li scambiano con K⁺, consumando ATP. L'HCO₃⁻ esce dalla cellula verso il sangue in cambio di Cl⁻, che diffonde nel lume gastrico. Nel lume H⁺ e Cl⁻ formano l'HCl.",
-      "pagine": [335]
+      "pagine": [
+        335
+      ]
     },
     {
       "id": "dig-003",
@@ -46,15 +92,37 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sulla gastrina è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È un ormone steroideo prodotto dalla corticale del surrene", "spiegazione": "Errata: è un ormone peptidico prodotto dallo stomaco." },
-        { "id": "B", "testo": "È un enzima che idrolizza le proteine", "spiegazione": "Errata: è un ormone, non una proteasi." },
-        { "id": "C", "testo": "È un ormone peptidico di 17 amminoacidi prodotto dalle cellule G dello stomaco; il suo rilascio è legato a uno stimolo nervoso generato dalla distensione gastrica", "spiegazione": "Corretta: controlla la liberazione di HCl e pepsinogeno." },
-        { "id": "D", "testo": "Inibisce la secrezione di HCl", "spiegazione": "Errata: la gastrina stimola la liberazione di HCl e pepsinogeno; è la secretina a inibire l'HCl." },
-        { "id": "E", "testo": "È prodotta dalle cellule I del duodeno", "spiegazione": "Errata: le cellule I producono la colecistochinina." }
+        {
+          "id": "A",
+          "testo": "È un ormone steroideo prodotto dalla corticale del surrene",
+          "spiegazione": "Errata: è un ormone peptidico prodotto dallo stomaco."
+        },
+        {
+          "id": "B",
+          "testo": "È un ormone peptidico di 17 amminoacidi prodotto dalle cellule G dello stomaco; il suo rilascio è legato a uno stimolo nervoso generato dalla distensione gastrica",
+          "spiegazione": "Corretta: controlla la liberazione di HCl e pepsinogeno."
+        },
+        {
+          "id": "C",
+          "testo": "È un enzima che idrolizza le proteine",
+          "spiegazione": "Errata: è un ormone, non una proteasi."
+        },
+        {
+          "id": "D",
+          "testo": "Inibisce la secrezione di HCl",
+          "spiegazione": "Errata: la gastrina stimola la liberazione di HCl e pepsinogeno; è la secretina a inibire l'HCl."
+        },
+        {
+          "id": "E",
+          "testo": "È prodotta dalle cellule I del duodeno",
+          "spiegazione": "Errata: le cellule I producono la colecistochinina."
+        }
       ],
-      "corretta": "C",
+      "corretta": "B",
       "spiegazione": "La liberazione di HCl e pepsinogeno è sotto il controllo della gastrina, un ormone peptidico di 17 amminoacidi prodotto dalle cellule G dello stomaco. Il suo rilascio è determinato da uno stimolo nervoso generato dalla distensione dello stomaco all'arrivo del cibo.",
-      "pagine": [332]
+      "pagine": [
+        332
+      ]
     },
     {
       "id": "dig-004",
@@ -64,15 +132,37 @@
       "tipo": "ragionamento",
       "testo": "La pepsina mostra specificità per gli amminoacidi neutri e aromatici, relativamente poco frequenti nelle proteine alimentari. Quali prodotti si ottengono quindi dalla digestione gastrica?",
       "opzioni": [
-        { "id": "A", "testo": "Soprattutto amminoacidi liberi, pronti per l'assorbimento gastrico", "spiegazione": "Errata: gli amminoacidi singoli sono rari." },
-        { "id": "B", "testo": "Soprattutto frammenti peptidici di grandi dimensioni, insieme a proteine intatte e rari amminoacidi singoli", "spiegazione": "Corretta: per la sua specificità la pepsina produce in maggioranza grandi frammenti." },
-        { "id": "C", "testo": "Esclusivamente di- e tripeptidi", "spiegazione": "Errata: di- e tripeptidi si formano soprattutto dopo l'azione degli enzimi pancreatici e dell'orletto a spazzola." },
-        { "id": "D", "testo": "Monosaccaridi e glicerolo", "spiegazione": "Errata: sono prodotti della digestione di carboidrati e lipidi." },
-        { "id": "E", "testo": "Esclusivamente oligopeptidi di 3-8 amminoacidi", "spiegazione": "Errata: gli oligopeptidi di 3-8 residui sono i prodotti principali degli enzimi pancreatici." }
+        {
+          "id": "A",
+          "testo": "Soprattutto amminoacidi liberi, pronti per l'assorbimento gastrico",
+          "spiegazione": "Errata: gli amminoacidi singoli sono rari."
+        },
+        {
+          "id": "B",
+          "testo": "Soprattutto frammenti peptidici di grandi dimensioni, insieme a proteine intatte e rari amminoacidi singoli",
+          "spiegazione": "Corretta: per la sua specificità la pepsina produce in maggioranza grandi frammenti."
+        },
+        {
+          "id": "C",
+          "testo": "Esclusivamente di- e tripeptidi",
+          "spiegazione": "Errata: di- e tripeptidi si formano soprattutto dopo l'azione degli enzimi pancreatici e dell'orletto a spazzola."
+        },
+        {
+          "id": "D",
+          "testo": "Monosaccaridi e glicerolo",
+          "spiegazione": "Errata: sono prodotti della digestione di carboidrati e lipidi."
+        },
+        {
+          "id": "E",
+          "testo": "Esclusivamente oligopeptidi di 3-8 amminoacidi",
+          "spiegazione": "Errata: gli oligopeptidi di 3-8 residui sono i prodotti principali degli enzimi pancreatici."
+        }
       ],
       "corretta": "B",
       "spiegazione": "La pepsina è un'endopeptidasi: scinde legami peptidici all'interno della catena. Mostra una certa specificità per gli amminoacidi neutri e aromatici, relativamente poco frequenti nelle proteine alimentari. Per questo produce soprattutto frammenti peptidici di grandi dimensioni, proteine intatte e solo raramente singoli amminoacidi. La digestione prosegue poi nell'intestino tenue con gli enzimi pancreatici.",
-      "pagine": [336]
+      "pagine": [
+        336
+      ]
     },
     {
       "id": "dig-005",
@@ -82,15 +172,38 @@
       "tipo": "affermazioni",
       "testo": "Quale classificazione tra endopeptidasi ed esopeptidasi è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Endopeptidasi: pepsina, tripsina, chimotripsina, elastasi; esopeptidasi: carbossipeptidasi, amminopeptidasi, dipeptidasi", "spiegazione": "Corretta: le endopeptidasi tagliano legami interni, le esopeptidasi agiscono alle estremità delle catene." },
-        { "id": "B", "testo": "Endopeptidasi: carbossipeptidasi e amminopeptidasi", "spiegazione": "Errata: carbossipeptidasi e amminopeptidasi sono esopeptidasi." },
-        { "id": "C", "testo": "Esopeptidasi: pepsina e tripsina", "spiegazione": "Errata: pepsina e tripsina sono endopeptidasi." },
-        { "id": "D", "testo": "Tutte le proteasi digestive sono endopeptidasi", "spiegazione": "Errata: esistono anche esopeptidasi (carbossipeptidasi, amminopeptidasi, dipeptidasi)." },
-        { "id": "E", "testo": "Le endopeptidasi appartengono alla classe delle ligasi", "spiegazione": "Errata: le peptidasi sono idrolasi." }
+        {
+          "id": "A",
+          "testo": "Endopeptidasi: carbossipeptidasi e amminopeptidasi",
+          "spiegazione": "Errata: carbossipeptidasi e amminopeptidasi sono esopeptidasi."
+        },
+        {
+          "id": "B",
+          "testo": "Endopeptidasi: pepsina, tripsina, chimotripsina, elastasi; esopeptidasi: carbossipeptidasi, amminopeptidasi, dipeptidasi",
+          "spiegazione": "Corretta: le endopeptidasi tagliano legami interni, le esopeptidasi agiscono alle estremità delle catene."
+        },
+        {
+          "id": "C",
+          "testo": "Esopeptidasi: pepsina e tripsina",
+          "spiegazione": "Errata: pepsina e tripsina sono endopeptidasi."
+        },
+        {
+          "id": "D",
+          "testo": "Tutte le proteasi digestive sono endopeptidasi",
+          "spiegazione": "Errata: esistono anche esopeptidasi (carbossipeptidasi, amminopeptidasi, dipeptidasi)."
+        },
+        {
+          "id": "E",
+          "testo": "Le endopeptidasi appartengono alla classe delle ligasi",
+          "spiegazione": "Errata: le peptidasi sono idrolasi."
+        }
       ],
-      "corretta": "A",
+      "corretta": "B",
       "spiegazione": "Le proteasi digestive sono idrolasi. Le endopeptidasi (pepsina, tripsina, chimotripsina, elastasi) idrolizzano legami peptidici interni alla catena; le esopeptidasi (carbossipeptidasi, amminopeptidasi, dipeptidasi) idrolizzano i legami alle estremità. La pepsina agisce nello stomaco, tripsina, chimotripsina, elastasi e carbossipeptidasi derivano dal pancreas, amminopeptidasi e dipeptidasi si trovano sulla mucosa intestinale.",
-      "pagine": [327, 329]
+      "pagine": [
+        327,
+        329
+      ]
     },
     {
       "id": "dig-006",
@@ -100,15 +213,40 @@
       "tipo": "ragionamento",
       "testo": "Perché l'enterochinasi (enteropeptidasi) ha un ruolo centrale nella digestione delle proteine?",
       "opzioni": [
-        { "id": "A", "testo": "Perché idrolizza direttamente la maggior parte delle proteine alimentari", "spiegazione": "Errata: il suo ruolo è attivare il tripsinogeno, non digerire le proteine." },
-        { "id": "B", "testo": "Perché attiva il pepsinogeno nello stomaco", "spiegazione": "Errata: il pepsinogeno è attivato da HCl e pepsina." },
-        { "id": "C", "testo": "Perché trasporta gli amminoacidi negli enterociti", "spiegazione": "Errata: l'assorbimento avviene con trasportatori specifici." },
-        { "id": "D", "testo": "Perché inibisce la tripsina, prevenendo l'autodigestione del pancreas", "spiegazione": "Errata: attiva la tripsina, non la inibisce." },
-        { "id": "E", "testo": "Perché, sull'orletto a spazzola di duodeno e digiuno, attiva il tripsinogeno a tripsina, che a sua volta attiva altro tripsinogeno e tutti gli altri zimogeni pancreatici", "spiegazione": "Corretta: è l'innesco della cascata di attivazione degli enzimi pancreatici." }
+        {
+          "id": "A",
+          "testo": "Perché idrolizza direttamente la maggior parte delle proteine alimentari",
+          "spiegazione": "Errata: il suo ruolo è attivare il tripsinogeno, non digerire le proteine."
+        },
+        {
+          "id": "B",
+          "testo": "Perché attiva il pepsinogeno nello stomaco",
+          "spiegazione": "Errata: il pepsinogeno è attivato da HCl e pepsina."
+        },
+        {
+          "id": "C",
+          "testo": "Perché, sull'orletto a spazzola di duodeno e digiuno, attiva il tripsinogeno a tripsina, che a sua volta attiva altro tripsinogeno e tutti gli altri zimogeni pancreatici",
+          "spiegazione": "Corretta: è l'innesco della cascata di attivazione degli enzimi pancreatici."
+        },
+        {
+          "id": "D",
+          "testo": "Perché trasporta gli amminoacidi negli enterociti",
+          "spiegazione": "Errata: l'assorbimento avviene con trasportatori specifici."
+        },
+        {
+          "id": "E",
+          "testo": "Perché inibisce la tripsina, prevenendo l'autodigestione del pancreas",
+          "spiegazione": "Errata: attiva la tripsina, non la inibisce."
+        }
       ],
-      "corretta": "E",
+      "corretta": "C",
       "spiegazione": "Il succo pancreatico contiene gli enzimi in forma inattiva (zimogeni). L'enterochinasi, presente sull'orletto a spazzola dell'epitelio di duodeno e digiuno, attiva il tripsinogeno in tripsina. La tripsina attiva altro tripsinogeno e tutti gli altri enzimi del succo pancreatico: chimotripsinogeno, proelastasi, procarbossipeptidasi A e B (e anche la prolipasi/colipasi). Secernere zimogeni protegge il pancreas dall'autodigestione.",
-      "pagine": [331, 337, 338, 340]
+      "pagine": [
+        331,
+        337,
+        338,
+        340
+      ]
     },
     {
       "id": "dig-007",
@@ -118,15 +256,39 @@
       "tipo": "caso_clinico",
       "testo": "Un neonato con deficit congenito di enterochinasi presenta diarrea, ipoproteinemia ed edemi nonostante un'alimentazione adeguata. Qual è la spiegazione biochimica?",
       "opzioni": [
-        { "id": "A", "testo": "Il pepsinogeno non viene attivato e la digestione gastrica è assente", "spiegazione": "Errata: il pepsinogeno è attivato da HCl e pepsina, non dall'enterochinasi." },
-        { "id": "B", "testo": "Il tripsinogeno non viene attivato, quindi tripsina, chimotripsina, elastasi e carbossipeptidasi restano inattive e la digestione intestinale delle proteine è gravemente compromessa", "spiegazione": "Corretta: senza enterochinasi manca l'innesco della cascata di attivazione degli zimogeni pancreatici." },
-        { "id": "C", "testo": "Manca l'assorbimento degli zuccheri per difetto di SGLT1", "spiegazione": "Errata: non riguarda l'enterochinasi." },
-        { "id": "D", "testo": "La lattasi non viene prodotta", "spiegazione": "Errata: la lattasi non dipende dall'enterochinasi." },
-        { "id": "E", "testo": "Gli amminoacidi non possono essere transaminati nel fegato", "spiegazione": "Errata: il problema è a monte, nella digestione intestinale." }
+        {
+          "id": "A",
+          "testo": "Il tripsinogeno non viene attivato, quindi tripsina, chimotripsina, elastasi e carbossipeptidasi restano inattive e la digestione intestinale delle proteine è gravemente compromessa",
+          "spiegazione": "Corretta: senza enterochinasi manca l'innesco della cascata di attivazione degli zimogeni pancreatici."
+        },
+        {
+          "id": "B",
+          "testo": "Il pepsinogeno non viene attivato e la digestione gastrica è assente",
+          "spiegazione": "Errata: il pepsinogeno è attivato da HCl e pepsina, non dall'enterochinasi."
+        },
+        {
+          "id": "C",
+          "testo": "Manca l'assorbimento degli zuccheri per difetto di SGLT1",
+          "spiegazione": "Errata: non riguarda l'enterochinasi."
+        },
+        {
+          "id": "D",
+          "testo": "La lattasi non viene prodotta",
+          "spiegazione": "Errata: la lattasi non dipende dall'enterochinasi."
+        },
+        {
+          "id": "E",
+          "testo": "Gli amminoacidi non possono essere transaminati nel fegato",
+          "spiegazione": "Errata: il problema è a monte, nella digestione intestinale."
+        }
       ],
-      "corretta": "B",
+      "corretta": "A",
       "spiegazione": "L'enterochinasi dell'orletto a spazzola attiva il tripsinogeno; la tripsina attiva poi tutti gli altri zimogeni pancreatici (chimotripsinogeno, proelastasi, procarbossipeptidasi A e B). Senza enterochinasi la digestione intestinale delle proteine, che dopo la fase gastrica è la principale, risulta molto ridotta: le proteine alimentari non vengono scisse né assorbite, con malassorbimento, ipoproteinemia ed edemi. Il quadro è ricostruito a partire dal meccanismo delle slide.",
-      "pagine": [337, 338, 340]
+      "pagine": [
+        337,
+        338,
+        340
+      ]
     },
     {
       "id": "dig-008",
@@ -136,15 +298,38 @@
       "tipo": "affermazioni",
       "testo": "Quale abbinamento tra enzima pancreatico e specificità è ERRATO?",
       "opzioni": [
-        { "id": "A", "testo": "Tripsina – legami dopo amminoacidi basici (lisina e arginina)", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." },
-        { "id": "B", "testo": "Chimotripsina – amminoacidi aromatici (tirosina, triptofano, fenilalanina)", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." },
-        { "id": "C", "testo": "Carbossipeptidasi – amminoacidi all'estremità N-terminale", "spiegazione": "Corretta come risposta, perché l'abbinamento è sbagliato: le carbossipeptidasi agiscono sugli amminoacidi C-terminali; quelli N-terminali sono il bersaglio delle amminopeptidasi." },
-        { "id": "D", "testo": "Elastasi – specifica per l'elastina", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto." },
-        { "id": "E", "testo": "Lipasi – legami estere dei lipidi", "spiegazione": "Errata come risposta, perché l'abbinamento è giusto: anche la prolipasi/lipasi rientra nella cascata attivata dalla tripsina." }
+        {
+          "id": "A",
+          "testo": "Tripsina – legami dopo amminoacidi basici (lisina e arginina)",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto."
+        },
+        {
+          "id": "B",
+          "testo": "Chimotripsina – amminoacidi aromatici (tirosina, triptofano, fenilalanina)",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto."
+        },
+        {
+          "id": "C",
+          "testo": "Elastasi – specifica per l'elastina",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto."
+        },
+        {
+          "id": "D",
+          "testo": "Carbossipeptidasi – amminoacidi all'estremità N-terminale",
+          "spiegazione": "Corretta come risposta, perché l'abbinamento è sbagliato: le carbossipeptidasi agiscono sugli amminoacidi C-terminali; quelli N-terminali sono il bersaglio delle amminopeptidasi."
+        },
+        {
+          "id": "E",
+          "testo": "Lipasi – legami estere dei lipidi",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto: anche la prolipasi/lipasi rientra nella cascata attivata dalla tripsina."
+        }
       ],
-      "corretta": "C",
+      "corretta": "D",
       "spiegazione": "Nello schema di attivazione degli zimogeni: tripsina → amminoacidi basici (lisina, arginina); chimotripsina → aromatici (tirosina, triptofano, fenilalanina); elastasi → specifica per l'elastina (nello schema intestinale Ala, Gly, Ser); carbossipeptidasi → amminoacidi all'estremità C-terminale (A: Ala, Ile, Leu, Val; B: Arg, Lys), a differenza delle amminopeptidasi che agiscono all'N-terminale; lipasi → legami estere dei lipidi. Tripsina, chimotripsina ed elastasi sono serina-proteasi con la triade serina, istidina, aspartato.",
-      "pagine": [338, 340]
+      "pagine": [
+        338,
+        340
+      ]
     },
     {
       "id": "dig-009",
@@ -154,15 +339,38 @@
       "tipo": "ragionamento",
       "testo": "Nello schema della digestione intestinale, la carbossipeptidasi B rimuove soprattutto arginina e lisina C-terminali. Perché la sua azione si integra bene con quella della tripsina?",
       "opzioni": [
-        { "id": "A", "testo": "Perché la tripsina taglia dopo lisina e arginina, generando peptidi con questi residui all'estremità C-terminale, che la carbossipeptidasi B può poi rimuovere", "spiegazione": "Corretta: i frammenti prodotti dalla tripsina terminano con residui basici, il substrato preferito della carbossipeptidasi B." },
-        { "id": "B", "testo": "Perché la carbossipeptidasi B attiva il tripsinogeno", "spiegazione": "Errata: il tripsinogeno è attivato dall'enterochinasi e dalla tripsina stessa." },
-        { "id": "C", "testo": "Perché la tripsina produce amminoacidi aromatici liberi", "spiegazione": "Errata: la tripsina taglia dopo i residui basici, non libera amminoacidi aromatici." },
-        { "id": "D", "testo": "Perché entrambe sono endopeptidasi che tagliano legami interni", "spiegazione": "Errata: la carbossipeptidasi è un'esopeptidasi." },
-        { "id": "E", "testo": "Perché la carbossipeptidasi B agisce nello stomaco prima della tripsina", "spiegazione": "Errata: entrambe sono enzimi pancreatici che agiscono nell'intestino." }
+        {
+          "id": "A",
+          "testo": "Perché la tripsina taglia dopo lisina e arginina, generando peptidi con questi residui all'estremità C-terminale, che la carbossipeptidasi B può poi rimuovere",
+          "spiegazione": "Corretta: i frammenti prodotti dalla tripsina terminano con residui basici, il substrato preferito della carbossipeptidasi B."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la carbossipeptidasi B attiva il tripsinogeno",
+          "spiegazione": "Errata: il tripsinogeno è attivato dall'enterochinasi e dalla tripsina stessa."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la tripsina produce amminoacidi aromatici liberi",
+          "spiegazione": "Errata: la tripsina taglia dopo i residui basici, non libera amminoacidi aromatici."
+        },
+        {
+          "id": "D",
+          "testo": "Perché entrambe sono endopeptidasi che tagliano legami interni",
+          "spiegazione": "Errata: la carbossipeptidasi è un'esopeptidasi."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la carbossipeptidasi B agisce nello stomaco prima della tripsina",
+          "spiegazione": "Errata: entrambe sono enzimi pancreatici che agiscono nell'intestino."
+        }
       ],
       "corretta": "A",
       "spiegazione": "Le endopeptidasi pancreatiche tagliano all'interno della catena con specificità diverse: la tripsina dopo Arg/Lys, la chimotripsina dopo i residui aromatici, l'elastasi dopo residui piccoli. Le carbossipeptidasi (esopeptidasi) rimuovono i residui C-terminali: la A soprattutto Ala, Ile, Leu, Val, la B Arg e Lys. I frammenti generati dalla tripsina terminano con Arg/Lys e sono quindi substrati ideali della carbossipeptidasi B: le specificità sono complementari.",
-      "pagine": [337, 340]
+      "pagine": [
+        337,
+        340
+      ]
     },
     {
       "id": "dig-010",
@@ -172,15 +380,38 @@
       "tipo": "collegamento",
       "testo": "Nella tasca di legame del substrato, quale caratteristica distingue l'elastasi dalla chimotripsina e dalla tripsina?",
       "opzioni": [
-        { "id": "A", "testo": "Un acido aspartico sul fondo della tasca, che forma un ponte salino con la lisina", "spiegazione": "Errata: è la caratteristica della tripsina." },
-        { "id": "B", "testo": "Una tasca idrofobica profonda che accoglie la fenilalanina", "spiegazione": "Errata: è la caratteristica della chimotripsina." },
-        { "id": "C", "testo": "Una tasca idrofobica piccola, ristretta da residui di valina, adatta a catene laterali piccole come quella della glicina", "spiegazione": "Corretta: le valine riducono la tasca e consentono l'accesso solo a residui piccoli." },
-        { "id": "D", "testo": "L'assenza della triade catalitica", "spiegazione": "Errata: tutte e tre condividono la triade serina-istidina-aspartato." },
-        { "id": "E", "testo": "Un gruppo eme nel sito attivo", "spiegazione": "Errata: le serina-proteasi non contengono eme." }
+        {
+          "id": "A",
+          "testo": "Una tasca idrofobica piccola, ristretta da residui di valina, adatta a catene laterali piccole come quella della glicina",
+          "spiegazione": "Corretta: le valine riducono la tasca e consentono l'accesso solo a residui piccoli."
+        },
+        {
+          "id": "B",
+          "testo": "Un acido aspartico sul fondo della tasca, che forma un ponte salino con la lisina",
+          "spiegazione": "Errata: è la caratteristica della tripsina."
+        },
+        {
+          "id": "C",
+          "testo": "Una tasca idrofobica profonda che accoglie la fenilalanina",
+          "spiegazione": "Errata: è la caratteristica della chimotripsina."
+        },
+        {
+          "id": "D",
+          "testo": "L'assenza della triade catalitica",
+          "spiegazione": "Errata: tutte e tre condividono la triade serina-istidina-aspartato."
+        },
+        {
+          "id": "E",
+          "testo": "Un gruppo eme nel sito attivo",
+          "spiegazione": "Errata: le serina-proteasi non contengono eme."
+        }
       ],
-      "corretta": "C",
+      "corretta": "A",
       "spiegazione": "Chimotripsina, tripsina ed elastasi hanno circa il 40% di identità di sequenza e le stesse relazioni spaziali. Differiscono per la tasca di legame del substrato: chimotripsina, tasca idrofobica che accoglie residui aromatici (Phe); tripsina, tasca con un acido aspartico che forma un ponte salino con la catena laterale positiva della lisina; elastasi, piccola tasca idrofobica ristretta da valine, adatta a residui piccoli (Gly).",
-      "pagine": [141, 339]
+      "pagine": [
+        141,
+        339
+      ]
     },
     {
       "id": "dig-011",
@@ -190,15 +421,40 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sulla fase finale della digestione delle proteine è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Dopo gli enzimi pancreatici tutte le proteine sono già ridotte ad amminoacidi liberi", "spiegazione": "Errata: dopo il pancreas prevalgono oligopeptidi di 3-8 residui." },
-        { "id": "B", "testo": "Gli enzimi dell'orletto a spazzola (amminopeptidasi, dipeptidasi) scindono gli oligopeptidi; alcuni di- e tripeptidi con lisina e prolina resistono e vengono assorbiti come tali, poi scissi da peptidasi citoplasmatiche", "spiegazione": "Corretta: è la descrizione delle slide; la digestione si completa sulla membrana e nel citoplasma dell'enterocita." },
-        { "id": "C", "testo": "I di- e tripeptidi non possono mai essere assorbiti", "spiegazione": "Errata: alcuni di- e tripeptidi sono assorbiti come tali tramite trasportatori di peptidi." },
-        { "id": "D", "testo": "L'assorbimento degli amminoacidi avviene soprattutto nello stomaco", "spiegazione": "Errata: avviene nell'intestino tenue." },
-        { "id": "E", "testo": "Gli amminoacidi assorbiti passano nella linfa con i chilomicroni", "spiegazione": "Errata: passano nella vena porta e arrivano al fegato." }
+        {
+          "id": "A",
+          "testo": "Dopo gli enzimi pancreatici tutte le proteine sono già ridotte ad amminoacidi liberi",
+          "spiegazione": "Errata: dopo il pancreas prevalgono oligopeptidi di 3-8 residui."
+        },
+        {
+          "id": "B",
+          "testo": "I di- e tripeptidi non possono mai essere assorbiti",
+          "spiegazione": "Errata: alcuni di- e tripeptidi sono assorbiti come tali tramite trasportatori di peptidi."
+        },
+        {
+          "id": "C",
+          "testo": "L'assorbimento degli amminoacidi avviene soprattutto nello stomaco",
+          "spiegazione": "Errata: avviene nell'intestino tenue."
+        },
+        {
+          "id": "D",
+          "testo": "Gli enzimi dell'orletto a spazzola (amminopeptidasi, dipeptidasi) scindono gli oligopeptidi; alcuni di- e tripeptidi con lisina e prolina resistono e vengono assorbiti come tali, poi scissi da peptidasi citoplasmatiche",
+          "spiegazione": "Corretta: è la descrizione delle slide; la digestione si completa sulla membrana e nel citoplasma dell'enterocita."
+        },
+        {
+          "id": "E",
+          "testo": "Gli amminoacidi assorbiti passano nella linfa con i chilomicroni",
+          "spiegazione": "Errata: passano nella vena porta e arrivano al fegato."
+        }
       ],
-      "corretta": "B",
+      "corretta": "D",
       "spiegazione": "Gli enzimi pancreatici producono soprattutto oligopeptidi di 3-8 amminoacidi e singoli amminoacidi neutri o basici. L'ultima fase avviene sull'orletto a spazzola degli enterociti, i cui enzimi di membrana scindono gli oligopeptidi in singoli amminoacidi. Alcuni prodotti, in particolare di- e tripeptidi contenenti lisina e prolina, resistono e vengono assorbiti come tali; nel citoplasma degli enterociti le peptidasi li scindono in amminoacidi. La digestione si svolge quindi su quattro livelli: stomaco, intestino, membrana, citoplasma.",
-      "pagine": [325, 328, 341, 342]
+      "pagine": [
+        325,
+        328,
+        341,
+        342
+      ]
     },
     {
       "id": "dig-012",
@@ -208,15 +464,39 @@
       "tipo": "ragionamento",
       "testo": "Sulla superficie intestinale ci sono numerosi trasportatori di amminoacidi. Come sono organizzati secondo le slide?",
       "opzioni": [
-        { "id": "A", "testo": "Esiste un unico trasportatore per tutti i 20 amminoacidi", "spiegazione": "Errata: esistono trasportatori diversi, specifici per gruppi di amminoacidi." },
-        { "id": "B", "testo": "Ciascun trasportatore è specifico per un gruppo: amminoacidi neutri, cationici (basici), anionici (acidi), prolina e lisina", "spiegazione": "Corretta: è la classificazione dei trasportatori intestinali riportata." },
-        { "id": "C", "testo": "Gli amminoacidi entrano solo per diffusione semplice attraverso il doppio strato", "spiegazione": "Errata: le molecole polari e cariche richiedono trasportatori." },
-        { "id": "D", "testo": "I trasportatori sono gli stessi GLUT usati per il glucosio", "spiegazione": "Errata: i GLUT trasportano monosaccaridi." },
-        { "id": "E", "testo": "Gli amminoacidi sono assorbiti come zimogeni", "spiegazione": "Errata: gli zimogeni sono precursori enzimatici, non forme di assorbimento." }
+        {
+          "id": "A",
+          "testo": "Esiste un unico trasportatore per tutti i 20 amminoacidi",
+          "spiegazione": "Errata: esistono trasportatori diversi, specifici per gruppi di amminoacidi."
+        },
+        {
+          "id": "B",
+          "testo": "Gli amminoacidi entrano solo per diffusione semplice attraverso il doppio strato",
+          "spiegazione": "Errata: le molecole polari e cariche richiedono trasportatori."
+        },
+        {
+          "id": "C",
+          "testo": "I trasportatori sono gli stessi GLUT usati per il glucosio",
+          "spiegazione": "Errata: i GLUT trasportano monosaccaridi."
+        },
+        {
+          "id": "D",
+          "testo": "Gli amminoacidi sono assorbiti come zimogeni",
+          "spiegazione": "Errata: gli zimogeni sono precursori enzimatici, non forme di assorbimento."
+        },
+        {
+          "id": "E",
+          "testo": "Ciascun trasportatore è specifico per un gruppo: amminoacidi neutri, cationici (basici), anionici (acidi), prolina e lisina",
+          "spiegazione": "Corretta: è la classificazione dei trasportatori intestinali riportata."
+        }
       ],
-      "corretta": "B",
+      "corretta": "E",
       "spiegazione": "Sulla superficie intestinale sono espressi numerosi trasportatori di singoli amminoacidi, ciascuno specifico per un gruppo: neutri, cationici (basici), anionici (acidi), prolina e lisina. Ioni e piccole molecole polari come gli amminoacidi non attraversano liberamente il doppio strato lipidico e richiedono proteine di trasporto. Esistono anche trasportatori per di- e tripeptidi.",
-      "pagine": [325, 341, 642]
+      "pagine": [
+        325,
+        341,
+        642
+      ]
     },
     {
       "id": "dig-013",
@@ -226,15 +506,38 @@
       "tipo": "affermazioni",
       "testo": "Che cosa succede agli amminoacidi assorbiti dagli enterociti?",
       "opzioni": [
-        { "id": "A", "testo": "Vengono tutti trasformati in glucosio negli enterociti", "spiegazione": "Errata: solo una piccola quota è metabolizzata negli enterociti." },
-        { "id": "B", "testo": "Passano nella linfa e arrivano al tessuto adiposo", "spiegazione": "Errata: passano nella vena porta e arrivano al fegato." },
-        { "id": "C", "testo": "Lasciano la mucosa e arrivano al fegato con la vena porta; una piccola quota è transaminata già negli enterociti; il fegato li usa in parte per sintetizzare proteine plasmatiche e in parte li distribuisce ai tessuti", "spiegazione": "Corretta: è il destino descritto nelle slide; il fegato partecipa anche al catabolismo tramite il ciclo dell'urea." },
-        { "id": "D", "testo": "Vengono eliminati con le urine senza essere metabolizzati", "spiegazione": "Errata: vengono usati per sintesi e catabolismo." },
-        { "id": "E", "testo": "Vengono immagazzinati come proteine muscolari di riserva", "spiegazione": "Errata: le proteine muscolari non sono una riserva." }
+        {
+          "id": "A",
+          "testo": "Vengono tutti trasformati in glucosio negli enterociti",
+          "spiegazione": "Errata: solo una piccola quota è metabolizzata negli enterociti."
+        },
+        {
+          "id": "B",
+          "testo": "Passano nella linfa e arrivano al tessuto adiposo",
+          "spiegazione": "Errata: passano nella vena porta e arrivano al fegato."
+        },
+        {
+          "id": "C",
+          "testo": "Vengono eliminati con le urine senza essere metabolizzati",
+          "spiegazione": "Errata: vengono usati per sintesi e catabolismo."
+        },
+        {
+          "id": "D",
+          "testo": "Lasciano la mucosa e arrivano al fegato con la vena porta; una piccola quota è transaminata già negli enterociti; il fegato li usa in parte per sintetizzare proteine plasmatiche e in parte li distribuisce ai tessuti",
+          "spiegazione": "Corretta: è il destino descritto nelle slide; il fegato partecipa anche al catabolismo tramite il ciclo dell'urea."
+        },
+        {
+          "id": "E",
+          "testo": "Vengono immagazzinati come proteine muscolari di riserva",
+          "spiegazione": "Errata: le proteine muscolari non sono una riserva."
+        }
       ],
-      "corretta": "C",
+      "corretta": "D",
       "spiegazione": "Gli amminoacidi assorbiti lasciano le cellule della mucosa e raggiungono il fegato con la vena porta; una piccola quota viene metabolizzata già negli enterociti dalle transaminasi. Il fegato li usa in parte per sintetizzare proteine plasmatiche e in parte li distribuisce ai tessuti; può anche convertirli in amminoacidi non essenziali, usarli per produrre energia, e partecipa al loro catabolismo con il ciclo dell'urea.",
-      "pagine": [330, 342]
+      "pagine": [
+        330,
+        342
+      ]
     },
     {
       "id": "dig-014",
@@ -244,15 +547,38 @@
       "tipo": "ragionamento",
       "testo": "In quale situazione gli amminoacidi vengono catabolizzati in misura significativa a scopo energetico?",
       "opzioni": [
-        { "id": "A", "testo": "Solo durante il sonno", "spiegazione": "Errata: non è una condizione indicata nelle slide." },
-        { "id": "B", "testo": "Mai: gli amminoacidi sono usati solo per la sintesi proteica", "spiegazione": "Errata: in diverse condizioni vengono catabolizzati." },
-        { "id": "C", "testo": "Solo quando la dieta è ricca di carboidrati", "spiegazione": "Errata: l'abbondanza di carboidrati riduce l'uso degli amminoacidi a fini energetici." },
-        { "id": "D", "testo": "Quando l'apporto proteico del pasto eccede le richieste di sintesi, oppure in condizioni patologiche (malnutrizione, diabete mellito) in cui le proteine corporee sono usate a fini energetici", "spiegazione": "Corretta: sono le situazioni indicate nelle slide." },
-        { "id": "E", "testo": "Solo nel periodo neonatale", "spiegazione": "Errata: non è una condizione indicata." }
+        {
+          "id": "A",
+          "testo": "Solo durante il sonno",
+          "spiegazione": "Errata: non è una condizione indicata nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Mai: gli amminoacidi sono usati solo per la sintesi proteica",
+          "spiegazione": "Errata: in diverse condizioni vengono catabolizzati."
+        },
+        {
+          "id": "C",
+          "testo": "Solo quando la dieta è ricca di carboidrati",
+          "spiegazione": "Errata: l'abbondanza di carboidrati riduce l'uso degli amminoacidi a fini energetici."
+        },
+        {
+          "id": "D",
+          "testo": "Quando l'apporto proteico del pasto eccede le richieste di sintesi, oppure in condizioni patologiche (malnutrizione, diabete mellito) in cui le proteine corporee sono usate a fini energetici",
+          "spiegazione": "Corretta: sono le situazioni indicate nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Solo nel periodo neonatale",
+          "spiegazione": "Errata: non è una condizione indicata."
+        }
       ],
       "corretta": "D",
       "spiegazione": "Il primo obiettivo fisiologico degli amminoacidi è la biosintesi delle proteine. Se un pasto fornisce un eccesso di proteine, o se gli amminoacidi liberati dal turnover superano le richieste di sintesi, l'eccesso viene catabolizzato. In alcune condizioni patologiche (malnutrizione, diabete mellito) anche le proteine corporee vengono usate a fini energetici. Il pool degli amminoacidi riceve da dieta, degradazione delle proteine e biosintesi, e alimenta sintesi proteica, prodotti non proteici, gluconeogenesi, catabolismo ed eliminazione urinaria.",
-      "pagine": [343, 344]
+      "pagine": [
+        343,
+        344
+      ]
     },
     {
       "id": "dig-015",
@@ -262,15 +588,39 @@
       "tipo": "collegamento",
       "testo": "La degradazione dei 20 amminoacidi converge su 7 intermedi metabolici. Quale gruppo di intermedi rende un amminoacido CHETOGENICO?",
       "opzioni": [
-        { "id": "A", "testo": "Piruvato e ossalacetato", "spiegazione": "Errata: sono intermedi glucogenici." },
-        { "id": "B", "testo": "α-chetoglutarato e succinil-CoA", "spiegazione": "Errata: sono intermedi glucogenici del ciclo di Krebs." },
-        { "id": "C", "testo": "Fumarato e ossalacetato", "spiegazione": "Errata: sono intermedi glucogenici." },
-        { "id": "D", "testo": "Piruvato e fumarato", "spiegazione": "Errata: sono intermedi glucogenici." },
-        { "id": "E", "testo": "Acetil-CoA e acetoacetato", "spiegazione": "Corretta: gli amminoacidi degradati ad acetil-CoA o acetoacetato sono chetogenici, perché questi intermedi formano corpi chetonici e non possono dare glucosio." }
+        {
+          "id": "A",
+          "testo": "Piruvato e ossalacetato",
+          "spiegazione": "Errata: sono intermedi glucogenici."
+        },
+        {
+          "id": "B",
+          "testo": "Acetil-CoA e acetoacetato",
+          "spiegazione": "Corretta: gli amminoacidi degradati ad acetil-CoA o acetoacetato sono chetogenici, perché questi intermedi formano corpi chetonici e non possono dare glucosio."
+        },
+        {
+          "id": "C",
+          "testo": "α-chetoglutarato e succinil-CoA",
+          "spiegazione": "Errata: sono intermedi glucogenici del ciclo di Krebs."
+        },
+        {
+          "id": "D",
+          "testo": "Fumarato e ossalacetato",
+          "spiegazione": "Errata: sono intermedi glucogenici."
+        },
+        {
+          "id": "E",
+          "testo": "Piruvato e fumarato",
+          "spiegazione": "Errata: sono intermedi glucogenici."
+        }
       ],
-      "corretta": "E",
+      "corretta": "B",
       "spiegazione": "I 20 amminoacidi convergono su acetil-CoA, succinil-CoA, piruvato, α-chetoglutarato, fumarato, ossalacetato e acetoacetato. Quelli che danno piruvato o intermedi del ciclo di Krebs (α-chetoglutarato, succinil-CoA, fumarato, ossalacetato) sono glucogenici, perché questi intermedi possono essere convertiti in glucosio. Quelli che danno acetil-CoA o acetoacetato sono chetogenici, perché alimentano la formazione di corpi chetonici.",
-      "pagine": [344, 345, 346]
+      "pagine": [
+        344,
+        345,
+        346
+      ]
     },
     {
       "id": "dig-016",
@@ -280,15 +630,38 @@
       "tipo": "affermazioni",
       "testo": "In base alla tabella dei prodotti di degradazione, quale amminoacido è SOLO chetogenico?",
       "opzioni": [
-        { "id": "A", "testo": "Alanina", "spiegazione": "Errata: dà piruvato ed è glucogenica." },
-        { "id": "B", "testo": "Fenilalanina", "spiegazione": "Errata: dà fumarato (glucogenico) e acetoacetato (chetogenico), quindi è mista." },
-        { "id": "C", "testo": "Leucina", "spiegazione": "Corretta: nella tabella la leucina compare solo tra i precursori di acetil-CoA e acetoacetato." },
-        { "id": "D", "testo": "Glutammato", "spiegazione": "Errata: dà α-chetoglutarato ed è glucogenico." },
-        { "id": "E", "testo": "Isoleucina", "spiegazione": "Errata: dà succinil-CoA (glucogenico) e acetil-CoA (chetogenico), quindi è mista." }
+        {
+          "id": "A",
+          "testo": "Alanina",
+          "spiegazione": "Errata: dà piruvato ed è glucogenica."
+        },
+        {
+          "id": "B",
+          "testo": "Fenilalanina",
+          "spiegazione": "Errata: dà fumarato (glucogenico) e acetoacetato (chetogenico), quindi è mista."
+        },
+        {
+          "id": "C",
+          "testo": "Glutammato",
+          "spiegazione": "Errata: dà α-chetoglutarato ed è glucogenico."
+        },
+        {
+          "id": "D",
+          "testo": "Leucina",
+          "spiegazione": "Corretta: nella tabella la leucina compare solo tra i precursori di acetil-CoA e acetoacetato."
+        },
+        {
+          "id": "E",
+          "testo": "Isoleucina",
+          "spiegazione": "Errata: dà succinil-CoA (glucogenico) e acetil-CoA (chetogenico), quindi è mista."
+        }
       ],
-      "corretta": "C",
+      "corretta": "D",
       "spiegazione": "Tabella dei prodotti di degradazione: piruvato ← Ala, Ser, Cys, Gly, Thr, Trp; ossalacetato ← Asp, Asn; α-chetoglutarato ← Glu, Gln, Pro, Arg, His; succinil-CoA ← Val, Ile, Met; fumarato ← Phe, Tyr, Asp; acetil-CoA ← Leu, Ile, Thr; acetoacetato ← Leu, Lys, Phe, Tyr, Trp. La leucina compare solo tra i precursori di acetil-CoA e acetoacetato (come la lisina, solo acetoacetato): è puramente chetogenica. Fenilalanina, tirosina, isoleucina, triptofano e treonina sono sia glucogenici sia chetogenici.",
-      "pagine": [345, 346]
+      "pagine": [
+        345,
+        346
+      ]
     },
     {
       "id": "dig-017",
@@ -298,15 +671,40 @@
       "tipo": "ragionamento",
       "testo": "Durante un digiuno prolungato, quale gruppo di amminoacidi liberati dalle proteine muscolari può sostenere direttamente la gluconeogenesi epatica?",
       "opzioni": [
-        { "id": "A", "testo": "Leucina e lisina", "spiegazione": "Errata: sono puramente chetogeniche e non danno glucosio." },
-        { "id": "B", "testo": "Alanina, glutammina e aspartato", "spiegazione": "Corretta: danno rispettivamente piruvato, α-chetoglutarato e ossalacetato, intermedi convertibili in glucosio." },
-        { "id": "C", "testo": "Solo gli amminoacidi che danno acetil-CoA", "spiegazione": "Errata: l'acetil-CoA non può essere convertito in glucosio." },
-        { "id": "D", "testo": "Nessun amminoacido può dare glucosio", "spiegazione": "Errata: gli amminoacidi glucogenici possono essere convertiti in glucosio." },
-        { "id": "E", "testo": "Solo gli amminoacidi aromatici", "spiegazione": "Errata: Phe e Tyr sono in parte glucogenici, ma molti altri lo sono." }
+        {
+          "id": "A",
+          "testo": "Alanina, glutammina e aspartato",
+          "spiegazione": "Corretta: danno rispettivamente piruvato, α-chetoglutarato e ossalacetato, intermedi convertibili in glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "Leucina e lisina",
+          "spiegazione": "Errata: sono puramente chetogeniche e non danno glucosio."
+        },
+        {
+          "id": "C",
+          "testo": "Solo gli amminoacidi che danno acetil-CoA",
+          "spiegazione": "Errata: l'acetil-CoA non può essere convertito in glucosio."
+        },
+        {
+          "id": "D",
+          "testo": "Nessun amminoacido può dare glucosio",
+          "spiegazione": "Errata: gli amminoacidi glucogenici possono essere convertiti in glucosio."
+        },
+        {
+          "id": "E",
+          "testo": "Solo gli amminoacidi aromatici",
+          "spiegazione": "Errata: Phe e Tyr sono in parte glucogenici, ma molti altri lo sono."
+        }
       ],
-      "corretta": "B",
+      "corretta": "A",
       "spiegazione": "Gli amminoacidi glucogenici sono degradati a piruvato o a intermedi del ciclo di Krebs (α-chetoglutarato, succinil-CoA, fumarato, ossalacetato), da cui può originare glucosio. L'alanina dà piruvato, la glutammina α-chetoglutarato, l'aspartato ossalacetato. Le slide ricordano che i carboidrati non sono nutrienti essenziali, perché lo scheletro carbonioso degli amminoacidi può essere convertito in glucosio; in assenza di carboidrati però si degradano le proteine corporee.",
-      "pagine": [344, 345, 346, 424]
+      "pagine": [
+        344,
+        345,
+        346,
+        424
+      ]
     },
     {
       "id": "dig-018",
@@ -316,15 +714,39 @@
       "tipo": "collegamento",
       "testo": "Perché tutti gli enzimi coinvolti nella digestione delle proteine vengono secreti sotto forma di zimogeni?",
       "opzioni": [
-        { "id": "A", "testo": "Per evitare che digeriscano le proteine delle cellule e dei tessuti che li producono, attivandoli solo nel lume", "spiegazione": "Corretta: l'attivazione proteolitica avviene dove servono, nel lume gastrico o intestinale; nel pancreas restano inattivi." },
-        { "id": "B", "testo": "Perché gli zimogeni sono più attivi degli enzimi maturi", "spiegazione": "Errata: gli zimogeni sono inattivi." },
-        { "id": "C", "testo": "Perché gli zimogeni sono più facilmente assorbiti dall'intestino", "spiegazione": "Errata: gli zimogeni non vengono assorbiti; agiscono nel lume." },
-        { "id": "D", "testo": "Perché l'attivazione proteolitica è reversibile e permette di spegnerli", "spiegazione": "Errata: l'attivazione proteolitica è irreversibile." },
-        { "id": "E", "testo": "Perché gli zimogeni non richiedono acqua per l'idrolisi", "spiegazione": "Errata: anche gli enzimi attivi sono idrolasi che usano acqua." }
+        {
+          "id": "A",
+          "testo": "Perché gli zimogeni sono più attivi degli enzimi maturi",
+          "spiegazione": "Errata: gli zimogeni sono inattivi."
+        },
+        {
+          "id": "B",
+          "testo": "Per evitare che digeriscano le proteine delle cellule e dei tessuti che li producono, attivandoli solo nel lume",
+          "spiegazione": "Corretta: l'attivazione proteolitica avviene dove servono, nel lume gastrico o intestinale; nel pancreas restano inattivi."
+        },
+        {
+          "id": "C",
+          "testo": "Perché gli zimogeni sono più facilmente assorbiti dall'intestino",
+          "spiegazione": "Errata: gli zimogeni non vengono assorbiti; agiscono nel lume."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'attivazione proteolitica è reversibile e permette di spegnerli",
+          "spiegazione": "Errata: l'attivazione proteolitica è irreversibile."
+        },
+        {
+          "id": "E",
+          "testo": "Perché gli zimogeni non richiedono acqua per l'idrolisi",
+          "spiegazione": "Errata: anche gli enzimi attivi sono idrolasi che usano acqua."
+        }
       ],
-      "corretta": "A",
+      "corretta": "B",
       "spiegazione": "Tutti gli enzimi della digestione delle proteine sono secreti come zimogeni (pepsinogeno, tripsinogeno, chimotripsinogeno, proelastasi, procarbossipeptidasi). L'attivazione proteolitica, irreversibile e unica nella vita della molecola, avviene solo nel lume (HCl e pepsina nello stomaco, enterochinasi e tripsina nell'intestino). In questo modo le proteasi non digeriscono le cellule che le producono.",
-      "pagine": [142, 220, 331]
+      "pagine": [
+        142,
+        220,
+        331
+      ]
     },
     {
       "id": "dig-019",
@@ -334,15 +756,40 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sulle sedi della digestione delle proteine è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "La digestione delle proteine inizia nella bocca con l'amilasi salivare", "spiegazione": "Errata: l'amilasi salivare digerisce l'amido; la digestione delle proteine inizia nello stomaco." },
-        { "id": "B", "testo": "La digestione delle proteine inizia nello stomaco e prosegue nell'intestino tenue (duodeno e digiuno) con gli enzimi del succo pancreatico e quelli della mucosa", "spiegazione": "Corretta: i prodotti finali sono amminoacidi, dipeptidi e tripeptidi." },
-        { "id": "C", "testo": "La digestione delle proteine avviene interamente nel colon ad opera dei batteri", "spiegazione": "Errata: avviene nello stomaco e nell'intestino tenue." },
-        { "id": "D", "testo": "La digestione delle proteine avviene solo nell'enterocita", "spiegazione": "Errata: l'enterocita completa la digestione, ma le fasi principali sono nel lume." },
-        { "id": "E", "testo": "I prodotti finali della digestione sono monosaccaridi", "spiegazione": "Errata: sono amminoacidi, di- e tripeptidi." }
+        {
+          "id": "A",
+          "testo": "La digestione delle proteine inizia nella bocca con l'amilasi salivare",
+          "spiegazione": "Errata: l'amilasi salivare digerisce l'amido; la digestione delle proteine inizia nello stomaco."
+        },
+        {
+          "id": "B",
+          "testo": "La digestione delle proteine avviene interamente nel colon ad opera dei batteri",
+          "spiegazione": "Errata: avviene nello stomaco e nell'intestino tenue."
+        },
+        {
+          "id": "C",
+          "testo": "La digestione delle proteine avviene solo nell'enterocita",
+          "spiegazione": "Errata: l'enterocita completa la digestione, ma le fasi principali sono nel lume."
+        },
+        {
+          "id": "D",
+          "testo": "I prodotti finali della digestione sono monosaccaridi",
+          "spiegazione": "Errata: sono amminoacidi, di- e tripeptidi."
+        },
+        {
+          "id": "E",
+          "testo": "La digestione delle proteine inizia nello stomaco e prosegue nell'intestino tenue (duodeno e digiuno) con gli enzimi del succo pancreatico e quelli della mucosa",
+          "spiegazione": "Corretta: i prodotti finali sono amminoacidi, dipeptidi e tripeptidi."
+        }
       ],
-      "corretta": "B",
+      "corretta": "E",
       "spiegazione": "La digestione delle proteine avviene nello stomaco e nell'intestino tenue; i prodotti finali sono amminoacidi, dipeptidi e tripeptidi. Inizia nello stomaco (pepsina) e prosegue nel duodeno e nel digiuno con gli enzimi del succo pancreatico; sulla mucosa intestinale agiscono amminopeptidasi e dipeptidasi, e nel citoplasma degli enterociti le peptidasi citoplasmatiche. L'apparato digerente digerisce ogni giorno proteine alimentari e proteine secrete nel tratto gastroenterico (enzimi, mucoproteine).",
-      "pagine": [325, 326, 328, 330]
+      "pagine": [
+        325,
+        326,
+        328,
+        330
+      ]
     },
     {
       "id": "dig-020",
@@ -352,15 +799,38 @@
       "tipo": "ragionamento",
       "testo": "Quali sono i principali prodotti dell'azione degli enzimi pancreatici sulle proteine?",
       "opzioni": [
-        { "id": "A", "testo": "Proteine intatte e grandi frammenti peptidici", "spiegazione": "Errata: sono i prodotti tipici della digestione gastrica con la pepsina." },
-        { "id": "B", "testo": "Solo amminoacidi acidi", "spiegazione": "Errata: i singoli amminoacidi liberati sono soprattutto neutri o basici." },
-        { "id": "C", "testo": "Glucosio e galattosio", "spiegazione": "Errata: sono prodotti della digestione dei carboidrati." },
-        { "id": "D", "testo": "Oligopeptidi di 3-8 amminoacidi (la maggioranza) e singoli amminoacidi neutri o basici", "spiegazione": "Corretta: è quanto riportato; gli oligopeptidi vengono poi scissi dagli enzimi dell'orletto a spazzola." },
-        { "id": "E", "testo": "Esclusivamente dipeptidi contenenti prolina", "spiegazione": "Errata: i di- e tripeptidi con prolina e lisina sono prodotti che resistono, non i prodotti principali del pancreas." }
+        {
+          "id": "A",
+          "testo": "Proteine intatte e grandi frammenti peptidici",
+          "spiegazione": "Errata: sono i prodotti tipici della digestione gastrica con la pepsina."
+        },
+        {
+          "id": "B",
+          "testo": "Solo amminoacidi acidi",
+          "spiegazione": "Errata: i singoli amminoacidi liberati sono soprattutto neutri o basici."
+        },
+        {
+          "id": "C",
+          "testo": "Glucosio e galattosio",
+          "spiegazione": "Errata: sono prodotti della digestione dei carboidrati."
+        },
+        {
+          "id": "D",
+          "testo": "Oligopeptidi di 3-8 amminoacidi (la maggioranza) e singoli amminoacidi neutri o basici",
+          "spiegazione": "Corretta: è quanto riportato; gli oligopeptidi vengono poi scissi dagli enzimi dell'orletto a spazzola."
+        },
+        {
+          "id": "E",
+          "testo": "Esclusivamente dipeptidi contenenti prolina",
+          "spiegazione": "Errata: i di- e tripeptidi con prolina e lisina sono prodotti che resistono, non i prodotti principali del pancreas."
+        }
       ],
       "corretta": "D",
       "spiegazione": "Dopo la fase gastrica, gli enzimi del succo pancreatico (endopeptidasi tripsina, chimotripsina, elastasi; esopeptidasi carbossipeptidasi A e B) producono soprattutto oligopeptidi di 3-8 amminoacidi e singoli amminoacidi neutri o basici. L'ultima fase della digestione avviene sull'orletto a spazzola degli enterociti, dove enzimi di membrana scindono ulteriormente gli oligopeptidi.",
-      "pagine": [337, 341]
+      "pagine": [
+        337,
+        341
+      ]
     },
     {
       "id": "dig-021",
@@ -370,15 +840,39 @@
       "tipo": "caso_clinico",
       "testo": "Un paziente con insufficienza pancreatica esocrina cronica presenta feci voluminose con residui di fibre muscolari indigerite. Quale deficit spiega il reperto proteico?",
       "opzioni": [
-        { "id": "A", "testo": "Mancata produzione di pepsina", "spiegazione": "Errata: la pepsina è gastrica e non dipende dal pancreas." },
-        { "id": "B", "testo": "Mancata attivazione dell'enterochinasi da parte dell'HCl", "spiegazione": "Errata: l'enterochinasi è un enzima dell'orletto a spazzola, non uno zimogeno attivato dall'HCl." },
-        { "id": "C", "testo": "Carenza di tripsina, chimotripsina, elastasi e carbossipeptidasi, che svolgono la seconda e principale fase della digestione proteica", "spiegazione": "Corretta: senza enzimi pancreatici la digestione intestinale delle proteine è gravemente ridotta." },
-        { "id": "D", "testo": "Difetto dei trasportatori GLUT5", "spiegazione": "Errata: GLUT5 trasporta il fruttosio." },
-        { "id": "E", "testo": "Carenza di vitamina K", "spiegazione": "Errata: non spiega la mancata digestione delle proteine." }
+        {
+          "id": "A",
+          "testo": "Carenza di tripsina, chimotripsina, elastasi e carbossipeptidasi, che svolgono la seconda e principale fase della digestione proteica",
+          "spiegazione": "Corretta: senza enzimi pancreatici la digestione intestinale delle proteine è gravemente ridotta."
+        },
+        {
+          "id": "B",
+          "testo": "Mancata produzione di pepsina",
+          "spiegazione": "Errata: la pepsina è gastrica e non dipende dal pancreas."
+        },
+        {
+          "id": "C",
+          "testo": "Mancata attivazione dell'enterochinasi da parte dell'HCl",
+          "spiegazione": "Errata: l'enterochinasi è un enzima dell'orletto a spazzola, non uno zimogeno attivato dall'HCl."
+        },
+        {
+          "id": "D",
+          "testo": "Difetto dei trasportatori GLUT5",
+          "spiegazione": "Errata: GLUT5 trasporta il fruttosio."
+        },
+        {
+          "id": "E",
+          "testo": "Carenza di vitamina K",
+          "spiegazione": "Errata: non spiega la mancata digestione delle proteine."
+        }
       ],
-      "corretta": "C",
+      "corretta": "A",
       "spiegazione": "La pepsina gastrica produce soprattutto grandi frammenti e proteine intatte. La seconda fase, svolta dagli enzimi del succo pancreatico (endopeptidasi tripsina, chimotripsina, elastasi; esopeptidasi carbossipeptidasi A e B), riduce le proteine a oligopeptidi e amminoacidi. In un'insufficienza pancreatica esocrina questa fase manca e le proteine (come le fibre muscolari della carne) arrivano in gran parte indigerite nelle feci. Lo stesso deficit compromette la digestione dei lipidi (lipasi pancreatica).",
-      "pagine": [336, 337, 340]
+      "pagine": [
+        336,
+        337,
+        340
+      ]
     },
     {
       "id": "dig-022",
@@ -388,15 +882,39 @@
       "tipo": "collegamento",
       "testo": "Un paziente assume da tempo un farmaco che blocca la pompa H⁺/K⁺ delle cellule parietali. Quale conseguenza sulla digestione delle proteine è attesa?",
       "opzioni": [
-        { "id": "A", "testo": "Aumento della secrezione di HCl e dell'attività della pepsina", "spiegazione": "Errata: bloccando la pompa diminuisce la secrezione di H⁺." },
-        { "id": "B", "testo": "Nessun effetto, perché la pepsina non dipende dall'HCl", "spiegazione": "Errata: l'HCl avvia l'attivazione del pepsinogeno." },
-        { "id": "C", "testo": "Blocco della digestione intestinale per mancata attivazione del tripsinogeno", "spiegazione": "Errata: il tripsinogeno è attivato dall'enterochinasi, indipendentemente dall'HCl." },
-        { "id": "D", "testo": "Ridotta acidificazione gastrica, quindi minore attivazione del pepsinogeno e minore digestione gastrica; la digestione intestinale resta possibile", "spiegazione": "Corretta: l'HCl innesca l'attivazione del pepsinogeno; gli enzimi pancreatici, attivati dall'enterochinasi, possono compensare in gran parte." },
-        { "id": "E", "testo": "Aumento dell'assorbimento di amminoacidi nello stomaco", "spiegazione": "Errata: gli amminoacidi sono assorbiti nell'intestino tenue." }
+        {
+          "id": "A",
+          "testo": "Aumento della secrezione di HCl e dell'attività della pepsina",
+          "spiegazione": "Errata: bloccando la pompa diminuisce la secrezione di H⁺."
+        },
+        {
+          "id": "B",
+          "testo": "Ridotta acidificazione gastrica, quindi minore attivazione del pepsinogeno e minore digestione gastrica; la digestione intestinale resta possibile",
+          "spiegazione": "Corretta: l'HCl innesca l'attivazione del pepsinogeno; gli enzimi pancreatici, attivati dall'enterochinasi, possono compensare in gran parte."
+        },
+        {
+          "id": "C",
+          "testo": "Nessun effetto, perché la pepsina non dipende dall'HCl",
+          "spiegazione": "Errata: l'HCl avvia l'attivazione del pepsinogeno."
+        },
+        {
+          "id": "D",
+          "testo": "Blocco della digestione intestinale per mancata attivazione del tripsinogeno",
+          "spiegazione": "Errata: il tripsinogeno è attivato dall'enterochinasi, indipendentemente dall'HCl."
+        },
+        {
+          "id": "E",
+          "testo": "Aumento dell'assorbimento di amminoacidi nello stomaco",
+          "spiegazione": "Errata: gli amminoacidi sono assorbiti nell'intestino tenue."
+        }
       ],
-      "corretta": "D",
+      "corretta": "B",
       "spiegazione": "Le pompe H⁺/K⁺ delle cellule parietali pompano H⁺ nel lume consumando ATP; nel lume si forma l'HCl. L'HCl avvia l'attivazione del pepsinogeno a pepsina, che poi si autosostiene. Inibendo la pompa si riduce l'acidità e quindi l'attivazione della pepsina e la fase gastrica della digestione. La fase intestinale, la principale, dipende invece dagli zimogeni pancreatici attivati dall'enterochinasi.",
-      "pagine": [332, 335, 337]
+      "pagine": [
+        332,
+        335,
+        337
+      ]
     },
     {
       "id": "dig-023",
@@ -406,15 +924,40 @@
       "tipo": "ragionamento",
       "testo": "Un tetrapeptide Ala-Phe-Lys-Gly viene esposto separatamente a tripsina e a chimotripsina. Quali legami vengono idrolizzati?",
       "opzioni": [
-        { "id": "A", "testo": "Tripsina: Lys–Gly; chimotripsina: Phe–Lys", "spiegazione": "Corretta: la tripsina taglia dopo il residuo basico (Lys), la chimotripsina dopo il residuo aromatico (Phe)." },
-        { "id": "B", "testo": "Tripsina: Ala–Phe; chimotripsina: Lys–Gly", "spiegazione": "Errata: le specificità sono invertite." },
-        { "id": "C", "testo": "Entrambe tagliano solo Ala–Phe", "spiegazione": "Errata: nessuna delle due taglia dopo l'alanina." },
-        { "id": "D", "testo": "Tripsina: Phe–Lys; chimotripsina: Ala–Phe", "spiegazione": "Errata: la tripsina taglia dopo Lys/Arg, non prima." },
-        { "id": "E", "testo": "Nessuna delle due agisce su peptidi così corti", "spiegazione": "Errata: le specificità si applicano anche a peptidi corti che contengono i residui riconosciuti." }
+        {
+          "id": "A",
+          "testo": "Tripsina: Lys–Gly; chimotripsina: Phe–Lys",
+          "spiegazione": "Corretta: la tripsina taglia dopo il residuo basico (Lys), la chimotripsina dopo il residuo aromatico (Phe)."
+        },
+        {
+          "id": "B",
+          "testo": "Tripsina: Ala–Phe; chimotripsina: Lys–Gly",
+          "spiegazione": "Errata: le specificità sono invertite."
+        },
+        {
+          "id": "C",
+          "testo": "Entrambe tagliano solo Ala–Phe",
+          "spiegazione": "Errata: nessuna delle due taglia dopo l'alanina."
+        },
+        {
+          "id": "D",
+          "testo": "Tripsina: Phe–Lys; chimotripsina: Ala–Phe",
+          "spiegazione": "Errata: la tripsina taglia dopo Lys/Arg, non prima."
+        },
+        {
+          "id": "E",
+          "testo": "Nessuna delle due agisce su peptidi così corti",
+          "spiegazione": "Errata: le specificità si applicano anche a peptidi corti che contengono i residui riconosciuti."
+        }
       ],
       "corretta": "A",
       "spiegazione": "Le serina-proteasi pancreatiche tagliano il legame peptidico che segue (lato carbossilico) il residuo riconosciuto dalla tasca di specificità: la tripsina dopo residui basici (Lys, Arg), la chimotripsina dopo residui aromatici (Phe, Tyr, Trp). In Ala-Phe-Lys-Gly la tripsina idrolizza Lys–Gly e la chimotripsina Phe–Lys. Le specificità complementari rendono efficiente la digestione.",
-      "pagine": [138, 338, 339, 340]
+      "pagine": [
+        138,
+        338,
+        339,
+        340
+      ]
     },
     {
       "id": "dig-024",
@@ -424,15 +967,38 @@
       "tipo": "affermazioni",
       "testo": "Riguardo al «pool» degli amminoacidi dell'organismo, quale affermazione è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È alimentato solo dalle proteine della dieta", "spiegazione": "Errata: è alimentato anche dalla degradazione delle proteine dei tessuti e dalla biosintesi degli amminoacidi non essenziali." },
-        { "id": "B", "testo": "È alimentato da proteine della dieta, degradazione delle proteine dei tessuti e biosintesi; viene usato per la sintesi di proteine e prodotti non proteici, la gluconeogenesi e il catabolismo, con eliminazione urinaria", "spiegazione": "Corretta: è lo schema del pool degli amminoacidi riportato nelle slide." },
-        { "id": "C", "testo": "È una riserva di amminoacidi immagazzinati come il glicogeno", "spiegazione": "Errata: non esiste una forma di riserva degli amminoacidi paragonabile al glicogeno." },
-        { "id": "D", "testo": "Gli amminoacidi in eccesso vengono immagazzinati come proteine muscolari", "spiegazione": "Errata: l'eccesso viene catabolizzato." },
-        { "id": "E", "testo": "È usato esclusivamente per la sintesi proteica", "spiegazione": "Errata: alimenta anche gluconeogenesi, catabolismo e sintesi di molecole non proteiche." }
+        {
+          "id": "A",
+          "testo": "È alimentato da proteine della dieta, degradazione delle proteine dei tessuti e biosintesi; viene usato per la sintesi di proteine e prodotti non proteici, la gluconeogenesi e il catabolismo, con eliminazione urinaria",
+          "spiegazione": "Corretta: è lo schema del pool degli amminoacidi riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "È alimentato solo dalle proteine della dieta",
+          "spiegazione": "Errata: è alimentato anche dalla degradazione delle proteine dei tessuti e dalla biosintesi degli amminoacidi non essenziali."
+        },
+        {
+          "id": "C",
+          "testo": "È una riserva di amminoacidi immagazzinati come il glicogeno",
+          "spiegazione": "Errata: non esiste una forma di riserva degli amminoacidi paragonabile al glicogeno."
+        },
+        {
+          "id": "D",
+          "testo": "Gli amminoacidi in eccesso vengono immagazzinati come proteine muscolari",
+          "spiegazione": "Errata: l'eccesso viene catabolizzato."
+        },
+        {
+          "id": "E",
+          "testo": "È usato esclusivamente per la sintesi proteica",
+          "spiegazione": "Errata: alimenta anche gluconeogenesi, catabolismo e sintesi di molecole non proteiche."
+        }
       ],
-      "corretta": "B",
+      "corretta": "A",
       "spiegazione": "Il pool degli amminoacidi riceve gli amminoacidi delle proteine della dieta, quelli della degradazione delle proteine dei tessuti e quelli prodotti per biosintesi. Viene usato per la biosintesi di proteine e di prodotti non proteici (es. catecolamine, eme, creatina), per la gluconeogenesi e per il catabolismo, e una parte dell'azoto viene eliminata con le urine. Non esiste una riserva di amminoacidi: l'eccesso viene catabolizzato.",
-      "pagine": [343, 344]
+      "pagine": [
+        343,
+        344
+      ]
     },
     {
       "id": "dig-025",
@@ -442,15 +1008,39 @@
       "tipo": "ragionamento",
       "testo": "Quale organo partecipa in modo principale al catabolismo degli amminoacidi mediante il ciclo dell'urea, secondo le slide?",
       "opzioni": [
-        { "id": "A", "testo": "Il rene", "spiegazione": "Errata: il rene elimina l'urea ma non è indicato come sede del ciclo." },
-        { "id": "B", "testo": "Il muscolo scheletrico", "spiegazione": "Errata: il muscolo non è indicato come sede del ciclo dell'urea." },
-        { "id": "C", "testo": "Il fegato", "spiegazione": "Corretta: le slide indicano che il fegato partecipa al catabolismo degli amminoacidi mediante il ciclo dell'urea." },
-        { "id": "D", "testo": "Il pancreas", "spiegazione": "Errata: il pancreas produce gli enzimi digestivi." },
-        { "id": "E", "testo": "L'enterocita", "spiegazione": "Errata: l'enterocita transamina solo una piccola quota di amminoacidi." }
+        {
+          "id": "A",
+          "testo": "Il rene",
+          "spiegazione": "Errata: il rene elimina l'urea ma non è indicato come sede del ciclo."
+        },
+        {
+          "id": "B",
+          "testo": "Il muscolo scheletrico",
+          "spiegazione": "Errata: il muscolo non è indicato come sede del ciclo dell'urea."
+        },
+        {
+          "id": "C",
+          "testo": "Il fegato",
+          "spiegazione": "Corretta: le slide indicano che il fegato partecipa al catabolismo degli amminoacidi mediante il ciclo dell'urea."
+        },
+        {
+          "id": "D",
+          "testo": "Il pancreas",
+          "spiegazione": "Errata: il pancreas produce gli enzimi digestivi."
+        },
+        {
+          "id": "E",
+          "testo": "L'enterocita",
+          "spiegazione": "Errata: l'enterocita transamina solo una piccola quota di amminoacidi."
+        }
       ],
       "corretta": "C",
       "spiegazione": "Gli amminoacidi assorbiti arrivano al fegato con la vena porta. Il fegato partecipa al loro catabolismo mediante il ciclo dell'urea, li usa per sintetizzare proteine plasmatiche, li converte in amminoacidi non essenziali, li usa per produrre energia e li distribuisce ai tessuti. Quando il GFR si riduce, l'urea si accumula nel sangue.",
-      "pagine": [330, 342, 422]
+      "pagine": [
+        330,
+        342,
+        422
+      ]
     },
     {
       "id": "dig-026",
@@ -460,15 +1050,37 @@
       "tipo": "ragionamento",
       "testo": "La mucosa gastrica è esposta all'HCl concentrato. Secondo lo schema delle slide, quali elementi impediscono all'acido di danneggiare l'epitelio?",
       "opzioni": [
-        { "id": "A", "testo": "Il rivestimento di muco, impermeabile all'HCl, e le giunzioni occludenti tra le cellule epiteliali", "spiegazione": "Corretta: lo schema mostra il rivestimento di muco impermeabile all'HCl e le giunzioni occludenti." },
-        { "id": "B", "testo": "La pepsina, che neutralizza l'HCl", "spiegazione": "Errata: la pepsina è una proteasi attiva in ambiente acido." },
-        { "id": "C", "testo": "L'assenza di pompe protoniche nelle cellule parietali", "spiegazione": "Errata: le cellule parietali hanno pompe H⁺/K⁺." },
-        { "id": "D", "testo": "La gastrina, che degrada l'HCl", "spiegazione": "Errata: la gastrina stimola la secrezione di HCl." },
-        { "id": "E", "testo": "La trasformazione dell'HCl in bicarbonato nel lume", "spiegazione": "Errata: nel lume l'H⁺ resta e forma HCl con il Cl⁻." }
+        {
+          "id": "A",
+          "testo": "La pepsina, che neutralizza l'HCl",
+          "spiegazione": "Errata: la pepsina è una proteasi attiva in ambiente acido."
+        },
+        {
+          "id": "B",
+          "testo": "L'assenza di pompe protoniche nelle cellule parietali",
+          "spiegazione": "Errata: le cellule parietali hanno pompe H⁺/K⁺."
+        },
+        {
+          "id": "C",
+          "testo": "Il rivestimento di muco, impermeabile all'HCl, e le giunzioni occludenti tra le cellule epiteliali",
+          "spiegazione": "Corretta: lo schema mostra il rivestimento di muco impermeabile all'HCl e le giunzioni occludenti."
+        },
+        {
+          "id": "D",
+          "testo": "La gastrina, che degrada l'HCl",
+          "spiegazione": "Errata: la gastrina stimola la secrezione di HCl."
+        },
+        {
+          "id": "E",
+          "testo": "La trasformazione dell'HCl in bicarbonato nel lume",
+          "spiegazione": "Errata: nel lume l'H⁺ resta e forma HCl con il Cl⁻."
+        }
       ],
-      "corretta": "A",
+      "corretta": "C",
       "spiegazione": "Nella slide sulla secrezione dell'HCl, lo schema delle ghiandole gastriche mostra le cellule principali (secernono pepsinogeno), le cellule parietali (secernono HCl), le giunzioni occludenti tra le cellule e un rivestimento di muco impermeabile all'HCl. Queste barriere proteggono la mucosa dall'acido che essa stessa produce.",
-      "pagine": [335]
+      "pagine": [
+        335
+      ]
     },
     {
       "id": "dig-027",
@@ -478,15 +1090,39 @@
       "tipo": "collegamento",
       "testo": "Perché, pur non essendo nutrienti essenziali, i carboidrati sono importanti per «risparmiare» le proteine corporee?",
       "opzioni": [
-        { "id": "A", "testo": "Perché i carboidrati sono precursori degli amminoacidi essenziali", "spiegazione": "Errata: gli amminoacidi essenziali non possono essere sintetizzati." },
-        { "id": "B", "testo": "Perché senza carboidrati gli amminoacidi glucogenici delle proteine corporee vengono degradati per produrre glucosio, e si formano corpi chetonici", "spiegazione": "Corretta: è quanto indicato nelle slide sul fabbisogno di carboidrati." },
-        { "id": "C", "testo": "Perché i carboidrati inibiscono la pepsina", "spiegazione": "Errata: non c'è questo legame." },
-        { "id": "D", "testo": "Perché i carboidrati sono necessari alla sintesi dell'urea", "spiegazione": "Errata: non è la motivazione indicata." },
-        { "id": "E", "testo": "Perché i carboidrati vengono convertiti in proteine muscolari", "spiegazione": "Errata: i carboidrati non vengono convertiti in proteine." }
+        {
+          "id": "A",
+          "testo": "Perché i carboidrati sono precursori degli amminoacidi essenziali",
+          "spiegazione": "Errata: gli amminoacidi essenziali non possono essere sintetizzati."
+        },
+        {
+          "id": "B",
+          "testo": "Perché i carboidrati inibiscono la pepsina",
+          "spiegazione": "Errata: non c'è questo legame."
+        },
+        {
+          "id": "C",
+          "testo": "Perché i carboidrati sono necessari alla sintesi dell'urea",
+          "spiegazione": "Errata: non è la motivazione indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i carboidrati vengono convertiti in proteine muscolari",
+          "spiegazione": "Errata: i carboidrati non vengono convertiti in proteine."
+        },
+        {
+          "id": "E",
+          "testo": "Perché senza carboidrati gli amminoacidi glucogenici delle proteine corporee vengono degradati per produrre glucosio, e si formano corpi chetonici",
+          "spiegazione": "Corretta: è quanto indicato nelle slide sul fabbisogno di carboidrati."
+        }
       ],
-      "corretta": "B",
+      "corretta": "E",
       "spiegazione": "I carboidrati non sono nutrienti essenziali, perché lo scheletro carbonioso degli amminoacidi può essere convertito in glucosio. La loro mancanza nella dieta porta però alla formazione di corpi chetonici e alla degradazione delle proteine corporee, i cui amminoacidi glucogenici diventano substrato della gluconeogenesi. Un adeguato apporto di carboidrati (45-65% delle calorie) risparmia quindi le proteine.",
-      "pagine": [344, 345, 424]
+      "pagine": [
+        344,
+        345,
+        424
+      ]
     },
     {
       "id": "dig-028",
@@ -496,15 +1132,39 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sulle serina-proteasi pancreatiche è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Tripsina, chimotripsina ed elastasi contengono la triade catalitica serina, istidina e aspartato", "spiegazione": "Corretta: è la caratteristica comune delle serina-proteasi riportata nelle slide." },
-        { "id": "B", "testo": "Contengono nel sito attivo una cisteina catalitica", "spiegazione": "Errata: il nucleofilo è una serina." },
-        { "id": "C", "testo": "Sono attive nello stomaco a pH molto acido", "spiegazione": "Errata: agiscono nell'intestino tenue." },
-        { "id": "D", "testo": "Sono secrete già attive dal pancreas", "spiegazione": "Errata: sono secrete come zimogeni." },
-        { "id": "E", "testo": "Hanno tutte la stessa specificità di substrato", "spiegazione": "Errata: le tasche di legame sono diverse e quindi anche le specificità." }
+        {
+          "id": "A",
+          "testo": "Contengono nel sito attivo una cisteina catalitica",
+          "spiegazione": "Errata: il nucleofilo è una serina."
+        },
+        {
+          "id": "B",
+          "testo": "Sono attive nello stomaco a pH molto acido",
+          "spiegazione": "Errata: agiscono nell'intestino tenue."
+        },
+        {
+          "id": "C",
+          "testo": "Sono secrete già attive dal pancreas",
+          "spiegazione": "Errata: sono secrete come zimogeni."
+        },
+        {
+          "id": "D",
+          "testo": "Hanno tutte la stessa specificità di substrato",
+          "spiegazione": "Errata: le tasche di legame sono diverse e quindi anche le specificità."
+        },
+        {
+          "id": "E",
+          "testo": "Tripsina, chimotripsina ed elastasi contengono la triade catalitica serina, istidina e aspartato",
+          "spiegazione": "Corretta: è la caratteristica comune delle serina-proteasi riportata nelle slide."
+        }
       ],
-      "corretta": "A",
+      "corretta": "E",
       "spiegazione": "Tripsina, chimotripsina ed elastasi sono serina-proteasi con la triade catalitica serina, istidina e aspartato (nella chimotripsina Ser195, His57, Asp102). Hanno circa il 40% di identità di sequenza e le stesse relazioni spaziali, ma tasche di specificità diverse (aromatici, basici, residui piccoli). Sono secrete come zimogeni e attivate nell'intestino a partire dalla tripsina.",
-      "pagine": [138, 338, 339]
+      "pagine": [
+        138,
+        338,
+        339
+      ]
     },
     {
       "id": "dig-029",
@@ -514,15 +1174,38 @@
       "tipo": "ragionamento",
       "testo": "Nello schema della digestione a livello di membrana, quali proteine dell'orletto a spazzola agiscono sugli oligopeptidi?",
       "opzioni": [
-        { "id": "A", "testo": "Lattasi e saccarasi", "spiegazione": "Errata: sono disaccaridasi." },
-        { "id": "B", "testo": "Lipasi e colipasi", "spiegazione": "Errata: agiscono sui lipidi." },
-        { "id": "C", "testo": "Pepsina e gastrina", "spiegazione": "Errata: agiscono nello stomaco." },
-        { "id": "D", "testo": "Amminopeptidasi e dipeptidil-amminopeptidasi di membrana, insieme a trasportatori di amminoacidi e di peptidi", "spiegazione": "Corretta: è quanto rappresentato nello schema della digestione a livello di membrana." },
-        { "id": "E", "testo": "Carbossipeptidasi A e B secrete dall'enterocita", "spiegazione": "Errata: le carbossipeptidasi A e B sono pancreatiche." }
+        {
+          "id": "A",
+          "testo": "Lattasi e saccarasi",
+          "spiegazione": "Errata: sono disaccaridasi."
+        },
+        {
+          "id": "B",
+          "testo": "Lipasi e colipasi",
+          "spiegazione": "Errata: agiscono sui lipidi."
+        },
+        {
+          "id": "C",
+          "testo": "Amminopeptidasi e dipeptidil-amminopeptidasi di membrana, insieme a trasportatori di amminoacidi e di peptidi",
+          "spiegazione": "Corretta: è quanto rappresentato nello schema della digestione a livello di membrana."
+        },
+        {
+          "id": "D",
+          "testo": "Pepsina e gastrina",
+          "spiegazione": "Errata: agiscono nello stomaco."
+        },
+        {
+          "id": "E",
+          "testo": "Carbossipeptidasi A e B secrete dall'enterocita",
+          "spiegazione": "Errata: le carbossipeptidasi A e B sono pancreatiche."
+        }
       ],
-      "corretta": "D",
+      "corretta": "C",
       "spiegazione": "Lo schema della digestione delle proteine distingue quattro livelli: stomaco (pepsina e H⁺ → proteine e oligopeptidi); intestino (tripsina, chimotripsina, carbossipeptidasi A e B, elastasi → oligopeptidi); membrana (orletto a spazzola: amminopeptidasi degli oligopeptidi, dipeptidil-amminopeptidasi, trasportatori di amminoacidi e di peptidi); citoplasma (peptidasi citoplasmatiche: prolidasi, dipeptidasi, tripeptidasi).",
-      "pagine": [325, 328]
+      "pagine": [
+        325,
+        328
+      ]
     },
     {
       "id": "dig-030",
@@ -532,15 +1215,39 @@
       "tipo": "collegamento",
       "testo": "L'anidrasi carbonica è necessaria sia alla secrezione di HCl sia al trasporto di CO₂ nel sangue. Quale reazione catalizza?",
       "opzioni": [
-        { "id": "A", "testo": "HCl + H₂O → H₃O⁺ + Cl⁻", "spiegazione": "Errata: non è la reazione dell'anidrasi carbonica." },
-        { "id": "B", "testo": "ATP → ADP + Pi", "spiegazione": "Errata: è la reazione delle ATPasi." },
-        { "id": "C", "testo": "CO₂ + H₂O ⇄ H₂CO₃ (che si dissocia in HCO₃⁻ + H⁺)", "spiegazione": "Corretta: è la reazione dell'anidrasi carbonica nelle cellule parietali e negli eritrociti." },
-        { "id": "D", "testo": "Glucosio + O₂ → CO₂ + H₂O", "spiegazione": "Errata: è l'ossidazione completa del glucosio." },
-        { "id": "E", "testo": "Pepsinogeno → pepsina", "spiegazione": "Errata: è l'attivazione proteolitica del pepsinogeno." }
+        {
+          "id": "A",
+          "testo": "HCl + H₂O → H₃O⁺ + Cl⁻",
+          "spiegazione": "Errata: non è la reazione dell'anidrasi carbonica."
+        },
+        {
+          "id": "B",
+          "testo": "CO₂ + H₂O ⇄ H₂CO₃ (che si dissocia in HCO₃⁻ + H⁺)",
+          "spiegazione": "Corretta: è la reazione dell'anidrasi carbonica nelle cellule parietali e negli eritrociti."
+        },
+        {
+          "id": "C",
+          "testo": "ATP → ADP + Pi",
+          "spiegazione": "Errata: è la reazione delle ATPasi."
+        },
+        {
+          "id": "D",
+          "testo": "Glucosio + O₂ → CO₂ + H₂O",
+          "spiegazione": "Errata: è l'ossidazione completa del glucosio."
+        },
+        {
+          "id": "E",
+          "testo": "Pepsinogeno → pepsina",
+          "spiegazione": "Errata: è l'attivazione proteolitica del pepsinogeno."
+        }
       ],
-      "corretta": "C",
+      "corretta": "B",
       "spiegazione": "L'anidrasi carbonica (uno zinco-enzima) catalizza CO₂ + H₂O ⇄ H₂CO₃, che si ionizza in HCO₃⁻ + H⁺. Nella cellula parietale fornisce gli H⁺ pompati nel lume per formare l'HCl, mentre l'HCO₃⁻ passa nel sangue in cambio di Cl⁻. Negli eritrociti, molto ricchi di questo enzima, la stessa reazione è alla base del trasporto della CO₂ e del potere tampone dell'emoglobina.",
-      "pagine": [126, 335, 664]
+      "pagine": [
+        126,
+        335,
+        664
+      ]
     },
     {
       "id": "dig-031",
@@ -550,15 +1257,39 @@
       "tipo": "ragionamento",
       "testo": "Perché la tripsina, una volta attivata dall'enterochinasi, amplifica rapidamente la digestione intestinale?",
       "opzioni": [
-        { "id": "A", "testo": "Perché è un enzima allosterico attivato dal substrato", "spiegazione": "Errata: il meccanismo è un'attivazione proteolitica a cascata, non allosterica." },
-        { "id": "B", "testo": "Perché inibisce gli inibitori della pepsina", "spiegazione": "Errata: non è il meccanismo descritto." },
-        { "id": "C", "testo": "Perché viene secreta in forma attiva in grandi quantità", "spiegazione": "Errata: viene secreta come tripsinogeno." },
-        { "id": "D", "testo": "Perché è l'unica proteasi in grado di digerire le proteine", "spiegazione": "Errata: anche le altre proteasi digeriscono le proteine." },
-        { "id": "E", "testo": "Perché attiva altro tripsinogeno (autoattivazione) e tutti gli altri zimogeni pancreatici, generando una cascata", "spiegazione": "Corretta: una piccola quantità di tripsina iniziale attiva molte molecole di zimogeni." }
+        {
+          "id": "A",
+          "testo": "Perché attiva altro tripsinogeno (autoattivazione) e tutti gli altri zimogeni pancreatici, generando una cascata",
+          "spiegazione": "Corretta: una piccola quantità di tripsina iniziale attiva molte molecole di zimogeni."
+        },
+        {
+          "id": "B",
+          "testo": "Perché è un enzima allosterico attivato dal substrato",
+          "spiegazione": "Errata: il meccanismo è un'attivazione proteolitica a cascata, non allosterica."
+        },
+        {
+          "id": "C",
+          "testo": "Perché inibisce gli inibitori della pepsina",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        },
+        {
+          "id": "D",
+          "testo": "Perché viene secreta in forma attiva in grandi quantità",
+          "spiegazione": "Errata: viene secreta come tripsinogeno."
+        },
+        {
+          "id": "E",
+          "testo": "Perché è l'unica proteasi in grado di digerire le proteine",
+          "spiegazione": "Errata: anche le altre proteasi digeriscono le proteine."
+        }
       ],
-      "corretta": "E",
+      "corretta": "A",
       "spiegazione": "L'enterochinasi attiva una prima quota di tripsinogeno; la tripsina attivata provoca l'attivazione di altro tripsinogeno e di tutti gli altri enzimi del succo pancreatico (chimotripsinogeno → chimotripsina, proelastasi → elastasi, procarbossipeptidasi → carbossipeptidasi, prolipasi → lipasi). È un meccanismo a cascata che amplifica rapidamente l'attività digestiva, simile all'autocatalisi della pepsina nello stomaco.",
-      "pagine": [332, 337, 338]
+      "pagine": [
+        332,
+        337,
+        338
+      ]
     },
     {
       "id": "dig-032",
@@ -568,15 +1299,37 @@
       "tipo": "affermazioni",
       "testo": "Quale associazione tra amminoacido e intermedio della sua degradazione è corretta secondo la tabella delle slide?",
       "opzioni": [
-        { "id": "A", "testo": "Aspartato → ossalacetato", "spiegazione": "Corretta: aspartato e asparagina sono degradati a ossalacetato." },
-        { "id": "B", "testo": "Glutammato → piruvato", "spiegazione": "Errata: il glutammato dà α-chetoglutarato." },
-        { "id": "C", "testo": "Valina → acetoacetato", "spiegazione": "Errata: la valina dà succinil-CoA." },
-        { "id": "D", "testo": "Alanina → fumarato", "spiegazione": "Errata: l'alanina dà piruvato." },
-        { "id": "E", "testo": "Lisina → ossalacetato", "spiegazione": "Errata: la lisina dà acetoacetato." }
+        {
+          "id": "A",
+          "testo": "Glutammato → piruvato",
+          "spiegazione": "Errata: il glutammato dà α-chetoglutarato."
+        },
+        {
+          "id": "B",
+          "testo": "Valina → acetoacetato",
+          "spiegazione": "Errata: la valina dà succinil-CoA."
+        },
+        {
+          "id": "C",
+          "testo": "Aspartato → ossalacetato",
+          "spiegazione": "Corretta: aspartato e asparagina sono degradati a ossalacetato."
+        },
+        {
+          "id": "D",
+          "testo": "Alanina → fumarato",
+          "spiegazione": "Errata: l'alanina dà piruvato."
+        },
+        {
+          "id": "E",
+          "testo": "Lisina → ossalacetato",
+          "spiegazione": "Errata: la lisina dà acetoacetato."
+        }
       ],
-      "corretta": "A",
+      "corretta": "C",
       "spiegazione": "Dalla tabella dei prodotti di degradazione: piruvato ← alanina, serina, cisteina, glicina, treonina, triptofano; ossalacetato ← aspartato, asparagina; α-chetoglutarato ← glutammato, glutammina, prolina, arginina, istidina; succinil-CoA ← valina, isoleucina, metionina; fumarato ← fenilalanina, tirosina, aspartato; acetil-CoA ← leucina, isoleucina, treonina; acetoacetato ← leucina, lisina, fenilalanina, tirosina, triptofano.",
-      "pagine": [345]
+      "pagine": [
+        345
+      ]
     },
     {
       "id": "dig-033",
@@ -586,15 +1339,40 @@
       "tipo": "ragionamento",
       "testo": "Nelle ghiandole gastriche, quali cellule secernono rispettivamente pepsinogeno, HCl e gastrina?",
       "opzioni": [
-        { "id": "A", "testo": "Cellule parietali, cellule principali, cellule I", "spiegazione": "Errata: le principali secernono pepsinogeno, le parietali HCl; le cellule I producono colecistochinina." },
-        { "id": "B", "testo": "Cellule principali, cellule parietali, cellule G", "spiegazione": "Corretta: corrisponde alla descrizione delle slide (anche la lipasi gastrica è secreta dalle cellule principali)." },
-        { "id": "C", "testo": "Cellule G, cellule principali, cellule parietali", "spiegazione": "Errata: le cellule G producono gastrina." },
-        { "id": "D", "testo": "Enterociti, cellule parietali, cellule principali", "spiegazione": "Errata: gli enterociti sono cellule intestinali." },
-        { "id": "E", "testo": "Cellule parietali, cellule G, cellule principali", "spiegazione": "Errata: l'ordine non corrisponde." }
+        {
+          "id": "A",
+          "testo": "Cellule parietali, cellule principali, cellule I",
+          "spiegazione": "Errata: le principali secernono pepsinogeno, le parietali HCl; le cellule I producono colecistochinina."
+        },
+        {
+          "id": "B",
+          "testo": "Cellule G, cellule principali, cellule parietali",
+          "spiegazione": "Errata: le cellule G producono gastrina."
+        },
+        {
+          "id": "C",
+          "testo": "Cellule principali, cellule parietali, cellule G",
+          "spiegazione": "Corretta: corrisponde alla descrizione delle slide (anche la lipasi gastrica è secreta dalle cellule principali)."
+        },
+        {
+          "id": "D",
+          "testo": "Enterociti, cellule parietali, cellule principali",
+          "spiegazione": "Errata: gli enterociti sono cellule intestinali."
+        },
+        {
+          "id": "E",
+          "testo": "Cellule parietali, cellule G, cellule principali",
+          "spiegazione": "Errata: l'ordine non corrisponde."
+        }
       ],
-      "corretta": "B",
+      "corretta": "C",
       "spiegazione": "Nelle ghiandole gastriche le cellule principali secernono il pepsinogeno (e la lipasi gastrica), le cellule parietali secernono l'HCl e le cellule G producono la gastrina, ormone peptidico di 17 amminoacidi che stimola la liberazione di HCl e pepsinogeno. Le cellule I del duodeno producono invece la colecistochinina.",
-      "pagine": [325, 332, 335, 562]
+      "pagine": [
+        325,
+        332,
+        335,
+        562
+      ]
     },
     {
       "id": "dig-034",
@@ -604,15 +1382,38 @@
       "tipo": "ragionamento",
       "testo": "Perché la fenilalanina e la tirosina sono considerate sia glucogeniche sia chetogeniche?",
       "opzioni": [
-        { "id": "A", "testo": "Perché sono degradate sia a fumarato (convertibile in glucosio) sia ad acetoacetato (corpo chetonico)", "spiegazione": "Corretta: compaiono in entrambe le colonne della tabella." },
-        { "id": "B", "testo": "Perché sono amminoacidi essenziali", "spiegazione": "Errata: l'essenzialità non determina il destino del carbonio; la tirosina inoltre non è essenziale." },
-        { "id": "C", "testo": "Perché contengono un anello aromatico", "spiegazione": "Errata: anche il triptofano è aromatico; il criterio sono gli intermedi prodotti." },
-        { "id": "D", "testo": "Perché vengono transaminate", "spiegazione": "Errata: quasi tutti gli amminoacidi vengono transaminati." },
-        { "id": "E", "testo": "Perché sono assorbite come dipeptidi", "spiegazione": "Errata: la forma di assorbimento non determina la classificazione metabolica." }
+        {
+          "id": "A",
+          "testo": "Perché sono degradate sia a fumarato (convertibile in glucosio) sia ad acetoacetato (corpo chetonico)",
+          "spiegazione": "Corretta: compaiono in entrambe le colonne della tabella."
+        },
+        {
+          "id": "B",
+          "testo": "Perché sono amminoacidi essenziali",
+          "spiegazione": "Errata: l'essenzialità non determina il destino del carbonio; la tirosina inoltre non è essenziale."
+        },
+        {
+          "id": "C",
+          "testo": "Perché contengono un anello aromatico",
+          "spiegazione": "Errata: anche il triptofano è aromatico; il criterio sono gli intermedi prodotti."
+        },
+        {
+          "id": "D",
+          "testo": "Perché vengono transaminate",
+          "spiegazione": "Errata: quasi tutti gli amminoacidi vengono transaminati."
+        },
+        {
+          "id": "E",
+          "testo": "Perché sono assorbite come dipeptidi",
+          "spiegazione": "Errata: la forma di assorbimento non determina la classificazione metabolica."
+        }
       ],
       "corretta": "A",
       "spiegazione": "Un amminoacido è glucogenico se il suo scheletro è degradato a piruvato o a intermedi del ciclo di Krebs, chetogenico se è degradato ad acetil-CoA o acetoacetato. Fenilalanina e tirosina danno sia fumarato (glucogenico) sia acetoacetato (chetogenico), e quindi sono entrambe le cose. Allo stesso modo isoleucina, treonina e triptofano compaiono in entrambe le categorie.",
-      "pagine": [345, 346]
+      "pagine": [
+        345,
+        346
+      ]
     },
     {
       "id": "dig-035",
@@ -622,15 +1423,38 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sulla seconda fase della digestione delle proteine è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È svolta dagli enzimi dell'orletto a spazzola", "spiegazione": "Errata: quella è la fase finale." },
-        { "id": "B", "testo": "È svolta dagli enzimi del succo pancreatico: endopeptidasi (tripsina, chimotripsina, elastasi) ed esopeptidasi (carbossipeptidasi A e B)", "spiegazione": "Corretta: è la definizione della seconda fase nelle slide." },
-        { "id": "C", "testo": "È svolta dalla pepsina nello stomaco", "spiegazione": "Errata: quella è la prima fase." },
-        { "id": "D", "testo": "È svolta dalla flora batterica del colon", "spiegazione": "Errata: non è descritta come fase della digestione delle proteine." },
-        { "id": "E", "testo": "È svolta solo da esopeptidasi", "spiegazione": "Errata: comprende sia endopeptidasi sia esopeptidasi." }
+        {
+          "id": "A",
+          "testo": "È svolta dagli enzimi dell'orletto a spazzola",
+          "spiegazione": "Errata: quella è la fase finale."
+        },
+        {
+          "id": "B",
+          "testo": "È svolta dalla pepsina nello stomaco",
+          "spiegazione": "Errata: quella è la prima fase."
+        },
+        {
+          "id": "C",
+          "testo": "È svolta dalla flora batterica del colon",
+          "spiegazione": "Errata: non è descritta come fase della digestione delle proteine."
+        },
+        {
+          "id": "D",
+          "testo": "È svolta solo da esopeptidasi",
+          "spiegazione": "Errata: comprende sia endopeptidasi sia esopeptidasi."
+        },
+        {
+          "id": "E",
+          "testo": "È svolta dagli enzimi del succo pancreatico: endopeptidasi (tripsina, chimotripsina, elastasi) ed esopeptidasi (carbossipeptidasi A e B)",
+          "spiegazione": "Corretta: è la definizione della seconda fase nelle slide."
+        }
       ],
-      "corretta": "B",
+      "corretta": "E",
       "spiegazione": "La seconda fase della digestione delle proteine è svolta dagli enzimi del succo pancreatico: le endopeptidasi tripsina, chimotripsina ed elastasi e le esopeptidasi carbossipeptidasi A e B, secrete come zimogeni e attivate dalla tripsina (a sua volta attivata dall'enterochinasi). La prima fase è gastrica (pepsina), l'ultima avviene sull'orletto a spazzola e nel citoplasma degli enterociti.",
-      "pagine": [337, 341]
+      "pagine": [
+        337,
+        341
+      ]
     },
     {
       "id": "dig-036",
@@ -640,15 +1464,40 @@
       "tipo": "collegamento",
       "testo": "Un amminoacido glucogenico come l'alanina viene usato dal fegato durante il digiuno. Quale percorso dal muscolo al glucosio è coerente con le slide?",
       "opzioni": [
-        { "id": "A", "testo": "Alanina → acetil-CoA → glucosio", "spiegazione": "Errata: l'acetil-CoA non può essere convertito in glucosio." },
-        { "id": "B", "testo": "Alanina → acetoacetato → glucosio", "spiegazione": "Errata: l'acetoacetato è un corpo chetonico." },
-        { "id": "C", "testo": "Alanina → urea → glucosio", "spiegazione": "Errata: l'urea è il prodotto di eliminazione dell'azoto." },
-        { "id": "D", "testo": "Alanina → (transaminazione) piruvato → gluconeogenesi → glucosio, mentre il gruppo amminico entra nel ciclo dell'urea", "spiegazione": "Corretta: la transaminazione rimuove l'azoto e lo scheletro carbonioso diventa piruvato, substrato della gluconeogenesi." },
-        { "id": "E", "testo": "Alanina → fumarato → corpi chetonici", "spiegazione": "Errata: l'alanina dà piruvato, e il fumarato è glucogenico." }
+        {
+          "id": "A",
+          "testo": "Alanina → acetil-CoA → glucosio",
+          "spiegazione": "Errata: l'acetil-CoA non può essere convertito in glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "Alanina → acetoacetato → glucosio",
+          "spiegazione": "Errata: l'acetoacetato è un corpo chetonico."
+        },
+        {
+          "id": "C",
+          "testo": "Alanina → urea → glucosio",
+          "spiegazione": "Errata: l'urea è il prodotto di eliminazione dell'azoto."
+        },
+        {
+          "id": "D",
+          "testo": "Alanina → fumarato → corpi chetonici",
+          "spiegazione": "Errata: l'alanina dà piruvato, e il fumarato è glucogenico."
+        },
+        {
+          "id": "E",
+          "testo": "Alanina → (transaminazione) piruvato → gluconeogenesi → glucosio, mentre il gruppo amminico entra nel ciclo dell'urea",
+          "spiegazione": "Corretta: la transaminazione rimuove l'azoto e lo scheletro carbonioso diventa piruvato, substrato della gluconeogenesi."
+        }
       ],
-      "corretta": "D",
+      "corretta": "E",
       "spiegazione": "La transaminazione (PLP) è la prima tappa del catabolismo degli amminoacidi: il gruppo amminico viene trasferito a un α-chetoacido e lo scheletro carbonioso dell'alanina diventa piruvato. Il piruvato è un intermedio glucogenico che il fegato converte in glucosio (gluconeogenesi); l'azoto viene eliminato tramite il ciclo dell'urea. È la funzione energetica delle proteine: gli amminoacidi trasformati in glucosio dopo la rimozione della parte azotata.",
-      "pagine": [52, 270, 342, 345]
+      "pagine": [
+        52,
+        270,
+        342,
+        345
+      ]
     },
     {
       "id": "dig-037",
@@ -658,15 +1507,37 @@
       "tipo": "ragionamento",
       "testo": "Perché la cottura degli alimenti facilita l'azione della pepsina e delle altre proteasi?",
       "opzioni": [
-        { "id": "A", "testo": "Perché il calore idrolizza i legami peptidici", "spiegazione": "Errata: la denaturazione non coinvolge la struttura primaria." },
-        { "id": "B", "testo": "Perché il calore attiva il pepsinogeno", "spiegazione": "Errata: il pepsinogeno è attivato da HCl e pepsina nello stomaco." },
-        { "id": "C", "testo": "Perché la denaturazione modifica le strutture terziaria e secondaria e rende i legami peptidici più accessibili agli enzimi proteolitici", "spiegazione": "Corretta: le proteine srotolate sono più facilmente attaccabili dalle proteasi." },
-        { "id": "D", "testo": "Perché il calore trasforma le proteine in amminoacidi liberi", "spiegazione": "Errata: la cottura non idrolizza le proteine in amminoacidi." },
-        { "id": "E", "testo": "Perché la cottura aumenta la secrezione di gastrina", "spiegazione": "Errata: non è il meccanismo descritto." }
+        {
+          "id": "A",
+          "testo": "Perché il calore idrolizza i legami peptidici",
+          "spiegazione": "Errata: la denaturazione non coinvolge la struttura primaria."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la denaturazione modifica le strutture terziaria e secondaria e rende i legami peptidici più accessibili agli enzimi proteolitici",
+          "spiegazione": "Corretta: le proteine srotolate sono più facilmente attaccabili dalle proteasi."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il calore attiva il pepsinogeno",
+          "spiegazione": "Errata: il pepsinogeno è attivato da HCl e pepsina nello stomaco."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il calore trasforma le proteine in amminoacidi liberi",
+          "spiegazione": "Errata: la cottura non idrolizza le proteine in amminoacidi."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la cottura aumenta la secrezione di gastrina",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        }
       ],
-      "corretta": "C",
+      "corretta": "B",
       "spiegazione": "Gli effetti dei trattamenti termici sulle proteine: la denaturazione modifica la struttura terziaria (e secondaria) senza toccare quella primaria, quindi senza rottura dei legami peptidici. La cottura aumenta la digeribilità perché i legami peptidici diventano più accessibili agli enzimi proteolitici. L'apparato digerente digerisce ogni giorno sia proteine alimentari sia proteine secrete nel tratto gastroenterico.",
-      "pagine": [326]
+      "pagine": [
+        326
+      ]
     },
     {
       "id": "dig-038",
@@ -676,15 +1547,39 @@
       "tipo": "collegamento",
       "testo": "Nello schema dell'attivazione degli zimogeni, oltre alle proteasi, quale enzima della digestione dei lipidi viene attivato dalla tripsina?",
       "opzioni": [
-        { "id": "A", "testo": "La lipasi gastrica", "spiegazione": "Errata: la lipasi gastrica è secreta dalle cellule principali dello stomaco e non è attivata dalla tripsina." },
-        { "id": "B", "testo": "La lipoproteina lipasi", "spiegazione": "Errata: è un enzima dell'endotelio capillare attivato dall'ApoC-II." },
-        { "id": "C", "testo": "La lipasi linguale", "spiegazione": "Errata: è secreta dalle ghiandole sierose della lingua." },
-        { "id": "D", "testo": "La fosfolipasi C", "spiegazione": "Errata: non compare nello schema dell'attivazione degli zimogeni pancreatici." },
-        { "id": "E", "testo": "La lipasi pancreatica (prolipasi → lipasi), insieme alla colipasi (precolipasi → colipasi)", "spiegazione": "Corretta: lo schema mostra la conversione prolipasi → lipasi mediata dalla tripsina; anche la precolipasi è attivata dalla tripsina." }
+        {
+          "id": "A",
+          "testo": "La lipasi gastrica",
+          "spiegazione": "Errata: la lipasi gastrica è secreta dalle cellule principali dello stomaco e non è attivata dalla tripsina."
+        },
+        {
+          "id": "B",
+          "testo": "La lipoproteina lipasi",
+          "spiegazione": "Errata: è un enzima dell'endotelio capillare attivato dall'ApoC-II."
+        },
+        {
+          "id": "C",
+          "testo": "La lipasi linguale",
+          "spiegazione": "Errata: è secreta dalle ghiandole sierose della lingua."
+        },
+        {
+          "id": "D",
+          "testo": "La fosfolipasi C",
+          "spiegazione": "Errata: non compare nello schema dell'attivazione degli zimogeni pancreatici."
+        },
+        {
+          "id": "E",
+          "testo": "La lipasi pancreatica (prolipasi → lipasi), insieme alla colipasi (precolipasi → colipasi)",
+          "spiegazione": "Corretta: lo schema mostra la conversione prolipasi → lipasi mediata dalla tripsina; anche la precolipasi è attivata dalla tripsina."
+        }
       ],
       "corretta": "E",
       "spiegazione": "La tripsina è il perno dell'attivazione degli enzimi pancreatici: attiva proelastasi, chimotripsinogeno, procarbossipeptidasi e, nello schema, anche la prolipasi (lipasi, che agisce sui legami estere dei lipidi). Anche la colipasi pancreatica è secreta come precolipasi e attivata nell'intestino dalla tripsina; serve ad ancorare la lipasi alle micelle e ad attivarla.",
-      "pagine": [338, 559, 571]
+      "pagine": [
+        338,
+        559,
+        571
+      ]
     }
   ]
 }
