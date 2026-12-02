@@ -10,15 +10,38 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sulla glicazione delle proteine è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È una reazione enzimatica catalizzata dalle glicosiltransferasi", "spiegazione": "Errata: la glicazione è non enzimatica; la glicosilazione è enzimatica." },
-        { "id": "B", "testo": "Avviene tra un gruppo amminico (es. di lisina, idrossiprolina o arginina) e il carbonile di un monosaccaride a catena aperta, ed è favorita dall'iperglicemia", "spiegazione": "Corretta: è la definizione delle slide; le proteine glicate hanno alterazioni strutturali e funzionali." },
-        { "id": "C", "testo": "Riguarda solo l'emoglobina", "spiegazione": "Errata: riguarda anche albumina, lipoproteine e proteine cellulari." },
-        { "id": "D", "testo": "Protegge le proteine dalla degradazione nel diabete", "spiegazione": "Errata: le proteine glicate sono alterate e la glicazione è coinvolta nelle complicanze del diabete." },
-        { "id": "E", "testo": "Coinvolge l'ossidrile del C1 del glucosio legato a una serina", "spiegazione": "Errata: questo descrive la O-glicosilazione enzimatica, non la glicazione." }
+        {
+          "id": "A",
+          "testo": "È una reazione enzimatica catalizzata dalle glicosiltransferasi",
+          "spiegazione": "Errata: la glicazione è non enzimatica; la glicosilazione è enzimatica."
+        },
+        {
+          "id": "B",
+          "testo": "Riguarda solo l'emoglobina",
+          "spiegazione": "Errata: riguarda anche albumina, lipoproteine e proteine cellulari."
+        },
+        {
+          "id": "C",
+          "testo": "Protegge le proteine dalla degradazione nel diabete",
+          "spiegazione": "Errata: le proteine glicate sono alterate e la glicazione è coinvolta nelle complicanze del diabete."
+        },
+        {
+          "id": "D",
+          "testo": "Coinvolge l'ossidrile del C1 del glucosio legato a una serina",
+          "spiegazione": "Errata: questo descrive la O-glicosilazione enzimatica, non la glicazione."
+        },
+        {
+          "id": "E",
+          "testo": "Avviene tra un gruppo amminico (es. di lisina, idrossiprolina o arginina) e il carbonile di un monosaccaride a catena aperta, ed è favorita dall'iperglicemia",
+          "spiegazione": "Corretta: è la definizione delle slide; le proteine glicate hanno alterazioni strutturali e funzionali."
+        }
       ],
-      "corretta": "B",
+      "corretta": "E",
       "spiegazione": "Quantità elevate di glucosio nel sangue (es. nel diabete) sono responsabili della glicazione non enzimatica di proteine cellulari e plasmatiche (albumina, emoglobina, lipoproteine): un gruppo amminico di lisina, idrossiprolina o arginina reagisce con il carbonile di un monosaccaride a catena aperta. Le proteine glicate presentano alterazioni strutturali e funzionali; l'aumento della glicazione è coinvolto nelle complicanze del diabete (nefropatia per glicazione delle proteine dei tubuli renali; retinopatia per glicazione e stress ossidativo sull'endotelio).",
-      "pagine": [350, 351]
+      "pagine": [
+        350,
+        351
+      ]
     },
     {
       "id": "cho-002",
@@ -28,15 +51,37 @@
       "tipo": "ragionamento",
       "testo": "Perché l'emoglobina glicata (HbA1c) riflette il controllo glicemico delle 4-8 settimane precedenti, mentre l'albumina glicata indica un periodo di 15-20 giorni?",
       "opzioni": [
-        { "id": "A", "testo": "Perché l'albumina è glicata enzimaticamente, l'emoglobina no", "spiegazione": "Errata: entrambe sono glicate in modo non enzimatico." },
-        { "id": "B", "testo": "Perché la glicazione dell'emoglobina è più lenta e richiede l'insulina", "spiegazione": "Errata: la glicazione non richiede insulina." },
-        { "id": "C", "testo": "Perché l'albumina non contiene residui di lisina", "spiegazione": "Errata: l'albumina viene glicata come altre proteine plasmatiche." },
-        { "id": "D", "testo": "Perché il periodo valutato dipende dalla vita media della proteina: gli eritrociti vivono 90-120 giorni, l'albumina molto meno", "spiegazione": "Corretta: una proteina accumula glicazione per tutta la sua vita; più lunga è la vita media, più lungo è il periodo integrato." },
-        { "id": "E", "testo": "Perché l'HbA1c misura solo la glicemia a digiuno", "spiegazione": "Errata: l'HbA1c integra la glicemia nel tempo, indipendentemente dal digiuno." }
+        {
+          "id": "A",
+          "testo": "Perché l'albumina è glicata enzimaticamente, l'emoglobina no",
+          "spiegazione": "Errata: entrambe sono glicate in modo non enzimatico."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la glicazione dell'emoglobina è più lenta e richiede l'insulina",
+          "spiegazione": "Errata: la glicazione non richiede insulina."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'albumina non contiene residui di lisina",
+          "spiegazione": "Errata: l'albumina viene glicata come altre proteine plasmatiche."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'HbA1c misura solo la glicemia a digiuno",
+          "spiegazione": "Errata: l'HbA1c integra la glicemia nel tempo, indipendentemente dal digiuno."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il periodo valutato dipende dalla vita media della proteina: gli eritrociti vivono 90-120 giorni, l'albumina molto meno",
+          "spiegazione": "Corretta: una proteina accumula glicazione per tutta la sua vita; più lunga è la vita media, più lungo è il periodo integrato."
+        }
       ],
-      "corretta": "D",
+      "corretta": "E",
       "spiegazione": "La glicemia valuta lo stato metabolico al momento del prelievo; l'emoglobina glicata valuta il controllo metabolico nelle 4-8 settimane precedenti, perché tiene conto della vita media degli eritrociti (90-120 giorni) ed è un marcatore a lungo termine. L'albumina glicata è un indicatore a medio-breve termine (15-20 giorni). Fisiologicamente l'Hb è glicata per una percentuale ≤ 5,7%.",
-      "pagine": [351]
+      "pagine": [
+        351
+      ]
     },
     {
       "id": "cho-003",
@@ -46,15 +91,38 @@
       "tipo": "caso_clinico",
       "testo": "Un uomo asintomatico ha una glicemia a digiuno di 132 mg/dL; ripetuta in un altro giorno, risulta 129 mg/dL. Come si interpreta secondo i criteri delle slide?",
       "opzioni": [
-        { "id": "A", "testo": "Normale, perché inferiore a 140 mg/dL", "spiegazione": "Errata: 140 mg/dL è il limite della glicemia post-prandiale, non di quella a digiuno." },
-        { "id": "B", "testo": "Alterata glicemia a digiuno (IFG)", "spiegazione": "Errata: l'IFG corrisponde a 100-125 mg/dL; i valori sono superiori." },
-        { "id": "C", "testo": "Diagnosi di diabete, perché due rilevazioni a digiuno sono ≥ 126 mg/dL", "spiegazione": "Corretta: in assenza di sintomi serve una doppia rilevazione; due test positivi confermano la diagnosi." },
-        { "id": "D", "testo": "Ridotta tolleranza al glucosio (IGT)", "spiegazione": "Errata: l'IGT si definisce con la glicemia a 2 ore dal carico orale (140-199 mg/dL)." },
-        { "id": "E", "testo": "Serve obbligatoriamente l'OGTT per qualsiasi diagnosi", "spiegazione": "Errata: l'OGTT si usa in caso di risultati equivoci; qui i due valori a digiuno sono già diagnostici." }
+        {
+          "id": "A",
+          "testo": "Normale, perché inferiore a 140 mg/dL",
+          "spiegazione": "Errata: 140 mg/dL è il limite della glicemia post-prandiale, non di quella a digiuno."
+        },
+        {
+          "id": "B",
+          "testo": "Alterata glicemia a digiuno (IFG)",
+          "spiegazione": "Errata: l'IFG corrisponde a 100-125 mg/dL; i valori sono superiori."
+        },
+        {
+          "id": "C",
+          "testo": "Ridotta tolleranza al glucosio (IGT)",
+          "spiegazione": "Errata: l'IGT si definisce con la glicemia a 2 ore dal carico orale (140-199 mg/dL)."
+        },
+        {
+          "id": "D",
+          "testo": "Diagnosi di diabete, perché due rilevazioni a digiuno sono ≥ 126 mg/dL",
+          "spiegazione": "Corretta: in assenza di sintomi serve una doppia rilevazione; due test positivi confermano la diagnosi."
+        },
+        {
+          "id": "E",
+          "testo": "Serve obbligatoriamente l'OGTT per qualsiasi diagnosi",
+          "spiegazione": "Errata: l'OGTT si usa in caso di risultati equivoci; qui i due valori a digiuno sono già diagnostici."
+        }
       ],
-      "corretta": "C",
+      "corretta": "D",
       "spiegazione": "In assenza di sintomi la diagnosi di diabete richiede una doppia rilevazione di uno dei criteri: glicemia a digiuno ≥ 126 mg/dL (7 mM), glicemia ≥ 200 mg/dL a 2 ore dall'OGTT, HbA1c ≥ 6,5%. Con sintomi (poliuria, polidipsia, calo di peso) basta una glicemia casuale ≥ 200 mg/dL. Due test positivi non richiedono ripetizione; un positivo e un negativo richiedono di ripetere il test positivo. Normale a digiuno: 60(70)-100(110) mg/dL; IFG: 100-125 mg/dL.",
-      "pagine": [352, 353]
+      "pagine": [
+        352,
+        353
+      ]
     },
     {
       "id": "cho-004",
@@ -64,15 +132,38 @@
       "tipo": "calcolo",
       "testo": "La soglia diagnostica di glicemia a digiuno per il diabete è 126 mg/dL. Sapendo che il peso molecolare del glucosio è circa 180 g/mol, a quanti mM corrisponde?",
       "opzioni": [
-        { "id": "A", "testo": "Circa 0,7 mM", "spiegazione": "Errata: errore di un fattore 10 (mg/dL va convertito in mg/L)." },
-        { "id": "B", "testo": "Circa 12,6 mM", "spiegazione": "Errata: non tiene conto del peso molecolare." },
-        { "id": "C", "testo": "Circa 1,26 mM", "spiegazione": "Errata: non corrisponde a una conversione corretta." },
-        { "id": "D", "testo": "Circa 70 mM", "spiegazione": "Errata: errore di un fattore 10 nella direzione opposta." },
-        { "id": "E", "testo": "Circa 7 mM", "spiegazione": "Corretta: 126 mg/dL = 1260 mg/L; 1260/180 = 7 mmol/L." }
+        {
+          "id": "A",
+          "testo": "Circa 0,7 mM",
+          "spiegazione": "Errata: errore di un fattore 10 (mg/dL va convertito in mg/L)."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 7 mM",
+          "spiegazione": "Corretta: 126 mg/dL = 1260 mg/L; 1260/180 = 7 mmol/L."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 12,6 mM",
+          "spiegazione": "Errata: non tiene conto del peso molecolare."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 1,26 mM",
+          "spiegazione": "Errata: non corrisponde a una conversione corretta."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 70 mM",
+          "spiegazione": "Errata: errore di un fattore 10 nella direzione opposta."
+        }
       ],
-      "corretta": "E",
+      "corretta": "B",
       "spiegazione": "126 mg/dL = 1260 mg/L; dividendo per il peso molecolare del glucosio (180 mg/mmol) si ottengono 7 mmol/L. È il valore riportato nelle slide (FPG ≥ 7 mM per il diabete). Allo stesso modo 100 mg/dL ≈ 5,6 mM (limite superiore della norma a digiuno), 140 mg/dL ≈ 7,8 mM e 200 mg/dL ≈ 11,1 mM (soglie dell'OGTT).",
-      "pagine": [352, 353]
+      "pagine": [
+        352,
+        353
+      ]
     },
     {
       "id": "cho-005",
@@ -82,15 +173,37 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sull'esecuzione dell'OGTT è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Si somministrano 75 g di glucosio anidro in 300 mL di acqua in 5 minuti, a digiuno da 8-14 ore, dopo 3 giorni di dieta con almeno 150 g di carboidrati; si misura la glicemia al tempo 0 e ogni 30 minuti per almeno 2 ore", "spiegazione": "Corretta: è il protocollo descritto nelle slide; il paziente resta disteso o seduto." },
-        { "id": "B", "testo": "Si esegue dopo un pasto ricco di grassi", "spiegazione": "Errata: si esegue a digiuno, dopo una dieta normoglucidica." },
-        { "id": "C", "testo": "Si somministrano 75 g di saccarosio", "spiegazione": "Errata: si somministra glucosio anidro." },
-        { "id": "D", "testo": "Il paziente deve camminare durante il test", "spiegazione": "Errata: deve restare disteso o seduto." },
-        { "id": "E", "testo": "Si misura solo la glicemia al tempo 0", "spiegazione": "Errata: si misura ogni 30 minuti per almeno 2 ore." }
+        {
+          "id": "A",
+          "testo": "Si somministrano 75 g di glucosio anidro in 300 mL di acqua in 5 minuti, a digiuno da 8-14 ore, dopo 3 giorni di dieta con almeno 150 g di carboidrati; si misura la glicemia al tempo 0 e ogni 30 minuti per almeno 2 ore",
+          "spiegazione": "Corretta: è il protocollo descritto nelle slide; il paziente resta disteso o seduto."
+        },
+        {
+          "id": "B",
+          "testo": "Si esegue dopo un pasto ricco di grassi",
+          "spiegazione": "Errata: si esegue a digiuno, dopo una dieta normoglucidica."
+        },
+        {
+          "id": "C",
+          "testo": "Si somministrano 75 g di saccarosio",
+          "spiegazione": "Errata: si somministra glucosio anidro."
+        },
+        {
+          "id": "D",
+          "testo": "Il paziente deve camminare durante il test",
+          "spiegazione": "Errata: deve restare disteso o seduto."
+        },
+        {
+          "id": "E",
+          "testo": "Si misura solo la glicemia al tempo 0",
+          "spiegazione": "Errata: si misura ogni 30 minuti per almeno 2 ore."
+        }
       ],
       "corretta": "A",
       "spiegazione": "L'OGTT serve a inquadrare i disturbi del metabolismo glucidico (IGT, IFG, diabete). Preparazione: almeno 150 g di carboidrati al giorno nei 3 giorni precedenti, digiuno di 8-14 ore, paziente disteso o seduto. Si somministrano 75 g di glucosio anidro in 300 mL di acqua in 5 minuti e si misura la glicemia al tempo 0 e ogni 30 minuti per almeno 2 ore. Nel soggetto sano il picco è a circa 1 ora e la normoglicemia torna a 2 ore; nel diabetico il picco è più tardivo e il ritorno più lento.",
-      "pagine": [354]
+      "pagine": [
+        354
+      ]
     },
     {
       "id": "cho-006",
@@ -100,15 +213,38 @@
       "tipo": "caso_clinico",
       "testo": "Una donna ha glicemia a digiuno 98 mg/dL e glicemia a 2 ore dall'OGTT di 165 mg/dL. Come si classifica?",
       "opzioni": [
-        { "id": "A", "testo": "Diabete", "spiegazione": "Errata: la soglia diagnostica a 2 ore è ≥ 200 mg/dL." },
-        { "id": "B", "testo": "Ridotta tolleranza al glucosio (IGT), con rischio elevato di evoluzione verso il diabete di tipo 2", "spiegazione": "Corretta: 2h-PG tra 140 e 199 mg/dL (7,8-11 mM) definisce l'IGT." },
-        { "id": "C", "testo": "Alterata glicemia a digiuno (IFG)", "spiegazione": "Errata: la glicemia a digiuno (98 mg/dL) è normale." },
-        { "id": "D", "testo": "Normale tolleranza al glucosio", "spiegazione": "Errata: a 2 ore la glicemia dovrebbe essere < 140 mg/dL." },
-        { "id": "E", "testo": "Ipoglicemia reattiva", "spiegazione": "Errata: i valori sono elevati, non bassi." }
+        {
+          "id": "A",
+          "testo": "Diabete",
+          "spiegazione": "Errata: la soglia diagnostica a 2 ore è ≥ 200 mg/dL."
+        },
+        {
+          "id": "B",
+          "testo": "Alterata glicemia a digiuno (IFG)",
+          "spiegazione": "Errata: la glicemia a digiuno (98 mg/dL) è normale."
+        },
+        {
+          "id": "C",
+          "testo": "Normale tolleranza al glucosio",
+          "spiegazione": "Errata: a 2 ore la glicemia dovrebbe essere < 140 mg/dL."
+        },
+        {
+          "id": "D",
+          "testo": "Ridotta tolleranza al glucosio (IGT), con rischio elevato di evoluzione verso il diabete di tipo 2",
+          "spiegazione": "Corretta: 2h-PG tra 140 e 199 mg/dL (7,8-11 mM) definisce l'IGT."
+        },
+        {
+          "id": "E",
+          "testo": "Ipoglicemia reattiva",
+          "spiegazione": "Errata: i valori sono elevati, non bassi."
+        }
       ],
-      "corretta": "B",
+      "corretta": "D",
       "spiegazione": "Le situazioni intermedie tra normale tolleranza e diabete sono la ridotta tolleranza al glucosio (IGT: 2h-PG 140-199 mg/dL, 7,8-11 mM) e l'alterata glicemia a digiuno (IFG: 100-125 mg/dL, 5,6-6,9 mM). Hanno un rischio elevato (25% in 3-5 anni) di evoluzione verso il diabete di tipo 2, ma la progressione è evitabile o rimandabile. La diagnosi di diabete richiede 2h-PG ≥ 200 mg/dL.",
-      "pagine": [352, 353]
+      "pagine": [
+        352,
+        353
+      ]
     },
     {
       "id": "cho-007",
@@ -118,15 +254,37 @@
       "tipo": "affermazioni",
       "testo": "Quale dei seguenti NON è un ruolo fisiologico dei carboidrati riportato nelle slide?",
       "opzioni": [
-        { "id": "A", "testo": "Ruolo energetico (4 kcal/g) e riserva energetica come glicogeno", "spiegazione": "Errata come risposta: sono ruoli riportati." },
-        { "id": "B", "testo": "Ruolo plastico: i glicoconiugati e alcuni polisaccaridi sono componenti della superficie e della parete cellulare", "spiegazione": "Errata come risposta: è un ruolo riportato." },
-        { "id": "C", "testo": "Ruolo metabolico: le fibre sono fermentate nell'intestino in acidi grassi a catena corta con effetto trofico", "spiegazione": "Errata come risposta: è un ruolo riportato." },
-        { "id": "D", "testo": "Trasporto dell'ossigeno nel sangue legato al glucosio", "spiegazione": "Corretta come risposta: il glucosio non trasporta ossigeno; l'ossigeno è trasportato dall'emoglobina." },
-        { "id": "E", "testo": "Energia di pronto utilizzo sotto forma di glucosio", "spiegazione": "Errata come risposta: è un ruolo riportato." }
+        {
+          "id": "A",
+          "testo": "Ruolo energetico (4 kcal/g) e riserva energetica come glicogeno",
+          "spiegazione": "Errata come risposta: sono ruoli riportati."
+        },
+        {
+          "id": "B",
+          "testo": "Ruolo plastico: i glicoconiugati e alcuni polisaccaridi sono componenti della superficie e della parete cellulare",
+          "spiegazione": "Errata come risposta: è un ruolo riportato."
+        },
+        {
+          "id": "C",
+          "testo": "Trasporto dell'ossigeno nel sangue legato al glucosio",
+          "spiegazione": "Corretta come risposta: il glucosio non trasporta ossigeno; l'ossigeno è trasportato dall'emoglobina."
+        },
+        {
+          "id": "D",
+          "testo": "Ruolo metabolico: le fibre sono fermentate nell'intestino in acidi grassi a catena corta con effetto trofico",
+          "spiegazione": "Errata come risposta: è un ruolo riportato."
+        },
+        {
+          "id": "E",
+          "testo": "Energia di pronto utilizzo sotto forma di glucosio",
+          "spiegazione": "Errata come risposta: è un ruolo riportato."
+        }
       ],
-      "corretta": "D",
+      "corretta": "C",
       "spiegazione": "Ruoli dei carboidrati: energetico (4 kcal/g), con il glucosio come energia di pronto utilizzo e il glicogeno come riserva; plastico (glicoconiugati, omopolisaccaridi come cellulosa e chitina, eteropolisaccaridi come il peptidoglicano, nelle molecole di superficie e nelle pareti cellulari); metabolico (le fibre vegetali sono fermentate nell'intestino in acidi grassi a catena corta, propionico, butirrico, acetico, con effetto trofico intestinale).",
-      "pagine": [349]
+      "pagine": [
+        349
+      ]
     },
     {
       "id": "cho-008",
@@ -136,15 +294,38 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sui monosaccaridi più semplici è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Gliceraldeide e diidrossiacetone sono enantiomeri", "spiegazione": "Errata: sono isomeri di struttura (gruppo funzionale): uno è un aldoso, l'altro un chetoso." },
-        { "id": "B", "testo": "Il diidrossiacetone ha due enantiomeri D e L", "spiegazione": "Errata: il diidrossiacetone non ha carboni asimmetrici e quindi non ha isomeri ottici." },
-        { "id": "C", "testo": "La gliceraldeide (aldotrioso) ha un carbonio asimmetrico ed esiste come D e L; il diidrossiacetone (chetotrioso) non ha carboni asimmetrici", "spiegazione": "Corretta: D e L dipendono dalla posizione (destra o sinistra) dell'–OH sul carbonio asimmetrico." },
-        { "id": "D", "testo": "I monosaccaridi hanno formula (CH₂O)n con n compreso tra 1 e 2", "spiegazione": "Errata: n va da 3 a 6-7." },
-        { "id": "E", "testo": "Nell'uomo hanno importanza biologica soprattutto i monosaccaridi della serie L", "spiegazione": "Errata: hanno importanza solo i monosaccaridi della serie D." }
+        {
+          "id": "A",
+          "testo": "La gliceraldeide (aldotrioso) ha un carbonio asimmetrico ed esiste come D e L; il diidrossiacetone (chetotrioso) non ha carboni asimmetrici",
+          "spiegazione": "Corretta: D e L dipendono dalla posizione (destra o sinistra) dell'–OH sul carbonio asimmetrico."
+        },
+        {
+          "id": "B",
+          "testo": "Gliceraldeide e diidrossiacetone sono enantiomeri",
+          "spiegazione": "Errata: sono isomeri di struttura (gruppo funzionale): uno è un aldoso, l'altro un chetoso."
+        },
+        {
+          "id": "C",
+          "testo": "Il diidrossiacetone ha due enantiomeri D e L",
+          "spiegazione": "Errata: il diidrossiacetone non ha carboni asimmetrici e quindi non ha isomeri ottici."
+        },
+        {
+          "id": "D",
+          "testo": "I monosaccaridi hanno formula (CH₂O)n con n compreso tra 1 e 2",
+          "spiegazione": "Errata: n va da 3 a 6-7 atomi di carbonio (triosi, tetrosi, pentosi, esosi, eptosi)."
+        },
+        {
+          "id": "E",
+          "testo": "Nell'uomo hanno importanza biologica soprattutto i monosaccaridi della serie L",
+          "spiegazione": "Errata: hanno importanza solo i monosaccaridi della serie D."
+        }
       ],
-      "corretta": "C",
+      "corretta": "A",
       "spiegazione": "I monosaccaridi hanno formula (CH₂O)n con 3 ≤ n ≤ 6-7 e sono poliidrossialdeidi (aldosi) o poliidrossichetoni (chetosi). I più semplici sono la gliceraldeide (aldotrioso) e il diidrossiacetone (chetotrioso). Il C centrale della gliceraldeide è asimmetrico, quindi esistono gli enantiomeri D e L (–OH a destra o a sinistra); il diidrossiacetone non ha carboni asimmetrici. I due triosi sono isomeri di struttura (gruppo funzionale). Hanno importanza biologica i monosaccaridi della serie D.",
-      "pagine": [360, 363]
+      "pagine": [
+        360,
+        363
+      ]
     },
     {
       "id": "cho-009",
@@ -154,15 +335,38 @@
       "tipo": "calcolo",
       "testo": "Un aldoesoso a catena aperta ha 4 centri stereogenici. Quanti stereoisomeri sono possibili, e quanti sono della serie D?",
       "opzioni": [
-        { "id": "A", "testo": "8 stereoisomeri, 4 della serie D", "spiegazione": "Errata: 2³ = 8 vale per 3 centri stereogenici (aldopentosi)." },
-        { "id": "B", "testo": "16 stereoisomeri, 8 della serie D", "spiegazione": "Corretta: 2⁴ = 16; metà sono D e metà L (enantiomeri a coppie)." },
-        { "id": "C", "testo": "4 stereoisomeri, 2 della serie D", "spiegazione": "Errata: 4 è il numero dei centri, non degli stereoisomeri." },
-        { "id": "D", "testo": "32 stereoisomeri, 16 della serie D", "spiegazione": "Errata: 2⁵ = 32 richiederebbe 5 centri stereogenici." },
-        { "id": "E", "testo": "16 stereoisomeri, tutti della serie D", "spiegazione": "Errata: ogni stereoisomero D ha il suo enantiomero L." }
+        {
+          "id": "A",
+          "testo": "8 stereoisomeri, 4 della serie D",
+          "spiegazione": "Errata: 2³ = 8 vale per 3 centri stereogenici (aldopentosi)."
+        },
+        {
+          "id": "B",
+          "testo": "16 stereoisomeri, 8 della serie D",
+          "spiegazione": "Corretta: 2⁴ = 16; metà sono D e metà L (enantiomeri a coppie)."
+        },
+        {
+          "id": "C",
+          "testo": "4 stereoisomeri, 2 della serie D",
+          "spiegazione": "Errata: 4 è il numero dei centri, non degli stereoisomeri."
+        },
+        {
+          "id": "D",
+          "testo": "32 stereoisomeri, 16 della serie D",
+          "spiegazione": "Errata: 2⁵ = 32 richiederebbe 5 centri stereogenici."
+        },
+        {
+          "id": "E",
+          "testo": "16 stereoisomeri, tutti della serie D",
+          "spiegazione": "Errata: ogni stereoisomero D ha il suo enantiomero L."
+        }
       ],
       "corretta": "B",
       "spiegazione": "All'aumentare della lunghezza della catena aumenta il numero di centri stereogenici: con n stereocentri si possono generare 2ⁿ stereoisomeri. Un aldoesoso (es. glucosio) ha 4 centri (C2-C5), quindi 2⁴ = 16 stereoisomeri, che formano 8 coppie di enantiomeri: 8 della serie D e 8 della serie L. La configurazione D o L è data dalla posizione dell'–OH sul carbonio asimmetrico più lontano dal C=O (il C5 nel glucosio). Nei chetosi, a parità di atomi di C, i centri stereogenici e quindi gli isomeri sono meno numerosi.",
-      "pagine": [361, 362]
+      "pagine": [
+        361,
+        362
+      ]
     },
     {
       "id": "cho-010",
@@ -172,15 +376,38 @@
       "tipo": "ragionamento",
       "testo": "D-glucosio e D-galattosio differiscono soltanto per la configurazione del C4. Come si definiscono?",
       "opzioni": [
-        { "id": "A", "testo": "Enantiomeri", "spiegazione": "Errata: gli enantiomeri sono immagini speculari non sovrapponibili; glucosio e galattosio non lo sono." },
-        { "id": "B", "testo": "Anomeri", "spiegazione": "Errata: gli anomeri differiscono per la configurazione del carbonio anomerico (C1) nella forma ciclica." },
-        { "id": "C", "testo": "Isomeri costituzionali", "spiegazione": "Errata: hanno la stessa sequenza di atomi; differiscono solo nella disposizione spaziale." },
-        { "id": "D", "testo": "Epimeri al C4, un tipo di diastereoisomeri", "spiegazione": "Corretta: gli epimeri differiscono per la configurazione di un solo centro chirale." },
-        { "id": "E", "testo": "Tautomeri", "spiegazione": "Errata: non si tratta di forme in equilibrio per spostamento di un idrogeno." }
+        {
+          "id": "A",
+          "testo": "Enantiomeri",
+          "spiegazione": "Errata: gli enantiomeri sono immagini speculari non sovrapponibili; glucosio e galattosio non lo sono."
+        },
+        {
+          "id": "B",
+          "testo": "Anomeri",
+          "spiegazione": "Errata: gli anomeri differiscono per la configurazione del carbonio anomerico (C1) nella forma ciclica."
+        },
+        {
+          "id": "C",
+          "testo": "Isomeri costituzionali",
+          "spiegazione": "Errata: hanno la stessa sequenza di atomi; differiscono solo nella disposizione spaziale."
+        },
+        {
+          "id": "D",
+          "testo": "Tautomeri",
+          "spiegazione": "Errata: non si tratta di forme in equilibrio per spostamento di un idrogeno."
+        },
+        {
+          "id": "E",
+          "testo": "Epimeri al C4, un tipo di diastereoisomeri",
+          "spiegazione": "Corretta: gli epimeri differiscono per la configurazione di un solo centro chirale."
+        }
       ],
-      "corretta": "D",
+      "corretta": "E",
       "spiegazione": "Gli stereoisomeri hanno gli stessi atomi nello stesso ordine ma una diversa disposizione spaziale. Si distinguono enantiomeri (immagini speculari non sovrapponibili, es. D- e L-gliceraldeide), diastereoisomeri (stereoisomeri non speculari) e, tra questi, epimeri (differiscono per un solo centro chirale) e anomeri (differiscono al centro chirale generato dalla chiusura dell'anello). D-glucosio e D-mannosio sono epimeri al C2; D-glucosio e D-galattosio epimeri al C4; D-mannosio e D-galattosio sono diastereoisomeri ma non epimeri.",
-      "pagine": [366, 367]
+      "pagine": [
+        366,
+        367
+      ]
     },
     {
       "id": "cho-011",
@@ -190,15 +417,38 @@
       "tipo": "ragionamento",
       "testo": "D-mannosio e D-galattosio differiscono per la configurazione di C2 e C4. Come vanno classificati?",
       "opzioni": [
-        { "id": "A", "testo": "Epimeri al C2", "spiegazione": "Errata: per essere epimeri devono differire per un solo centro chirale." },
-        { "id": "B", "testo": "Enantiomeri", "spiegazione": "Errata: per essere enantiomeri dovrebbero differire in tutti i centri chirali." },
-        { "id": "C", "testo": "Diastereoisomeri ma non epimeri", "spiegazione": "Corretta: differiscono in due centri chirali, quindi sono stereoisomeri non speculari ma non epimeri." },
-        { "id": "D", "testo": "Anomeri", "spiegazione": "Errata: gli anomeri differiscono solo per il carbonio anomerico." },
-        { "id": "E", "testo": "Isomeri di struttura", "spiegazione": "Errata: sono entrambi aldoesosi con la stessa sequenza di atomi." }
+        {
+          "id": "A",
+          "testo": "Epimeri al C2",
+          "spiegazione": "Errata: per essere epimeri devono differire per un solo centro chirale."
+        },
+        {
+          "id": "B",
+          "testo": "Diastereoisomeri ma non epimeri",
+          "spiegazione": "Corretta: differiscono in due centri chirali, quindi sono stereoisomeri non speculari ma non epimeri."
+        },
+        {
+          "id": "C",
+          "testo": "Enantiomeri",
+          "spiegazione": "Errata: per essere enantiomeri dovrebbero differire in tutti i centri chirali."
+        },
+        {
+          "id": "D",
+          "testo": "Anomeri",
+          "spiegazione": "Errata: gli anomeri differiscono solo per il carbonio anomerico."
+        },
+        {
+          "id": "E",
+          "testo": "Isomeri di struttura",
+          "spiegazione": "Errata: sono entrambi aldoesosi con la stessa sequenza di atomi."
+        }
       ],
-      "corretta": "C",
+      "corretta": "B",
       "spiegazione": "Gli epimeri differiscono per la configurazione di un solo centro chirale: D-glucosio/D-mannosio (C2) e D-glucosio/D-galattosio (C4). D-mannosio e D-galattosio differiscono sia in C2 sia in C4: sono diastereoisomeri ma non epimeri. Tutti e tre sono D perché hanno l'–OH del C5 a destra.",
-      "pagine": [366, 367]
+      "pagine": [
+        366,
+        367
+      ]
     },
     {
       "id": "cho-012",
@@ -208,15 +458,39 @@
       "tipo": "affermazioni",
       "testo": "Riguardo alla ciclizzazione del D-glucosio, quale affermazione è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "La ciclizzazione è una sostituzione che elimina il C1", "spiegazione": "Errata: è un'addizione nucleofila intramolecolare tra un –OH e il gruppo carbonilico." },
-        { "id": "B", "testo": "Nella forma ciclica il C1 diventa un nuovo centro stereogenico (carbonio anomerico) e le forme α e β si interconvertono in equilibrio", "spiegazione": "Corretta: il C1, achirale nella forma aperta, diventa chirale nell'emiacetale; α e β sono anomeri." },
-        { "id": "C", "testo": "Alla ciclizzazione partecipa sempre l'–OH del carbonio terminale", "spiegazione": "Errata: generalmente non partecipa l'–OH del carbonio terminale (nel glucosio è l'–OH del C5)." },
-        { "id": "D", "testo": "Le forme α e β non si interconvertono", "spiegazione": "Errata: si interconvertono in equilibrio, finché il C1 non è impegnato in un legame glicosidico." },
-        { "id": "E", "testo": "Solo gli aldopentosi possono ciclizzare", "spiegazione": "Errata: ciclizzano aldoesosi, chetoesosi e aldopentosi." }
+        {
+          "id": "A",
+          "testo": "La ciclizzazione è una sostituzione che elimina il C1",
+          "spiegazione": "Errata: è un'addizione nucleofila intramolecolare tra un –OH e il gruppo carbonilico."
+        },
+        {
+          "id": "B",
+          "testo": "Alla ciclizzazione partecipa sempre l'–OH del carbonio terminale",
+          "spiegazione": "Errata: generalmente non partecipa l'–OH del carbonio terminale (nel glucosio è l'–OH del C5)."
+        },
+        {
+          "id": "C",
+          "testo": "Le forme α e β non si interconvertono",
+          "spiegazione": "Errata: si interconvertono in equilibrio, finché il C1 non è impegnato in un legame glicosidico."
+        },
+        {
+          "id": "D",
+          "testo": "Nella forma ciclica il C1 diventa un nuovo centro stereogenico (carbonio anomerico) e le forme α e β si interconvertono in equilibrio",
+          "spiegazione": "Corretta: il C1, achirale nella forma aperta, diventa chirale nell'emiacetale; α e β sono anomeri."
+        },
+        {
+          "id": "E",
+          "testo": "Solo gli aldopentosi possono ciclizzare",
+          "spiegazione": "Errata: ciclizzano aldoesosi, chetoesosi e aldopentosi."
+        }
       ],
-      "corretta": "B",
+      "corretta": "D",
       "spiegazione": "Aldoesosi (glucosio), chetoesosi (fruttosio) e aldopentosi (ribosio) formano strutture cicliche di 5 o 6 atomi per addizione nucleofila intramolecolare di un –OH sul carbonile. Nel passaggio alla forma ciclica il C1 del D-glucosio, achirale nella forma aperta, diventa un centro stereogenico (carbonio anomerico): si formano gli anomeri α e β, che si interconvertono in equilibrio. Generalmente non partecipa l'–OH del carbonio terminale (ma non sempre, come nel fruttosio).",
-      "pagine": [364, 365, 368]
+      "pagine": [
+        364,
+        365,
+        368
+      ]
     },
     {
       "id": "cho-013",
@@ -226,15 +500,38 @@
       "tipo": "collegamento",
       "testo": "Quale coppia «reazione del glucosio → prodotto» è corretta?",
       "opzioni": [
-        { "id": "A", "testo": "Ossidazione del gruppo aldeidico (C1) → acido glucuronico", "spiegazione": "Errata: l'ossidazione del C1 dà l'acido gluconico (aldonico); il glucuronico deriva dall'ossidazione del C6." },
-        { "id": "B", "testo": "Ossidazione del gruppo alcolico primario (C6) → acido gluconico", "spiegazione": "Errata: dà l'acido glucuronico (uronico)." },
-        { "id": "C", "testo": "Riduzione del gruppo aldeidico → glucitolo (sorbitolo), un alditolo", "spiegazione": "Corretta: la riduzione dell'aldeide ad alcol produce gli alditoli." },
-        { "id": "D", "testo": "Ossidazione di C1 e C6 → acido aldonico", "spiegazione": "Errata: l'ossidazione di entrambi i gruppi dà acidi aldarici (glucarico)." },
-        { "id": "E", "testo": "Riduzione dell'–OH in C2 → desossiribosio", "spiegazione": "Errata: il 2-desossiribosio deriva dal ribosio, non dal glucosio." }
+        {
+          "id": "A",
+          "testo": "Riduzione del gruppo aldeidico → glucitolo (sorbitolo), un alditolo",
+          "spiegazione": "Corretta: la riduzione dell'aldeide ad alcol produce gli alditoli."
+        },
+        {
+          "id": "B",
+          "testo": "Ossidazione del gruppo aldeidico (C1) → acido glucuronico",
+          "spiegazione": "Errata: l'ossidazione del C1 dà l'acido gluconico (aldonico); il glucuronico deriva dall'ossidazione del C6."
+        },
+        {
+          "id": "C",
+          "testo": "Ossidazione del gruppo alcolico primario (C6) → acido gluconico",
+          "spiegazione": "Errata: dà l'acido glucuronico (uronico)."
+        },
+        {
+          "id": "D",
+          "testo": "Ossidazione di C1 e C6 → acido aldonico",
+          "spiegazione": "Errata: l'ossidazione di entrambi i gruppi dà acidi aldarici (glucarico)."
+        },
+        {
+          "id": "E",
+          "testo": "Riduzione dell'–OH in C2 → desossiribosio",
+          "spiegazione": "Errata: il 2-desossiribosio deriva dal ribosio, non dal glucosio."
+        }
       ],
-      "corretta": "C",
+      "corretta": "A",
       "spiegazione": "Reazioni dei monosaccaridi: ossidazione del gruppo aldeidico → acidi aldonici (acido gluconico); ossidazione del gruppo alcolico primario → acidi uronici (acido glucuronico); ossidazione di entrambi → acidi aldarici (acido glucarico). Riduzione del gruppo aldeidico → alditoli (glucitolo o sorbitolo); riduzione di un gruppo alcolico → dal ribosio (RNA) al 2-desossiribosio (DNA). Gli acidi aldonici formano esteri intramolecolari detti lattoni.",
-      "pagine": [372, 375]
+      "pagine": [
+        372,
+        375
+      ]
     },
     {
       "id": "cho-014",
@@ -244,15 +541,38 @@
       "tipo": "ragionamento",
       "testo": "Perché la fosforilazione del glucosio a glucosio 6-fosfato è importante appena il glucosio entra nella cellula?",
       "opzioni": [
-        { "id": "A", "testo": "Perché rende il glucosio più lipofilo, facilitandone l'uscita", "spiegazione": "Errata: il fosfato aggiunge cariche negative e trattiene la molecola nella cellula." },
-        { "id": "B", "testo": "Perché attiva lo zucchero per le trasformazioni successive e lo intrappola nella cellula, dato che la maggior parte delle cellule non ha trasportatori per gli zuccheri fosforilati", "spiegazione": "Corretta: sono i due effetti della fosforilazione indicati nelle slide." },
-        { "id": "C", "testo": "Perché trasforma il glucosio in un polisaccaride di riserva", "spiegazione": "Errata: la fosforilazione è solo il primo passo." },
-        { "id": "D", "testo": "Perché converte il glucosio in fruttosio", "spiegazione": "Errata: non è l'effetto della fosforilazione." },
-        { "id": "E", "testo": "Perché impedisce che il glucosio venga ossidato", "spiegazione": "Errata: il glucosio 6-fosfato è il primo metabolita di molte vie, tra cui la glicolisi ossidativa." }
+        {
+          "id": "A",
+          "testo": "Perché rende il glucosio più lipofilo, facilitandone l'uscita",
+          "spiegazione": "Errata: il fosfato aggiunge cariche negative e trattiene la molecola nella cellula."
+        },
+        {
+          "id": "B",
+          "testo": "Perché trasforma il glucosio in un polisaccaride di riserva",
+          "spiegazione": "Errata: la fosforilazione è solo il primo passo."
+        },
+        {
+          "id": "C",
+          "testo": "Perché attiva lo zucchero per le trasformazioni successive e lo intrappola nella cellula, dato che la maggior parte delle cellule non ha trasportatori per gli zuccheri fosforilati",
+          "spiegazione": "Corretta: sono i due effetti della fosforilazione indicati nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Perché converte il glucosio in fruttosio",
+          "spiegazione": "Errata: non è l'effetto della fosforilazione."
+        },
+        {
+          "id": "E",
+          "testo": "Perché impedisce che il glucosio venga ossidato",
+          "spiegazione": "Errata: il glucosio 6-fosfato è il primo metabolita di molte vie, tra cui la glicolisi ossidativa."
+        }
       ],
-      "corretta": "B",
+      "corretta": "C",
       "spiegazione": "Gli intermedi del metabolismo dei carboidrati sono derivati fosforilati (esteri fosforici). La fosforilazione ha due effetti: attiva lo zucchero per le trasformazioni chimiche successive, e lo intrappola nella cellula, perché la maggior parte delle cellule non ha trasportatori di membrana per gli zuccheri fosforilati. La fosforilazione del glucosio genera il glucosio 6-fosfato, primo metabolita di molte vie cellulari, come la glicolisi.",
-      "pagine": [373, 374]
+      "pagine": [
+        373,
+        374
+      ]
     },
     {
       "id": "cho-015",
@@ -262,15 +582,40 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sui derivati dei monosaccaridi è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Gli amminozuccheri derivano dalla sostituzione dell'–OH in C6 con un gruppo amminico", "spiegazione": "Errata: la sostituzione riguarda l'–OH in C2 (glucosammina, galattosammina, mannosammina)." },
-        { "id": "B", "testo": "L'acido sialico è un esoso a 6 atomi di carbonio", "spiegazione": "Errata: gli acidi sialici hanno uno scheletro di 9 atomi di carbonio." },
-        { "id": "C", "testo": "N-acetilglucosammina (NAG) e acido N-acetilmuramico (NAM) sono i monomeri dei polimeri strutturali di molte pareti batteriche", "spiegazione": "Corretta: il gruppo amminico è comunemente acetilato, come in NAG e NAM, che formano il peptidoglicano." },
-        { "id": "D", "testo": "L'acido glucuronico è neutro a pH fisiologico", "spiegazione": "Errata: il gruppo carbossilico conferisce una carica negativa a pH neutro." },
-        { "id": "E", "testo": "I legami N-glicosidici uniscono due monosaccaridi attraverso un ossigeno", "spiegazione": "Errata: il legame N-glicosidico unisce il carbonio anomerico all'azoto di un'ammina." }
+        {
+          "id": "A",
+          "testo": "Gli amminozuccheri derivano dalla sostituzione dell'–OH in C6 con un gruppo amminico",
+          "spiegazione": "Errata: la sostituzione riguarda l'–OH in C2 (glucosammina, galattosammina, mannosammina)."
+        },
+        {
+          "id": "B",
+          "testo": "L'acido sialico è un esoso a 6 atomi di carbonio",
+          "spiegazione": "Errata: gli acidi sialici hanno uno scheletro di 9 atomi di carbonio."
+        },
+        {
+          "id": "C",
+          "testo": "N-acetilglucosammina (NAG) e acido N-acetilmuramico (NAM) sono i monomeri dei polimeri strutturali di molte pareti batteriche",
+          "spiegazione": "Corretta: il gruppo amminico è comunemente acetilato, come in NAG e NAM, che formano il peptidoglicano."
+        },
+        {
+          "id": "D",
+          "testo": "L'acido glucuronico è neutro a pH fisiologico",
+          "spiegazione": "Errata: il gruppo carbossilico conferisce una carica negativa a pH neutro."
+        },
+        {
+          "id": "E",
+          "testo": "I legami N-glicosidici uniscono due monosaccaridi attraverso un ossigeno",
+          "spiegazione": "Errata: il legame N-glicosidico unisce il carbonio anomerico all'azoto di un'ammina."
+        }
       ],
       "corretta": "C",
       "spiegazione": "Derivati degli zuccheri: amminozuccheri, in cui l'–OH del C2 è sostituito da un gruppo amminico (glucosammina, galattosammina, mannosammina), spesso acetilato (NAG, NAM), monomeri dei polimeri strutturali delle pareti batteriche; acidi aldonici e uronici (gluconico, glucuronico), carichi negativamente a pH neutro; acidi sialici (scheletro a 9 C, come l'acido N-acetilneuramminico di glicoproteine e glicolipidi della superficie cellulare); derivati fosforilati, intermedi metabolici. Il legame N-glicosidico unisce il carbonio anomerico all'azoto di un'ammina.",
-      "pagine": [370, 371, 372, 373]
+      "pagine": [
+        370,
+        371,
+        372,
+        373
+      ]
     },
     {
       "id": "cho-016",
@@ -280,15 +625,38 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sul maltosio è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È formato da glucosio e fruttosio con legame α(1→2)", "spiegazione": "Errata: questo è il saccarosio." },
-        { "id": "B", "testo": "È formato da due glucosi uniti da un legame α(1→4); è riducente perché il C1 della seconda unità è libero", "spiegazione": "Corretta: il C1 del glucosio di destra è emiacetalico e in equilibrio con la forma aperta." },
-        { "id": "C", "testo": "È uno zucchero non riducente", "spiegazione": "Errata: ha un carbonio anomerico libero ed è riducente." },
-        { "id": "D", "testo": "È formato da galattosio e glucosio con legame β(1→4)", "spiegazione": "Errata: questo è il lattosio." },
-        { "id": "E", "testo": "Non può derivare dall'idrolisi dell'amido", "spiegazione": "Errata: si forma per parziale idrolisi dell'amido, per esempio con gli enzimi del malto." }
+        {
+          "id": "A",
+          "testo": "È formato da due glucosi uniti da un legame α(1→4); è riducente perché il C1 della seconda unità è libero",
+          "spiegazione": "Corretta: il C1 del glucosio di destra è emiacetalico e in equilibrio con la forma aperta."
+        },
+        {
+          "id": "B",
+          "testo": "È formato da glucosio e fruttosio con legame α(1→2)",
+          "spiegazione": "Errata: questo è il saccarosio."
+        },
+        {
+          "id": "C",
+          "testo": "È uno zucchero non riducente",
+          "spiegazione": "Errata: ha un carbonio anomerico libero ed è riducente."
+        },
+        {
+          "id": "D",
+          "testo": "È formato da galattosio e glucosio con legame β(1→4)",
+          "spiegazione": "Errata: questo è il lattosio."
+        },
+        {
+          "id": "E",
+          "testo": "Non può derivare dall'idrolisi dell'amido",
+          "spiegazione": "Errata: si forma per parziale idrolisi dell'amido, per esempio con gli enzimi del malto."
+        }
       ],
-      "corretta": "B",
+      "corretta": "A",
       "spiegazione": "Il maltosio (glucosio + glucosio) si forma in uno degli stadi dell'idrolisi dell'amido catalizzata dagli enzimi del malto (germinazione controllata ed essiccazione dei cereali) e può essere ottenuto per parziale idrolisi dell'amido. Il C1 anomerico dell'unità di sinistra (α-D-glucosio) è legato all'–OH del C4 dell'unità di destra con un legame α(1→4). Il C1 di destra è libero: il maltosio è riducente e la sua configurazione si interconverte tra α e β.",
-      "pagine": [377, 378]
+      "pagine": [
+        377,
+        378
+      ]
     },
     {
       "id": "cho-017",
@@ -298,15 +666,38 @@
       "tipo": "ragionamento",
       "testo": "Perché, quando si scrive un legame glicosidico, è sempre necessario indicare se è α o β, mentre per un monosaccaride libero in soluzione questo non è fisso?",
       "opzioni": [
-        { "id": "A", "testo": "Perché nel monosaccaride libero non esiste il carbonio anomerico", "spiegazione": "Errata: la forma ciclica del monosaccaride libero ha il carbonio anomerico." },
-        { "id": "B", "testo": "Perché la formazione del legame glicosidico «congela» la configurazione del carbonio anomerico, che nel monosaccaride libero si interconverte tra α e β attraverso la forma aperta", "spiegazione": "Corretta: è quanto spiegato nelle slide sui disaccaridi." },
-        { "id": "C", "testo": "Perché gli anomeri α e β hanno la stessa reattività", "spiegazione": "Errata: le slide sottolineano che anomeri α e β hanno proprietà differenti." },
-        { "id": "D", "testo": "Perché il legame glicosidico si forma sempre con il C6", "spiegazione": "Errata: il legame coinvolge l'–OH anomerico e un –OH di un altro monosaccaride (es. C4, C2, C6)." },
-        { "id": "E", "testo": "Perché i legami β esistono solo nei polisaccaridi vegetali", "spiegazione": "Errata: anche il lattosio, disaccaride del latte, ha un legame β." }
+        {
+          "id": "A",
+          "testo": "Perché la formazione del legame glicosidico «congela» la configurazione del carbonio anomerico, che nel monosaccaride libero si interconverte tra α e β attraverso la forma aperta",
+          "spiegazione": "Corretta: è quanto spiegato nelle slide sui disaccaridi."
+        },
+        {
+          "id": "B",
+          "testo": "Perché nel monosaccaride libero non esiste il carbonio anomerico",
+          "spiegazione": "Errata: la forma ciclica del monosaccaride libero ha il carbonio anomerico."
+        },
+        {
+          "id": "C",
+          "testo": "Perché gli anomeri α e β hanno la stessa reattività",
+          "spiegazione": "Errata: le slide sottolineano che anomeri α e β hanno proprietà differenti."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il legame glicosidico si forma sempre con il C6",
+          "spiegazione": "Errata: il legame coinvolge l'–OH anomerico e un –OH di un altro monosaccaride (es. C4, C2, C6)."
+        },
+        {
+          "id": "E",
+          "testo": "Perché i legami β esistono solo nei polisaccaridi vegetali",
+          "spiegazione": "Errata: anche il lattosio, disaccaride del latte, ha un legame β."
+        }
       ],
-      "corretta": "B",
+      "corretta": "A",
       "spiegazione": "I disaccaridi si formano per condensazione tra l'ossidrile emiacetalico (o emichetalico) di un monosaccaride e un ossidrile di un altro: il legame glicosidico è covalente. Nella forma emiacetalica libera esiste un equilibrio con la forma aperta, che consente la libera interconversione tra α e β (anomero α: –OH sotto l'anello; β: sopra). Il legame glicosidico congela la configurazione del carbonio anomerico, quindi va sempre specificato se è α o β; la differenza ha conseguenze, per esempio sulla digeribilità (amido α contro cellulosa β).",
-      "pagine": [376, 391]
+      "pagine": [
+        376,
+        391
+      ]
     },
     {
       "id": "cho-018",
@@ -316,15 +707,38 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sul lattosio è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È formato da galattosio e glucosio con un legame β(1→4) tra il C1 del galattosio e il C4 del glucosio; è riducente perché il C1 del glucosio è libero", "spiegazione": "Corretta: è la struttura Gal(β1→4)Glc descritta nelle slide." },
-        { "id": "B", "testo": "È formato da glucosio e galattosio con legame α(1→2)", "spiegazione": "Errata: il legame è β(1→4)." },
-        { "id": "C", "testo": "È non riducente perché entrambi i carboni anomerici sono impegnati", "spiegazione": "Errata: il C1 anomerico del glucosio è libero." },
-        { "id": "D", "testo": "Il latte materno ne contiene meno dello 0,5%", "spiegazione": "Errata: il latte materno ne contiene dal 2 all'8,5%." },
-        { "id": "E", "testo": "Non viene fermentato da alcun batterio", "spiegazione": "Errata: i batteri lattici lo fermentano ad acido lattico (formaggi, yogurt)." }
+        {
+          "id": "A",
+          "testo": "È formato da glucosio e galattosio con legame α(1→2)",
+          "spiegazione": "Errata: il legame è β(1→4)."
+        },
+        {
+          "id": "B",
+          "testo": "È non riducente perché entrambi i carboni anomerici sono impegnati",
+          "spiegazione": "Errata: il C1 anomerico del glucosio è libero."
+        },
+        {
+          "id": "C",
+          "testo": "Il latte materno ne contiene meno dello 0,5%",
+          "spiegazione": "Errata: il latte materno ne contiene dal 2 all'8,5%."
+        },
+        {
+          "id": "D",
+          "testo": "Non viene fermentato da alcun batterio",
+          "spiegazione": "Errata: i batteri lattici lo fermentano ad acido lattico (formaggi, yogurt)."
+        },
+        {
+          "id": "E",
+          "testo": "È formato da galattosio e glucosio con un legame β(1→4) tra il C1 del galattosio e il C4 del glucosio; è riducente perché il C1 del glucosio è libero",
+          "spiegazione": "Corretta: è la struttura Gal(β1→4)Glc descritta nelle slide."
+        }
       ],
-      "corretta": "A",
+      "corretta": "E",
       "spiegazione": "Il lattosio è formato da β-D-galattosio e D-glucosio uniti da un legame β(1→4) tra il C1 anomerico del galattosio e il C4 (non anomerico) del glucosio: Gal(β1→4)Glc. Il C1 del glucosio è libero, quindi il lattosio è riducente e il glucosio può essere α o β. Il latte materno contiene dal 2 all'8,5% di lattosio, principale nutriente glucidico del neonato. Batteri lattici (Streptococcus, Lactobacillus) lo fermentano ad acido lattico, acidificando il latte (formaggi e yogurt).",
-      "pagine": [379, 380]
+      "pagine": [
+        379,
+        380
+      ]
     },
     {
       "id": "cho-019",
@@ -334,15 +748,39 @@
       "tipo": "ragionamento",
       "testo": "Il saccarosio è formato da α-D-glucosio e β-D-fruttosio. Quale caratteristica del legame lo rende non riducente?",
       "opzioni": [
-        { "id": "A", "testo": "Il legame è α(1→4) tra due glucosi", "spiegazione": "Errata: il saccarosio contiene glucosio e fruttosio." },
-        { "id": "B", "testo": "Il legame α1→2β coinvolge il C1 anomerico del glucosio e il C2 anomerico del fruttosio, quindi entrambe le estremità riducenti sono impegnate", "spiegazione": "Corretta: nessuna delle due unità può aprirsi esponendo un gruppo carbonilico." },
-        { "id": "C", "testo": "Il fruttosio non ha un carbonio anomerico", "spiegazione": "Errata: nel fruttosio ciclico il carbonio anomerico è il C2." },
-        { "id": "D", "testo": "Il glucosio nel saccarosio è in forma aperta", "spiegazione": "Errata: entrambe le unità sono cicliche." },
-        { "id": "E", "testo": "Il saccarosio contiene un legame β(1→4) come il lattosio", "spiegazione": "Errata: il legame è α1→2β." }
+        {
+          "id": "A",
+          "testo": "Il legame è α(1→4) tra due glucosi",
+          "spiegazione": "Errata: il saccarosio contiene glucosio e fruttosio."
+        },
+        {
+          "id": "B",
+          "testo": "Il legame α1→2β coinvolge il C1 anomerico del glucosio e il C2 anomerico del fruttosio, quindi entrambe le estremità riducenti sono impegnate",
+          "spiegazione": "Corretta: nessuna delle due unità può aprirsi esponendo un gruppo carbonilico."
+        },
+        {
+          "id": "C",
+          "testo": "Il fruttosio non ha un carbonio anomerico",
+          "spiegazione": "Errata: nel fruttosio ciclico il carbonio anomerico è il C2."
+        },
+        {
+          "id": "D",
+          "testo": "Il glucosio nel saccarosio è in forma aperta",
+          "spiegazione": "Errata: entrambe le unità sono cicliche."
+        },
+        {
+          "id": "E",
+          "testo": "Il saccarosio contiene un legame β(1→4) come il lattosio",
+          "spiegazione": "Errata: il legame è α1→2β."
+        }
       ],
       "corretta": "B",
       "spiegazione": "Il saccarosio si forma per condensazione di α-D-glucosio e β-D-fruttosio con un legame α1→2β tra il C1 anomerico del glucosio e il C2 anomerico del fruttosio. Entrambi i carboni anomerici sono impegnati nel legame glicosidico, quindi il saccarosio è uno zucchero non riducente. Maltosio e lattosio invece hanno un C1 libero e sono riducenti. Nella rappresentazione, il fruttosio va ruotato di 180°, invertendo la posizione dei sostituenti.",
-      "pagine": [381, 382, 383]
+      "pagine": [
+        381,
+        382,
+        383
+      ]
     },
     {
       "id": "cho-020",
@@ -352,15 +790,41 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sui frutto-oligosaccaridi (FOS) è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Sono oligosaccaridi del β-D-fruttosio (DP 3-9) uniti da legami β(1→2) con un'unità di α-D-glucosio all'estremità; resistono alle glicosidasi del tenue e sono prebiotici", "spiegazione": "Corretta: raggiungono il colon non modificati e stimolano selettivamente i bifidobatteri." },
-        { "id": "B", "testo": "Sono digeriti dalla lattasi nel duodeno", "spiegazione": "Errata: non vengono idrolizzati dalle glicosidasi intestinali." },
-        { "id": "C", "testo": "Sono probiotici, cioè microrganismi vivi", "spiegazione": "Errata: sono prebiotici (nutrimento per la flora), non organismi vivi." },
-        { "id": "D", "testo": "Derivano dall'idrolisi dell'amido", "spiegazione": "Errata: si ottengono per idrolisi dall'inulina (o per sintesi da saccarosio con enzimi fungini)." },
-        { "id": "E", "testo": "Riducono la massa fecale", "spiegazione": "Errata: ne aumentano la massa e la frequenza delle evacuazioni." }
+        {
+          "id": "A",
+          "testo": "Sono digeriti dalla lattasi nel duodeno",
+          "spiegazione": "Errata: non vengono idrolizzati dalle glicosidasi intestinali."
+        },
+        {
+          "id": "B",
+          "testo": "Sono oligosaccaridi del β-D-fruttosio (DP 3-9) uniti da legami β(1→2) con un'unità di α-D-glucosio all'estremità; resistono alle glicosidasi del tenue e sono prebiotici",
+          "spiegazione": "Corretta: raggiungono il colon non modificati e stimolano selettivamente i bifidobatteri."
+        },
+        {
+          "id": "C",
+          "testo": "Sono probiotici, cioè microrganismi vivi",
+          "spiegazione": "Errata: sono prebiotici (nutrimento per la flora), non organismi vivi."
+        },
+        {
+          "id": "D",
+          "testo": "Derivano dall'idrolisi dell'amido",
+          "spiegazione": "Errata: si ottengono per idrolisi dall'inulina (o per sintesi da saccarosio con enzimi fungini)."
+        },
+        {
+          "id": "E",
+          "testo": "Riducono la massa fecale",
+          "spiegazione": "Errata: ne aumentano la massa e la frequenza delle evacuazioni."
+        }
       ],
-      "corretta": "A",
+      "corretta": "B",
       "spiegazione": "I FOS sono oligosaccaridi del β-D-fruttosio con grado di polimerizzazione 3-9, uniti da legami β(1→2), con un'unità di α-D-glucosio all'estremità; sono carboidrati di riserva vegetali (grano, segale, cipolle, porri, carciofi, cicoria) ottenuti per idrolisi dall'inulina. Non vengono idrolizzati dalle glicosidasi del tenue e raggiungono il colon intatti, dove stimolano selettivamente la crescita di popolazioni come i bifidobatteri: sono prebiotici (i probiotici sono invece microrganismi vivi). Fanno parte della fibra e aumentano massa fecale e frequenza delle evacuazioni.",
-      "pagine": [385, 386, 387, 388, 420]
+      "pagine": [
+        385,
+        386,
+        387,
+        388,
+        420
+      ]
     },
     {
       "id": "cho-021",
@@ -370,15 +834,39 @@
       "tipo": "collegamento",
       "testo": "Perché il consumo di legumi, ricchi di raffinosio, stachiosio e verbascosio, causa spesso meteorismo?",
       "opzioni": [
-        { "id": "A", "testo": "Perché questi oligosaccaridi vengono assorbiti troppo rapidamente", "spiegazione": "Errata: al contrario, non vengono digeriti né assorbiti nel tenue." },
-        { "id": "B", "testo": "Perché inibiscono la lipasi pancreatica", "spiegazione": "Errata: non è il meccanismo." },
-        { "id": "C", "testo": "Perché sono α-galattosidi che l'uomo non idrolizza (manca l'α-galattosidasi): arrivano al colon e vengono fermentati dalla flora batterica con produzione di gas", "spiegazione": "Corretta: gli oligosaccaridi non digeribili subiscono fermentazione batterica intestinale." },
-        { "id": "D", "testo": "Perché contengono lattosio", "spiegazione": "Errata: contengono galattosio, glucosio e fruttosio ma non sono lattosio." },
-        { "id": "E", "testo": "Perché stimolano la secrezione di HCl", "spiegazione": "Errata: non è il meccanismo." }
+        {
+          "id": "A",
+          "testo": "Perché questi oligosaccaridi vengono assorbiti troppo rapidamente",
+          "spiegazione": "Errata: al contrario, non vengono digeriti né assorbiti nel tenue."
+        },
+        {
+          "id": "B",
+          "testo": "Perché sono α-galattosidi che l'uomo non idrolizza (manca l'α-galattosidasi): arrivano al colon e vengono fermentati dalla flora batterica con produzione di gas",
+          "spiegazione": "Corretta: gli oligosaccaridi non digeribili subiscono fermentazione batterica intestinale."
+        },
+        {
+          "id": "C",
+          "testo": "Perché inibiscono la lipasi pancreatica",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "Perché contengono lattosio",
+          "spiegazione": "Errata: contengono galattosio, glucosio e fruttosio ma non sono lattosio."
+        },
+        {
+          "id": "E",
+          "testo": "Perché stimolano la secrezione di HCl",
+          "spiegazione": "Errata: non è il meccanismo."
+        }
       ],
-      "corretta": "C",
+      "corretta": "B",
       "spiegazione": "Gli oligosaccaridi (3-9 monosaccaridi) sono per lo più non digeribili e subiscono fermentazione da parte della flora batterica intestinale. Il raffinosio (barbabietole, miele, legumi) è il più semplice degli α-galattosidi, Gal(α1→6)Glc(α1→2β)Fru; insieme a stachiosio (tetrasaccaride) e verbascosio (pentasaccaride) forma la famiglia RFO. Viene idrolizzato dall'α-galattosidasi, di cui il tratto digerente umano non è provvisto. La fermentazione nel colon produce gas.",
-      "pagine": [384, 385, 436]
+      "pagine": [
+        384,
+        385,
+        436
+      ]
     },
     {
       "id": "cho-022",
@@ -388,15 +876,39 @@
       "tipo": "affermazioni",
       "testo": "Secondo la classificazione dei carboidrati di interesse agro-alimentare per grado di polimerizzazione (DP), quale abbinamento è corretto?",
       "opzioni": [
-        { "id": "A", "testo": "Polioli (sorbitolo, mannitolo, xilitolo) – carboidrati complessi", "spiegazione": "Errata: i polioli sono classificati tra i carboidrati semplici." },
-        { "id": "B", "testo": "Oligosaccaridi (DP 3-9) – raffinosio, stachiosio, FOS, GOS", "spiegazione": "Corretta: è la classificazione della tabella." },
-        { "id": "C", "testo": "Disaccaridi (DP 2) – amido e glicogeno", "spiegazione": "Errata: amido e glicogeno sono polisaccaridi." },
-        { "id": "D", "testo": "Polisaccaridi (DP > 9) – saccarosio e lattosio", "spiegazione": "Errata: sono disaccaridi." },
-        { "id": "E", "testo": "Monosaccaridi (DP 1) – maltosio", "spiegazione": "Errata: il maltosio è un disaccaride." }
+        {
+          "id": "A",
+          "testo": "Polioli (sorbitolo, mannitolo, xilitolo) – carboidrati complessi",
+          "spiegazione": "Errata: i polioli sono classificati tra i carboidrati semplici."
+        },
+        {
+          "id": "B",
+          "testo": "Disaccaridi (DP 2) – amido e glicogeno",
+          "spiegazione": "Errata: amido e glicogeno sono polisaccaridi."
+        },
+        {
+          "id": "C",
+          "testo": "Oligosaccaridi (DP 3-9) – raffinosio, stachiosio, FOS, GOS",
+          "spiegazione": "Corretta: è la classificazione della tabella."
+        },
+        {
+          "id": "D",
+          "testo": "Polisaccaridi (DP > 9) – saccarosio e lattosio",
+          "spiegazione": "Errata: sono disaccaridi."
+        },
+        {
+          "id": "E",
+          "testo": "Monosaccaridi (DP 1) – maltosio",
+          "spiegazione": "Errata: il maltosio è un disaccaride."
+        }
       ],
-      "corretta": "B",
+      "corretta": "C",
       "spiegazione": "Classificazione per grado di polimerizzazione (DP): carboidrati semplici = monosaccaridi (DP 1: glucosio, fruttosio, galattosio), disaccaridi (DP 2: saccarosio, lattosio, maltosio), oligosaccaridi (DP 3-9: raffinosio, stachiosio, FOS, GOS) e polioli (sorbitolo, mannitolo, xilitolo, lattitolo, maltitolo); carboidrati complessi = polisaccaridi (DP > 9): amido (amilosio, amilopectina, amidi modificati) e polisaccaridi non amidacei (cellulosa, emicellulose, pectine, inulina).",
-      "pagine": [355, 356, 359]
+      "pagine": [
+        355,
+        356,
+        359
+      ]
     },
     {
       "id": "cho-023",
@@ -406,15 +918,38 @@
       "tipo": "ragionamento",
       "testo": "Cellulosa e amilosio sono entrambi polimeri lineari di glucosio uniti in 1→4. Perché l'uomo digerisce l'amilosio ma non la cellulosa?",
       "opzioni": [
-        { "id": "A", "testo": "Perché la cellulosa contiene fruttosio", "spiegazione": "Errata: la cellulosa è formata solo da β-D-glucosio." },
-        { "id": "B", "testo": "Perché la cellulosa è ramificata", "spiegazione": "Errata: la cellulosa è lineare." },
-        { "id": "C", "testo": "Perché la cellulosa è troppo piccola", "spiegazione": "Errata: le catene di cellulosa arrivano a circa 3000 unità." },
-        { "id": "D", "testo": "Perché l'uomo possiede enzimi che scindono i legami α-glicosidici ma non i β-glicosidici: la cellulosa ha legami β(1→4), l'amilosio α(1→4)", "spiegazione": "Corretta: la differenza sta nella stereochimica del legame glicosidico." },
-        { "id": "E", "testo": "Perché la cellulosa viene distrutta dalla cottura", "spiegazione": "Errata: la cellulosa resta indigeribile e costituisce fibra insolubile." }
+        {
+          "id": "A",
+          "testo": "Perché la cellulosa contiene fruttosio",
+          "spiegazione": "Errata: la cellulosa è formata solo da β-D-glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la cellulosa è ramificata",
+          "spiegazione": "Errata: la cellulosa è lineare."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la cellulosa è troppo piccola",
+          "spiegazione": "Errata: le catene di cellulosa arrivano a circa 3000 unità."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la cellulosa viene distrutta dalla cottura",
+          "spiegazione": "Errata: la cellulosa resta indigeribile e costituisce fibra insolubile."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'uomo possiede enzimi che scindono i legami α-glicosidici ma non i β-glicosidici: la cellulosa ha legami β(1→4), l'amilosio α(1→4)",
+          "spiegazione": "Corretta: la differenza sta nella stereochimica del legame glicosidico."
+        }
       ],
-      "corretta": "D",
+      "corretta": "E",
       "spiegazione": "La differenza tra cellulosa e amilosio è la stereochimica del legame glicosidico: α nell'amilosio, β nella cellulosa. L'uomo possiede enzimi in grado di scindere i legami α-glicosidici ma non i β-glicosidici, quindi la cellulosa non viene digerita e costituisce fibra insolubile. Molti batteri hanno enzimi β-glicosidasici (cellulasi): le termiti e i ruminanti digeriscono la cellulosa grazie ai microrganismi del loro intestino o rumine.",
-      "pagine": [390, 391]
+      "pagine": [
+        390,
+        391
+      ]
     },
     {
       "id": "cho-024",
@@ -424,15 +959,38 @@
       "tipo": "ragionamento",
       "testo": "Perché la cellulosa è insolubile e strutturalmente resistente, mentre amido e glicogeno sono più adatti alla riserva?",
       "opzioni": [
-        { "id": "A", "testo": "Perché la cellulosa è un eteropolisaccaride", "spiegazione": "Errata: è un omopolisaccaride di β-D-glucosio." },
-        { "id": "B", "testo": "Perché i legami β(1→4) favoriscono catene diritte che si affiancano con legami a idrogeno in fibrille compatte, poco accessibili all'acqua; i legami α(1→4) favoriscono strutture curve in cui l'acqua penetra", "spiegazione": "Corretta: è la relazione struttura-funzione indicata nelle slide." },
-        { "id": "C", "testo": "Perché la cellulosa contiene ponti disolfuro", "spiegazione": "Errata: la cellulosa non contiene zolfo." },
-        { "id": "D", "testo": "Perché la cellulosa è legata a proteine", "spiegazione": "Errata: la sua resistenza deriva dall'organizzazione delle catene." },
-        { "id": "E", "testo": "Perché il glicogeno contiene legami β", "spiegazione": "Errata: il glicogeno contiene legami α(1→4) e α(1→6)." }
+        {
+          "id": "A",
+          "testo": "Perché la cellulosa è un eteropolisaccaride",
+          "spiegazione": "Errata: è un omopolisaccaride di β-D-glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la cellulosa contiene ponti disolfuro",
+          "spiegazione": "Errata: la cellulosa non contiene zolfo."
+        },
+        {
+          "id": "C",
+          "testo": "Perché i legami β(1→4) favoriscono catene diritte che si affiancano con legami a idrogeno in fibrille compatte, poco accessibili all'acqua; i legami α(1→4) favoriscono strutture curve in cui l'acqua penetra",
+          "spiegazione": "Corretta: è la relazione struttura-funzione indicata nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la cellulosa è legata a proteine",
+          "spiegazione": "Errata: la sua resistenza deriva dall'organizzazione delle catene."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il glicogeno contiene legami β",
+          "spiegazione": "Errata: il glicogeno contiene legami α(1→4) e α(1→6)."
+        }
       ],
-      "corretta": "B",
+      "corretta": "C",
       "spiegazione": "I legami β(1→4) della cellulosa favoriscono catene diritte (ottimali per la funzione strutturale); i legami a idrogeno tra ossidrili di catene vicine formano fibrille compatte con accesso ridotto all'acqua, quindi la cellulosa è insolubile (resistenza allo shock osmotico nella parete vegetale). I legami α(1→4) di amido e glicogeno favoriscono strutture curve, più adatte alla riserva, che permettono all'acqua di interagire con gli ossidrili.",
-      "pagine": [390, 402]
+      "pagine": [
+        390,
+        402
+      ]
     },
     {
       "id": "cho-025",
@@ -442,15 +1000,39 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione su chitina e chitosano è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "La chitina è un omopolimero di N-acetilglucosammina con legami β(1→4), strutturalmente simile alla cellulosa; per deacetilazione dà il chitosano, solubile", "spiegazione": "Corretta: è quanto riportato; la chitina è il biopolimero più abbondante dopo la cellulosa." },
-        { "id": "B", "testo": "La chitina è formata da glucosio con legami α(1→6)", "spiegazione": "Errata: è formata da NAG con legami β(1→4)." },
-        { "id": "C", "testo": "Il chitosano si ottiene per acetilazione della chitina", "spiegazione": "Errata: si ottiene per deacetilazione." },
-        { "id": "D", "testo": "La chitina è il principale polisaccaride di riserva degli animali", "spiegazione": "Errata: è un polisaccaride strutturale (esoscheletri, funghi); la riserva animale è il glicogeno." },
-        { "id": "E", "testo": "Il chitosano aumenta l'assorbimento dei grassi alimentari", "spiegazione": "Errata: secondo gli studi riportati lo riduce." }
+        {
+          "id": "A",
+          "testo": "La chitina è formata da glucosio con legami α(1→6)",
+          "spiegazione": "Errata: è formata da NAG con legami β(1→4)."
+        },
+        {
+          "id": "B",
+          "testo": "Il chitosano si ottiene per acetilazione della chitina",
+          "spiegazione": "Errata: si ottiene per deacetilazione."
+        },
+        {
+          "id": "C",
+          "testo": "La chitina è il principale polisaccaride di riserva degli animali",
+          "spiegazione": "Errata: è un polisaccaride strutturale (esoscheletri, funghi); la riserva animale è il glicogeno."
+        },
+        {
+          "id": "D",
+          "testo": "Il chitosano aumenta l'assorbimento dei grassi alimentari",
+          "spiegazione": "Errata: secondo gli studi riportati lo riduce."
+        },
+        {
+          "id": "E",
+          "testo": "La chitina è un omopolimero di N-acetilglucosammina con legami β(1→4), strutturalmente simile alla cellulosa; per deacetilazione dà il chitosano, solubile",
+          "spiegazione": "Corretta: è quanto riportato; la chitina è il biopolimero più abbondante dopo la cellulosa."
+        }
       ],
-      "corretta": "A",
+      "corretta": "E",
       "spiegazione": "La chitina è un omopolimero di N-acetilglucosammina (NAG) con legami β(1→4), strutturalmente simile alla cellulosa; si trova in funghi e lieviti e forma l'esoscheletro di insetti e crostacei. È il biopolimero più abbondante dopo la cellulosa. Per ottenerla dai crostacei si decalcifica in HCl, si deproteinizza in NaOH e si decolora; per deacetilazione si ottiene il chitosano, solubile. Nello stomaco il chitosano emulsiona i grassi e a pH acido forma un gel che li intrappola, riducendone l'assorbimento.",
-      "pagine": [392, 393, 394]
+      "pagine": [
+        392,
+        393,
+        394
+      ]
     },
     {
       "id": "cho-026",
@@ -460,15 +1042,37 @@
       "tipo": "ragionamento",
       "testo": "Secondo le slide, con quale meccanismo il chitosano riduce l'assorbimento dei grassi alimentari?",
       "opzioni": [
-        { "id": "A", "testo": "Inibisce competitivamente la lipasi pancreatica nel sito attivo", "spiegazione": "Errata: il meccanismo descritto è fisico (intrappolamento), non un'inibizione enzimatica competitiva." },
-        { "id": "B", "testo": "Nello stomaco emulsiona i grassi e a pH acido forma un gel che li intrappola, proteggendoli dalle lipasi: vengono espulsi invece di essere idrolizzati e assorbiti", "spiegazione": "Corretta: è il meccanismo riportato da studi in vitro e su modelli animali." },
-        { "id": "C", "testo": "Aumenta la secrezione di sali biliari", "spiegazione": "Errata: non è il meccanismo descritto." },
-        { "id": "D", "testo": "Viene idrolizzato in glucosio che compete con i lipidi", "spiegazione": "Errata: il chitosano non viene digerito come l'amido." },
-        { "id": "E", "testo": "Si lega ai chilomicroni nel sangue", "spiegazione": "Errata: agisce nel lume gastrointestinale." }
+        {
+          "id": "A",
+          "testo": "Inibisce competitivamente la lipasi pancreatica nel sito attivo",
+          "spiegazione": "Errata: il meccanismo descritto è fisico (intrappolamento), non un'inibizione enzimatica competitiva."
+        },
+        {
+          "id": "B",
+          "testo": "Aumenta la secrezione di sali biliari",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        },
+        {
+          "id": "C",
+          "testo": "Nello stomaco emulsiona i grassi e a pH acido forma un gel che li intrappola, proteggendoli dalle lipasi: vengono espulsi invece di essere idrolizzati e assorbiti",
+          "spiegazione": "Corretta: è il meccanismo riportato da studi in vitro e su modelli animali."
+        },
+        {
+          "id": "D",
+          "testo": "Viene idrolizzato in glucosio che compete con i lipidi",
+          "spiegazione": "Errata: il chitosano non viene digerito come l'amido."
+        },
+        {
+          "id": "E",
+          "testo": "Si lega ai chilomicroni nel sangue",
+          "spiegazione": "Errata: agisce nel lume gastrointestinale."
+        }
       ],
-      "corretta": "B",
+      "corretta": "C",
       "spiegazione": "Studi in vitro e su modelli animali indicano che il chitosano riduce l'assorbimento intestinale dei grassi: nello stomaco li emulsiona e, a pH acido, forma un gel che intrappola i grassi emulsionati, proteggendoli dalle lipasi. I grassi vengono così espulsi invece di essere idrolizzati e assorbiti; gli integratori di chitosano possono ridurre il colesterolo plasmatico e sono proposti come coadiuvanti nella gestione del peso.",
-      "pagine": [394]
+      "pagine": [
+        394
+      ]
     },
     {
       "id": "cho-027",
@@ -478,15 +1082,40 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione sulla struttura del glicogeno è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "È un polimero lineare di glucosio con soli legami α(1→4)", "spiegazione": "Errata: ha ramificazioni α(1→6) ogni 8-10 unità." },
-        { "id": "B", "testo": "È un omopolisaccaride di α-D-glucosio con catene α(1→4) e ramificazioni α(1→6) ogni 8-10 unità, con al centro un dimero di glicogenina", "spiegazione": "Corretta: è la struttura descritta; il granulo può contenere fino a circa 30 000 unità di glucosio." },
-        { "id": "C", "testo": "Contiene legami β(1→4) come la cellulosa", "spiegazione": "Errata: contiene legami α." },
-        { "id": "D", "testo": "È la riserva energetica delle cellule vegetali", "spiegazione": "Errata: è la riserva delle cellule animali (e di alcuni funghi); quella vegetale è l'amido." },
-        { "id": "E", "testo": "Si trova solo nel cervello", "spiegazione": "Errata: è abbondante soprattutto nel fegato e nel muscolo scheletrico." }
+        {
+          "id": "A",
+          "testo": "È un omopolisaccaride di α-D-glucosio con catene α(1→4) e ramificazioni α(1→6) ogni 8-10 unità, con al centro un dimero di glicogenina",
+          "spiegazione": "Corretta: è la struttura descritta; il granulo può contenere fino a circa 30 000 unità di glucosio."
+        },
+        {
+          "id": "B",
+          "testo": "È un polimero lineare di glucosio con soli legami α(1→4)",
+          "spiegazione": "Errata: ha ramificazioni α(1→6) ogni 8-10 unità."
+        },
+        {
+          "id": "C",
+          "testo": "Contiene legami β(1→4) come la cellulosa",
+          "spiegazione": "Errata: contiene legami α."
+        },
+        {
+          "id": "D",
+          "testo": "È la riserva energetica delle cellule vegetali",
+          "spiegazione": "Errata: è la riserva delle cellule animali (e di alcuni funghi); quella vegetale è l'amido."
+        },
+        {
+          "id": "E",
+          "testo": "Si trova solo nel cervello",
+          "spiegazione": "Errata: è abbondante soprattutto nel fegato e nel muscolo scheletrico."
+        }
       ],
-      "corretta": "B",
+      "corretta": "A",
       "spiegazione": "Il glicogeno è un omopolisaccaride di α-D-glucosio di riserva delle cellule animali (e di alcuni funghi), abbondante in fegato e muscolo. Catene lineari α(1→4) con ramificazioni α(1→6) ogni 8-10 unità. Ogni granulo ha al centro un dimero di glicogenina (monomero circa 38 kDa), primer della sintesi; nel modello a strati ogni catena ha circa 14 residui, le catene interne B hanno due punti di ramificazione e le esterne A nessuno. Un granulo contiene fino a circa 30 000 unità di glucosio.",
-      "pagine": [395, 396, 397, 399]
+      "pagine": [
+        395,
+        396,
+        397,
+        399
+      ]
     },
     {
       "id": "cho-028",
@@ -496,15 +1125,37 @@
       "tipo": "ragionamento",
       "testo": "Nell'epatocita nutrito, il glucosio immagazzinato come glicogeno raggiungerebbe una concentrazione di circa 0,4 M se fosse libero. Perché la polimerizzazione è vantaggiosa?",
       "opzioni": [
-        { "id": "A", "testo": "Perché il glicogeno è più facilmente ossidabile del glucosio", "spiegazione": "Errata: il vantaggio indicato è osmotico." },
-        { "id": "B", "testo": "Perché una concentrazione così alta di glucosio libero creerebbe un'osmolarità tale da far entrare acqua e distruggere la cellula; il polimero riduce drasticamente il numero di particelle osmoticamente attive", "spiegazione": "Corretta: è la motivazione riportata nelle slide." },
-        { "id": "C", "testo": "Perché il glucosio libero non può essere trasportato fuori dalla cellula", "spiegazione": "Errata: non è il motivo indicato." },
-        { "id": "D", "testo": "Perché la polimerizzazione produce ATP", "spiegazione": "Errata: la sintesi del glicogeno consuma energia." },
-        { "id": "E", "testo": "Perché il glicogeno è idrofobico", "spiegazione": "Errata: il glicogeno interagisce con l'acqua (circa 2 g di H₂O per g)." }
+        {
+          "id": "A",
+          "testo": "Perché una concentrazione così alta di glucosio libero creerebbe un'osmolarità tale da far entrare acqua e distruggere la cellula; il polimero riduce drasticamente il numero di particelle osmoticamente attive",
+          "spiegazione": "Corretta: è la motivazione riportata nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il glicogeno è più facilmente ossidabile del glucosio",
+          "spiegazione": "Errata: il vantaggio indicato è osmotico."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il glucosio libero non può essere trasportato fuori dalla cellula",
+          "spiegazione": "Errata: non è il motivo indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la polimerizzazione produce ATP",
+          "spiegazione": "Errata: la sintesi del glicogeno consuma energia."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il glicogeno è idrofobico",
+          "spiegazione": "Errata: il glicogeno interagisce con l'acqua (circa 2 g di H₂O per g)."
+        }
       ],
-      "corretta": "B",
+      "corretta": "A",
       "spiegazione": "Nel glicogeno la struttura compatta dei granuli permette di immagazzinare il glucosio in eccesso e di liberarlo rapidamente quando serve. Nell'epatocita nutrito il glucosio polimerizzato raggiungerebbe circa 0,4 M come monomero: un'osmolarità così elevata farebbe entrare acqua e distruggerebbe la cellula. Polimerizzando, molte molecole di glucosio diventano una sola particella osmotica.",
-      "pagine": [400]
+      "pagine": [
+        400
+      ]
     },
     {
       "id": "cho-029",
@@ -514,15 +1165,37 @@
       "tipo": "calcolo",
       "testo": "Un uomo di 70 kg ha circa 100 g di glicogeno epatico e fino a 400 g di glicogeno muscolare. Perché il muscolo contiene più glicogeno in assoluto, pur avendone una percentuale più bassa (1-2% contro 5-10% del peso del fegato)?",
       "opzioni": [
-        { "id": "A", "testo": "Perché il glicogeno muscolare è più ramificato", "spiegazione": "Errata: non è la spiegazione proposta." },
-        { "id": "B", "testo": "Perché il fegato non sintetizza glicogeno", "spiegazione": "Errata: il fegato sintetizza glicogeno." },
-        { "id": "C", "testo": "Perché il muscolo trasforma i lipidi in glicogeno", "spiegazione": "Errata: non è il meccanismo." },
-        { "id": "D", "testo": "Perché la massa del muscolo scheletrico nel corpo è molto maggiore di quella del fegato: conta la differenza tra concentrazione percentuale e quantità assoluta", "spiegazione": "Corretta: una percentuale più bassa su una massa molto più grande dà una quantità assoluta maggiore." },
-        { "id": "E", "testo": "Perché il glicogeno muscolare è prodotto dalla flora intestinale", "spiegazione": "Errata: non ha senso biologico." }
+        {
+          "id": "A",
+          "testo": "Perché il glicogeno muscolare è più ramificato",
+          "spiegazione": "Errata: non è la spiegazione proposta."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il fegato non sintetizza glicogeno",
+          "spiegazione": "Errata: il fegato sintetizza glicogeno."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il muscolo trasforma i lipidi in glicogeno",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la massa del muscolo scheletrico nel corpo è molto maggiore di quella del fegato: conta la differenza tra concentrazione percentuale e quantità assoluta",
+          "spiegazione": "Corretta: una percentuale più bassa su una massa molto più grande dà una quantità assoluta maggiore."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il glicogeno muscolare è prodotto dalla flora intestinale",
+          "spiegazione": "Errata: non ha senso biologico."
+        }
       ],
       "corretta": "D",
       "spiegazione": "Piccole quantità di glicogeno sono presenti in tutte le cellule animali; in fegato e muscolo rappresentano una parte significativa del peso umido (5-10% nel fegato, 1-2% nel muscolo). Poiché la massa muscolare è molto maggiore di quella epatica, un uomo di 70 kg immagazzina circa 100 g di glicogeno nel fegato e fino a 400 g nel muscolo. L'energia immagazzinata come glicogeno è comunque molto inferiore (circa 1%) a quella dei triacilgliceroli.",
-      "pagine": [400]
+      "pagine": [
+        400
+      ]
     },
     {
       "id": "cho-030",
@@ -532,15 +1205,41 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione su amilosio e amilopectina è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "L'amilosio è circa l'80% dell'amido e ha ramificazioni ogni 8-10 residui", "spiegazione": "Errata: l'amilosio è circa il 20% ed è lineare." },
-        { "id": "B", "testo": "L'amilopectina è lineare e forma eliche di 6 residui per giro", "spiegazione": "Errata: le eliche sono tipiche dell'amilosio; l'amilopectina è ramificata." },
-        { "id": "C", "testo": "L'amilosio (circa 20%) è lineare con legami α(1→4) e forma eliche; l'amilopectina (circa 80%) è ramificata con legami α(1→6) ogni 24-30 residui", "spiegazione": "Corretta: è la descrizione delle slide; l'amilopectina è meno ramificata del glicogeno." },
-        { "id": "D", "testo": "L'amilopectina ha più ramificazioni del glicogeno", "spiegazione": "Errata: il glicogeno è più ramificato (ogni 8-12 residui contro 24-30)." },
-        { "id": "E", "testo": "Amilosio e amilopectina contengono legami β", "spiegazione": "Errata: contengono legami α." }
+        {
+          "id": "A",
+          "testo": "L'amilosio è circa l'80% dell'amido e ha ramificazioni ogni 8-10 residui",
+          "spiegazione": "Errata: l'amilosio è circa il 20% ed è lineare."
+        },
+        {
+          "id": "B",
+          "testo": "L'amilopectina è lineare e forma eliche di 6 residui per giro",
+          "spiegazione": "Errata: le eliche sono tipiche dell'amilosio; l'amilopectina è ramificata."
+        },
+        {
+          "id": "C",
+          "testo": "L'amilopectina ha più ramificazioni del glicogeno",
+          "spiegazione": "Errata: il glicogeno è più ramificato (ogni 8-12 residui contro 24-30)."
+        },
+        {
+          "id": "D",
+          "testo": "L'amilosio (circa 20%) è lineare con legami α(1→4) e forma eliche; l'amilopectina (circa 80%) è ramificata con legami α(1→6) ogni 24-30 residui",
+          "spiegazione": "Corretta: è la descrizione delle slide; l'amilopectina è meno ramificata del glicogeno."
+        },
+        {
+          "id": "E",
+          "testo": "Amilosio e amilopectina contengono legami β",
+          "spiegazione": "Errata: contengono legami α."
+        }
       ],
-      "corretta": "C",
+      "corretta": "D",
       "spiegazione": "L'amido è una miscela di amilosio (circa 20%: catene lineari α(1→4), DP 200-1000, 30-150 kDa, eliche di circa 6 residui per giro al centro del granulo) e amilopectina (circa 80%: catene ramificate con legami α(1→6) ogni 24-30 residui, DP 1000-6000, 10⁵-10⁶ Da, strutture reticolari disposte radialmente nel granulo). Il glicogeno è più ramificato (ogni 8-12 residui).",
-      "pagine": [404, 405, 406, 408, 409]
+      "pagine": [
+        404,
+        405,
+        406,
+        408,
+        409
+      ]
     },
     {
       "id": "cho-031",
@@ -550,15 +1249,41 @@
       "tipo": "ragionamento",
       "testo": "Perché la gelatinizzazione dell'amido durante la cottura aumenta la sua digeribilità?",
       "opzioni": [
-        { "id": "A", "testo": "Perché è una reazione chimica che idrolizza i legami glicosidici", "spiegazione": "Errata: la gelatinizzazione è un processo fisico, non una reazione chimica." },
-        { "id": "B", "testo": "Perché l'acqua a 50-70 °C penetra nei granuli e disorganizza i cristalli, rompendo i legami intermolecolari tra amilosio e amilopectina: le catene diventano più esposte agli enzimi digestivi", "spiegazione": "Corretta: i granuli si rigonfiano e le catene sono più accessibili all'azione idrolitica." },
-        { "id": "C", "testo": "Perché trasforma l'amilosio in cellulosa", "spiegazione": "Errata: non avviene alcuna conversione chimica." },
-        { "id": "D", "testo": "Perché elimina l'acqua dai granuli", "spiegazione": "Errata: il processo richiede acqua (soglia circa 30-35%)." },
-        { "id": "E", "testo": "Perché forma cristalli resistenti alla digestione", "spiegazione": "Errata: questo avviene con la retrogradazione, durante il raffreddamento." }
+        {
+          "id": "A",
+          "testo": "Perché è una reazione chimica che idrolizza i legami glicosidici",
+          "spiegazione": "Errata: la gelatinizzazione è un processo fisico, non una reazione chimica."
+        },
+        {
+          "id": "B",
+          "testo": "Perché trasforma l'amilosio in cellulosa",
+          "spiegazione": "Errata: non avviene alcuna conversione chimica."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'acqua a 50-70 °C penetra nei granuli e disorganizza i cristalli, rompendo i legami intermolecolari tra amilosio e amilopectina: le catene diventano più esposte agli enzimi digestivi",
+          "spiegazione": "Corretta: i granuli si rigonfiano e le catene sono più accessibili all'azione idrolitica."
+        },
+        {
+          "id": "D",
+          "testo": "Perché elimina l'acqua dai granuli",
+          "spiegazione": "Errata: il processo richiede acqua (soglia circa 30-35%)."
+        },
+        {
+          "id": "E",
+          "testo": "Perché forma cristalli resistenti alla digestione",
+          "spiegazione": "Errata: questo avviene con la retrogradazione, durante il raffreddamento."
+        }
       ],
-      "corretta": "B",
+      "corretta": "C",
       "spiegazione": "A temperatura ambiente l'amido è insolubile. Scaldando in presenza di acqua (50-70 °C, a seconda dell'origine vegetale, con almeno il 30-35% di acqua all'interfaccia), l'acqua penetra nei granuli e disorganizza i cristalli, rompendo i legami tra amilosio e amilopectina; i granuli si rigonfiano e parte dell'amilopectina (poi anche dell'amilosio) passa in soluzione. È un processo fisico: l'amido gelatinizzato è molto più accessibile agli enzimi digestivi. Avviene nella cottura di semolini, polenta, pasta, riso e nella panificazione.",
-      "pagine": [411, 412, 413, 415, 416]
+      "pagine": [
+        411,
+        412,
+        413,
+        415,
+        416
+      ]
     },
     {
       "id": "cho-032",
@@ -568,15 +1293,39 @@
       "tipo": "collegamento",
       "testo": "Il pane raffermo e la pasta cotta e poi raffreddata contengono una quota maggiore di amido resistente. Quale fenomeno lo spiega?",
       "opzioni": [
-        { "id": "A", "testo": "La gelatinizzazione completa", "spiegazione": "Errata: la gelatinizzazione aumenta la digeribilità." },
-        { "id": "B", "testo": "L'idrolisi enzimatica dell'amilopectina durante la conservazione", "spiegazione": "Errata: non è il fenomeno descritto." },
-        { "id": "C", "testo": "La formazione di legami β durante il raffreddamento", "spiegazione": "Errata: la stereochimica dei legami non cambia." },
-        { "id": "D", "testo": "La fermentazione da lieviti", "spiegazione": "Errata: non è il fenomeno descritto." },
-        { "id": "E", "testo": "La retrogradazione: raffreddando, le catene di amilosio e amilopectina si riassociano escludendo l'acqua e formano una struttura cristallina resistente alla digestione", "spiegazione": "Corretta: l'amido retrogradato rappresenta la frazione di amido resistente, che può però essere nuovamente gelatinizzata con il calore." }
+        {
+          "id": "A",
+          "testo": "La gelatinizzazione completa",
+          "spiegazione": "Errata: la gelatinizzazione aumenta la digeribilità."
+        },
+        {
+          "id": "B",
+          "testo": "L'idrolisi enzimatica dell'amilopectina durante la conservazione",
+          "spiegazione": "Errata: non è il fenomeno descritto."
+        },
+        {
+          "id": "C",
+          "testo": "La formazione di legami β durante il raffreddamento",
+          "spiegazione": "Errata: la stereochimica dei legami non cambia."
+        },
+        {
+          "id": "D",
+          "testo": "La retrogradazione: raffreddando, le catene di amilosio e amilopectina si riassociano escludendo l'acqua e formano una struttura cristallina resistente alla digestione",
+          "spiegazione": "Corretta: l'amido retrogradato rappresenta la frazione di amido resistente, che può però essere nuovamente gelatinizzata con il calore."
+        },
+        {
+          "id": "E",
+          "testo": "La fermentazione da lieviti",
+          "spiegazione": "Errata: non è il fenomeno descritto."
+        }
       ],
-      "corretta": "E",
+      "corretta": "D",
       "spiegazione": "Quando l'amido riscaldato viene raffreddato si verifica la retrogradazione: l'amido gelatinizzato si trasforma in una forma cristallina resistente alla digestione. Le catene si legano tra loro escludendo l'acqua; la struttura ordinata si ripristina, ma mai in una configurazione simile a quella iniziale. Pane, cereali, patate, riso e pasta contengono percentuali diverse di amido retrogradato, cioè amido resistente (es. il pane raffermo). L'amido retrogradato può essere nuovamente gelatinizzato con il calore.",
-      "pagine": [414, 416, 464]
+      "pagine": [
+        414,
+        416,
+        464
+      ]
     },
     {
       "id": "cho-033",
@@ -586,15 +1335,40 @@
       "tipo": "affermazioni",
       "testo": "Quale affermazione su destrano e inulina è CORRETTA?",
       "opzioni": [
-        { "id": "A", "testo": "Il destrano è un polimero di β-D-fruttosio presente nella cicoria", "spiegazione": "Errata: il destrano è un polimero di α-D-glucosio di lieviti e batteri." },
-        { "id": "B", "testo": "Il destrano (lieviti e batteri) è un polimero di α-D-glucosio con catene α(1→6) e brevi ramificazioni; l'inulina è un polimero non ramificato di β-D-fruttosio con legami β(2→1) e un glucosio iniziale", "spiegazione": "Corretta: corrisponde alla descrizione delle slide." },
-        { "id": "C", "testo": "L'inulina è un polimero di glucosio digeribile dall'amilasi", "spiegazione": "Errata: l'inulina è formata da fruttosio e non è digerita dall'uomo." },
-        { "id": "D", "testo": "L'inulina è la riserva glucidica degli animali", "spiegazione": "Errata: è la riserva di alcuni vegetali che non accumulano amido." },
-        { "id": "E", "testo": "Il destrano è il principale componente della fibra insolubile", "spiegazione": "Errata: le slide citano il destrano come addensante alimentare e cosmetico." }
+        {
+          "id": "A",
+          "testo": "Il destrano è un polimero di β-D-fruttosio presente nella cicoria",
+          "spiegazione": "Errata: il destrano è un polimero di α-D-glucosio di lieviti e batteri."
+        },
+        {
+          "id": "B",
+          "testo": "L'inulina è un polimero di glucosio digeribile dall'amilasi",
+          "spiegazione": "Errata: l'inulina è formata da fruttosio e non è digerita dall'uomo."
+        },
+        {
+          "id": "C",
+          "testo": "L'inulina è la riserva glucidica degli animali",
+          "spiegazione": "Errata: è la riserva di alcuni vegetali che non accumulano amido."
+        },
+        {
+          "id": "D",
+          "testo": "Il destrano (lieviti e batteri) è un polimero di α-D-glucosio con catene α(1→6) e brevi ramificazioni; l'inulina è un polimero non ramificato di β-D-fruttosio con legami β(2→1) e un glucosio iniziale",
+          "spiegazione": "Corretta: corrisponde alla descrizione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Il destrano è il principale componente della fibra insolubile",
+          "spiegazione": "Errata: le slide citano il destrano come addensante alimentare e cosmetico."
+        }
       ],
-      "corretta": "B",
+      "corretta": "D",
       "spiegazione": "Destrano: polisaccaride di riserva di lieviti e batteri, polimero di α-D-glucosio con catene α(1→6) e brevi ramificazioni α(1→2), α(1→3) o α(1→4); è usato come addensante in campo alimentare e cosmetico. Inulina: riserva glucidica di alcuni vegetali che non accumulano amido (es. cicoria, topinambur, patata dolce); è un polimero non ramificato di β-D-fruttosio con legami β(2→1) e una molecola di glucosio all'inizio della catena; è fonte di FOS ed è usata come fibra, sostituto di zucchero e grassi e prebiotico.",
-      "pagine": [417, 418, 419, 420]
+      "pagine": [
+        417,
+        418,
+        419,
+        420
+      ]
     },
     {
       "id": "cho-034",
@@ -604,15 +1378,39 @@
       "tipo": "ragionamento",
       "testo": "Glicogenosintesi e glicogenolisi sono regolate da due ormoni opposti. Quale abbinamento è corretto?",
       "opzioni": [
-        { "id": "A", "testo": "Insulina → glicogenolisi; glucagone → glicogenosintesi", "spiegazione": "Errata: gli effetti sono invertiti." },
-        { "id": "B", "testo": "Glucagone → entrambe", "spiegazione": "Errata: il glucagone stimola solo la glicogenolisi." },
-        { "id": "C", "testo": "Adrenalina → glicogenosintesi; cortisolo → glicogenolisi", "spiegazione": "Errata: non è l'abbinamento riportato nelle slide." },
-        { "id": "D", "testo": "Insulina → glicogenosintesi a partire dal glucosio plasmatico; glucagone → glicogenolisi con liberazione di glucosio", "spiegazione": "Corretta: è quanto indicato nelle slide." },
-        { "id": "E", "testo": "Nessun ormone regola il glicogeno", "spiegazione": "Errata: insulina e glucagone ne regolano sintesi e degradazione." }
+        {
+          "id": "A",
+          "testo": "Insulina → glicogenolisi; glucagone → glicogenosintesi",
+          "spiegazione": "Errata: gli effetti sono invertiti."
+        },
+        {
+          "id": "B",
+          "testo": "Glucagone → entrambe",
+          "spiegazione": "Errata: il glucagone stimola solo la glicogenolisi."
+        },
+        {
+          "id": "C",
+          "testo": "Adrenalina → glicogenosintesi; cortisolo → glicogenolisi",
+          "spiegazione": "Errata: non è l'abbinamento riportato nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Insulina → glicogenosintesi a partire dal glucosio plasmatico; glucagone → glicogenolisi con liberazione di glucosio",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Nessun ormone regola il glicogeno",
+          "spiegazione": "Errata: insulina e glucagone ne regolano sintesi e degradazione."
+        }
       ],
       "corretta": "D",
       "spiegazione": "La sintesi del glicogeno dal glucosio plasmatico (glicogenosintesi) è stimolata dall'insulina; la sua degradazione (glicogenolisi), che libera glucosio, è stimolata dal glucagone. A livello enzimatico la glicogeno sintasi è attiva nella forma defosforilata, mentre la glicogeno fosforilasi (che usa il PLP come coenzima) è attiva nella forma fosforilata.",
-      "pagine": [224, 271, 399]
+      "pagine": [
+        224,
+        271,
+        399
+      ]
     }
   ]
 }
