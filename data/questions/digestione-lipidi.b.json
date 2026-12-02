@@ -1,0 +1,988 @@
+{
+  "argomento": "digestione-lipidi",
+  "titolo": "Digestione e assorbimento dei lipidi (secondo blocco)",
+  "domande": [
+    {
+      "id": "ldg-027",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Lipasi e fasi della digestione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Nella tabella dei fattori coinvolti nella digestione lipidica, quale associazione origine – fattore – luogo d'azione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Fegato – lipasi pancreatica – stomaco",
+          "spiegazione": "Errata: la lipasi pancreatica deriva dal pancreas e agisce nel duodeno."
+        },
+        {
+          "id": "B",
+          "testo": "Stomaco – colipasi – esofago",
+          "spiegazione": "Errata: la colipasi è pancreatica e agisce nel duodeno."
+        },
+        {
+          "id": "C",
+          "testo": "Fegato – sali biliari – duodeno (emulsione dei grassi)",
+          "spiegazione": "Corretta: è la riga della tabella."
+        },
+        {
+          "id": "D",
+          "testo": "Bocca – lipasi gastrica – duodeno",
+          "spiegazione": "Errata: dalla bocca deriva la lipasi linguale."
+        },
+        {
+          "id": "E",
+          "testo": "Pancreas – lipasi linguale – bocca",
+          "spiegazione": "Errata: la lipasi linguale è secreta dalla lingua."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Tabella delle slide: bocca – lipasi linguale – bocca, esofago, stomaco; stomaco – lipasi gastrica – stomaco, duodeno; pancreas – lipasi pancreatica – duodeno (idrolisi con produzione di monogliceridi e acidi grassi); pancreas – colipasi pancreatica – duodeno (favorisce l'adesione della lipasi alle micelle); fegato – sali biliari – duodeno (emulsione dei grassi). Altri fattori: colesterolo esterasi e fosfolipasi A2 (pancreas esocrino), I-FABP (cellule intestinali).",
+      "pagine": [
+        558,
+        559
+      ]
+    },
+    {
+      "id": "ldg-028",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Lipasi e fasi della digestione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Qual è la composizione approssimativa dei lipidi introdotti con la dieta?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "90% colesterolo, 10% trigliceridi",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "B",
+          "testo": "90% trigliceridi, 10% altri lipidi (colesterolo, esteri del colesterolo, fosfolipidi, acidi grassi non esterificati)",
+          "spiegazione": "Corretta: è la composizione indicata."
+        },
+        {
+          "id": "C",
+          "testo": "50% fosfolipidi, 50% trigliceridi",
+          "spiegazione": "Errata: i trigliceridi prevalgono nettamente."
+        },
+        {
+          "id": "D",
+          "testo": "Solo acidi grassi liberi",
+          "spiegazione": "Errata: sono una piccola quota."
+        },
+        {
+          "id": "E",
+          "testo": "Soprattutto vitamine liposolubili",
+          "spiegazione": "Errata: sono componenti minori."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I lipidi introdotti con la dieta sono per circa il 90% trigliceridi e per il 10% altri lipidi: colesterolo, esteri del colesterolo, fosfolipidi e acidi grassi non esterificati. La quota predominante, i trigliceridi, è insolubile in acqua: per questo la digestione richiede emulsione e formazione di micelle.",
+      "pagine": [
+        557
+      ]
+    },
+    {
+      "id": "ldg-029",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il grafico delle slide mostra la trigliceridemia dopo un pasto: parte da circa 80 mg/100 ml, raggiunge un picco di circa 230 mg/100 ml intorno alla 4ª ora e torna al valore basale verso la 7ª-8ª ora. Come si interpreta questo andamento?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il picco è immediato perché i trigliceridi passano subito nel sangue portale",
+          "spiegazione": "Errata: i trigliceridi a catena lunga passano dalla linfa e il picco è ritardato."
+        },
+        {
+          "id": "B",
+          "testo": "La discesa è dovuta all'eliminazione renale dei trigliceridi",
+          "spiegazione": "Errata: i trigliceridi non sono eliminati dal rene."
+        },
+        {
+          "id": "C",
+          "testo": "Il picco riflette l'immissione in circolo dei chilomicroni (via linfa) dopo digestione, assorbimento e risintesi dei trigliceridi; la discesa riflette l'azione della lipoproteina lipasi e la rimozione dei remnants da parte del fegato",
+          "spiegazione": "Corretta: è l'interpretazione coerente con le slide."
+        },
+        {
+          "id": "D",
+          "testo": "Il picco è dovuto alla lipolisi del tessuto adiposo a digiuno",
+          "spiegazione": "Errata: il grafico è post-prandiale."
+        },
+        {
+          "id": "E",
+          "testo": "I trigliceridi non variano dopo un pasto",
+          "spiegazione": "Errata: il grafico mostra un aumento marcato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Dopo un pasto i trigliceridi devono essere emulsionati, idrolizzati, assorbiti, risintetizzati nell'enterocita e incorporati nei chilomicroni, che passano nella linfa e poi nel sangue: per questo il picco di trigliceridemia è ritardato (circa 4 ore). La LPL dei capillari, attivata dall'ApoC-II, idrolizza i trigliceridi; muscolo e tessuto adiposo captano gli acidi grassi; i remnants sono captati dal fegato e rimossi entro 2-3 ore, riportando la trigliceridemia al valore basale.",
+      "pagine": [
+        556,
+        579,
+        580
+      ]
+    },
+    {
+      "id": "ldg-030",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Un bambino presenta plasma lattescente a digiuno per accumulo di chilomicroni. Un deficit di quale proteina spiegherebbe il quadro, secondo i meccanismi descritti nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Lipasi gastrica",
+          "spiegazione": "Errata: il suo deficit ridurrebbe la digestione, non la clearance dei chilomicroni."
+        },
+        {
+          "id": "B",
+          "testo": "Lipoproteina lipasi o del suo attivatore ApoC-II",
+          "spiegazione": "Corretta: senza LPL attiva i trigliceridi dei chilomicroni non vengono idrolizzati e i chilomicroni si accumulano."
+        },
+        {
+          "id": "C",
+          "testo": "Colesterolo esterasi",
+          "spiegazione": "Errata: non riguarda la rimozione dei chilomicroni."
+        },
+        {
+          "id": "D",
+          "testo": "Fosfolipasi A2",
+          "spiegazione": "Errata: non riguarda la rimozione dei chilomicroni."
+        },
+        {
+          "id": "E",
+          "testo": "I-FABP",
+          "spiegazione": "Errata: un suo deficit ridurrebbe la formazione di chilomicroni."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La lipoproteina lipasi dell'endotelio capillare, attivata dall'ApoC-II dei chilomicroni, scinde i trigliceridi in glicerolo e acidi grassi, captati da muscolo e tessuto adiposo; i chilomicroni residui vengono poi rimossi dal fegato entro 2-3 ore. Un deficit di LPL o di ApoC-II impedisce l'idrolisi dei trigliceridi: i chilomicroni persistono in circolo e il plasma appare lattescente anche a digiuno.",
+      "pagine": [
+        580
+      ]
+    },
+    {
+      "id": "ldg-031",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Qual è l'ordine corretto delle tappe di digestione e assorbimento dei lipidi descritte nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Formazione di chilomicroni → emulsione → idrolisi → assorbimento",
+          "spiegazione": "Errata: i chilomicroni si formano dopo l'assorbimento."
+        },
+        {
+          "id": "B",
+          "testo": "Idrolisi → emulsione → esocitosi → micelle",
+          "spiegazione": "Errata: l'emulsione precede l'idrolisi."
+        },
+        {
+          "id": "C",
+          "testo": "Emulsione → micelle miste → idrolisi da parte delle lipasi → assorbimento → risintesi dei trigliceridi → formazione dei chilomicroni → esocitosi nella linfa",
+          "spiegazione": "Corretta: sono le tappe 1-7 delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Assorbimento → emulsione → idrolisi → chilomicroni",
+          "spiegazione": "Errata: l'assorbimento segue l'idrolisi."
+        },
+        {
+          "id": "E",
+          "testo": "Esocitosi → risintesi → idrolisi → emulsione",
+          "spiegazione": "Errata: è l'ordine inverso."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Tappe della digestione-assorbimento dei lipidi: 1) emulsione dei trigliceridi (sali biliari + lecitina); 2) formazione di micelle miste; 3) idrolisi dei trigliceridi da parte delle lipasi (posizioni 1 e 3) con acidi grassi liberi e monogliceridi; 4) assorbimento dei prodotti di idrolisi da parte delle cellule intestinali; 5) risintesi dei trigliceridi; 6) formazione dei chilomicroni; 7) esocitosi e immissione nella linfa.",
+      "pagine": [
+        575,
+        579
+      ]
+    },
+    {
+      "id": "ldg-032",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Sali biliari e circolazione entero-epatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come si formano gli acidi biliari secondari?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Negli epatociti, per coniugazione con taurina",
+          "spiegazione": "Errata: la coniugazione dà acidi biliari coniugati, non secondari."
+        },
+        {
+          "id": "B",
+          "testo": "Nel pancreas, dalla colesterolo esterasi",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "C",
+          "testo": "Nella cistifellea, per idrolisi dei fosfolipidi",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Nel sangue, per azione della LPL",
+          "spiegazione": "Errata: la LPL idrolizza i trigliceridi."
+        },
+        {
+          "id": "E",
+          "testo": "Ad opera della flora batterica intestinale, per deidrossilazione degli acidi biliari primari (es. acido desossicolico e litocolico)",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Gli epatociti producono gli acidi biliari primari, acido colico e chenodesossicolico, dal colesterolo. Da questi la flora batterica intestinale forma analoghi strutturali, gli acidi biliari secondari (acido desossicolico e acido litocolico), attraverso un processo di deidrossilazione.",
+      "pagine": [
+        572
+      ]
+    },
+    {
+      "id": "ldg-033",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Sali biliari e circolazione entero-epatica",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente ha subito la resezione dell'ileo distale. Quale conseguenza è prevedibile per la circolazione entero-epatica e la digestione dei grassi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Ridotto riassorbimento dei sali biliari, che si perdono con le feci; il pool di sali biliari si riduce e la digestione e l'assorbimento dei grassi peggiorano",
+          "spiegazione": "Corretta: la maggior parte dei sali biliari è riassorbita nell'ileo distale."
+        },
+        {
+          "id": "B",
+          "testo": "Aumento del riassorbimento dei sali biliari",
+          "spiegazione": "Errata: l'ileo distale è la sede principale del riassorbimento."
+        },
+        {
+          "id": "C",
+          "testo": "Nessuna conseguenza, perché i sali biliari sono riassorbiti nello stomaco",
+          "spiegazione": "Errata: non è la sede indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Blocco della secrezione di lipasi pancreatica",
+          "spiegazione": "Errata: la secrezione pancreatica non dipende dall'ileo."
+        },
+        {
+          "id": "E",
+          "testo": "Aumento del colesterolo LDL",
+          "spiegazione": "Errata: la perdita di sali biliari tende a ridurlo, come la colestiramina."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I sali biliari vengono secreti nella bile, immagazzinati nella cistifellea e rilasciati nel duodeno; la maggior parte viene riassorbita nell'ileo distale e ritorna al fegato tramite la vena porta (circolazione entero-epatica, 2-4 g riciclati circa 10 volte al giorno). Senza ileo distale i sali biliari si perdono con le feci, il pool si riduce e l'emulsione e l'assorbimento dei grassi e delle vitamine liposolubili peggiorano.",
+      "pagine": [
+        570,
+        573,
+        574
+      ]
+    },
+    {
+      "id": "ldg-034",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Sali biliari e circolazione entero-epatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale percorso compiono i sali biliari dalla sintesi all'intestino?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sintetizzati dagli epatociti dal colesterolo, raggiungono la cistifellea tramite i canalicoli biliari, vi si accumulano e con la bile sono secreti nel duodeno",
+          "spiegazione": "Corretta: è il percorso descritto nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Sintetizzati nel pancreas, secreti direttamente nello stomaco",
+          "spiegazione": "Errata: sono sintetizzati nel fegato e secreti nel duodeno."
+        },
+        {
+          "id": "C",
+          "testo": "Sintetizzati nell'intestino dalla flora batterica a partire dai trigliceridi",
+          "spiegazione": "Errata: la flora forma solo i secondari a partire dai primari."
+        },
+        {
+          "id": "D",
+          "testo": "Sintetizzati nella cistifellea dalle proteine",
+          "spiegazione": "Errata: derivano dal colesterolo, nel fegato."
+        },
+        {
+          "id": "E",
+          "testo": "Assorbiti con la dieta già pronti",
+          "spiegazione": "Errata: sono sintetizzati dall'organismo."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I sali biliari sono derivati del colesterolo sintetizzati dagli epatociti; raggiungono la cistifellea tramite i canalicoli biliari e vi si accumulano; una volta riversati nella bile vengono secreti nell'intestino (duodeno), sotto stimolo della CCK che provoca la contrazione della colecisti.",
+      "pagine": [
+        560,
+        568
+      ]
+    },
+    {
+      "id": "ldg-035",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Lipasi e fasi della digestione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Dove vanno gli acidi grassi a catena medio-corta liberati nello stomaco dalla lipasi gastrica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Vengono incorporati nei chilomicroni nello stomaco",
+          "spiegazione": "Errata: i chilomicroni si formano negli enterociti."
+        },
+        {
+          "id": "B",
+          "testo": "Vengono eliminati con le feci",
+          "spiegazione": "Errata: vengono assorbiti."
+        },
+        {
+          "id": "C",
+          "testo": "Vengono assorbiti direttamente dalla mucosa gastrica e trasportati al fegato",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Restano nel lume fino al colon",
+          "spiegazione": "Errata: vengono assorbiti nello stomaco."
+        },
+        {
+          "id": "E",
+          "testo": "Vengono trasformati in sali biliari",
+          "spiegazione": "Errata: i sali biliari derivano dal colesterolo."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La lipasi gastrica idrolizza i legami estere in C1 e/o C3 dei trigliceridi liberando prevalentemente acidi grassi a catena medio-corta e un 2-monogliceride. Questi acidi grassi vengono assorbiti direttamente dalla mucosa gastrica e trasportati al fegato, analogamente agli MCT assorbiti nell'intestino senza riesterificazione.",
+      "pagine": [
+        561,
+        579
+      ]
+    },
+    {
+      "id": "ldg-036",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Lipasi e fasi della digestione",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente con pancreatite cronica e insufficienza pancreatica esocrina presenta steatorrea. Quali enzimi della digestione lipidica sono principalmente compromessi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Lipasi linguale e gastrica",
+          "spiegazione": "Errata: non sono pancreatiche e il loro contributo è minimo."
+        },
+        {
+          "id": "B",
+          "testo": "Lipoproteina lipasi",
+          "spiegazione": "Errata: è un enzima dell'endotelio capillare."
+        },
+        {
+          "id": "C",
+          "testo": "ACAT-2 e MGAT",
+          "spiegazione": "Errata: sono enzimi intracellulari dell'enterocita."
+        },
+        {
+          "id": "D",
+          "testo": "Lipasi pancreatica, colipasi, fosfolipasi A2, colesterolo esterasi e lisofosfolipasi",
+          "spiegazione": "Corretta: sono tutti prodotti dal pancreas esocrino."
+        },
+        {
+          "id": "E",
+          "testo": "Sali biliari",
+          "spiegazione": "Errata: sono prodotti dal fegato, non sono enzimi."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Lipasi pancreatica, colipasi (come precolipasi), fosfolipasi A2, colesterolo esterasi e lisofosfolipasi sono prodotte dal pancreas esocrino e riversate nel duodeno, dove avviene la maggior parte della digestione dei lipidi. Le lipasi linguale e gastrica danno un contributo minimo nell'adulto, per cui l'insufficienza pancreatica causa malassorbimento dei grassi (steatorrea).",
+      "pagine": [
+        562,
+        564,
+        565,
+        567
+      ]
+    },
+    {
+      "id": "ldg-037",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Sali biliari e circolazione entero-epatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale fosfolipide è il principale componente della lecitina biliare che contribuisce all'emulsione dei grassi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sfingomielina",
+          "spiegazione": "Errata: non è indicata come componente della lecitina biliare."
+        },
+        {
+          "id": "B",
+          "testo": "Cardiolipina",
+          "spiegazione": "Errata: è un fosfolipide mitocondriale."
+        },
+        {
+          "id": "C",
+          "testo": "Fosfatidilinositolo",
+          "spiegazione": "Errata: non è il componente principale indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Fosfatidilcolina",
+          "spiegazione": "Corretta: la lecitina contiene principalmente fosfatidilcolina."
+        },
+        {
+          "id": "E",
+          "testo": "Colesterolo",
+          "spiegazione": "Errata: non è un fosfolipide."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La digestione dei lipidi nel duodeno e nel digiuno avviene grazie all'azione combinata di sali biliari, miscela di fosfolipidi della bile (lecitina, che contiene principalmente fosfatidilcolina) e idrolasi pancreatiche. L'emulsione si forma grazie alla lecitina ed è stabilizzata dai sali biliari.",
+      "pagine": [
+        560,
+        568
+      ]
+    },
+    {
+      "id": "ldg-038",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché i chilomicroni vengono riversati nella linfa e non direttamente nei capillari sanguigni dei villi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché sono idrosolubili",
+          "spiegazione": "Errata: la loro immissione nella linfa non dipende dalla solubilità."
+        },
+        {
+          "id": "B",
+          "testo": "Perché sono particelle lipoproteiche di grandi dimensioni, esocitate e immesse nella circolazione linfatica, da cui raggiungono il sangue",
+          "spiegazione": "Corretta: le slide indicano l'esocitosi dei chilomicroni nella linfa."
+        },
+        {
+          "id": "C",
+          "testo": "Perché vengono distrutti nel sangue portale",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché trasportano solo proteine",
+          "spiegazione": "Errata: trasportano soprattutto trigliceridi."
+        },
+        {
+          "id": "E",
+          "testo": "Perché sono prodotti dal fegato",
+          "spiegazione": "Errata: sono prodotti dagli enterociti."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le particelle lipidiche assemblate nell'enterocita (trigliceridi 80-90%, fosfolipidi 7-10%, colesterolo 3-5%, con Apo-B48) vengono esocitate e riversate nella circolazione linfatica come chilomicroni; dalla linfa raggiungono il sangue, dove la LPL ne idrolizza i trigliceridi. Al contrario, i prodotti degli MCT passano direttamente nel sangue portale legati all'albumina.",
+      "pagine": [
+        578,
+        579,
+        581
+      ]
+    },
+    {
+      "id": "ldg-039",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale apolipoproteina caratterizza la superficie dei chilomicroni secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Albumina",
+          "spiegazione": "Errata: l'albumina trasporta acidi grassi liberi nel plasma."
+        },
+        {
+          "id": "B",
+          "testo": "I-FABP",
+          "spiegazione": "Errata: è una proteina intracellulare dell'enterocita."
+        },
+        {
+          "id": "C",
+          "testo": "Colipasi",
+          "spiegazione": "Errata: è un cofattore della lipasi pancreatica."
+        },
+        {
+          "id": "D",
+          "testo": "Emoglobina",
+          "spiegazione": "Errata: trasporta O₂."
+        },
+        {
+          "id": "E",
+          "testo": "Apo-B48",
+          "spiegazione": "Corretta: è l'apolipoproteina specifica dei chilomicroni indicata."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "I chilomicroni sono lipoproteine (micelle miste) che presentano sulla superficie specifiche apolipoproteine, in particolare l'Apo-B48. Sui chilomicroni circolanti è presente anche l'ApoC-II, che attiva la lipoproteina lipasi dei capillari.",
+      "pagine": [
+        578,
+        580
+      ]
+    },
+    {
+      "id": "ldg-040",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Secondo lo schema finale delle slide, quali sono i possibili destini degli acidi grassi derivati dai lipidi alimentari?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Solo l'eliminazione con le urine",
+          "spiegazione": "Errata: vengono utilizzati."
+        },
+        {
+          "id": "B",
+          "testo": "Solo la sintesi di glucosio",
+          "spiegazione": "Errata: non è indicato nello schema."
+        },
+        {
+          "id": "C",
+          "testo": "Solo la sintesi di proteine",
+          "spiegazione": "Errata: non è un destino degli acidi grassi."
+        },
+        {
+          "id": "D",
+          "testo": "Solo la formazione di sali biliari",
+          "spiegazione": "Errata: i sali biliari derivano dal colesterolo."
+        },
+        {
+          "id": "E",
+          "testo": "Accumulo come trigliceridi nei tessuti, ossidazione ad acetil-CoA (ciclo di Krebs, energia), sintesi di steroli via HMG-CoA, formazione delle biomembrane e, per gli essenziali, sintesi di prostaglandine, leucotrieni e trombossani",
+          "spiegazione": "Corretta: sono i destini illustrati nello schema."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Lo schema «Assorbimento dei lipidi alimentari e loro destino»: dopo digestione e assorbimento, gli acidi grassi trasportati nel sangue (lipoproteine, albumina; LPL) possono essere accumulati come trigliceridi nei tessuti, ossidati ad acetil-CoA e quindi nel ciclo di Krebs per produrre energia, usati per la biosintesi (acetil-CoA → HMG-CoA → steroli) e per la formazione delle biomembrane; gli acidi grassi essenziali danno prostaglandine, eicosanoidi, leucotrieni e trombossani.",
+      "pagine": [
+        580,
+        581
+      ]
+    },
+    {
+      "id": "ldg-041",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Lipasi e fasi della digestione",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Un trigliceride con acido palmitico in C1, acido oleico in C2 e acido linoleico in C3 viene digerito dalla lipasi pancreatica. Quale monogliceride si forma?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "1-palmitoilglicerolo",
+          "spiegazione": "Errata: la lipasi stacca l'acido grasso in C1."
+        },
+        {
+          "id": "B",
+          "testo": "3-linoleoilglicerolo",
+          "spiegazione": "Errata: la lipasi stacca l'acido grasso in C3."
+        },
+        {
+          "id": "C",
+          "testo": "Glicerolo libero",
+          "spiegazione": "Errata: la lipasi lascia un 2-monogliceride."
+        },
+        {
+          "id": "D",
+          "testo": "1,3-dipalmitoilglicerolo",
+          "spiegazione": "Errata: non è possibile con questo substrato."
+        },
+        {
+          "id": "E",
+          "testo": "2-oleoilglicerolo, con liberazione di acido palmitico e acido linoleico",
+          "spiegazione": "Corretta: la lipasi idrolizza le posizioni 1 e 3, lasciando l'acido grasso in C2."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La lipasi pancreatica attacca le posizioni 1 e 3 dei trigliceridi, producendo acidi grassi liberi e un 2-monoacilglicerolo: dal trigliceride dell'esempio si liberano acido palmitico (C1) e acido linoleico (C3) e resta il 2-oleoilglicerolo. Nell'enterocita il 2-monogliceride è il punto di partenza della risintesi dei trigliceridi (MGAT, DGAT).",
+      "pagine": [
+        564,
+        575,
+        576
+      ]
+    },
+    {
+      "id": "ldg-042",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa avviene ai chilomicroni dopo che hanno ceduto la maggior parte dei trigliceridi ai tessuti periferici?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Diventano chilomicroni residui (remnants), captati dal fegato e completamente rimossi dal circolo entro 2-3 ore dal pasto",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Restano in circolo per giorni",
+          "spiegazione": "Errata: sono rimossi entro 2-3 ore dal pasto."
+        },
+        {
+          "id": "C",
+          "testo": "Ritornano all'intestino tramite la linfa",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Vengono eliminati con le urine",
+          "spiegazione": "Errata: sono captati dal fegato."
+        },
+        {
+          "id": "E",
+          "testo": "Vengono degradati nel muscolo",
+          "spiegazione": "Errata: il muscolo capta gli acidi grassi, non i remnants."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Dopo aver ceduto la maggior parte dei trigliceridi ai tessuti periferici (azione della LPL), i chilomicroni residui (remnants) vengono assorbiti dal fegato e completamente rimossi dal circolo entro due-tre ore dal pasto.",
+      "pagine": [
+        580
+      ]
+    },
+    {
+      "id": "ldg-043",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale enzima della via epatica di sintesi dei trigliceridi converte l'acido fosfatidico in diacilglicerolo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Glicerolo chinasi (GK)",
+          "spiegazione": "Errata: fosforila il glicerolo a glicerolo-3P."
+        },
+        {
+          "id": "B",
+          "testo": "Fosfatidato fosfatasi (PAP)",
+          "spiegazione": "Corretta: rimuove il fosfato dall'acido fosfatidico."
+        },
+        {
+          "id": "C",
+          "testo": "GPAT",
+          "spiegazione": "Errata: acila il glicerolo-3-fosfato."
+        },
+        {
+          "id": "D",
+          "testo": "DGAT",
+          "spiegazione": "Errata: converte il diacilglicerolo in triacilglicerolo."
+        },
+        {
+          "id": "E",
+          "testo": "MGAT",
+          "spiegazione": "Errata: acila il monoacilglicerolo nella via intestinale."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Via epatica (schema delle slide): glicerolo → GK → glicerolo-3-fosfato → GPAT (+ acil-CoA) → acido lisofosfatidico → AGPAT (+ acil-CoA) → acido fosfatidico → PAP (fosfatidato fosfatasi) → diacilglicerolo → DGAT (+ acil-CoA) → triacilglicerolo. Via intestinale: 2-monoacilglicerolo → MGAT → diacilglicerolo → DGAT → triacilglicerolo.",
+      "pagine": [
+        576
+      ]
+    },
+    {
+      "id": "ldg-044",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Lipasi e fasi della digestione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "In quale tratto del tubo digerente avviene principalmente la digestione dei lipidi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Nel duodeno e nel digiuno",
+          "spiegazione": "Corretta: è la sede principale indicata nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Nella cavità orale",
+          "spiegazione": "Errata: qui inizia in maniera blanda."
+        },
+        {
+          "id": "C",
+          "testo": "Nello stomaco",
+          "spiegazione": "Errata: qui prosegue a bassa intensità."
+        },
+        {
+          "id": "D",
+          "testo": "Nel colon",
+          "spiegazione": "Errata: non è la sede principale."
+        },
+        {
+          "id": "E",
+          "testo": "Nell'esofago",
+          "spiegazione": "Errata: non è la sede principale."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La digestione dei lipidi inizia in maniera blanda nella cavità orale (lipasi linguale), prosegue a bassa intensità nello stomaco (lipasi gastrica), ma si realizza principalmente nel duodeno e nel digiuno grazie all'azione combinata di sali biliari, fosfolipidi della bile e idrolasi pancreatiche.",
+      "pagine": [
+        560
+      ]
+    },
+    {
+      "id": "ldg-045",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché gli acidi grassi liberati dalla LPL vengono captati soprattutto da muscolo e tessuto adiposo, e con quali destini?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché muscolo e tessuto adiposo producono i chilomicroni",
+          "spiegazione": "Errata: i chilomicroni sono prodotti dagli enterociti."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la LPL è sull'endotelio dei capillari di questi tessuti: nel muscolo gli acidi grassi sono ossidati (β-ossidazione) per produrre energia, nell'adipocita riuniti al glicerolo per riformare i trigliceridi di riserva",
+          "spiegazione": "Corretta: è quanto descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Perché in questi tessuti gli acidi grassi diventano glucosio",
+          "spiegazione": "Errata: non è il destino indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la LPL è secreta nel lume intestinale",
+          "spiegazione": "Errata: è un enzima endoteliale."
+        },
+        {
+          "id": "E",
+          "testo": "Perché questi tessuti non usano mai acidi grassi",
+          "spiegazione": "Errata: li usano ampiamente."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La lipoproteina lipasi, enzima dell'endotelio dei capillari attivato dall'ApoC-II dei chilomicroni, libera glicerolo e acidi grassi che vengono captati molto rapidamente soprattutto dal muscolo e dal tessuto adiposo. Gli acidi grassi possono essere usati per produrre energia (β-ossidazione, CO₂ e ATP nei miociti) oppure riuniti al glicerolo per riformare i trigliceridi (grassi di riserva negli adipociti).",
+      "pagine": [
+        580
+      ]
+    },
+    {
+      "id": "ldg-046",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Sali biliari e circolazione entero-epatica",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Secondo le slide, il colesterolo si perde ogni giorno come sali biliari fecali (~400 mg), attraverso la pelle (~80 mg) e per la sintesi di ormoni steroidei (~50 mg). Che percentuale circa del totale di queste tre voci rappresentano i sali biliari?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 25%",
+          "spiegazione": "Errata: 400 su 530 è molto più del 25%."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 50%",
+          "spiegazione": "Errata: 400/530 ≈ 75%."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 95%",
+          "spiegazione": "Errata: le altre due voci pesano circa il 25%."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 75%",
+          "spiegazione": "Corretta: 400 / (400 + 80 + 50) = 400/530 ≈ 75%."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 15%",
+          "spiegazione": "Errata: è circa la quota della pelle."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Totale delle tre voci: 400 + 80 + 50 = 530 mg/die. Sali biliari: 400/530 ≈ 75%. Le slide indicano che l'eliminazione fecale di circa 400 mg di sali biliari rappresenta circa la metà del ricambio giornaliero totale di colesterolo, dato che il colesterolo non ha vie cataboliche di degradazione. Il calcolo considera solo le tre voci citate.",
+      "pagine": [
+        574
+      ]
+    },
+    {
+      "id": "ldg-047",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Lipasi e fasi della digestione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale enzima agisce sui lisofosfolipidi nel lume intestinale e che cosa produce?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La lipasi gastrica, che produce trigliceridi",
+          "spiegazione": "Errata: agisce sui trigliceridi nello stomaco."
+        },
+        {
+          "id": "B",
+          "testo": "La colipasi, che produce colesterolo",
+          "spiegazione": "Errata: la colipasi non è un'idrolasi."
+        },
+        {
+          "id": "C",
+          "testo": "La LPL, che produce chilomicroni",
+          "spiegazione": "Errata: la LPL agisce nei capillari."
+        },
+        {
+          "id": "D",
+          "testo": "La lisofosfolipasi pancreatica, che libera un acido grasso dal glicerolo producendo glicerofosfo-X",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "L'ACAT-2, che produce esteri del colesterolo",
+          "spiegazione": "Errata: agisce nell'enterocita."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La lisofosfolipasi pancreatica è prodotta dal pancreas e secreta nel duodeno: agisce sui lisofosfolipidi (formati dalla PLA2) liberando l'acido grasso in posizione 1 e producendo glicerofosfo-X. Insieme a lipasi pancreatica, fosfolipasi A2 e colesterolo esterasi fa parte del pool di enzimi pancreatici che degradano i lipidi alimentari nel lume.",
+      "pagine": [
+        565,
+        575
+      ]
+    },
+    {
+      "id": "ldg-048",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Sali biliari e circolazione entero-epatica",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché, nonostante i lipidi siano idrofobici e gli enzimi digestivi idrosolubili, la lipasi pancreatica riesce a idrolizzare i trigliceridi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'emulsione aumenta la superficie di contatto tra fase acquosa e lipidica, i sali biliari la stabilizzano in micelle miste, e la colipasi ancora la lipasi all'interfaccia",
+          "spiegazione": "Corretta: è la combinazione di meccanismi descritta nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché i trigliceridi si sciolgono nell'acqua a pH alcalino",
+          "spiegazione": "Errata: restano insolubili."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la lipasi entra nelle gocce lipidiche",
+          "spiegazione": "Errata: agisce all'interfaccia."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i trigliceridi vengono prima trasformati in glucosio",
+          "spiegazione": "Errata: non è corretto."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la lipasi è liposolubile",
+          "spiegazione": "Errata: gli enzimi digestivi sono idrosolubili."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Gli enzimi digestivi idrosolubili non possono agire direttamente su molecole altamente idrofobiche: la soluzione è aumentare la superficie di contatto tra fase acquosa e lipidica ed emulsionare i trigliceridi, stabilizzandoli con molecole tensioattive (lecitina e sali biliari) che formano micelle miste. La colipasi attiva la lipasi e la ancora alla superficie della micella/goccia, permettendo l'idrolisi.",
+      "pagine": [
+        557,
+        568,
+        571
+      ]
+    },
+    {
+      "id": "ldg-049",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Assorbimento, chilomicroni e lipoproteina lipasi",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali prodotti della digestione lipidica sono indicati nelle slide come assorbiti dalla mucosa intestinale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Trigliceridi intatti e fosfolipidi intatti",
+          "spiegazione": "Errata: devono essere prima idrolizzati."
+        },
+        {
+          "id": "B",
+          "testo": "Solo glicerolo",
+          "spiegazione": "Errata: l'elenco è più ampio."
+        },
+        {
+          "id": "C",
+          "testo": "Acidi grassi, 2-monoacilgliceroli, lisofosfolipidi (3-fosfo-1-monoacilglicerolo) e steroli non esterificati",
+          "spiegazione": "Corretta: sono i prodotti elencati nello schema."
+        },
+        {
+          "id": "D",
+          "testo": "Chilomicroni",
+          "spiegazione": "Errata: si formano all'interno dell'enterocita."
+        },
+        {
+          "id": "E",
+          "testo": "Esteri del colesterolo intatti",
+          "spiegazione": "Errata: devono essere idrolizzati dalla colesterolo esterasi."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nello schema delle slide, i lipidi emulsionati dai sali biliari sono resi accessibili a lipasi, fosfolipasi e colesteril-esterasi, che li idrolizzano rilasciando: acidi grassi, 2-monoacilgliceroli, 3-fosfo-1-monoacilglicerolo (lisofosfolipidi) e steroli non esterificati, che vengono assorbiti. Nelle cellule intestinali si ricostituiscono trigliceridi, fosfolipidi ed esteri del colesterolo, che con le apoproteine formano i chilomicroni.",
+      "pagine": [
+        575,
+        580
+      ]
+    },
+    {
+      "id": "ldg-050",
+      "argomento": "digestione-lipidi",
+      "sottoargomento": "Sali biliari e circolazione entero-epatica",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono le due funzioni principali della circolazione entero-epatica dei sali biliari secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sintesi del glicogeno e trasporto di ossigeno",
+          "spiegazione": "Errata: non riguardano i sali biliari."
+        },
+        {
+          "id": "B",
+          "testo": "Assorbimento del glucosio e del fruttosio",
+          "spiegazione": "Errata: non dipendono dai sali biliari."
+        },
+        {
+          "id": "C",
+          "testo": "Sintesi delle proteine plasmatiche",
+          "spiegazione": "Errata: non è una funzione dei sali biliari."
+        },
+        {
+          "id": "D",
+          "testo": "Digestione dei lipidi ed escrezione del colesterolo",
+          "spiegazione": "Corretta: sono le due funzioni indicate."
+        },
+        {
+          "id": "E",
+          "testo": "Produzione di bilirubina",
+          "spiegazione": "Errata: la bilirubina deriva dall'eme."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il continuo ricircolo dei sali biliari dal fegato all'intestino attraverso le vie biliari e il ritorno attraverso la vena porta è la circolazione entero-epatica della bile: ricicla 2-4 g di sali biliari circa 10 volte al giorno e assolve due funzioni importantissime: 1) la digestione dei lipidi; 2) l'escrezione del colesterolo.",
+      "pagine": [
+        574
+      ]
+    }
+  ]
+}
