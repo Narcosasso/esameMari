@@ -1,0 +1,690 @@
+{
+  "argomento": "vitamine",
+  "titolo": "Vitamine e coenzimi (secondo blocco)",
+  "domande": [
+    {
+      "id": "vit-041",
+      "argomento": "vitamine",
+      "sottoargomento": "Generalità e classificazione",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Nella classificazione delle vitamine idrosolubili riportata nelle slide, quali vitamine del complesso B sono raggruppate sotto la funzione «emopoiesi»?",
+      "opzioni": [
+        { "id": "A", "testo": "Acido folico e vitamina B12", "spiegazione": "Corretta: nello schema di classificazione, acido folico e B12 sono raggruppati sotto «emopoiesi»." },
+        { "id": "B", "testo": "Tiamina e riboflavina", "spiegazione": "Errata: sono nel gruppo «metabolismo cellulare» insieme a niacina, biotina e acido pantotenico." },
+        { "id": "C", "testo": "Piridossina, piridossale e piridossamina", "spiegazione": "Errata: le forme della B6 sono raggruppate sotto «altro»." },
+        { "id": "D", "testo": "Vitamina C e vitamina K", "spiegazione": "Errata: la C è una vitamina idrosolubile non del complesso B, la K è liposolubile." },
+        { "id": "E", "testo": "Niacina e biotina", "spiegazione": "Errata: appartengono al gruppo «metabolismo cellulare»." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le vitamine si dividono in idrosolubili e liposolubili. Le idrosolubili comprendono la vitamina C (acido ascorbico, non del complesso B) e il complesso B, a sua volta diviso in: metabolismo cellulare (tiamina B1, riboflavina B2, niacina B3, biotina, acido pantotenico), emopoiesi (acido folico, vitamina B12) e altro (piridossina, piridossale, piridossammina = B6). Le liposolubili sono A (retinolo, β-carotene), D (colecalciferolo), K (fillochinoni, menachinoni) ed E (tocoferolo). La carenza di folati e B12 causa anemia megaloblastica.",
+      "pagine": [235, 277]
+    },
+    {
+      "id": "vit-042",
+      "argomento": "vitamine",
+      "sottoargomento": "Generalità e classificazione",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Secondo lo schema della qualità nutrizionale degli alimenti, quali componenti sono classificati come nutrienti NON energetici?",
+      "opzioni": [
+        { "id": "A", "testo": "Carboidrati, grassi e proteine", "spiegazione": "Errata: sono i nutrienti energetici." },
+        { "id": "B", "testo": "Vitamine, sali minerali e acqua", "spiegazione": "Corretta: nello schema i nutrienti non energetici sono vitamine, sali minerali e acqua." },
+        { "id": "C", "testo": "Fibre vegetali e polifenoli", "spiegazione": "Errata: negli alimenti vegetali sono indicati separatamente come fibre vegetali e fitonutrienti." },
+        { "id": "D", "testo": "Proteine e vitamine", "spiegazione": "Errata: le proteine sono considerate nutrienti energetici." },
+        { "id": "E", "testo": "Solo le vitamine idrosolubili", "spiegazione": "Errata: tutte le vitamine, i sali minerali e l'acqua sono non energetici." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nello schema della qualità nutrizionale, i nutrienti si dividono in energetici (carboidrati, grassi, proteine) e non energetici (vitamine, sali minerali, acqua). Gli alimenti vegetali forniscono inoltre fibre e fitonutrienti (polifenoli, carotenoidi, fitosteroli, fitoestrogeni). Le vitamine non vengono ossidate per produrre energia: servono come precursori di coenzimi (le idrosolubili) o per funzioni specifiche.",
+      "pagine": [233, 234]
+    },
+    {
+      "id": "vit-043",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi piridinici e flavinici (B3, B2)",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nella catena respiratoria, quale ruolo svolge il FMN secondo lo schema delle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "È il gruppo prostetico del complesso che riceve gli elettroni dal NADH (NADH deidrogenasi), riducendosi a FMNH₂", "spiegazione": "Corretta: nello schema il NADH + H⁺ cede gli elettroni al FMN, che passa a FMNH₂ e li trasferisce ai centri ferro-zolfo e all'ubichinone." },
+        { "id": "B", "testo": "È l'accettore finale degli elettroni al posto dell'ossigeno", "spiegazione": "Errata: l'accettore finale è l'O₂, che forma H₂O." },
+        { "id": "C", "testo": "È la subunità che sintetizza ATP (F₁-F₀)", "spiegazione": "Errata: la sintesi di ATP è svolta dal complesso F₁-F₀, ATP sintasi." },
+        { "id": "D", "testo": "Trasporta gruppi amminici tra i complessi", "spiegazione": "Errata: i gruppi amminici sono trasportati dal PLP nelle transaminazioni." },
+        { "id": "E", "testo": "Ossida direttamente il succinato a fumarato", "spiegazione": "Errata: questa ossidazione è catalizzata dalla succinato deidrogenasi FAD-dipendente." }
+      ],
+      "corretta": "A",
+      "spiegazione": "I coenzimi flavinici partecipano a enzimi del ciclo di Krebs e della catena respiratoria. Nello schema della catena: NADH + H⁺ cede gli elettroni al FMN (FMNH₂, NADH deidrogenasi), che li passa a ferro-zolfoproteine (FeS) e all'ubichinone (Q → QH → QH₂), poi ai citocromi b, c₁, c, a, a₃ e infine all'O₂ (½O₂ + 2H⁺ → H₂O). Il pompaggio di protoni alimenta l'ATP sintasi (F₁-F₀). La NADH deidrogenasi compare tra gli enzimi FAD/FMN-dipendenti nella tabella dei coenzimi.",
+      "pagine": [237, 254, 258]
+    },
+    {
+      "id": "vit-044",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi piridinici e flavinici (B3, B2)",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale reazione è catalizzata da una deidrogenasi NADP⁺-dipendente secondo la tabella delle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Lattato → piruvato", "spiegazione": "Errata: la lattato deidrogenasi è NAD⁺-dipendente." },
+        { "id": "B", "testo": "Etanolo → acetaldeide", "spiegazione": "Errata: l'alcol deidrogenasi è NAD⁺-dipendente." },
+        { "id": "C", "testo": "Gliceraldeide 3-fosfato → 1,3-bisfosfoglicerato", "spiegazione": "Errata: la gliceraldeide 3-fosfato deidrogenasi è NAD⁺-dipendente." },
+        { "id": "D", "testo": "Glutammato → α-chetoglutarato", "spiegazione": "Errata: nella tabella delle slide la glutammato deidrogenasi è NAD⁺-dipendente." },
+        { "id": "E", "testo": "Glucosio 6-fosfato → 6-fosfoglucono-δ-lattone", "spiegazione": "Corretta: la glucosio 6-fosfato deidrogenasi è NADP⁺-dipendente e avvia la via dei pentoso fosfati, principale fonte di NADPH." }
+      ],
+      "corretta": "E",
+      "spiegazione": "La tabella dei coenzimi piridinici elenca: isocitrato deidrogenasi, α-chetoglutarato deidrogenasi, malato deidrogenasi, glutammato deidrogenasi, gliceraldeide 3-fosfato deidrogenasi, lattato deidrogenasi e alcol deidrogenasi come NAD⁺-dipendenti; la glucosio 6-fosfato deidrogenasi come NADP⁺-dipendente. Questa ossida il glucosio 6-fosfato a 6-fosfoglucono-δ-lattone (con Mg²⁺) e avvia lo shunt dei pentosi, principale sorgente di NADPH.",
+      "pagine": [249, 250, 251]
+    },
+    {
+      "id": "vit-045",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi piridinici e flavinici (B3, B2)",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Riguardo alla formazione dei coenzimi flavinici nei tessuti, quale sequenza è corretta?",
+      "opzioni": [
+        { "id": "A", "testo": "Riboflavina → FAD (flavochinasi) → FMN (FAD pirofosforilasi)", "spiegazione": "Errata: l'ordine è invertito; prima si forma il FMN, poi il FAD." },
+        { "id": "B", "testo": "Niacina → FMN → FAD", "spiegazione": "Errata: dalla niacina derivano NAD e NADP, non i coenzimi flavinici." },
+        { "id": "C", "testo": "Riboflavina → FMN (flavochinasi) → FAD (FAD pirofosforilasi)", "spiegazione": "Corretta: la riboflavina libera entra nella cellula, la flavochinasi forma il FMN, la FAD pirofosforilasi forma il FAD." },
+        { "id": "D", "testo": "Tiamina → FMN → FAD", "spiegazione": "Errata: dalla tiamina deriva la tiamina pirofosfato." },
+        { "id": "E", "testo": "FAD → riboflavina → FMN", "spiegazione": "Errata: la riboflavina è il precursore, non un intermedio." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nei tessuti la riboflavina libera (vitamina B2) entra nelle cellule e viene trasformata nei coenzimi attivi: la flavochinasi la fosforila a flavin mononucleotide (FMN) e la FAD pirofosforilasi converte il FMN in flavin adenin dinucleotide (FAD). FAD e FMN partecipano a reazioni di ossidoriduzione (ciclo di Krebs, catena respiratoria, β-ossidazione).",
+      "pagine": [253, 254]
+    },
+    {
+      "id": "vit-046",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla tiamina (vitamina B1) è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "È formata da un anello tiazolico e un anello pirimidinico uniti da un ponte metilenico; la forma attiva è la tiamina pirofosfato, sintetizzata nei tessuti", "spiegazione": "Corretta: dopo l'assorbimento la tiamina circola libera o come monofosfato e nei tessuti viene fosforilata a TPP dalla tiamina-pirofosfato sintetasi." },
+        { "id": "B", "testo": "La forma attiva è la tiamina monofosfato", "spiegazione": "Errata: la forma attiva è la tiamina pirofosfato." },
+        { "id": "C", "testo": "Trasporta unità monocarboniose come il THF", "spiegazione": "Errata: la TPP trasporta frammenti bicarboniosi (gruppi aldeidici attivati)." },
+        { "id": "D", "testo": "È il coenzima delle transaminasi", "spiegazione": "Errata: le transaminasi usano il PLP." },
+        { "id": "E", "testo": "Contiene un atomo di cobalto", "spiegazione": "Errata: il cobalto caratterizza la vitamina B12." }
+      ],
+      "corretta": "A",
+      "spiegazione": "La tiamina ha un anello tiazolico e uno pirimidinico uniti da un ponte metilenico. Negli enterociti viene liberata nel plasma libera o come tiamina monofosfato; nei tessuti la tiamina-pirofosfato sintetasi la fosforila a tiamina pirofosfato (TPP), la forma attiva. La TPP trasporta gruppi aldeidici attivati (frammenti bicarboniosi) ed è coenzima delle decarbossilazioni degli α-chetoacidi (piruvato e α-chetoglutarato deidrogenasi, deidrogenasi dei chetoacidi ramificati), della transchetolasi e della piruvato decarbossilasi (fermentazione alcolica).",
+      "pagine": [237, 260, 261]
+    },
+    {
+      "id": "vit-047",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "In una grave carenza di tiamina, quale effetto metabolico ci si aspetta per primo, secondo il ruolo della TPP descritto nelle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Ridotta conversione del piruvato in acetil-CoA e rallentamento del ciclo di Krebs (α-chetoglutarato deidrogenasi), con accumulo di piruvato", "spiegazione": "Corretta: piruvato deidrogenasi e α-chetoglutarato deidrogenasi sono TPP-dipendenti; la loro inibizione blocca l'ingresso del piruvato nel metabolismo ossidativo e rallenta il ciclo." },
+        { "id": "B", "testo": "Blocco delle transaminazioni con accumulo di amminoacidi", "spiegazione": "Errata: le transaminazioni dipendono dal PLP." },
+        { "id": "C", "testo": "Difetto della coagulazione", "spiegazione": "Errata: dipende dalla vitamina K." },
+        { "id": "D", "testo": "Iperomocisteinemia per blocco della metionina sintasi", "spiegazione": "Errata: la metionina sintasi richiede B12 e folati." },
+        { "id": "E", "testo": "Blocco della sintesi degli acidi grassi per inibizione dell'acetil-CoA carbossilasi", "spiegazione": "Errata: l'acetil-CoA carbossilasi dipende dalla biotina." }
+      ],
+      "corretta": "A",
+      "spiegazione": "La TPP è coenzima della piruvato deidrogenasi (piruvato → acetil-CoA), dell'α-chetoglutarato deidrogenasi (α-chetoglutarato → succinil-CoA, ciclo di Krebs), della deidrogenasi degli α-chetoacidi ramificati e della transchetolasi (NADPH e ribosio 5-fosfato). Una carenza di tiamina riduce l'ossidazione del piruvato e il flusso nel ciclo di Krebs, con accumulo di piruvato e ridotta produzione di energia, effetti che colpiscono soprattutto i tessuti molto dipendenti dal glucosio.",
+      "pagine": [261, 265]
+    },
+    {
+      "id": "vit-048",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sull'acido lipoico è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "È una vitamina liposolubile che deve essere assunta con la dieta", "spiegazione": "Errata: le slide indicano che è prodotto dal nostro organismo." },
+        { "id": "B", "testo": "Trasporta gruppi amminici nelle transaminazioni", "spiegazione": "Errata: è la funzione del PLP." },
+        { "id": "C", "testo": "È legato a una lisina dell'enzima E2 della piruvato deidrogenasi, accetta il gruppo acetilico e gli elettroni passando dalla forma disolfuro (ossidata) a quella ditiolica (ridotta)", "spiegazione": "Corretta: la lipoil-lisina ossidata accetta l'acetile (acil-lipoil-lisina) e, dopo il trasferimento al CoA, resta ridotta (–SH –SH); il FAD dell'E3 la riossida." },
+        { "id": "D", "testo": "È il coenzima della metilmalonil-CoA mutasi", "spiegazione": "Errata: la mutasi usa la 5'-deossiadenosilcobalamina." },
+        { "id": "E", "testo": "Partecipa alla γ-carbossilazione dei fattori della coagulazione", "spiegazione": "Errata: dipende dalla vitamina K." }
+      ],
+      "corretta": "C",
+      "spiegazione": "L'acido lipoico è prodotto dall'organismo e partecipa al complesso della piruvato deidrogenasi come accettore di elettroni e trasportatore di acetile. Legato a una lisina dell'enzima E2 (diidrolipoil transacetilasi), nella forma ossidata (ponte disolfuro) riceve l'idrossietile dalla TPP di E1, diventando acetil-lipoil-lisina; cede l'acetile al CoA (acetil-CoA) e resta ridotto (due –SH). L'E3 (diidrolipoil deidrogenasi) lo riossida con il FAD, che cede gli elettroni al NAD⁺.",
+      "pagine": [237, 266, 267]
+    },
+    {
+      "id": "vit-049",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Il coenzima A è definito «attivatore metabolico degli acidi carbossilici». Che cosa significa?",
+      "opzioni": [
+        { "id": "A", "testo": "Che ossida gli acidi carbossilici a CO₂", "spiegazione": "Errata: il CoA non ossida i substrati; li attiva formando tioesteri." },
+        { "id": "B", "testo": "Che forma tioesteri ad alto contenuto energetico con gli acidi, rendendo il gruppo acile reattivo e trasferibile; l'energia per formare il legame deriva dall'ATP", "spiegazione": "Corretta: il legame C–S degli acil-CoA è ad alto contenuto energetico e permette il trasferimento dell'acile, per esempio nella β-ossidazione o nell'acetilazione." },
+        { "id": "C", "testo": "Che decarbossila gli acidi trasformandoli in aldeidi", "spiegazione": "Errata: la decarbossilazione degli α-chetoacidi è catalizzata da enzimi TPP-dipendenti." },
+        { "id": "D", "testo": "Che lega gli acidi con un legame estere a un gruppo –OH", "spiegazione": "Errata: il legame è un tioestere con il gruppo –SH del CoA." },
+        { "id": "E", "testo": "Che trasforma gli acidi in sali (saponi)", "spiegazione": "Errata: i saponi si formano per idrolisi alcalina dei trigliceridi." }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il coenzima A (dall'acido pantotenico, B5) è un attivatore metabolico degli acidi carbossilici: catalizza le reazioni di trasporto di acili formando tioesteri tra il –COOH dell'acido e il proprio –SH. L'energia per il legame C–S deriva dall'ATP, e il legame è ad alto contenuto energetico. Il CoA aiuta anche il trasferimento degli acidi grassi dal citoplasma ai mitocondri e dona gruppi acetile a residui come la lisina delle proteine. Anche l'idrolisi dei tioesteri come l'acetil-CoA ha un ΔG°' molto negativo.",
+      "pagine": [264, 486]
+    },
+    {
+      "id": "vit-050",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle forme della vitamina B6 è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "L'unica forma biologicamente attiva è la piridossina non fosforilata", "spiegazione": "Errata: le forme attive sono piridossina, piridossale e piridossammina, e i loro esteri 5'-fosfato (il più noto è il PLP)." },
+        { "id": "B", "testo": "Piridossina, piridossale e piridossammina sono derivati pirimidinici", "spiegazione": "Errata: sono derivati piridinici." },
+        { "id": "C", "testo": "Il PLP si lega alla proteina tramite il gruppo aldeidico", "spiegazione": "Errata: secondo le slide, l'appiglio con cui la proteina lega il PLP è il gruppo idrossimetilfosfato." },
+        { "id": "D", "testo": "Le tre forme sono derivati piridinici che differiscono per il gruppo chimico in posizione para; il PLP ha un anello piridinico con metile, ossidrile, gruppo aldeidico e idrossimetilfosfato", "spiegazione": "Corretta: corrisponde alla descrizione delle slide." },
+        { "id": "E", "testo": "La B6 è una vitamina liposolubile", "spiegazione": "Errata: è idrosolubile, del complesso B." }
+      ],
+      "corretta": "D",
+      "spiegazione": "La vitamina B6 comprende piridossina, piridossale e piridossammina (e i loro esteri 5'-fosfato, il più noto dei quali è il piridossal fosfato, PLP). Sono tutte derivati piridinici che differiscono per il gruppo in posizione para. Il PLP ha un anello piridinico con quattro sostituenti: metile, ossidrile, gruppo aldeidico e idrossimetilfosfato, che fa da appiglio per il legame alla proteina. Durante la transaminazione il PLP si converte in piridossammina fosfato.",
+      "pagine": [268, 269]
+    },
+    {
+      "id": "vit-051",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Un deficit genetico di propionil-CoA carbossilasi, o una grave carenza di biotina, comprometterebbe il metabolismo di quali substrati?",
+      "opzioni": [
+        { "id": "A", "testo": "Glucosio nella glicolisi", "spiegazione": "Errata: la glicolisi non richiede la biotina." },
+        { "id": "B", "testo": "Acidi grassi a numero pari, nella β-ossidazione", "spiegazione": "Errata: la β-ossidazione degli acidi grassi pari genera acetil-CoA, senza propionil-CoA." },
+        { "id": "C", "testo": "Propionato da acidi grassi a numero dispari di atomi di carbonio", "spiegazione": "Corretta: la propionil-CoA carbossilasi, biotina-dipendente, è indicata per il metabolismo del propionato derivato dagli acidi grassi a numero dispari." },
+        { "id": "D", "testo": "Bilirubina nella coniugazione epatica", "spiegazione": "Errata: la coniugazione della bilirubina con acido glucuronico non coinvolge la biotina." },
+        { "id": "E", "testo": "Colesterolo nella sintesi degli acidi biliari", "spiegazione": "Errata: non coinvolge la propionil-CoA carbossilasi." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Le quattro carbossilasi biotina-dipendenti sono: piruvato carbossilasi (gluconeogenesi), propionil-CoA carbossilasi (metabolismo del propionato, da acidi grassi a numero dispari), metilcrotonil-CoA carbossilasi (amminoacidi a catena ramificata), acetil-CoA carbossilasi (sintesi degli acidi grassi). Il propionil-CoA carbossilato diventa metilmalonil-CoA, che la metilmalonil-CoA mutasi (B12) converte in succinil-CoA. Una carenza di biotina colpisce quindi gluconeogenesi, metabolismo del propionato, catabolismo dei ramificati e lipogenesi.",
+      "pagine": [273, 279]
+    },
+    {
+      "id": "vit-052",
+      "argomento": "vitamine",
+      "sottoargomento": "Folati, B12 e omocisteina",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale associazione tra un aspetto clinico e il metabolismo dei folati è riportata nelle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Malattie cardiovascolari da livelli elevati di omocisteina", "spiegazione": "Corretta: la carenza di folati è collegata all'iperomocisteinemia e quindi al rischio cardiovascolare." },
+        { "id": "B", "testo": "Rachitismo per carenza di calcio osseo", "spiegazione": "Errata: il rachitismo è legato alla vitamina D." },
+        { "id": "C", "testo": "Cecità notturna per carenza di rodopsina", "spiegazione": "Errata: è legata alla vitamina A." },
+        { "id": "D", "testo": "Emorragie per difetto della coagulazione", "spiegazione": "Errata: sono legate alla vitamina K." },
+        { "id": "E", "testo": "Pellagra con dermatite, diarrea e demenza", "spiegazione": "Errata: è legata alla niacina." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Aspetti clinici dei folati: anemia megaloblastica (inibizione del ciclo cellulare) e disturbi gastrointestinali; rischio in gravidanza (aumentata richiesta di unità monocarboniose e di sintesi di DNA); difetti del tubo neurale; alcolismo cronico (l'acetaldeide o l'aldeide ossidasi aumenterebbero l'ossidazione del folato); malattie cardiovascolari da omocisteina elevata; funzioni mentali (depressione, alterata metilazione del SNC, bassa serotonina); invecchiamento (ipometilazione del DNA); prevenzione del cancro (stabilità del DNA).",
+      "pagine": [277, 280]
+    },
+    {
+      "id": "vit-053",
+      "argomento": "vitamine",
+      "sottoargomento": "Folati, B12 e omocisteina",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "L'omocisteina può seguire due vie: rimetilazione a metionina oppure transulfurazione a cisteina. Quale vitamina è richiesta in entrambe secondo lo schema delle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Vitamina B12", "spiegazione": "Errata: la B12 è richiesta nella rimetilazione (metionina sintasi), non nella transulfurazione." },
+        { "id": "B", "testo": "Biotina", "spiegazione": "Errata: la biotina non compare nello schema dell'omocisteina." },
+        { "id": "C", "testo": "Vitamina C", "spiegazione": "Errata: non compare nello schema." },
+        { "id": "D", "testo": "Vitamina B6", "spiegazione": "Corretta: nello schema la B6 compare sia tra i cofattori della rimetilazione sia come cofattore della transulfurazione a cisteina." },
+        { "id": "E", "testo": "Tiamina", "spiegazione": "Errata: non compare nello schema dell'omocisteina." }
+      ],
+      "corretta": "D",
+      "spiegazione": "L'omocisteina è un amminoacido non proteico prodotto dal metabolismo della metionina (amminoacido solforato essenziale). Nello schema delle slide la rimetilazione a metionina richiede B12, B6, folati, betaina e zinco, mentre la transulfurazione a cisteina richiede la B6. Carenze di B12, folati o B6 possono quindi aumentare l'omocisteina plasmatica, fattore di rischio cardiovascolare (> 15 µmol/L).",
+      "pagine": [276, 280]
+    },
+    {
+      "id": "vit-054",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamina C",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Un paziente con anemia sideropenica è invitato ad assumere il ferro insieme ad agrumi. Su quale proprietà della vitamina C si basa il consiglio?",
+      "opzioni": [
+        { "id": "A", "testo": "La vitamina C ossida il Fe²⁺ a Fe³⁺, forma meglio assorbita", "spiegazione": "Errata: è il contrario; la vitamina C riduce il Fe³⁺ a Fe²⁺." },
+        { "id": "B", "testo": "La vitamina C è un componente dell'emoglobina", "spiegazione": "Errata: la vitamina C non fa parte dell'emoglobina." },
+        { "id": "C", "testo": "La vitamina C stimola la sintesi di transferrina", "spiegazione": "Errata: il meccanismo indicato è la riduzione del ferro." },
+        { "id": "D", "testo": "La vitamina C inibisce l'eme ossigenasi", "spiegazione": "Errata: non è riportato nelle slide." },
+        { "id": "E", "testo": "La vitamina C, forte riducente, aumenta l'assorbimento del ferro riducendo il Fe³⁺ a Fe²⁺", "spiegazione": "Corretta: è uno dei processi in cui le slide indicano il coinvolgimento della vitamina C." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Grazie alla forte azione riducente, la vitamina C partecipa a molte ossidoriduzioni come donatore di elettroni. Tra i suoi ruoli c'è l'aumento dell'assorbimento del ferro, per riduzione del Fe³⁺ a Fe²⁺. Lo stato di ossidazione del ferro conta anche nell'emoglobina, dove solo il Fe²⁺ lega l'ossigeno (il Fe³⁺ si trova nella metaemoglobina).",
+      "pagine": [282, 283, 673]
+    },
+    {
+      "id": "vit-055",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamina C",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti NON è un'azione antiossidante o protettiva della vitamina C riportata nelle slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Rigenerazione della vitamina E cedendo un elettrone al radicale α-tocoferossilico", "spiegazione": "Errata come risposta: è un'azione riportata." },
+        { "id": "B", "testo": "Diminuzione della formazione di nitrosammine intestinali", "spiegazione": "Errata come risposta: è un'azione riportata." },
+        { "id": "C", "testo": "Riduzione di ossidanti come superossido, acido ipocloroso e radicali idrossilici", "spiegazione": "Errata come risposta: è un'azione riportata." },
+        { "id": "D", "testo": "Riduzione dell'acido folico alla forma coenzimatica", "spiegazione": "Errata come risposta: è un processo riportato." },
+        { "id": "E", "testo": "Riduzione della vitamina K epossido a vitamina K idrochinone al posto della VKOR", "spiegazione": "Corretta come risposta: la rigenerazione della vitamina K ridotta è svolta dalla vitamina K epossido reduttasi (VKOR), non dalla vitamina C." }
+      ],
+      "corretta": "E",
+      "spiegazione": "La vitamina C è coinvolta in: idrossilazione di lisina e prolina (collagene), idrossilazione della dopamina a noradrenalina, sintesi della carnitina, catabolismo della tirosina, sintesi degli acidi biliari e degli ormoni steroidei, riduzione dell'acido folico, assorbimento del ferro, rigenerazione della vitamina E e diminuzione di nitrosammine e ossidanti (superossido, acido ipocloroso, radicali idrossilici). Il ciclo della vitamina K usa invece la VKOR, bersaglio del warfarin.",
+      "pagine": [283, 299]
+    },
+    {
+      "id": "vit-056",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamina K",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Oltre ai fattori della coagulazione, quale proteina richiede la vitamina K per essere attivata secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Albumina", "spiegazione": "Errata: l'albumina non è una proteina vitamina K-dipendente." },
+        { "id": "B", "testo": "Osteocalcina, proteina della matrice del tessuto osseo", "spiegazione": "Corretta: come i fattori II, VII, IX e X, l'osteocalcina richiede la carbossilazione vitamina K-dipendente dei residui di glutammato." },
+        { "id": "C", "testo": "Emoglobina", "spiegazione": "Errata: l'emoglobina non contiene residui Gla." },
+        { "id": "D", "testo": "Collagene", "spiegazione": "Errata: il collagene richiede la vitamina C per l'idrossilazione." },
+        { "id": "E", "testo": "Insulina", "spiegazione": "Errata: non è una proteina vitamina K-dipendente." }
+      ],
+      "corretta": "B",
+      "spiegazione": "La vitamina K serve ad attivare diverse proteine: i fattori della coagulazione II (protrombina), VII, IX e X e l'osteocalcina della matrice ossea. Tutte devono subire una modificazione post-traduzionale, la carbossilazione dei residui di acido glutammico, per essere attive. Il γ-carbossiglutammato lega fortemente il calcio. La protrombina ha 10 residui di glutammato carbossilabili nella regione N-terminale.",
+      "pagine": [286, 292, 294]
+    },
+    {
+      "id": "vit-057",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamina K",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nel ciclo della vitamina K, che cosa succede alla vitamina K durante la reazione della γ-glutammil carbossilasi?",
+      "opzioni": [
+        { "id": "A", "testo": "Viene ridotta da chinone a idrochinone", "spiegazione": "Errata: la riduzione è svolta dalle reduttasi del ciclo; durante la carbossilazione la vitamina viene ossidata." },
+        { "id": "B", "testo": "Viene idrolizzata e perde la catena isoprenica", "spiegazione": "Errata: la catena laterale non viene rimossa nel ciclo." },
+        { "id": "C", "testo": "Si lega covalentemente al residuo di glutammato", "spiegazione": "Errata: la vitamina K agisce da cofattore e non resta legata alla proteina." },
+        { "id": "D", "testo": "La forma ridotta (KH₂) viene ossidata a vitamina K epossido (KO), con consumo di CO₂ e O₂, mentre il glutammato diventa γ-carbossiglutammato", "spiegazione": "Corretta: l'epossido viene poi riconvertito dalla VKOR (con NADH), che è il bersaglio del warfarin." },
+        { "id": "E", "testo": "Viene trasformata in menadione", "spiegazione": "Errata: il menadione (K3) è una forma sintetica e non è un intermedio del ciclo." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Ciclo della vitamina K: la vitamina K reduttasi forma la vitamina K ridotta (KH₂, idrochinone); la carbossilasi vitamina K-dipendente usa KH₂, CO₂ e O₂ per convertire il glutammato in γ-carbossiglutammato, mentre KH₂ si ossida a vitamina K epossido (KO) e si libera H₂O; la vitamina K epossido reduttasi (VKOR) riconverte l'epossido con NADH + H⁺. Warfarin e dicumarolo inibiscono la VKOR, impedendo il riciclo della vitamina.",
+      "pagine": [291, 297, 299, 300]
+    },
+    {
+      "id": "vit-058",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamine E e D",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle vitamine liposolubili in generale è CORRETTA?",
+      "opzioni": [
+        { "id": "A", "testo": "Sono assorbite più rapidamente delle idrosolubili, senza bisogno di grassi", "spiegazione": "Errata: sono assorbite combinate con i grassi, meno rapidamente delle idrosolubili." },
+        { "id": "B", "testo": "L'iperdosaggio non ha conseguenze perché l'eccesso viene eliminato con le urine", "spiegazione": "Errata: l'iperdosaggio di vitamine liposolubili può avere conseguenze molto gravi." },
+        { "id": "C", "testo": "Diete del tutto prive di grassi possono portare ad avitaminosi da vitamine liposolubili, e qualsiasi malassorbimento dei grassi porta a carenze", "spiegazione": "Corretta: è quanto riportato nelle slide introduttive alle vitamine liposolubili." },
+        { "id": "D", "testo": "Comprendono le vitamine A, C, D ed E", "spiegazione": "Errata: le liposolubili sono A, D, E e K." },
+        { "id": "E", "testo": "Sono tutte precursori di coenzimi del complesso B", "spiegazione": "Errata: i coenzimi derivano soprattutto dalle vitamine idrosolubili." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Le vitamine liposolubili (A, D, E, K) sono contenute nei grassi della dieta: diete del tutto prive di grassi possono portare ad avitaminosi, mentre l'iperdosaggio può avere conseguenze molto gravi. Sono assorbite dall'intestino insieme ai grassi, meno rapidamente delle idrosolubili, e qualsiasi malassorbimento dei grassi (es. carenza di sali biliari) conduce a carenze di queste vitamine.",
+      "pagine": [285, 570]
+    },
+    {
+      "id": "vit-059",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamine E e D",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché la vitamina E è particolarmente importante nelle membrane ricche di acidi grassi polinsaturi e nelle LDL?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché i PUFA, fortemente insaturi, vanno facilmente incontro a ossidazione spontanea, che la vitamina E contrasta prevenendo la perossidazione dei lipidi di membrana e delle LDL", "spiegazione": "Corretta: l'α-tocoferolo è associato ai PUFA dei fosfolipidi e protegge membrane e lipoproteine dall'ossidazione." },
+        { "id": "B", "testo": "Perché la vitamina E aumenta la quantità di acidi grassi saturi nelle membrane", "spiegazione": "Errata: la vitamina E protegge i PUFA esistenti senza modificarne la saturazione." },
+        { "id": "C", "testo": "Perché la vitamina E è il recettore delle LDL", "spiegazione": "Errata: il recettore delle LDL è una glicoproteina di membrana." },
+        { "id": "D", "testo": "Perché la vitamina E idrolizza il colesterolo esterificato", "spiegazione": "Errata: è la funzione della colesterolo esterasi." },
+        { "id": "E", "testo": "Perché la vitamina E trasporta l'ossigeno nelle membrane", "spiegazione": "Errata: non è un trasportatore di ossigeno." }
+      ],
+      "corretta": "A",
+      "spiegazione": "La vitamina E è un antiossidante liposolubile che contrasta l'ossidazione spontanea delle sostanze fortemente insature (PUFA). Nelle membrane l'α-tocoferolo è associato ai PUFA dei fosfolipidi e li protegge; previene anche l'ossidazione delle lipoproteine (LDL). Si localizza nelle zone ricche di lipidi (membrane, lipoproteine, depositi di grasso), dove interrompe la perossidazione radicalica a catena.",
+      "pagine": [303, 304, 305]
+    },
+    {
+      "id": "vit-060",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamine E e D",
+      "difficolta": 2,
+      "tipo": "caso_clinico",
+      "testo": "In passato il rachitismo dei bambini veniva curato con l'esposizione al sole (elioterapia) o con l'olio di fegato di merluzzo. Quale base biochimica spiega l'efficacia di entrambe le terapie?",
+      "opzioni": [
+        { "id": "A", "testo": "Entrambe forniscono vitamina C, necessaria al collagene dell'osso", "spiegazione": "Errata: il rachitismo è legato alla vitamina D." },
+        { "id": "B", "testo": "Il sole attiva la vitamina K nella cute", "spiegazione": "Errata: i raggi UV convertono il 7-deidrocolesterolo in vitamina D₃." },
+        { "id": "C", "testo": "Entrambe aumentano la sintesi epatica di albumina", "spiegazione": "Errata: non è il meccanismo." },
+        { "id": "D", "testo": "L'olio di fegato di merluzzo contiene calcitonina", "spiegazione": "Errata: contiene vitamina D, non calcitonina." },
+        { "id": "E", "testo": "Il sole (UV) forma vitamina D₃ nella cute dal 7-deidrocolesterolo; l'olio di fegato di merluzzo fornisce vitamina D; entrambe aumentano il calcitriolo, che stimola l'assorbimento di calcio e fosforo", "spiegazione": "Corretta: è la base dell'omeostasi del calcio e della mineralizzazione ossea mediate dalla vitamina D." }
+      ],
+      "corretta": "E",
+      "spiegazione": "La vitamina D è prodotta nella cute per irradiazione UV del 7-deidrocolesterolo (D₃) oppure introdotta con la dieta (olio di fegato di merluzzo, tuorlo, pesce; D₂ dall'ergosterolo vegetale). Dopo le idrossilazioni epatica (25-OH) e renale (1,25-(OH)₂), il calcitriolo stimola l'assorbimento intestinale di calcio e fosforo e, con il paratormone, mantiene la calcemia e una adeguata mineralizzazione dello scheletro. Per questo elioterapia e olio di fegato di merluzzo curavano il rachitismo.",
+      "pagine": [306, 307, 308, 311]
+    },
+    {
+      "id": "vit-061",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamine E e D",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nello schema dell'omeostasi del calcio, quale coppia di ormoni ha effetti opposti sulla calcemia?",
+      "opzioni": [
+        { "id": "A", "testo": "Paratormone (PTH), che aumenta la calcemia (riassorbimento osseo, stimolo del calcitriolo), e calcitonina, che la riduce favorendo la deposizione ossea", "spiegazione": "Corretta: nello schema calcemia bassa → PTH → riassorbimento osseo e attivazione del calcitriolo; calcemia alta → calcitonina → deposizione ossea." },
+        { "id": "B", "testo": "Insulina e glucagone", "spiegazione": "Errata: regolano la glicemia, non la calcemia." },
+        { "id": "C", "testo": "Calcitriolo e PTH, che hanno effetti opposti", "spiegazione": "Errata: calcitriolo e PTH agiscono in sinergia per aumentare la calcemia." },
+        { "id": "D", "testo": "Adrenalina e noradrenalina", "spiegazione": "Errata: sono catecolamine che non regolano la calcemia." },
+        { "id": "E", "testo": "Aldosterone e cortisolo", "spiegazione": "Errata: non sono i regolatori della calcemia nello schema." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il calcitriolo (1,25-(OH)₂-colecalciferolo), forma attiva della vitamina D, stimola l'assorbimento di calcio e fosforo nell'intestino e partecipa all'omeostasi del calcio in sinergia con il paratormone. Quando la calcemia scende, le paratiroidi secernono PTH, che aumenta il riassorbimento osseo, il riassorbimento renale del calcio e la formazione renale di calcitriolo. Quando la calcemia sale, la tiroide secerne calcitonina, che favorisce la deposizione del calcio nell'osso.",
+      "pagine": [311, 312]
+    },
+    {
+      "id": "vit-062",
+      "argomento": "vitamine",
+      "sottoargomento": "Carotenoidi e vitamina A",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale associazione tra carotenoide e fonte alimentare è coerente con le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Licopene – pomodoro e derivati, anguria, peperoni rossi", "spiegazione": "Corretta: il licopene è il carotenoide tipico di frutti e vegetali rossi come il pomodoro." },
+        { "id": "B", "testo": "β-carotene – esclusivamente nel latte", "spiegazione": "Errata: il β-carotene si trova in frutta e verdura arancioni e gialle (carote, peperoni)." },
+        { "id": "C", "testo": "Luteina – carne rossa", "spiegazione": "Errata: le xantofille come la luteina sono pigmenti vegetali." },
+        { "id": "D", "testo": "Licopene – olio di semi di lino", "spiegazione": "Errata: l'olio di semi di lino è citato come fonte di acido α-linolenico." },
+        { "id": "E", "testo": "Astaxantina – cereali integrali", "spiegazione": "Errata: non è l'associazione riportata." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Alcuni carotenoidi danno il colore a ortaggi, frutta e altri alimenti e sono quindi coloranti naturali. Fonti indicate: α- e β-carotene in frutta e verdura arancione e gialla (peperoni, carote), negli spinaci e negli ortaggi a foglia verde; licopene in pomodoro e derivati e in frutti e vegetali rossi (anguria, peperoni rossi). Sono prodotti da piante, alghe e batteri fotosintetici.",
+      "pagine": [315, 320]
+    },
+    {
+      "id": "vit-063",
+      "argomento": "vitamine",
+      "sottoargomento": "Carotenoidi e vitamina A",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché i caroteni sono intensamente colorati?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché contengono un atomo metallico coordinato", "spiegazione": "Errata: i carotenoidi non contengono metalli." },
+        { "id": "B", "testo": "Perché contengono gruppi ossidrilici liberi", "spiegazione": "Errata: i caroteni contengono solo carbonio e idrogeno; il colore non dipende da gruppi –OH." },
+        { "id": "C", "testo": "Perché sono legati covalentemente a proteine", "spiegazione": "Errata: il colore è una proprietà della molecola stessa." },
+        { "id": "D", "testo": "Perché la lunga catena centrale contiene doppi legami coniugati, che costituiscono il sistema cromoforo", "spiegazione": "Corretta: il sistema di doppi legami coniugati assorbe nel visibile e dà i colori giallo, arancione e rosso." },
+        { "id": "E", "testo": "Perché sono acidi carbossilici a catena corta", "spiegazione": "Errata: sono terpeni polienici a 40 atomi di carbonio." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Chimicamente i carotenoidi sono terpeni polienici, quasi sempre a 40 atomi di carbonio (tetraterpeni, multipli dell'isoprene a 5 atomi), costituiti da una lunga catena centrale idrocarburica a 22 atomi con doppi legami coniugati. I doppi legami coniugati sono il sistema cromoforo responsabile dell'intenso colore. Le unità di isoprene possono essere disposte testa-coda o coda-coda; anche lo squalene, precursore degli steroli, è un terpene.",
+      "pagine": [316, 317]
+    },
+    {
+      "id": "vit-064",
+      "argomento": "vitamine",
+      "sottoargomento": "Carotenoidi e vitamina A",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti funzioni della vitamina A riguarda la difesa dell'organismo dai patogeni?",
+      "opzioni": [
+        { "id": "A", "testo": "La formazione della rodopsina nei bastoncelli", "spiegazione": "Errata: riguarda il ciclo visivo." },
+        { "id": "B", "testo": "Il sostegno alla spermatogenesi", "spiegazione": "Errata: riguarda la riproduzione." },
+        { "id": "C", "testo": "La carbossilazione dei fattori della coagulazione", "spiegazione": "Errata: è una funzione della vitamina K." },
+        { "id": "D", "testo": "L'assorbimento del calcio", "spiegazione": "Errata: è una funzione della vitamina D." },
+        { "id": "E", "testo": "Il mantenimento dei tessuti epiteliali: differenziamento delle cellule epiteliali e secrezione delle mucose, che mantengono integre le barriere di difesa", "spiegazione": "Corretta: la vitamina A è essenziale per il differenziamento degli epiteli e la secrezione delle mucose, barriere contro i patogeni." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Funzioni della vitamina A: ciclo visivo (11-cis-retinale + opsina = rodopsina); mantenimento dei tessuti epiteliali (differenziamento delle cellule epiteliali e secrezione delle mucose, per l'integrità e l'efficienza delle barriere contro i patogeni); riproduzione (retinolo e retinale sostengono la spermatogenesi e impediscono il riassorbimento del feto). L'acido retinoico è attivo sulla pelle ma non su visione e riproduzione.",
+      "pagine": [324]
+    },
+    {
+      "id": "vit-065",
+      "argomento": "vitamine",
+      "sottoargomento": "Carotenoidi e vitamina A",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nelle conversioni dei retinoidi, quale forma della vitamina A rappresenta la riserva e come si forma?",
+      "opzioni": [
+        { "id": "A", "testo": "L'acido retinoico, prodotto dalla retinale deidrogenasi", "spiegazione": "Errata: l'acido retinoico è il ligando di fattori di trascrizione e non è la forma di riserva." },
+        { "id": "B", "testo": "Il retinale libero nel citoplasma", "spiegazione": "Errata: il retinale ha un ruolo nella visione." },
+        { "id": "C", "testo": "Il β-carotene accumulato nel fegato", "spiegazione": "Errata: il β-carotene è la provitamina; la riserva sono gli esteri del retinolo." },
+        { "id": "D", "testo": "Gli esteri del retinolo: il gruppo alcolico del retinolo è esterificato con acidi grassi (in genere acido palmitico) dalla lecitina-retinolo aciltransferasi (LRAT)", "spiegazione": "Corretta: lo schema indica l'estere del retinolo (retinyl ester) come forma di riserva della vitamina, formata dalla LRAT." },
+        { "id": "E", "testo": "Il retinolo legato all'opsina", "spiegazione": "Errata: all'opsina si lega l'11-cis-retinale nella rodopsina." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nello schema delle conversioni dei retinoidi: il β-carotene viene scisso (β-carotene 15,15'-monoossigenasi) in retinale; retinale e retinolo si interconvertono in modo reversibile (retinolo deidrogenasi + NAD / retinale reduttasi); il retinale può essere ossidato in modo irreversibile ad acido retinoico (retinale deidrogenasi). Il gruppo alcolico del retinolo può essere esterificato con acidi grassi (in genere acido palmitico) dalla LRAT, formando gli esteri del retinolo, forma di riserva; l'idrolasi degli esteri lo libera.",
+      "pagine": [323]
+    },
+    {
+      "id": "vit-066",
+      "argomento": "vitamine",
+      "sottoargomento": "Generalità e classificazione",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Un paziente alcolista denutrito presenta carenze di più vitamine idrosolubili. Quale insieme di processi metabolici sarà compromesso se mancano B1, B2, B3 e B5?",
+      "opzioni": [
+        { "id": "A", "testo": "Coagulazione e mineralizzazione ossea", "spiegazione": "Errata: dipendono soprattutto dalle vitamine K e D, liposolubili." },
+        { "id": "B", "testo": "Visione e mantenimento degli epiteli", "spiegazione": "Errata: dipendono dalla vitamina A." },
+        { "id": "C", "testo": "Ossidazione del piruvato e ciclo di Krebs, perché TPP (B1), FAD (B2), NAD⁺ (B3) e CoA (B5) sono coenzimi della piruvato e dell'α-chetoglutarato deidrogenasi", "spiegazione": "Corretta: questi complessi richiedono TPP, acido lipoico, CoA, FAD e NAD⁺; la loro carenza compromette la produzione di energia." },
+        { "id": "D", "testo": "Sintesi del collagene", "spiegazione": "Errata: dipende soprattutto dalla vitamina C." },
+        { "id": "E", "testo": "Assorbimento del calcio", "spiegazione": "Errata: dipende dalla vitamina D." }
+      ],
+      "corretta": "C",
+      "spiegazione": "Molte reazioni che richiedono vitamine sono comuni alla maggior parte delle cellule. Nel metabolismo energetico le vitamine del complesso B forniscono i coenzimi: TPP (B1), FAD/FMN (B2), NAD/NADP (B3), CoA (B5). La piruvato deidrogenasi e l'α-chetoglutarato deidrogenasi richiedono TPP, acido lipoico, CoA, FAD e NAD⁺. Le slide ricordano anche che nell'alcolismo cronico è compromesso il metabolismo dei folati. La carenza combinata riduce la capacità di produrre energia.",
+      "pagine": [238, 239, 261, 277]
+    },
+    {
+      "id": "vit-067",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi piridinici e flavinici (B3, B2)",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Qual è la differenza strutturale tra NAD⁺ e NADP⁺?",
+      "opzioni": [
+        { "id": "A", "testo": "Il NADP⁺ contiene la riboflavina al posto della nicotinammide", "spiegazione": "Errata: entrambi contengono nicotinammide; la riboflavina è nei coenzimi flavinici." },
+        { "id": "B", "testo": "Il NADP⁺ ha un gruppo fosfato aggiuntivo in posizione 2' del ribosio legato all'adenina", "spiegazione": "Corretta: è l'unica differenza strutturale, che permette agli enzimi di distinguere i due coenzimi." },
+        { "id": "C", "testo": "Il NAD⁺ contiene una guanina al posto dell'adenina", "spiegazione": "Errata: entrambi contengono adenina." },
+        { "id": "D", "testo": "Il NADP⁺ è ridotto e il NAD⁺ è ossidato", "spiegazione": "Errata: entrambi esistono in forma ossidata (+) e ridotta (H)." },
+        { "id": "E", "testo": "Il NAD⁺ ha due anelli piridinici", "spiegazione": "Errata: entrambi hanno un solo anello piridinico (nicotinammide)." }
+      ],
+      "corretta": "B",
+      "spiegazione": "NAD⁺ e NADP⁺ sono formati da nicotinammide-ribosio-fosfato unito ad adenina-ribosio-fosfato. Il NADP⁺ porta un fosfato in più in posizione 2' del ribosio legato all'adenina. Questa differenza non cambia la chimica redox dell'anello piridinico, ma permette agli enzimi di distinguere i due coenzimi: il NAD⁺ è usato soprattutto nel catabolismo, il NADPH nelle biosintesi riduttive.",
+      "pagine": [242, 247, 249]
+    },
+    {
+      "id": "vit-068",
+      "argomento": "vitamine",
+      "sottoargomento": "Folati, B12 e omocisteina",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché una carenza di vitamina B12 può causare anche un difetto funzionale dei folati, pur con un apporto normale di folati?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché la B12 è necessaria all'assorbimento intestinale dei folati", "spiegazione": "Errata: non è il meccanismo riportato nelle slide." },
+        { "id": "B", "testo": "Perché la B12 trasforma l'acido folico in vitamina C", "spiegazione": "Errata: non esiste questa conversione." },
+        { "id": "C", "testo": "Perché la B12 è un componente strutturale del THF", "spiegazione": "Errata: il THF è formato da pteridina, PABA e glutammato." },
+        { "id": "D", "testo": "Perché la B12 inibisce la timidilato sintasi", "spiegazione": "Errata: la timidilato sintasi usa il metilene-FH₄; la B12 non la inibisce." },
+        { "id": "E", "testo": "Perché la metionina sintasi (metilcobalamina) usa il metiltetraidrofolato come donatore di metile: senza B12 il metile resta sul folato, che non viene riutilizzato in altre reazioni monocarboniose", "spiegazione": "Corretta: nella reazione omocisteina → metionina il metil-THF cede il metile alla B12 e torna disponibile come THF; se la reazione si blocca, il folato resta intrappolato come metil-THF." }
+      ],
+      "corretta": "E",
+      "spiegazione": "La metilcobalamina è il coenzima della metionina sintasi (omocisteina metiltrasferasi), che converte l'omocisteina in metionina usando il metiltetraidrofolato come donatore di metile. È l'unico punto di incontro tra B12 e folati: se manca la B12 il metile non può essere trasferito, il folato resta nella forma metil-THF e non è disponibile per la sintesi di timidilato e purine. Si spiega così perché entrambe le carenze danno anemia megaloblastica e aumento dell'omocisteina.",
+      "pagine": [276, 277, 279]
+    },
+    {
+      "id": "vit-069",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamine E e D",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti funzioni NON è tra i ruoli fisio-patologici della vitamina D elencati nelle slide (oltre alla regolazione del calcio)?",
+      "opzioni": [
+        { "id": "A", "testo": "Modulazione delle risposte immunitarie", "spiegazione": "Errata come risposta: è uno dei ruoli elencati." },
+        { "id": "B", "testo": "Controllo della secrezione di insulina", "spiegazione": "Errata come risposta: è uno dei ruoli elencati." },
+        { "id": "C", "testo": "Controllo del sistema renina-angiotensina", "spiegazione": "Errata come risposta: è uno dei ruoli elencati." },
+        { "id": "D", "testo": "Trasporto dell'ossigeno nel sangue", "spiegazione": "Corretta come risposta: il trasporto dell'ossigeno è svolto dall'emoglobina e non è tra i ruoli della vitamina D." },
+        { "id": "E", "testo": "Soppressione della crescita cellulare e regolazione dell'apoptosi", "spiegazione": "Errata come risposta: sono ruoli elencati." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Oltre all'omeostasi del calcio, la vitamina D controlla il sistema nervoso e la funzione muscolare, modula le risposte immunitarie, controlla il sistema renina-angiotensina, sopprime la crescita cellulare, controlla la secrezione di insulina e regola l'apoptosi. Agisce come un ormone steroideo tramite un recettore nucleare.",
+      "pagine": [309, 313]
+    },
+    {
+      "id": "vit-070",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamina K",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché un trattamento antibiotico prolungato può favorire una carenza di vitamina K?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché gli antibiotici inibiscono la VKOR come il warfarin", "spiegazione": "Errata: le slide indicano come motivo la riduzione della flora batterica." },
+        { "id": "B", "testo": "Perché gli antibiotici distruggono la vitamina K presente negli alimenti", "spiegazione": "Errata: il motivo è la riduzione della produzione batterica di vitamina K₂." },
+        { "id": "C", "testo": "Perché gli antibiotici aumentano l'escrezione urinaria della vitamina K", "spiegazione": "Errata: la vitamina K è liposolubile e non è eliminata con le urine come le idrosolubili." },
+        { "id": "D", "testo": "Perché gli antibiotici bloccano la sintesi di vitamina K nel fegato", "spiegazione": "Errata: l'uomo non sintetizza la vitamina K." },
+        { "id": "E", "testo": "Perché una quota di vitamina K (K₂, menachinone) è prodotta dalla flora batterica intestinale, che gli antibiotici possono ridurre", "spiegazione": "Corretta: le slide lo indicano esplicitamente." }
+      ],
+      "corretta": "E",
+      "spiegazione": "Le vitamine devono essere assunte con gli alimenti perché gli animali hanno perso la capacità di sintetizzarle; una piccola quota di vitamina K però è prodotta dalla flora batterica intestinale (K₂, menachinone), e i trattamenti antibiotici prolungati possono ridurla. La K₁ (fillochinone) viene dalle piante, la K₃ (menadione) è sintetica.",
+      "pagine": [236, 287]
+    },
+    {
+      "id": "vit-071",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale coenzima collega l'acido pantotenico alla sintesi degli acidi grassi tramite l'Acyl Carrier Protein (ACP)?",
+      "opzioni": [
+        { "id": "A", "testo": "La 4'-fosfopanteteina, legata all'ACP", "spiegazione": "Corretta: la 4'-fosfopanteteina, derivata dall'acido pantotenico, è legata all'ACP e trasporta gli acili, come il CoA." },
+        { "id": "B", "testo": "La tiamina pirofosfato", "spiegazione": "Errata: la TPP deriva dalla B1." },
+        { "id": "C", "testo": "Il tetraidrofolato", "spiegazione": "Errata: deriva dai folati e trasporta unità monocarboniose." },
+        { "id": "D", "testo": "Il FAD", "spiegazione": "Errata: deriva dalla riboflavina." },
+        { "id": "E", "testo": "Il piridossal fosfato", "spiegazione": "Errata: deriva dalla B6." }
+      ],
+      "corretta": "A",
+      "spiegazione": "Dall'acido pantotenico (B5) derivano due coenzimi trasportatori di acili: il coenzima A e la 4'-fosfopanteteina legata all'Acyl Carrier Protein (ACP). Entrambi formano tioesteri tramite il gruppo –SH della β-mercaptoetilammina. Nel CoA la 4'-fosfopanteteina è unita all'adenosina 3'-fosfato 5'-difosfato.",
+      "pagine": [262, 263]
+    },
+    {
+      "id": "vit-072",
+      "argomento": "vitamine",
+      "sottoargomento": "Folati, B12 e omocisteina",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quale enzima catalizza la riduzione dell'acido folico alla forma attiva tetraidrofolato, secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Timidilato sintasi", "spiegazione": "Errata: la timidilato sintasi usa il metilene-FH₄ per sintetizzare il dTMP." },
+        { "id": "B", "testo": "Metionina sintasi", "spiegazione": "Errata: converte l'omocisteina in metionina." },
+        { "id": "C", "testo": "Tetraidrofolato reduttasi, con due reazioni di riduzione", "spiegazione": "Corretta: le slide indicano che l'acido tetraidrofolico si ottiene con due riduzioni dell'acido folico catalizzate dalla tetraidrofolato reduttasi." },
+        { "id": "D", "testo": "Metilmalonil-CoA mutasi", "spiegazione": "Errata: è un enzima B12-dipendente del metabolismo del propionato." },
+        { "id": "E", "testo": "Piruvato carbossilasi", "spiegazione": "Errata: è un enzima biotina-dipendente della gluconeogenesi." }
+      ],
+      "corretta": "C",
+      "spiegazione": "L'acido tetraidrofolico (FH₄), forma attiva dei folati come coenzima, si ottiene per riduzione enzimatica dell'acido folico, con due reazioni catalizzate dalla tetraidrofolato reduttasi. Tra i processi a cui partecipa la vitamina C c'è anche la riduzione dell'acido folico alla forma coenzimatica. Il FH₄ trasporta unità monocarboniose per la sintesi di timidilato e purine e per il ciclo della metionina.",
+      "pagine": [275, 276, 283]
+    },
+    {
+      "id": "vit-073",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamine E e D",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Il termine «vitamina E» comprende tocoferoli e tocotrienoli. Perché, pur essendo assorbite tutte le forme, nel plasma prevale l'α-tocoferolo?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché solo l'α-tocoferolo viene assorbito dall'intestino", "spiegazione": "Errata: nell'assorbimento intestinale non c'è discriminazione tra le forme." },
+        { "id": "B", "testo": "Perché gli altri tocoferoli sono idrosolubili e vengono eliminati con le urine", "spiegazione": "Errata: sono tutti liposolubili; la selezione avviene nel fegato." },
+        { "id": "C", "testo": "Perché la flora batterica converte tutte le forme in α-tocoferolo", "spiegazione": "Errata: non è il meccanismo descritto." },
+        { "id": "D", "testo": "Perché nel fegato l'α-tocopherol binding protein (α-TBP) lega selettivamente l'α-tocoferolo, che viene associato alle lipoproteine; le altre forme vanno in parte nella bile", "spiegazione": "Corretta: è la biodiscriminazione epatica riportata nelle slide." },
+        { "id": "E", "testo": "Perché l'α-tocoferolo è l'unica forma presente negli alimenti", "spiegazione": "Errata: negli alimenti sono presenti diverse forme di tocoferoli e tocotrienoli." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Tutte le forme di vitamina E sono assorbite (sali biliari, enzimi pancreatici, chilomicroni) e arrivano al fegato tramite linfa e circolo. Qui avviene la biodiscriminazione: l'α-TBP lega selettivamente l'α-tocoferolo, che viene associato alle lipoproteine (VLDL, LDL, HDL), mentre le altre forme sono in parte eliminate con la bile. Nel plasma l'α-tocoferolo è l'80-90% e il resto è soprattutto γ-tocoferolo.",
+      "pagine": [302, 303]
+    },
+    {
+      "id": "vit-074",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi piridinici e flavinici (B3, B2)",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Quale coppia di coenzimi derivati dalle vitamine partecipa a reazioni sia del catabolismo sia dell'anabolismo, secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "NAD⁺ e NADP⁺: nel catabolismo (glicolisi, β-ossidazione) e nell'anabolismo (gluconeogenesi, sintesi di acidi grassi, amminoacidi e nucleotidi)", "spiegazione": "Corretta: è quanto riportato per i coenzimi piridinici." },
+        { "id": "B", "testo": "Vitamina K e vitamina E: nella glicolisi e nella coagulazione", "spiegazione": "Errata: non sono coenzimi della glicolisi." },
+        { "id": "C", "testo": "Biotina e B12: solo nel catabolismo dei carboidrati", "spiegazione": "Errata: la biotina serve anche a vie anaboliche come la gluconeogenesi e la sintesi degli acidi grassi." },
+        { "id": "D", "testo": "Retinale e acido retinoico: nella β-ossidazione", "spiegazione": "Errata: non partecipano alla β-ossidazione." },
+        { "id": "E", "testo": "Calcitriolo e calcidiolo: nella sintesi del glicogeno", "spiegazione": "Errata: sono forme della vitamina D legate all'omeostasi del calcio." }
+      ],
+      "corretta": "A",
+      "spiegazione": "NAD⁺ e NADP⁺ sono considerati i principali coenzimi delle reazioni redox cellulari: l'anello piridinico accetta e dona elettroni e protoni. Sono usati sia nel catabolismo (glicolisi, β-ossidazione degli acidi grassi) sia nell'anabolismo (gluconeogenesi, sintesi di acidi grassi, amminoacidi e nucleotidi). Il NAD⁺ prevale nelle ossidazioni cataboliche, il NADPH nelle riduzioni biosintetiche.",
+      "pagine": [244, 249]
+    },
+    {
+      "id": "vit-075",
+      "argomento": "vitamine",
+      "sottoargomento": "Coenzimi trasportatori di gruppi (B1, B5, lipoico, B6, biotina)",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla biotina è ERRATA?",
+      "opzioni": [
+        { "id": "A", "testo": "È nota anche come vitamina B7, B8 o H", "spiegazione": "Errata come risposta, perché l'affermazione è vera." },
+        { "id": "B", "testo": "Ha due anelli condensati, tiofenico e imidazolidinonico, con una catena laterale di acido valerianico", "spiegazione": "Errata come risposta, perché l'affermazione è vera." },
+        { "id": "C", "testo": "È coenzima della piruvato carbossilasi nella gluconeogenesi", "spiegazione": "Errata come risposta, perché l'affermazione è vera." },
+        { "id": "D", "testo": "È coenzima delle decarbossilazioni ossidative degli α-chetoacidi", "spiegazione": "Corretta come risposta, perché l'affermazione è falsa: le decarbossilazioni ossidative degli α-chetoacidi usano TPP e acido lipoico; la biotina serve alle carbossilazioni." },
+        { "id": "E", "testo": "Fissa la CO₂ e la trasferisce alla molecola da carbossilare", "spiegazione": "Errata come risposta, perché l'affermazione è vera." }
+      ],
+      "corretta": "D",
+      "spiegazione": "La biotina (B7, B8 o H) ha un anello tiofenico e uno imidazolidinonico condensati, con una catena di acido valerianico. È coenzima delle carbossilasi: fissa la CO₂ (carbossi-biotina, dal bicarbonato con ATP e Mg²⁺) e la trasferisce al substrato. Nell'uomo serve a quattro carbossilasi: piruvato carbossilasi, propionil-CoA carbossilasi, metilcrotonil-CoA carbossilasi, acetil-CoA carbossilasi. Le decarbossilazioni degli α-chetoacidi usano invece TPP e acido lipoico.",
+      "pagine": [237, 272, 273]
+    },
+    {
+      "id": "vit-076",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamina C",
+      "difficolta": 2,
+      "tipo": "caso_clinico",
+      "testo": "Un uomo con dieta priva di frutta e verdura da mesi presenta gengive sanguinanti, ritardo nella guarigione delle ferite e fragilità capillare. Quale meccanismo biochimico spiega il quadro?",
+      "opzioni": [
+        { "id": "A", "testo": "Difetto della γ-carbossilazione dei fattori della coagulazione", "spiegazione": "Errata: dipende dalla vitamina K; il quadro descritto è da carenza di vitamina C." },
+        { "id": "B", "testo": "Carenza di NAD⁺ con ridotta produzione di energia", "spiegazione": "Errata: è tipica della pellagra." },
+        { "id": "C", "testo": "Difetto di idrossilazione di prolina e lisina con collagene immaturo, per carenza di vitamina C", "spiegazione": "Corretta: la vitamina C è necessaria a prolina e lisina idrossilasi, reazioni importanti per la maturazione del collagene." },
+        { "id": "D", "testo": "Carenza di vitamina D con osteomalacia", "spiegazione": "Errata: non spiega gengive sanguinanti e fragilità capillare." },
+        { "id": "E", "testo": "Eccesso di carotenoidi", "spiegazione": "Errata: non causa questo quadro." }
+      ],
+      "corretta": "C",
+      "spiegazione": "La vitamina C partecipa all'idrossilazione di lisina e prolina ad opera di lisina e prolina idrossilasi, reazioni importanti per la maturazione del collagene, la principale proteina strutturale di tendini, pelle e vasi (triplette Gly-X-X con prolina e idrossiprolina). In carenza di vitamina C il collagene è difettoso: fragilità dei capillari, sanguinamento gengivale, cattiva guarigione delle ferite. Frutta e verdura fresche sono la principale fonte di vitamina C.",
+      "pagine": [64, 65, 283]
+    },
+    {
+      "id": "vit-077",
+      "argomento": "vitamine",
+      "sottoargomento": "Vitamina K",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché, in un paziente in terapia con warfarin, l'effetto anticoagulante non compare subito dopo la prima dose?",
+      "opzioni": [
+        { "id": "A", "testo": "Perché il warfarin non inattiva i fattori già carbossilati in circolo: blocca la rigenerazione della vitamina K ridotta e quindi la carbossilazione dei fattori di nuova sintesi", "spiegazione": "Corretta: l'inibizione della VKOR impedisce di attivare i fattori nuovi; quelli già funzionanti restano attivi finché non vengono smaltiti." },
+        { "id": "B", "testo": "Perché il warfarin deve essere carbossilato nel fegato per diventare attivo", "spiegazione": "Errata: non è il meccanismo descritto." },
+        { "id": "C", "testo": "Perché il warfarin agisce solo sulla vitamina K sintetica", "spiegazione": "Errata: agisce sul ciclo della vitamina K, indipendentemente dalla forma." },
+        { "id": "D", "testo": "Perché il warfarin inibisce la trombina solo dopo alcuni giorni", "spiegazione": "Errata: il warfarin non inibisce direttamente la trombina." },
+        { "id": "E", "testo": "Perché il warfarin si lega irreversibilmente al calcio", "spiegazione": "Errata: non è un chelante del calcio." }
+      ],
+      "corretta": "A",
+      "spiegazione": "I fattori II, VII, IX e X sono attivi solo se i loro residui di glutammato sono stati γ-carbossilati dalla carbossilasi vitamina K-dipendente, che usa la forma ridotta KH₂. Il warfarin (come il dicumarolo) inibisce la VKOR e impedisce di rigenerare KH₂ dall'epossido: i fattori sintetizzati dopo l'inizio della terapia restano decarbossilati e inattivi, mentre quelli già carbossilati e presenti in circolo continuano a funzionare finché non vengono eliminati. Questo ragionamento si basa sul meccanismo descritto nelle slide.",
+      "pagine": [292, 299, 300]
+    },
+    {
+      "id": "vit-078",
+      "argomento": "vitamine",
+      "sottoargomento": "Carotenoidi e vitamina A",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono le funzioni dei carotenoidi nell'organismo umano secondo le slide?",
+      "opzioni": [
+        { "id": "A", "testo": "Coenzimi delle carbossilasi", "spiegazione": "Errata: le carbossilasi usano la biotina." },
+        { "id": "B", "testo": "Trasportatori di ossigeno nel plasma", "spiegazione": "Errata: l'ossigeno è trasportato dall'emoglobina." },
+        { "id": "C", "testo": "Componenti strutturali del collagene", "spiegazione": "Errata: non sono componenti del collagene." },
+        { "id": "D", "testo": "Precursori della vitamina A (provitamina A), antiossidanti plasmatici e regolatori dell'espressione genica", "spiegazione": "Corretta: sono le tre funzioni elencate nelle slide." },
+        { "id": "E", "testo": "Fonti di energia rapida come il glucosio", "spiegazione": "Errata: non sono considerati fonti energetiche." }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nell'organismo umano i carotenoidi sono precursori della vitamina A (provitamina A), antiossidanti plasmatici e regolatori dell'espressione genica. Strutturalmente si dividono in caroteni (solo C e H, come β-carotene, α-carotene, γ-carotene e licopene; i caroteni sono i precursori della vitamina A) e xantofille, che contengono ossigeno (luteina, zeaxantina, β-criptoxantina con gruppi –OH; cantaxantina con chetoni; astaxantina con entrambi).",
+      "pagine": [318]
+    }
+  ]
+}
