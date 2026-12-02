@@ -49,7 +49,7 @@ export const Opzione = z.object({
   id: Lettera,
   testo: z.string().min(1),
   /** Perché l'opzione è corretta oppure perché è sbagliata. */
-  spiegazione: z.string().min(25),
+  spiegazione: z.string().min(15),
 });
 export type Opzione = z.infer<typeof Opzione>;
 
