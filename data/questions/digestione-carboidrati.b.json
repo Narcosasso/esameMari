@@ -1,0 +1,1199 @@
+{
+  "argomento": "digestione-carboidrati",
+  "titolo": "Carboidrati: digestione, assorbimento e fibra (secondo blocco)",
+  "domande": [
+    {
+      "id": "cdg-030",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fabbisogno e digestione dei carboidrati",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sugli enzimi dell'orletto a spazzola che digeriscono i carboidrati è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono proteine solubili secrete nel lume dal pancreas",
+          "spiegazione": "Errata: sono proteine transmembrana sul lato luminale degli enterociti."
+        },
+        {
+          "id": "B",
+          "testo": "Non vengono mai rinnovati",
+          "spiegazione": "Errata: vanno incontro a turnover tra un pasto e l'altro."
+        },
+        {
+          "id": "C",
+          "testo": "Sono attivati dall'enterochinasi come zimogeni",
+          "spiegazione": "Errata: l'enterochinasi attiva il tripsinogeno."
+        },
+        {
+          "id": "D",
+          "testo": "Agiscono solo sull'amido intatto",
+          "spiegazione": "Errata: agiscono su oligo- e disaccaridi prodotti dalle amilasi."
+        },
+        {
+          "id": "E",
+          "testo": "Sono proteine transmembrana del primo tratto del digiuno, molto glicosilate e quindi relativamente resistenti ai succhi pancreatici; tra un pasto e l'altro vanno incontro a turnover",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La digestione completa di oligo- e disaccaridi (anche saccarosio e lattosio) avviene grazie a enzimi del rivestimento mucoso del primo tratto del digiuno: proteine transmembrana sul lato luminale (orletto a spazzola) degli enterociti. Questi enzimi sono molto glicosilati, quindi relativamente resistenti ai succhi pancreatici, e tra un pasto e l'altro vanno incontro a turnover. Alcuni enzimi sono prodotti dai batteri della flora intestinale (microbiota).",
+      "pagine": [
+        429,
+        430
+      ]
+    },
+    {
+      "id": "cdg-031",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fabbisogno e digestione dei carboidrati",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Quali sono i prodotti finali della digestione dei carboidrati e in quale proporzione prevale il glucosio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Glucosio, fruttosio e galattosio, con il glucosio circa all'80%",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Maltosio e saccarosio in parti uguali",
+          "spiegazione": "Errata: sono disaccaridi che vengono ulteriormente idrolizzati."
+        },
+        {
+          "id": "C",
+          "testo": "Solo fruttosio",
+          "spiegazione": "Errata: prevale il glucosio."
+        },
+        {
+          "id": "D",
+          "testo": "Destrine limite non digeribili",
+          "spiegazione": "Errata: le destrine limite vengono idrolizzate dalle α-destrinasi."
+        },
+        {
+          "id": "E",
+          "testo": "Acidi grassi a catena corta",
+          "spiegazione": "Errata: sono prodotti della fermentazione della fibra nel colon."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La digestione dei carboidrati nel tratto gastrointestinale è una serie di reazioni enzimatiche (amilasi, glucosidasi, disaccaridasi) che demoliscono i polimeri, soprattutto l'amido, in composti semplici assorbibili. I prodotti finali sono quasi esclusivamente glucosio, fruttosio e galattosio; il glucosio rappresenta circa l'80%.",
+      "pagine": [
+        426
+      ]
+    },
+    {
+      "id": "cdg-032",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fabbisogno e digestione dei carboidrati",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Amido alimentare e glicogeno sono digeriti dalla stessa via. Quale specie chimica attacca i legami glicosidici durante questa digestione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il fosfato inorganico (fosforolisi)",
+          "spiegazione": "Errata: nella digestione la specie attaccante è l'acqua; la fosforolisi è tipica della glicogeno fosforilasi intracellulare."
+        },
+        {
+          "id": "B",
+          "testo": "L'acqua (idrolisi), ad opera delle amilasi",
+          "spiegazione": "Corretta: l'α-amilasi salivare idrolizza i legami interni α(1→4) usando l'acqua."
+        },
+        {
+          "id": "C",
+          "testo": "L'ATP",
+          "spiegazione": "Errata: la digestione non consuma ATP."
+        },
+        {
+          "id": "D",
+          "testo": "Il NAD⁺",
+          "spiegazione": "Errata: non è una reazione redox."
+        },
+        {
+          "id": "E",
+          "testo": "L'HCl gastrico",
+          "spiegazione": "Errata: l'acido inattiva l'amilasi salivare."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Amido e glicogeno alimentari hanno essenzialmente la stessa struttura e sono digeriti dalla stessa via. L'α-amilasi salivare idrolizza (la specie attaccante è l'acqua, non il fosfato inorganico) i legami interni α(1→4) tra unità di glucosio, producendo di- e trisaccaridi; il pH gastrico inattiva l'amilasi salivare e nell'intestino continua l'α-amilasi pancreatica. Le idrolasi di membrana dell'orletto a spazzola liberano poi i monosaccaridi.",
+      "pagine": [
+        438
+      ]
+    },
+    {
+      "id": "cdg-033",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Lattosio e intolleranza",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un bambino che ha superato una gastroenterite infettiva sviluppa per alcune settimane diarrea dopo il latte, poi si risolve. Come si classifica questa intolleranza?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Intolleranza primaria genetica, permanente",
+          "spiegazione": "Errata: la comparsa dopo un'infezione intestinale e la risoluzione indicano una forma secondaria."
+        },
+        {
+          "id": "B",
+          "testo": "Galattosemia classica",
+          "spiegazione": "Errata: è un difetto del metabolismo del galattosio, non della digestione del lattosio."
+        },
+        {
+          "id": "C",
+          "testo": "Intolleranza secondaria, da carenza relativa di lattasi per danno degli enterociti",
+          "spiegazione": "Corretta: le patologie intestinali che danneggiano gli enterociti (es. gastroenteriti infettive) possono ridurre transitoriamente la lattasi."
+        },
+        {
+          "id": "D",
+          "testo": "Allergia alle proteine del latte",
+          "spiegazione": "Errata: il quadro descritto riguarda il lattosio."
+        },
+        {
+          "id": "E",
+          "testo": "Deficit congenito di saccarasi",
+          "spiegazione": "Errata: riguarda il saccarosio."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "L'intolleranza al lattosio compare quando l'espressione della lattasi diventa insufficiente, con dolore addominale, meteorismo e diarrea; vi concorrono fattori genetici e ambientali. Può essere primaria o secondaria: quest'ultima è dovuta a una carenza relativa di lattasi in seguito a patologie intestinali che danneggiano gli enterociti (es. gastroenteriti infettive). Quando la mucosa si ripara e la lattasi torna espressa, i sintomi possono risolversi.",
+      "pagine": [
+        433
+      ]
+    },
+    {
+      "id": "cdg-034",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Lattosio e intolleranza",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché, secondo le slide, l'espressione della lattasi è massima alla nascita e poi diminuisce?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il latte materno contiene saccarosio",
+          "spiegazione": "Errata: il principale glucide del latte materno è il lattosio (2-8,5%)."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'amilasi sostituisce la lattasi",
+          "spiegazione": "Errata: l'amilasi agisce sull'amido."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la flora batterica distrugge la lattasi",
+          "spiegazione": "Errata: non è il motivo indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il galattosio è tossico per l'adulto",
+          "spiegazione": "Errata: non è il motivo indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la riduzione è un fenomeno adattativo alla riduzione del consumo di latte dopo lo svezzamento",
+          "spiegazione": "Corretta: alla nascita il bisogno di usare il lattosio è massimo."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'espressione della lattasi è massima alla nascita, quando è massima la necessità di utilizzare il lattosio (principale nutriente glucidico del neonato, 2-8,5% del latte materno). Dopo lo svezzamento l'attività lattasica diminuisce rapidamente, fino a oltre il 90%: è un fenomeno adattativo alla riduzione del consumo di latte. Il lattosio viene idrolizzato in glucosio e galattosio nel duodeno grazie alla lattasi.",
+      "pagine": [
+        380,
+        434
+      ]
+    },
+    {
+      "id": "cdg-035",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Assorbimento e trasportatori del glucosio",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla famiglia dei trasportatori GLUT è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Trasportano glucosio e altri esosi per modifiche conformazionali; ogni isoforma ha uno specifico pattern tissutale, una specificità di substrato e una regolazione ormonale",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Tutte le isoforme hanno la stessa distribuzione tissutale e la stessa regolazione",
+          "spiegazione": "Errata: ogni isoforma ha un pattern di espressione, una specificità e una regolazione proprie."
+        },
+        {
+          "id": "C",
+          "testo": "Trasportano il glucosio contro gradiente consumando ATP",
+          "spiegazione": "Errata: operano per diffusione facilitata, secondo gradiente."
+        },
+        {
+          "id": "D",
+          "testo": "Sono canali ionici per il sodio",
+          "spiegazione": "Errata: sono trasportatori di monosaccaridi."
+        },
+        {
+          "id": "E",
+          "testo": "Non sono saturabili",
+          "spiegazione": "Errata: i GLUT sono saturabili."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I GLUT sono proteine che, grazie a modifiche conformazionali, trasportano glucosio e altri esosi attraverso le membrane plasmatiche. Ogni isoforma (GLUT1, 2, 3, 4, 5) ha un ruolo specifico nel metabolismo glucidico, con un proprio pattern di espressione tissutale, specificità di substrato e regolazione ormonale. Operano per diffusione facilitata e sono saturabili: il glucosio entra finché viene metabolizzato; se le concentrazioni interna ed esterna si eguagliano il trasporto si ferma.",
+      "pagine": [
+        443,
+        645
+      ]
+    },
+    {
+      "id": "cdg-036",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Assorbimento e trasportatori del glucosio",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché la cellula β del pancreas, che esprime GLUT2 ad alta Km, è adatta a «misurare» la glicemia?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché GLUT2 è saturo già a glicemie bassissime",
+          "spiegazione": "Errata: con Km 15-20 mM non è saturo alle glicemie fisiologiche."
+        },
+        {
+          "id": "B",
+          "testo": "Perché GLUT2 è regolato dall'insulina come GLUT4",
+          "spiegazione": "Errata: GLUT2 non è insulino-dipendente."
+        },
+        {
+          "id": "C",
+          "testo": "Perché GLUT2 trasporta solo il fruttosio",
+          "spiegazione": "Errata: trasporta glucosio, galattosio e fruttosio."
+        },
+        {
+          "id": "D",
+          "testo": "Perché GLUT2 consuma ATP",
+          "spiegazione": "Errata: funziona per diffusione facilitata."
+        },
+        {
+          "id": "E",
+          "testo": "Perché, con Km di 15-20 mM, il glucosio entra in proporzione alla glicemia: più è alta, più glucosio entra e più insulina viene secreta",
+          "spiegazione": "Corretta: è il meccanismo che sensibilizza il pancreas ai livelli di glucosio."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "GLUT2 si trova nel fegato e nelle cellule β pancreatiche e ha una Km molto alta per il glucosio (15-20 mM). L'ingresso di glucosio è significativo solo quando la glicemia è elevata e cresce in proporzione: il pancreas è quindi sensibile ai livelli di glucosio e regola di conseguenza la secrezione di insulina, segnale di rimozione del glucosio dal sangue. Nel fegato GLUT2 fa entrare il glucosio soprattutto nei periodi di abbondanza, per immagazzinarlo come glicogeno o convertirlo in grassi.",
+      "pagine": [
+        445
+      ]
+    },
+    {
+      "id": "cdg-037",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Assorbimento e trasportatori del glucosio",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché l'allenamento di resistenza migliora la captazione del glucosio da parte del muscolo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché aumenta la quantità di GLUT4 nelle membrane muscolari",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché aumenta l'espressione di SGLT1 nel muscolo",
+          "spiegazione": "Errata: SGLT1 è intestinale."
+        },
+        {
+          "id": "C",
+          "testo": "Perché trasforma GLUT4 in GLUT2",
+          "spiegazione": "Errata: non avviene questa trasformazione."
+        },
+        {
+          "id": "D",
+          "testo": "Perché riduce la Km di GLUT1",
+          "spiegazione": "Errata: non è l'effetto descritto."
+        },
+        {
+          "id": "E",
+          "testo": "Perché blocca la secrezione di insulina",
+          "spiegazione": "Errata: non è il meccanismo."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "GLUT4 trasporta il glucosio in muscolo e tessuto adiposo ed è sensibile al sistema endocrino: il numero di trasportatori in membrana aumenta con l'insulina. Inoltre l'allenamento di resistenza (endurance) aumenta la quantità di GLUT4 nelle membrane muscolari, migliorando la captazione del glucosio.",
+      "pagine": [
+        444
+      ]
+    },
+    {
+      "id": "cdg-038",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Metabolismo di galattosio e fruttosio",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nella reazione della galattosio 1-fosfato uridiltransferasi, quale molecola fornisce il gruppo uridil e quali sono i prodotti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'UTP; si forma galattosio libero",
+          "spiegazione": "Errata: il donatore è l'UDP-glucosio e il prodotto non è galattosio libero."
+        },
+        {
+          "id": "B",
+          "testo": "L'UDP-glucosio; si formano glucosio 1-fosfato e UDP-galattosio",
+          "spiegazione": "Corretta: il galattosio 1-fosfato riceve l'UMP dall'UDP-glucosio e libera glucosio 1-fosfato."
+        },
+        {
+          "id": "C",
+          "testo": "L'ATP; si forma galattosio 6-fosfato",
+          "spiegazione": "Errata: l'ATP è usato dalla galattochinasi."
+        },
+        {
+          "id": "D",
+          "testo": "Il NAD⁺; si forma galattitolo",
+          "spiegazione": "Errata: il galattitolo si forma per riduzione del galattosio accumulato."
+        },
+        {
+          "id": "E",
+          "testo": "Il lattosio; si forma glucosio libero",
+          "spiegazione": "Errata: il lattosio non partecipa a questa reazione."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Tappe del metabolismo del galattosio: 1) la galattochinasi fosforila il galattosio a galattosio 1-fosfato (ATP, Mg²⁺); 2) la galattosio 1-fosfato uridiltransferasi trasferisce l'uridil dall'UDP-glucosio, formando UDP-galattosio e glucosio 1-fosfato; 3) l'UDP-glucosio 4-epimerasi riconverte l'UDP-galattosio in UDP-glucosio, che si rigenera; 4) la fosfoglucomutasi trasforma il glucosio 1-fosfato in glucosio 6-fosfato, intermedio glicolitico.",
+      "pagine": [
+        449,
+        450
+      ]
+    },
+    {
+      "id": "cdg-039",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Metabolismo di galattosio e fruttosio",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "In un paziente con galattosemia, perché l'accumulo di galattosio è dannoso anche oltre la carenza energetica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il galattosio blocca la lattasi",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il galattosio viene convertito in fruttosio",
+          "spiegazione": "Errata: non è la reazione indicata."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il galattosio inibisce la sintesi dell'eme",
+          "spiegazione": "Errata: non è riportato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il galattosio forma amido nel fegato",
+          "spiegazione": "Errata: l'amido è un polisaccaride vegetale."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il galattosio viene ridotto a galattitolo, un metabolita tossico",
+          "spiegazione": "Corretta: le slide indicano che l'accumulo di galattosio porta alla produzione del suo metabolita tossico galattitolo."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Difetti dei geni GALK (galattochinasi), GALT (uridiltransferasi) o GALE (epimerasi) causano forme di galattosemia. L'accumulo di galattosio porta alla produzione del suo metabolita tossico, il galattitolo (D-galattitolo, un alditolo), formato per riduzione del gruppo aldeidico del galattosio. Gli alditoli si formano per riduzione degli aldosi, come il glucitolo dal glucosio.",
+      "pagine": [
+        375,
+        450
+      ]
+    },
+    {
+      "id": "cdg-040",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Metabolismo di galattosio e fruttosio",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Riguardo alle fonti di fruttosio e galattosio come «alimentatori» della glicolisi, quale affermazione è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il fruttosio deriva dal lattosio e il galattosio dal saccarosio",
+          "spiegazione": "Errata: il fruttosio è un componente del saccarosio, il galattosio del lattosio."
+        },
+        {
+          "id": "B",
+          "testo": "Il fruttosio (componente del saccarosio) e il galattosio (componente del lattosio) sono gli zuccheri più comuni dopo il glucosio e possono entrare nella glicolisi dopo conversione in intermedi glicolitici",
+          "spiegazione": "Corretta: non esistono vie cataboliche dedicate; vengono convertiti in intermedi glicolitici."
+        },
+        {
+          "id": "C",
+          "testo": "Esistono vie cataboliche dedicate esclusivamente al fruttosio",
+          "spiegazione": "Errata: le slide indicano che non esistono vie dedicate."
+        },
+        {
+          "id": "D",
+          "testo": "Il galattosio entra nella glicolisi come gliceraldeide",
+          "spiegazione": "Errata: il galattosio entra come glucosio 6-fosfato."
+        },
+        {
+          "id": "E",
+          "testo": "Nessuno dei due può essere usato come fonte di energia",
+          "spiegazione": "Errata: possono essere usati dopo la conversione."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Oltre al glucosio, altri monosaccaridi possono essere usati come combustibile: il fruttosio (componente del saccarosio, lo zucchero da tavola) e il galattosio (componente del lattosio, lo zucchero del latte), i più comuni dopo il glucosio. Non esistono vie cataboliche dedicate: vengono convertiti in intermedi glicolitici, il galattosio in glucosio 6-fosfato, il fruttosio in fruttosio 6-fosfato (muscolo, rene) o in triosi fosfato (fegato).",
+      "pagine": [
+        439,
+        448,
+        449,
+        451
+      ]
+    },
+    {
+      "id": "cdg-041",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Quali gas si formano nella fermentazione dei carboidrati nel colon, secondo lo schema delle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "O₂ e N₂",
+          "spiegazione": "Errata: non sono prodotti della fermentazione batterica."
+        },
+        {
+          "id": "B",
+          "testo": "H₂, CH₄ e CO₂",
+          "spiegazione": "Corretta: insieme agli SCFA, all'energia e alla crescita microbica."
+        },
+        {
+          "id": "C",
+          "testo": "NH₃ e H₂S esclusivamente",
+          "spiegazione": "Errata: lo schema indica H₂, CH₄ e CO₂."
+        },
+        {
+          "id": "D",
+          "testo": "CO e NO",
+          "spiegazione": "Errata: non sono indicati."
+        },
+        {
+          "id": "E",
+          "testo": "Nessun gas",
+          "spiegazione": "Errata: la fermentazione produce gas, causa di gonfiore."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nello schema della fermentazione nel colon, amido resistente all'idrolisi, polisaccaridi non amidacei (cellulosici e non) e carboidrati endogeni diventano carboidrati fermentescibili. Gli enzimi microbici li trasformano in acidi grassi a catena corta (acetato, propionato, butirrato), gas (H₂, CH₄, CO₂) ed energia, che con l'azoto e altri substrati alimenta la crescita microbica. I gas spiegano gonfiore e dolore addominale negli intolleranti al lattosio.",
+      "pagine": [
+        436,
+        469
+      ]
+    },
+    {
+      "id": "cdg-042",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale fibra solubile, assunta durante il pasto, è indicata nelle slide come capace di ridurre l'aumento del glucosio post-prandiale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La lignina",
+          "spiegazione": "Errata: è una fibra insolubile fenilpropanica; l'effetto è indicato per pectine e arabinoxilani."
+        },
+        {
+          "id": "B",
+          "testo": "La cellulosa",
+          "spiegazione": "Errata: è insolubile e l'effetto non è indicato per essa."
+        },
+        {
+          "id": "C",
+          "testo": "Le pectine (e gli arabinoxilani)",
+          "spiegazione": "Corretta: le slide lo indicano per entrambe."
+        },
+        {
+          "id": "D",
+          "testo": "La chitina",
+          "spiegazione": "Errata: l'effetto non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Il polidestrosio esclusivamente",
+          "spiegazione": "Errata: l'effetto è indicato per pectine e arabinoxilani."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Le pectine (polimeri dell'acido galatturonico, in parte esterificati con metanolo) e gli arabinoxilani (eteropolimeri di emicellulosa con xilosio e ramificazioni di arabinosio α(1→2)), assunti durante il pasto, riducono l'aumento del glucosio post-prandiale. I β-glucani (avena, orzo, segale) modulano l'assorbimento del colesterolo.",
+      "pagine": [
+        460,
+        461,
+        462
+      ]
+    },
+    {
+      "id": "cdg-043",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Il polidestrosio è considerato fibra alimentare solubile pur essendo formato in gran parte da glucosio. Perché?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché è un polimero naturale presente nella frutta",
+          "spiegazione": "Errata: in natura non esiste."
+        },
+        {
+          "id": "B",
+          "testo": "Perché contiene solo legami α(1→4)",
+          "spiegazione": "Errata: in tal caso sarebbe digeribile dall'amilasi."
+        },
+        {
+          "id": "C",
+          "testo": "Perché è un omopolimero di fruttosio",
+          "spiegazione": "Errata: è prevalentemente glucosio."
+        },
+        {
+          "id": "D",
+          "testo": "Perché è un carboidrato di sintesi (polimeri di glucosio con sorbitolo e residui di acido citrico o fosforico, legame principale 1,6) che non digeriamo",
+          "spiegazione": "Corretta: è la motivazione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Perché è una proteina",
+          "spiegazione": "Errata: è un carboidrato."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il polidestrosio è un carboidrato di sintesi formato da polimeri di glucosio legati a sorbitolo e a residui di acido citrico o fosforico, con il legame 1,6-glicosidico come principale. Si ottiene per condensazione dei monomeri; in natura non esiste e non lo digeriamo, quindi è considerato una fibra alimentare solubile. La definizione di fibra comprende infatti anche carboidrati sintetici e oligosaccaridi di sintesi.",
+      "pagine": [
+        455,
+        456,
+        463
+      ]
+    },
+    {
+      "id": "cdg-044",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Attraverso quale meccanismo la fibra aumenta il senso di sazietà, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumentando la glicemia rapidamente",
+          "spiegazione": "Errata: la fibra tende a ridurre i picchi glicemici."
+        },
+        {
+          "id": "B",
+          "testo": "Fornendo molte calorie",
+          "spiegazione": "Errata: la fibra non è digerita nel tenue."
+        },
+        {
+          "id": "C",
+          "testo": "Bloccando la secrezione di gastrina",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Aumentando l'assorbimento dei grassi",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Provocando distensione gastrica e intestinale, con riduzione dell'assunzione di cibo mediata da segnali nervosi",
+          "spiegazione": "Corretta: è il meccanismo indicato."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Un elevato contenuto di fibra provoca distensione gastrica e intestinale, con riduzione dell'assunzione di cibo mediata da segnali nervosi: è uno degli effetti funzionali della fibra, con miglioramento della funzionalità intestinale, riduzione del rischio cardiovascolare, prevenzione del diabete ed effetto prebiotico.",
+      "pagine": [
+        454,
+        465
+      ]
+    },
+    {
+      "id": "cdg-045",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sugli acidi grassi a catena corta prodotti nel colon è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Inibiscono il riassorbimento di acqua e sali nel colon",
+          "spiegazione": "Errata: lo promuovono."
+        },
+        {
+          "id": "B",
+          "testo": "Stimolano la funzione del colon, promuovendo il riassorbimento di acqua e sali",
+          "spiegazione": "Corretta: è quanto dimostrato secondo le slide."
+        },
+        {
+          "id": "C",
+          "testo": "Sono prodotti dagli enzimi pancreatici",
+          "spiegazione": "Errata: sono prodotti dalla fermentazione batterica."
+        },
+        {
+          "id": "D",
+          "testo": "Aumentano il pH del colon",
+          "spiegazione": "Errata: lo riducono."
+        },
+        {
+          "id": "E",
+          "testo": "Sono acidi grassi essenziali a lunga catena",
+          "spiegazione": "Errata: sono a catena corta (acetico, propionico, butirrico)."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il catabolismo della fibra da parte della microflora produce acidi grassi a catena corta (butirrico, propionico, acetico) e CO₂. È stato dimostrato che gli SCFA stimolano la funzione del colon, promuovendo il riassorbimento di acqua e sali; hanno un effetto trofico sulle cellule della mucosa e riducono il pH. La fibra, attraverso più meccanismi, riduce anche la colesterolemia.",
+      "pagine": [
+        465,
+        466
+      ]
+    },
+    {
+      "id": "cdg-046",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Dove si trovano prevalentemente le fibre insolubili e quelle solubili negli alimenti vegetali?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La frutta contiene solo cellulosa",
+          "spiegazione": "Errata: la frutta contiene soprattutto fibre solubili."
+        },
+        {
+          "id": "B",
+          "testo": "I cereali contengono soprattutto pectine",
+          "spiegazione": "Errata: contengono soprattutto fibre insolubili."
+        },
+        {
+          "id": "C",
+          "testo": "Verdure e cereali contengono soprattutto fibre insolubili (es. cellulosa), la frutta soprattutto fibre solubili (es. pectina)",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Le verdure non contengono fibra",
+          "spiegazione": "Errata: contengono soprattutto fibre insolubili."
+        },
+        {
+          "id": "E",
+          "testo": "Tutte le fonti vegetali hanno la stessa composizione",
+          "spiegazione": "Errata: differiscono nella proporzione di fibre solubili e insolubili."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Verdure e cereali contengono fibre prevalentemente insolubili (es. cellulosa), mentre la frutta contiene soprattutto fibre solubili (es. pectina). È preferibile assumere alimenti naturalmente ricchi di fibra (cereali integrali, legumi, frutta e verdura), con un apporto di 18-30 g/die, privilegiando le insolubili.",
+      "pagine": [
+        456,
+        470
+      ]
+    },
+    {
+      "id": "cdg-047",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Il propionato prodotto dalla fermentazione della fibra raggiunge il fegato. Come può essere utilizzato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Per la sintesi di colesterolo come unico destino",
+          "spiegazione": "Errata: non è il destino indicato per il propionato."
+        },
+        {
+          "id": "B",
+          "testo": "Per la gluconeogenesi",
+          "spiegazione": "Corretta: le slide indicano che l'acido propionico è usato dal fegato per la gluconeogenesi."
+        },
+        {
+          "id": "C",
+          "testo": "Come principale combustibile del colonocita",
+          "spiegazione": "Errata: questo ruolo è del butirrato."
+        },
+        {
+          "id": "D",
+          "testo": "Viene eliminato tal quale con le urine",
+          "spiegazione": "Errata: viene metabolizzato."
+        },
+        {
+          "id": "E",
+          "testo": "Per la sintesi di bilirubina",
+          "spiegazione": "Errata: non c'entra."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Destino degli SCFA: butirrato, principale substrato energetico degli enterociti del colon; propionato, usato dal fegato per la gluconeogenesi; acetato, ossidato o usato per la biosintesi lipidica (acetil-CoA). Il propionato si collega al metabolismo del propionil-CoA (propionil-CoA carbossilasi biotina-dipendente e metilmalonil-CoA mutasi B12-dipendente) che porta al succinil-CoA, intermedio glucogenico.",
+      "pagine": [
+        273,
+        279,
+        465
+      ]
+    },
+    {
+      "id": "cdg-048",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fabbisogno e digestione dei carboidrati",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla digestione dei carboidrati nel digiuno è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Maltasi (attiva anche nel duodeno), α-glucosidasi e α-destrinasi (tra cui l'isomaltasi) completano la digestione di maltosio, maltotriosio, oligosaccaridi sfuggiti all'amilasi e destrine limite",
+          "spiegazione": "Corretta: è quanto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "La maltasi scinde il maltosio in glucosio e fruttosio",
+          "spiegazione": "Errata: il maltosio dà due molecole di glucosio."
+        },
+        {
+          "id": "C",
+          "testo": "Nel digiuno agisce soprattutto l'amilasi salivare",
+          "spiegazione": "Errata: l'amilasi salivare viene inattivata nello stomaco."
+        },
+        {
+          "id": "D",
+          "testo": "Le α-destrinasi idrolizzano i legami β(1→4)",
+          "spiegazione": "Errata: le α-destrinasi idrolizzano i legami α(1→6)."
+        },
+        {
+          "id": "E",
+          "testo": "Nel digiuno non avviene alcuna digestione",
+          "spiegazione": "Errata: il digiuno è la sede principale della digestione e dell'assorbimento finale."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nel digiuno la maltasi (attiva anche nel duodeno) scinde il maltosio in 2 molecole di glucosio; le α-glucosidasi idrolizzano il maltotriosio e gli oligosaccaridi sfuggiti all'amilasi; le α-destrinasi (tra cui l'isomaltasi) idrolizzano le destrine α-limite in glucosio. Le α-glucosidasi intestinali sono molto abbondanti; la lattasi molto meno, il che spiega i problemi nella digestione del lattosio.",
+      "pagine": [
+        427,
+        429
+      ]
+    },
+    {
+      "id": "cdg-049",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Lattosio e intolleranza",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Come si può trattare un'intolleranza al lattosio grave senza escludere del tutto i latticini?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Assumendo amilasi",
+          "spiegazione": "Errata: l'amilasi digerisce l'amido."
+        },
+        {
+          "id": "B",
+          "testo": "Assumendo inibitori della lattasi",
+          "spiegazione": "Errata: peggiorerebbero la situazione."
+        },
+        {
+          "id": "C",
+          "testo": "Assumendo lattasi di derivazione batterica o usando latte delattosato",
+          "spiegazione": "Corretta: le slide indicano l'assunzione di lattasi batterica nelle forme gravi; il latte delattosato è già predigerito con lattasi."
+        },
+        {
+          "id": "D",
+          "testo": "Aumentando l'apporto di saccarosio",
+          "spiegazione": "Errata: non risolve il problema."
+        },
+        {
+          "id": "E",
+          "testo": "Assumendo insulina",
+          "spiegazione": "Errata: non è legata alla digestione del lattosio."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nelle forme più gravi di intolleranza al lattosio si può assumere lattasi di derivazione batterica. In alternativa si può usare latte delattosato (HD), in cui il lattosio è stato scisso in glucosio e galattosio con lattasi di lievito. Lo yogurt e i formaggi fermentati contengono meno lattosio perché i batteri lattici lo hanno in parte fermentato.",
+      "pagine": [
+        380,
+        433,
+        437
+      ]
+    },
+    {
+      "id": "cdg-050",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Assorbimento e trasportatori del glucosio",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'ingresso del glucosio nelle cellule tramite GLUT continua finché la cellula lo consuma, ma si ferma se le concentrazioni interna ed esterna si eguagliano?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché i GLUT operano per diffusione facilitata secondo gradiente: la fosforilazione intracellulare mantiene basso il glucosio libero e il gradiente; senza gradiente il flusso netto si annulla",
+          "spiegazione": "Corretta: è il principio del trasporto passivo mediato da trasportatori."
+        },
+        {
+          "id": "B",
+          "testo": "Perché i GLUT consumano ATP solo quando il glucosio è basso",
+          "spiegazione": "Errata: i GLUT non consumano ATP."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il glucosio interno inibisce allostericamente l'insulina",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i GLUT si degradano a concentrazioni elevate",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il glucosio esce sempre con il sodio",
+          "spiegazione": "Errata: i GLUT non cotrasportano il sodio."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I GLUT sono trasportatori saturabili che operano per diffusione facilitata: il glucosio è trasportato costantemente nella cellula perché viene continuamente metabolizzato (fosforilato a glucosio 6-fosfato, che resta intrappolato), mantenendo il gradiente. Se le concentrazioni interna ed esterna sono uguali, il trasporto netto si ferma. Nel trasporto attivo invece il soluto si accumula oltre il punto di equilibrio grazie a una fonte di energia.",
+      "pagine": [
+        374,
+        645,
+        647
+      ]
+    },
+    {
+      "id": "cdg-051",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Metabolismo di galattosio e fruttosio",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Se nel fegato mancasse la fruttosio 1-fosfato aldolasi, quale effetto immediato si avrebbe dopo un carico di fruttosio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Accumulo di galattitolo",
+          "spiegazione": "Errata: il galattitolo deriva dal galattosio."
+        },
+        {
+          "id": "B",
+          "testo": "Nessun effetto, perché nel fegato il fruttosio è fosforilato dall'esochinasi",
+          "spiegazione": "Errata: nel fegato agisce la fruttochinasi, che forma fruttosio 1-fosfato."
+        },
+        {
+          "id": "C",
+          "testo": "Accumulo di fruttosio 1-fosfato nel fegato, perché non può essere scisso in diidrossiacetone fosfato e gliceraldeide",
+          "spiegazione": "Corretta: il prodotto della fruttochinasi resterebbe intrappolato senza poter entrare nella glicolisi."
+        },
+        {
+          "id": "D",
+          "testo": "Aumento della gliceraldeide 3-fosfato",
+          "spiegazione": "Errata: senza aldolasi non si formano i triosi."
+        },
+        {
+          "id": "E",
+          "testo": "Accumulo di lattosio",
+          "spiegazione": "Errata: non c'entra."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nel fegato la fruttochinasi fosforila il fruttosio a fruttosio 1-fosfato, che deve essere scisso dalla fruttosio 1-fosfato aldolasi in diidrossiacetone fosfato e gliceraldeide prima di entrare nella glicolisi come gliceraldeide 3-fosfato (tramite trioso fosfato isomerasi e triosio chinasi). Senza aldolasi il fruttosio 1-fosfato si accumula, intrappolando il fosfato. Lo scenario è un ragionamento basato sullo schema delle slide.",
+      "pagine": [
+        451
+      ]
+    },
+    {
+      "id": "cdg-052",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui β-glucani è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sono presenti in lieviti, funghi, alghe e cereali come avena, orzo e segale; hanno un legame β(1→6) o β(1→4) ogni tre-quattro β(1→3) e modulano l'assorbimento del colesterolo",
+          "spiegazione": "Corretta: corrisponde alla descrizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Sono polimeri di α-glucosio digeribili dall'amilasi",
+          "spiegazione": "Errata: sono polimeri di β-glucosio, non digeribili dall'amilasi."
+        },
+        {
+          "id": "C",
+          "testo": "Sono fibre insolubili tipiche della cellulosa",
+          "spiegazione": "Errata: sono classificati tra le fibre solubili."
+        },
+        {
+          "id": "D",
+          "testo": "Sono presenti solo nella carne",
+          "spiegazione": "Errata: sono di origine vegetale e fungina."
+        },
+        {
+          "id": "E",
+          "testo": "Aumentano l'assorbimento del colesterolo",
+          "spiegazione": "Errata: lo modulano riducendolo."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "I β-glucani sono polimeri di β-D-glucosio, come la cellulosa, ma con un legame diverso (β1→6 nello schema dei lieviti, o β1→4 nei cereali) ogni tre o quattro legami β(1→3). Sono molto diffusi in natura: lieviti, funghi, alghe e piante superiori (avena, orzo, segale). Hanno un effetto modulatore sull'assorbimento del colesterolo durante la digestione e sono classificati tra le fibre solubili.",
+      "pagine": [
+        456,
+        462
+      ]
+    },
+    {
+      "id": "cdg-053",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Quale delle seguenti NON compare tra le fonti di carboidrati fermentescibili nel colon secondo lo schema delle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Amido resistente all'idrolisi",
+          "spiegazione": "Errata come risposta: compare nello schema."
+        },
+        {
+          "id": "B",
+          "testo": "Polisaccaridi non amidacei, cellulosici e non",
+          "spiegazione": "Errata come risposta: compaiono nello schema."
+        },
+        {
+          "id": "C",
+          "testo": "Carboidrati endogeni",
+          "spiegazione": "Errata come risposta: compaiono nello schema."
+        },
+        {
+          "id": "D",
+          "testo": "Glucosio assorbito nel digiuno",
+          "spiegazione": "Corretta come risposta: il glucosio assorbito nel tenue non arriva al colon e non è indicato tra i carboidrati fermentescibili."
+        },
+        {
+          "id": "E",
+          "testo": "Oligosaccaridi non digeribili come i FOS",
+          "spiegazione": "Errata come risposta: i FOS raggiungono il colon intatti e sono fermentati."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nello schema della fermentazione nel colon, le fonti di carboidrati fermentescibili sono amido resistente all'idrolisi, polisaccaridi non amidacei (cellulosici e non) e carboidrati endogeni; vi rientrano anche gli oligosaccaridi non digeribili come i FOS, che arrivano intatti al colon. I prodotti sono SCFA, gas, energia e crescita microbica. Il glucosio libero viene assorbito nel tenue.",
+      "pagine": [
+        387,
+        469
+      ]
+    },
+    {
+      "id": "cdg-054",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fabbisogno e digestione dei carboidrati",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente nato senza saccarasi-isomaltasi funzionante presenta diarrea dopo aver mangiato dolci e pane. Quali carboidrati non vengono digeriti in modo adeguato?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Lattosio e galattosio",
+          "spiegazione": "Errata: il lattosio è digerito dalla lattasi, che non è coinvolta."
+        },
+        {
+          "id": "B",
+          "testo": "Solo il glucosio libero",
+          "spiegazione": "Errata: il glucosio libero non richiede digestione."
+        },
+        {
+          "id": "C",
+          "testo": "La cellulosa",
+          "spiegazione": "Errata: la cellulosa non è comunque digerita dall'uomo."
+        },
+        {
+          "id": "D",
+          "testo": "Saccarosio e isomaltosio/destrine α-limite derivati dall'amido",
+          "spiegazione": "Corretta: la saccarasi scinde il saccarosio e l'isomaltasi i legami α(1→6) delle destrine limite e dell'isomaltosio."
+        },
+        {
+          "id": "E",
+          "testo": "Il fruttosio libero",
+          "spiegazione": "Errata: il fruttosio libero viene assorbito tramite GLUT5."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Tra gli enzimi dell'orletto a spazzola la saccarasi-isomaltasi scinde il saccarosio (glucosio + fruttosio) e, come isomaltasi, l'isomaltosio e le destrine α-limite, che contengono i legami α(1→6) dei punti di ramificazione dell'amilopectina. In sua assenza saccarosio e parte dei prodotti dell'amido arrivano indigeriti al colon, con diarrea osmotica e fermentativa. Lo scenario applica la logica delle slide (dove questo difetto non è descritto come malattia).",
+      "pagine": [
+        427,
+        430,
+        439
+      ]
+    },
+    {
+      "id": "cdg-055",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come è cambiata nel tempo la definizione di fibra alimentare secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Anni '70: polisaccaridi di sintesi; anni '90: solo cellulosa",
+          "spiegazione": "Errata: l'ordine è sbagliato."
+        },
+        {
+          "id": "B",
+          "testo": "La definizione è rimasta invariata dagli anni '70",
+          "spiegazione": "Errata: si è ampliata progressivamente."
+        },
+        {
+          "id": "C",
+          "testo": "Oggi la fibra comprende solo la lignina",
+          "spiegazione": "Errata: comprende molti composti."
+        },
+        {
+          "id": "D",
+          "testo": "Anni '70: materiale della parete delle cellule vegetali; anni '80: polisaccaridi non amidacei; anni '90: anche oligosaccaridi e amminozuccheri non digeribili, inulina, FOS, oligosaccaridi di sintesi e amido resistente",
+          "spiegazione": "Corretta: è l'evoluzione riportata nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Negli anni '80 la fibra comprendeva l'amido digeribile",
+          "spiegazione": "Errata: comprendeva polisaccaridi non amidacei."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Evoluzione della definizione di fibra: anni '70, materiale della parete delle cellule vegetali; anni '80, polisaccaridi non amidacei (cellulosa, emicellulose, pectine, gomme, mucillagini); anni '90, anche oligosaccaridi e amminozuccheri non digeribili naturalmente presenti negli alimenti, inulina e FOS estratti da materie prime vegetali, oligosaccaridi di sintesi e frazioni di amido resistente alla digestione.",
+      "pagine": [
+        455
+      ]
+    },
+    {
+      "id": "cdg-056",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Secondo la tabella della fermentazione, quale carboidrato produce la percentuale più alta di acetato e quindi contribuisce meno al nutrimento dei colonociti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Amido resistente",
+          "spiegazione": "Errata: produce il 41% di acetato e il 38% di butirrato."
+        },
+        {
+          "id": "B",
+          "testo": "Cellulosa",
+          "spiegazione": "Errata: produce il 61% di acetato e il 19% di butirrato."
+        },
+        {
+          "id": "C",
+          "testo": "Glucosio",
+          "spiegazione": "Errata: non è nella tabella e viene assorbito nel tenue."
+        },
+        {
+          "id": "D",
+          "testo": "Pectina",
+          "spiegazione": "Corretta: produce l'84% di acetato e solo il 2% di butirrato, il substrato preferito dei colonociti."
+        },
+        {
+          "id": "E",
+          "testo": "Lignina",
+          "spiegazione": "Errata: non è nella tabella."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Tabella degli SCFA prodotti (acetato/propionato/butirrato): amido resistente 41/21/38; pectina 84/14/2; cellulosa 61/20/19. La pectina produce soprattutto acetato e pochissimo butirrato, il principale substrato energetico dei colonociti; l'amido resistente è il più butirrogenico. L'acetato viene ossidato o usato per la biosintesi lipidica.",
+      "pagine": [
+        465,
+        468
+      ]
+    },
+    {
+      "id": "cdg-057",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Assorbimento e trasportatori del glucosio",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale coppia «isoforma di trasportatore – localizzazione o funzione» è ERRATA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "GLUT1 – ubiquitario, trasporto basale",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto."
+        },
+        {
+          "id": "B",
+          "testo": "GLUT3 – ubiquitario, Km circa 1 mM",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto."
+        },
+        {
+          "id": "C",
+          "testo": "GLUT4 – fegato e cellule β, non regolato dall'insulina",
+          "spiegazione": "Corretta come risposta, perché l'abbinamento è sbagliato: questa descrizione è di GLUT2; GLUT4 è in muscolo e adipe ed è regolato dall'insulina."
+        },
+        {
+          "id": "D",
+          "testo": "GLUT5 – intestino tenue, trasportatore del fruttosio",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto."
+        },
+        {
+          "id": "E",
+          "testo": "SGLT1 – membrana apicale dell'enterocita, simporto Na⁺-glucosio/galattosio",
+          "spiegazione": "Errata come risposta, perché l'abbinamento è giusto."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Trasportatori del glucosio: GLUT1 e GLUT3, ubiquitari, Km circa 1 mM, trasporto continuo; GLUT2, fegato e cellule β, Km 15-20 mM, e nell'enterocita (basolaterale) per tutti e tre i monosaccaridi; GLUT4, muscolo e adipe, insulino-dipendente; GLUT5, fruttosio nel tenue; SGLT1 (intestino) e SGLT2 (rene), simporto Na⁺-glucosio.",
+      "pagine": [
+        442,
+        443,
+        444,
+        445,
+        659
+      ]
+    },
+    {
+      "id": "cdg-058",
+      "argomento": "digestione-carboidrati",
+      "sottoargomento": "Fibra alimentare e SCFA",
+      "difficolta": 2,
+      "tipo": "collegamento",
+      "testo": "Quale emicellulosa è descritta nelle slide come pentosano formato da unità di β-D-xilosio unite da legami β(1→4)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'inulina",
+          "spiegazione": "Errata: è un polimero di fruttosio."
+        },
+        {
+          "id": "B",
+          "testo": "La chitina",
+          "spiegazione": "Errata: è un polimero di N-acetilglucosammina."
+        },
+        {
+          "id": "C",
+          "testo": "Il glicogeno",
+          "spiegazione": "Errata: è un polimero di glucosio con legami α."
+        },
+        {
+          "id": "D",
+          "testo": "Lo xilano",
+          "spiegazione": "Corretta: è l'esempio di pentosano riportato."
+        },
+        {
+          "id": "E",
+          "testo": "Il destrano",
+          "spiegazione": "Errata: è un polimero di glucosio con legami α(1→6)."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le emicellulose sono lunghe catene di aldopentosi e aldoesosi e dei rispettivi acidi uronici; i polisaccaridi che danno pentosi per idrolisi si chiamano pentosani. Lo xilano è un pentosano di β-D-xilosio con legami β(1→4). L'emicellulosa comprende anche eteropolimeri come gli arabinoxilani (xilosio con ramificazioni di arabinosio α(1→2)), che riducono l'aumento della glicemia post-prandiale.",
+      "pagine": [
+        459,
+        460
+      ]
+    }
+  ]
+}
