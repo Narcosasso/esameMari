@@ -1,0 +1,1102 @@
+{
+  "argomento": "emoglobina",
+  "titolo": "Emoglobina e mioglobina (secondo blocco)",
+  "domande": [
+    {
+      "id": "hb-028",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali fattori spostano a destra la curva di dissociazione dell'emoglobina (minore affinità per l'O₂)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumento di pH, diminuzione di pCO₂ e di temperatura",
+          "spiegazione": "Errata: questi spostano la curva a sinistra."
+        },
+        {
+          "id": "B",
+          "testo": "Diminuzione del 2,3-BPG",
+          "spiegazione": "Errata: sposta la curva a sinistra."
+        },
+        {
+          "id": "C",
+          "testo": "Presenza di HbF",
+          "spiegazione": "Errata: l'HbF ha affinità maggiore (curva a sinistra)."
+        },
+        {
+          "id": "D",
+          "testo": "Aumento di H⁺ (pH più basso), aumento di pCO₂, aumento di temperatura, aumento del 2,3-BPG (esercizio, alta quota)",
+          "spiegazione": "Corretta: sono i fattori dello spostamento a destra."
+        },
+        {
+          "id": "E",
+          "testo": "Legame del CO",
+          "spiegazione": "Errata: il CO aumenta l'affinità delle subunità libere."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Spostamento a destra (più rilascio di O₂ ai tessuti): ↑H⁺ (acido, ↓pH), ↑pCO₂, esercizio, ↑2,3-BPG, alta quota, ↑temperatura. Spostamento a sinistra (meno rilascio): ↓H⁺ (↑pH), ↓pCO₂, ↓2,3-BPG, ↓temperatura. Le slide raggruppano i fattori in: pCO₂ e pH (effetto Bohr), temperatura, 2,3-BPG.",
+      "pagine": [
+        690,
+        703
+      ]
+    },
+    {
+      "id": "hb-029",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Qual è il meccanismo molecolare con cui gli H⁺ riducono l'affinità dell'emoglobina per l'O₂ (effetto Bohr)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Gli H⁺ ossidano il ferro dell'eme",
+          "spiegazione": "Errata: non c'è ossidazione del ferro."
+        },
+        {
+          "id": "B",
+          "testo": "Gli H⁺ si legano al ferro al posto dell'O₂",
+          "spiegazione": "Errata: si legano a residui della globina."
+        },
+        {
+          "id": "C",
+          "testo": "Gli H⁺ rompono le catene globiniche",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "Gli H⁺ stabilizzano la forma R",
+          "spiegazione": "Errata: stabilizzano la forma T."
+        },
+        {
+          "id": "E",
+          "testo": "La protonazione di residui di istidina (es. His146) favorisce ponti salini con residui carichi negativamente (es. Asp94), che stabilizzano la forma deossi (T) a bassa affinità",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nei tessuti la [H⁺] è elevata per il metabolismo ossidativo (scorie acide). Quando gli H⁺ si legano all'emoglobina, protonano residui di istidina (His146) che formano ponti salini con amminoacidi carichi negativamente (Asp94): viene favorita la forma dell'emoglobina meno affine (deossi), e l'O₂ viene rilasciato. È l'effetto Bohr, esercitato direttamente dagli H⁺ e indirettamente dalla CO₂.",
+      "pagine": [
+        664,
+        691
+      ]
+    },
+    {
+      "id": "hb-030",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Come può la CO₂ ridurre l'affinità dell'Hb per l'O₂ in modo «indiretto»?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Ossidando il ferro dell'eme",
+          "spiegazione": "Errata: non ossida il ferro."
+        },
+        {
+          "id": "B",
+          "testo": "Aumentando il pH",
+          "spiegazione": "Errata: lo abbassa."
+        },
+        {
+          "id": "C",
+          "testo": "Legandosi al 2,3-BPG",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Riducendo la temperatura",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "E",
+          "testo": "Idratandosi ad acido carbonico (anidrasi carbonica), che dissocia in HCO₃⁻ + H⁺: l'aumento degli H⁺ abbassa il pH e protona l'emoglobina",
+          "spiegazione": "Corretta: è il meccanismo indiretto descritto nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "La CO₂ presente nel plasma subisce idratazione formando acido carbonico, acido inorganico debole che dissocia: CO₂ + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H⁺. Il pH si abbassa man mano che la CO₂ si accumula. La CO₂ provoca quindi indirettamente una diminuzione del pH, che protona l'emoglobina e ne riduce l'affinità per l'O₂.",
+      "pagine": [
+        663,
+        692
+      ]
+    },
+    {
+      "id": "hb-031",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale percentuale degli H⁺ prodotti nei tessuti si lega all'emoglobina per essere trasportata ai polmoni, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 40%",
+          "spiegazione": "Corretta: è il valore indicato."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 4%",
+          "spiegazione": "Errata: la quota è molto più alta."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 90%",
+          "spiegazione": "Errata: non è il valore indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Nessuno",
+          "spiegazione": "Errata: l'emoglobina è un tampone."
+        },
+        {
+          "id": "E",
+          "testo": "Il 100%",
+          "spiegazione": "Errata: non tutti."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Circa il 40% degli ioni H⁺ prodotti nei tessuti periferici dall'attività metabolica si lega ai residui (istidine) dell'emoglobina per essere trasportato ai polmoni. Per questo l'emoglobina costituisce un sistema tampone del sangue.",
+      "pagine": [
+        663,
+        693
+      ]
+    },
+    {
+      "id": "hb-032",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Che cosa avviene nei polmoni secondo l'effetto Bohr «inverso»?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'emoglobina si protona e cede O₂",
+          "spiegazione": "Errata: questo avviene nei tessuti."
+        },
+        {
+          "id": "B",
+          "testo": "Gli elevati livelli di O₂ e la perdita di CO₂ (pH che aumenta) spostano la curva a sinistra: l'emoglobina rilascia protoni e assume O₂",
+          "spiegazione": "Corretta: è quanto ricapitolato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "La curva si sposta a destra",
+          "spiegazione": "Errata: si sposta a sinistra."
+        },
+        {
+          "id": "D",
+          "testo": "Aumenta la pCO₂",
+          "spiegazione": "Errata: la CO₂ viene eliminata."
+        },
+        {
+          "id": "E",
+          "testo": "Il 2,3-BPG si lega di più all'Hb",
+          "spiegazione": "Errata: il 2,3-BPG si lega alla forma deossi."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Ricapitolando: nei tessuti la riduzione del pH sposta la curva a destra → protonazione dell'Hb → minore affinità → rilascio di O₂. Nei polmoni gli elevati livelli di O₂ (e la bassa CO₂) spostano la curva a sinistra → rilascio di protoni → assunzione di O₂. Nei polmoni si libera la CO₂, il pH aumenta e con esso l'affinità dell'emoglobina per l'O₂.",
+      "pagine": [
+        694,
+        695
+      ]
+    },
+    {
+      "id": "hb-033",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Qual è il significato fisiologico dell'effetto Bohr?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Impedisce la cessione di O₂ ai tessuti attivi",
+          "spiegazione": "Errata: la favorisce."
+        },
+        {
+          "id": "B",
+          "testo": "Aumenta l'affinità per l'O₂ nei tessuti",
+          "spiegazione": "Errata: la riduce."
+        },
+        {
+          "id": "C",
+          "testo": "Riguarda solo la mioglobina",
+          "spiegazione": "Errata: la mioglobina non è modulata."
+        },
+        {
+          "id": "D",
+          "testo": "Non ha rilevanza fisiologica",
+          "spiegazione": "Errata: ha grande rilevanza."
+        },
+        {
+          "id": "E",
+          "testo": "Concilia la tendenza dell'ossiemoglobina a cedere O₂ con il fabbisogno dei tessuti: i tessuti più attivi producono più CO₂ e acidi (es. lattato), abbassano il pH e ricevono più O₂",
+          "spiegazione": "Corretta: è la rilevanza fisiologica indicata nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "I tessuti periferici usano O₂ e producono CO₂ e altri cataboliti acidi (es. acido lattico): il loro fabbisogno di O₂ è proporzionale al rilascio di CO₂. L'aumento di pCO₂ è proporzionale alla diminuzione del pH. L'effetto Bohr concilia quindi la tendenza dell'ossiemoglobina a cedere O₂ con l'esigenza dei tessuti di acquisirlo. Nei polmoni accade l'inverso.",
+      "pagine": [
+        695
+      ]
+    },
+    {
+      "id": "hb-034",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come influenza la temperatura l'affinità dell'emoglobina per l'O₂?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'aumento di temperatura destabilizza la forma R e favorisce la forma T, riducendo l'affinità: la T più bassa del sangue polmonare favorisce il legame, quella più alta dei tessuti la dissociazione",
+          "spiegazione": "Corretta: è quanto descritto nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "L'aumento di temperatura aumenta l'affinità",
+          "spiegazione": "Errata: la riduce."
+        },
+        {
+          "id": "C",
+          "testo": "La temperatura non ha effetti",
+          "spiegazione": "Errata: è uno dei fattori modulanti."
+        },
+        {
+          "id": "D",
+          "testo": "Una T più bassa favorisce il rilascio di O₂",
+          "spiegazione": "Errata: favorisce il legame."
+        },
+        {
+          "id": "E",
+          "testo": "L'effetto della temperatura riguarda solo la mioglobina",
+          "spiegazione": "Errata: la mioglobina non è modulata."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Un aumento della temperatura (maggiore energia cinetica media) destabilizza le interazioni che caratterizzano la forma R e favorisce il passaggio alla forma T: l'O₂ si dissocia. L'affinità dell'Hb per l'O₂ diminuisce con l'aumento della temperatura: la T più bassa del sangue polmonare facilita il legame con l'O₂, la T più alta nei tessuti ne facilita la dissociazione.",
+      "pagine": [
+        690,
+        696
+      ]
+    },
+    {
+      "id": "hb-035",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Come si forma il 2,3-bisfosfoglicerato negli eritrociti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Dal glicogeno epatico",
+          "spiegazione": "Errata: gli eritrociti lo producono dalla glicolisi."
+        },
+        {
+          "id": "B",
+          "testo": "Dall'intermedio glicolitico 1,3-BPG ad opera della bisfosfoglicerato mutasi, un enzima con due attività catalitiche (shunt di Rapoport-Luebering)",
+          "spiegazione": "Corretta: è quanto descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Dalla fosfocreatina",
+          "spiegazione": "Errata: non è il precursore."
+        },
+        {
+          "id": "D",
+          "testo": "Dall'eme tramite eme ossigenasi",
+          "spiegazione": "Errata: l'eme ossigenasi degrada l'eme."
+        },
+        {
+          "id": "E",
+          "testo": "Dal ciclo di Krebs nei mitocondri eritrocitari",
+          "spiegazione": "Errata: gli eritrociti non hanno mitocondri."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "I globuli rossi contengono livelli elevati di 2,3-BPG, formato a partire dall'intermedio glicolitico 1,3-BPG grazie alla bisfosfoglicerato mutasi, un enzima che svolge due attività catalitiche (shunt di Rapoport-Luebering). Negli eritrociti il 2,3-BPG è presente a concentrazione simile a quella dell'emoglobina e vi si lega con rapporto 1:1.",
+      "pagine": [
+        697
+      ]
+    },
+    {
+      "id": "hb-036",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Dove e come si lega il 2,3-BPG all'emoglobina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Nella cavità centrale della deossiemoglobina, con legami ionici con residui positivi (istidina e lisina) delle due catene β; stabilizza lo stato T e viene espulso con l'ossigenazione",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Al ferro dell'eme, al posto dell'O₂",
+          "spiegazione": "Errata: non si lega al ferro."
+        },
+        {
+          "id": "C",
+          "testo": "Alle catene α dell'ossiemoglobina",
+          "spiegazione": "Errata: si lega alla forma deossi, tra le catene β."
+        },
+        {
+          "id": "D",
+          "testo": "Alla superficie esterna dell'eritrocita",
+          "spiegazione": "Errata: si lega all'Hb all'interno."
+        },
+        {
+          "id": "E",
+          "testo": "Con legame covalente all'istidina prossimale",
+          "spiegazione": "Errata: le interazioni sono ioniche."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il 2,3-BPG si lega alla deossiemoglobina (non all'ossiemoglobina), disponendosi nella cavità centrale della struttura quaternaria e formando legami ionici con residui carichi positivamente (istidina e lisina) delle due catene β. Stabilizza la conformazione T (minore affinità) e viene allontanato dalla cavità solo con l'ossigenazione. È un effettore allosterico eterotropico negativo; l'O₂ è omotropico positivo.",
+      "pagine": [
+        698
+      ]
+    },
+    {
+      "id": "hb-037",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "L'emoglobina purificata in soluzione lega l'O₂ con affinità molto maggiore dell'emoglobina nel globulo rosso. Perché?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché in soluzione manca il 2,3-BPG, che nell'eritrocita abbassa l'affinità per l'O₂ di circa 26 volte stabilizzando la forma T",
+          "spiegazione": "Corretta: è la spiegazione coerente con le slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché in soluzione il ferro è Fe³⁺",
+          "spiegazione": "Errata: il Fe³⁺ non lega l'O₂."
+        },
+        {
+          "id": "C",
+          "testo": "Perché in soluzione l'Hb è monomerica",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché nell'eritrocita il pH è più alto",
+          "spiegazione": "Errata: non è la spiegazione indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Perché nell'eritrocita manca l'anidrasi carbonica",
+          "spiegazione": "Errata: l'eritrocita ne è ricco."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le slide riportano che l'emoglobina nel globulo rosso e quella in soluzione hanno affinità diverse; l'elemento chiave è il 2,3-BPG, presente negli eritrociti a concentrazione simile a quella dell'Hb: legandosi alla deossi-Hb ne riduce l'affinità per l'O₂ di circa 26 volte e favorisce il rilascio nei capillari tissutali. Senza 2,3-BPG l'Hb resterebbe molto più affine e cederebbe poco O₂.",
+      "pagine": [
+        697,
+        699
+      ]
+    },
+    {
+      "id": "hb-038",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "In quali condizioni aumenta la produzione di 2,3-BPG negli eritrociti come meccanismo di compenso respiratorio?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Iperossia e riposo prolungato",
+          "spiegazione": "Errata: il 2,3-BPG aumenta nell'ipossia."
+        },
+        {
+          "id": "B",
+          "testo": "Avvelenamento da CO soltanto",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "C",
+          "testo": "Anemie, insufficienza cardio-polmonare, attività fisica intensa, permanenza ad alta quota (condizioni di ipossia)",
+          "spiegazione": "Corretta: sono le condizioni elencate nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Ipotermia",
+          "spiegazione": "Errata: non è indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Digiuno prolungato",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La capacità del 2,3-BPG di modificare l'affinità dell'Hb per l'O₂ è un importante meccanismo di compenso respiratorio: la sua produzione negli eritrociti aumenta in condizioni di ipossia (ridotta pO₂ nei tessuti), favorendo un rilascio più efficiente di O₂. Condizioni: anemie, insufficienza cardio-polmonare, attività fisica intensa, permanenza ad alta quota.",
+      "pagine": [
+        700
+      ]
+    },
+    {
+      "id": "hb-039",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali processi fisiologici caratterizzano l'adattamento alla permanenza ad alta quota, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Riduzione della sintesi di Hb e del 2,3-BPG",
+          "spiegazione": "Errata: aumentano entrambi."
+        },
+        {
+          "id": "B",
+          "testo": "Aumento della sintesi di emoglobina e aumento della concentrazione di 2,3-BPG negli eritrociti",
+          "spiegazione": "Corretta: sono i due adattamenti indicati."
+        },
+        {
+          "id": "C",
+          "testo": "Aumento della metaemoglobina",
+          "spiegazione": "Errata: non è un adattamento."
+        },
+        {
+          "id": "D",
+          "testo": "Sostituzione dell'HbA con HbS",
+          "spiegazione": "Errata: non è un adattamento fisiologico."
+        },
+        {
+          "id": "E",
+          "testo": "Aumento dell'affinità dell'Hb per l'O₂ nei tessuti",
+          "spiegazione": "Errata: il 2,3-BPG la riduce per favorire il rilascio."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'adattamento alla permanenza ad alta quota (rarefazione di O₂ nell'aria) è legato a: 1) aumento della sintesi di emoglobina; 2) aumento della [2,3-BPG] negli eritrociti. Le slide citano gli Sherpa, gruppo etnico originario del Tibet orientale migrato in Nepal, noti per la resistenza fisica in alta quota.",
+      "pagine": [
+        701
+      ]
+    },
+    {
+      "id": "hb-040",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Un paziente con deficit eritrocitario di piruvato chinasi presenta un'anemia emolitica relativamente ben tollerata. Come si modifica la curva di dissociazione dell'O₂?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si sposta a sinistra per riduzione del 2,3-BPG",
+          "spiegazione": "Errata: questo accade nel deficit di esochinasi."
+        },
+        {
+          "id": "B",
+          "testo": "Diventa iperbolica",
+          "spiegazione": "Errata: la cooperatività resta."
+        },
+        {
+          "id": "C",
+          "testo": "Si sposta a destra: si accumulano gli intermedi glicolitici a monte, compresi i precursori del 2,3-BPG, che aumenta e riduce l'affinità dell'Hb per l'O₂",
+          "spiegazione": "Corretta: è la conseguenza descritta nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Non cambia",
+          "spiegazione": "Errata: cambia per variazione del 2,3-BPG."
+        },
+        {
+          "id": "E",
+          "testo": "Si sposta a destra per aumento del pH",
+          "spiegazione": "Errata: un aumento del pH sposterebbe a sinistra."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Deficit enzimatici della glicolisi possono modulare la capacità dell'Hb di legare l'O₂ variando il 2,3-BPG. Deficienza di piruvato chinasi: accumulo di tutti gli intermedi glicolitici a monte, compresi i precursori del 2,3-BPG, la cui concentrazione aumenta → minore affinità → curva a destra. Deficit di esochinasi: meno precursori → 2,3-BPG ridotto → maggiore affinità → curva a sinistra.",
+      "pagine": [
+        702
+      ]
+    },
+    {
+      "id": "hb-041",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "In un deficit eritrocitario di esochinasi, come varia l'affinità dell'emoglobina per l'O₂?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Diminuisce, per accumulo di 2,3-BPG",
+          "spiegazione": "Errata: il 2,3-BPG diminuisce."
+        },
+        {
+          "id": "B",
+          "testo": "Aumenta: si riducono i precursori del 2,3-BPG, la cui concentrazione diminuisce; la curva si sposta a sinistra e l'O₂ è ceduto meno facilmente ai tessuti",
+          "spiegazione": "Corretta: è la conseguenza descritta nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Non cambia",
+          "spiegazione": "Errata: cambia per la variazione del 2,3-BPG."
+        },
+        {
+          "id": "D",
+          "testo": "Diventa nulla",
+          "spiegazione": "Errata: l'Hb continua a legare O₂."
+        },
+        {
+          "id": "E",
+          "testo": "Aumenta per aumento della temperatura",
+          "spiegazione": "Errata: la temperatura alta ridurrebbe l'affinità."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il deficit di esochinasi, primo enzima della glicolisi, riduce i precursori del 2,3-BPG: la sua concentrazione diminuisce e aumenta l'affinità dell'emoglobina per l'O₂ (curva spostata a sinistra), con minore cessione ai tessuti. È l'opposto del deficit di piruvato chinasi.",
+      "pagine": [
+        702
+      ]
+    },
+    {
+      "id": "hb-042",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale tabella riassuntiva Hb vs Mb è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Hb: struttura terziaria, curva iperbolica; Mb: quaternaria, sigmoide",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "B",
+          "testo": "Hb: trasporto O₂/CO₂, struttura quaternaria, curva sigmoide (cooperatività), modulata da H⁺, CO₂, 2,3-BPG e temperatura; Mb: riserva di O₂ nel muscolo, struttura terziaria, curva iperbolica, nessuna modulazione",
+          "spiegazione": "Corretta: è la tabella delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Entrambe modulate dal 2,3-BPG",
+          "spiegazione": "Errata: la Mb non è modulata."
+        },
+        {
+          "id": "D",
+          "testo": "Entrambe hanno 4 siti di legame",
+          "spiegazione": "Errata: la Mb ne ha uno."
+        },
+        {
+          "id": "E",
+          "testo": "La Mb trasporta la CO₂",
+          "spiegazione": "Errata: è una funzione dell'Hb."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Emoglobina: trasporto di O₂ dai polmoni ai tessuti e di CO₂ dai tessuti ai polmoni; struttura quaternaria; curva sigmoide (4 siti, legame cooperativo); modulazione da effettori allosterici (H⁺, CO₂, 2,3-BPG) e temperatura. Mioglobina: riserva di O₂ nella cellula muscolare; struttura terziaria; curva iperbolica (un sito); nessuna modulazione.",
+      "pagine": [
+        704
+      ]
+    },
+    {
+      "id": "hb-043",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un maratoneta durante la gara ha muscoli con temperatura elevata, pH ridotto per acido lattico e alta pCO₂. Che effetto hanno questi fattori sulla cessione di O₂ al muscolo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Tutti spostano la curva a sinistra, riducendo il rilascio",
+          "spiegazione": "Errata: spostano la curva a destra."
+        },
+        {
+          "id": "B",
+          "testo": "Si annullano a vicenda",
+          "spiegazione": "Errata: agiscono nella stessa direzione."
+        },
+        {
+          "id": "C",
+          "testo": "Aumentano la metaemoglobina",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Riducono la produzione di 2,3-BPG",
+          "spiegazione": "Errata: l'attività fisica intensa lo aumenta."
+        },
+        {
+          "id": "E",
+          "testo": "Tutti spostano la curva di dissociazione a destra, favorendo il rilascio di O₂ proprio dove il fabbisogno è maggiore",
+          "spiegazione": "Corretta: temperatura, H⁺ e CO₂ riducono tutti l'affinità."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nell'esercizio intenso il muscolo produce CO₂ e acido lattico (↓pH) e la temperatura aumenta: tutti questi fattori riducono l'affinità dell'emoglobina per l'O₂ (spostamento a destra: «Right Shift – ACE BATs»: Acid, CO₂, Exercise, 2,3-BPG, Altitude, Temperature), favorendo il rilascio dove il fabbisogno è maggiore. Anche il 2,3-BPG aumenta nell'attività fisica intensa.",
+      "pagine": [
+        695,
+        696,
+        700,
+        703
+      ]
+    },
+    {
+      "id": "hb-044",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Che tipo di effettori allosterici sono il 2,3-BPG e l'O₂ per l'emoglobina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "2,3-BPG: eterotropico negativo; O₂: omotropico positivo",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        },
+        {
+          "id": "B",
+          "testo": "2,3-BPG: omotropico positivo; O₂: eterotropico negativo",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "C",
+          "testo": "Entrambi eterotropici positivi",
+          "spiegazione": "Errata: il 2,3-BPG riduce l'affinità."
+        },
+        {
+          "id": "D",
+          "testo": "Entrambi omotropici negativi",
+          "spiegazione": "Errata: l'O₂ aumenta l'affinità per sé stesso."
+        },
+        {
+          "id": "E",
+          "testo": "Non sono effettori allosterici",
+          "spiegazione": "Errata: lo sono."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Un effettore omotropico è il ligando stesso (O₂), che legandosi aumenta l'affinità delle altre subunità per l'O₂ (positivo, cooperatività). Un effettore eterotropico è una molecola diversa dal ligando: il 2,3-BPG si lega in un sito diverso (cavità centrale tra le catene β) e riduce l'affinità (negativo), stabilizzando lo stato T. Il collegamento richiama i concetti di regolazione allosterica degli enzimi.",
+      "pagine": [
+        698
+      ]
+    },
+    {
+      "id": "hb-045",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché il 2,3-BPG non può legarsi all'ossiemoglobina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'ossiemoglobina non contiene catene β",
+          "spiegazione": "Errata: le contiene."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il 2,3-BPG è carico positivamente",
+          "spiegazione": "Errata: è carico negativamente e interagisce con residui positivi."
+        },
+        {
+          "id": "C",
+          "testo": "Perché con l'ossigenazione la struttura quaternaria cambia (transizione T → R) e la cavità centrale tra le catene β si restringe, espellendo il 2,3-BPG",
+          "spiegazione": "Corretta: il 2,3-BPG lega la forma deossi e viene allontanato con l'ossigenazione."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'ossiemoglobina è nel plasma",
+          "spiegazione": "Errata: l'emoglobina è negli eritrociti."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il 2,3-BPG si lega solo al ferro ridotto libero",
+          "spiegazione": "Errata: non si lega al ferro."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il 2,3-BPG si lega alla deossiemoglobina (o all'Hb che si sta deossigenando), nella cavità centrale della struttura quaternaria, interagendo con residui positivi (His, Lys) delle catene β. Il passaggio deossi → ossi comporta modifiche della struttura terziaria e quaternaria (T → R): il 2,3-BPG viene allontanato dalla cavità solo con l'ossigenazione.",
+      "pagine": [
+        687,
+        698
+      ]
+    },
+    {
+      "id": "hb-046",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa accade nei tessuti periferici a bassa pO₂ secondo le slide sul 2,3-BPG?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Il 2,3-BPG si stacca dall'emoglobina",
+          "spiegazione": "Errata: questo accade nei polmoni."
+        },
+        {
+          "id": "B",
+          "testo": "L'affinità dell'Hb per l'O₂ aumenta",
+          "spiegazione": "Errata: diminuisce."
+        },
+        {
+          "id": "C",
+          "testo": "CO₂ e H⁺ ad alta concentrazione (effetto Bohr) causano il rilascio di O₂; il 2,3-BPG si lega all'emoglobina deossigenata e contribuisce a ridurne l'affinità",
+          "spiegazione": "Corretta: è quanto descritto nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "La CO₂ viene eliminata",
+          "spiegazione": "Errata: viene eliminata nei polmoni."
+        },
+        {
+          "id": "E",
+          "testo": "L'Hb passa nello stato R",
+          "spiegazione": "Errata: prevale lo stato T."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nei tessuti periferici (bassa pO₂) l'azione congiunta di CO₂ e H⁺ ad alte concentrazioni (effetto Bohr) determina il rilascio di O₂; il 2,3-BPG dei globuli rossi si lega all'Hb e contribuisce a ridurne l'affinità per l'O₂. Nei polmoni avvengono gli eventi opposti.",
+      "pagine": [
+        699
+      ]
+    },
+    {
+      "id": "hb-047",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "In un paziente con alcalosi respiratoria da iperventilazione (pCO₂ bassa, pH alto), come cambia la cessione di O₂ ai tessuti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumenta, perché la curva si sposta a destra",
+          "spiegazione": "Errata: pH alto e pCO₂ bassa la spostano a sinistra."
+        },
+        {
+          "id": "B",
+          "testo": "Non cambia",
+          "spiegazione": "Errata: l'affinità dipende da pH e pCO₂."
+        },
+        {
+          "id": "C",
+          "testo": "Aumenta perché si forma più 2,3-BPG istantaneamente",
+          "spiegazione": "Errata: non è l'effetto immediato descritto."
+        },
+        {
+          "id": "D",
+          "testo": "Si riduce perché il ferro si ossida",
+          "spiegazione": "Errata: il ferro non si ossida."
+        },
+        {
+          "id": "E",
+          "testo": "Si riduce: pCO₂ bassa e pH alto spostano la curva a sinistra, aumentando l'affinità dell'Hb per l'O₂",
+          "spiegazione": "Corretta: è l'effetto Bohr in senso opposto."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Secondo la tabella dei fattori, ↓H⁺ (↑pH) e ↓pCO₂ spostano la curva a sinistra: l'emoglobina diventa più affine all'O₂ e lo cede meno ai tessuti. È l'effetto Bohr in senso opposto: come nei polmoni, dove la perdita di CO₂ e l'aumento del pH aumentano l'affinità.",
+      "pagine": [
+        694,
+        703
+      ]
+    },
+    {
+      "id": "hb-048",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Di quanto riduce il 2,3-BPG l'affinità dell'emoglobina per l'O₂, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Di circa 2 volte",
+          "spiegazione": "Errata: il valore indicato è molto maggiore."
+        },
+        {
+          "id": "B",
+          "testo": "Di circa 26 volte",
+          "spiegazione": "Corretta: è il valore indicato."
+        },
+        {
+          "id": "C",
+          "testo": "Di circa 200 volte",
+          "spiegazione": "Errata: 200 è il rapporto di affinità CO/O₂ dell'eme nella globina."
+        },
+        {
+          "id": "D",
+          "testo": "Di circa 20000 volte",
+          "spiegazione": "Errata: è l'affinità intrinseca del CO per l'eme libero."
+        },
+        {
+          "id": "E",
+          "testo": "Non la riduce",
+          "spiegazione": "Errata: la riduce."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Il 2,3-BPG abbassa l'affinità dell'emoglobina per l'O₂ di circa 26 volte: stabilizza la forma deossi dell'Hb e favorisce il rilascio di O₂ nei capillari tissutali. Non va confuso con i valori riferiti al CO (20000 volte per l'eme libero, 200 volte nella globina).",
+      "pagine": [
+        672,
+        699
+      ]
+    },
+    {
+      "id": "hb-049",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché un deficit di piruvato chinasi negli eritrociti ha un effetto sul trasporto di O₂, collegando glicolisi ed emoglobina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché gli eritrociti dipendono dalla glicolisi, da cui deriva l'1,3-BPG, precursore del 2,3-BPG tramite bisfosfoglicerato mutasi: il blocco a valle fa accumulare 2,3-BPG",
+          "spiegazione": "Corretta: il collegamento passa per lo shunt di Rapoport-Luebering."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la piruvato chinasi sintetizza l'eme",
+          "spiegazione": "Errata: è un enzima glicolitico."
+        },
+        {
+          "id": "C",
+          "testo": "Perché la piruvato chinasi lega l'O₂",
+          "spiegazione": "Errata: non lega l'O₂."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il piruvato si lega all'emoglobina",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la piruvato chinasi produce CO₂",
+          "spiegazione": "Errata: non produce CO₂."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il 2,3-BPG deriva dall'intermedio glicolitico 1,3-BPG tramite la bisfosfoglicerato mutasi (shunt di Rapoport-Luebering). Un deficit di piruvato chinasi, enzima a valle, provoca l'accumulo degli intermedi glicolitici a monte, compresi i precursori del 2,3-BPG: il 2,3-BPG aumenta, l'affinità dell'Hb per l'O₂ diminuisce e la curva si sposta a destra.",
+      "pagine": [
+        697,
+        702
+      ]
+    },
+    {
+      "id": "hb-050",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali requisiti deve avere una proteina trasportatrice di ossigeno, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Legare l'O₂ irreversibilmente",
+          "spiegazione": "Errata: il legame deve essere reversibile."
+        },
+        {
+          "id": "B",
+          "testo": "Avere la massima affinità a tutte le pO₂",
+          "spiegazione": "Errata: non cederebbe O₂ ai tessuti."
+        },
+        {
+          "id": "C",
+          "testo": "Legare efficientemente l'O₂ nei polmoni (pO₂ ≈ 100 mmHg, equilibrio verso l'ossiemoglobina) e cederne una frazione apprezzabile nei tessuti (pO₂ ≈ 30 mmHg)",
+          "spiegazione": "Corretta: sono i requisiti indicati."
+        },
+        {
+          "id": "D",
+          "testo": "Legare l'O₂ solo nei tessuti",
+          "spiegazione": "Errata: deve legarlo nei polmoni."
+        },
+        {
+          "id": "E",
+          "testo": "Essere un monomero",
+          "spiegazione": "Errata: la cooperatività richiede la struttura quaternaria."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Una proteina trasportatrice di ossigeno deve legare efficientemente l'O₂ nei polmoni (pO₂ ≈ 100 mmHg, equilibrio Hb + 4 O₂ ⇌ Hb(O₂)₄ spostato a destra) e cederne una frazione apprezzabile nei tessuti periferici (pO₂ ≈ 30 mmHg, equilibrio spostato a sinistra). La percentuale di HbO₂ in funzione della pO₂ è la curva di dissociazione.",
+      "pagine": [
+        683
+      ]
+    },
+    {
+      "id": "hb-051",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Sotto sforzo intenso la pO₂ nei tessuti scende a circa 20 mmHg. Perché la forma sigmoide della curva è vantaggiosa in questa situazione?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché a 20 mmHg l'Hb è satura al 98%",
+          "spiegazione": "Errata: la saturazione è molto più bassa."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la curva sigmoide impedisce il rilascio",
+          "spiegazione": "Errata: lo facilita nella zona ripida."
+        },
+        {
+          "id": "C",
+          "testo": "Perché a bassa pO₂ l'Hb passa allo stato R",
+          "spiegazione": "Errata: prevale lo stato T."
+        },
+        {
+          "id": "D",
+          "testo": "Perché nella zona ripida della curva una piccola riduzione della pO₂ provoca un grande calo di saturazione, permettendo all'Hb di cedere gran parte dell'O₂ immagazzinato",
+          "spiegazione": "Corretta: è il vantaggio della cooperatività."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la mioglobina cede O₂ all'emoglobina",
+          "spiegazione": "Errata: il flusso è opposto."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nei polmoni la saturazione è 97-98%; nei tessuti a riposo (40 mmHg) circa 75%; sotto sforzo (20 mmHg) la curva consente di rilasciare gran parte dell'O₂ immagazzinato. La forma sigmoide (cooperatività) fa sì che nell'intervallo delle pO₂ tissutali piccole variazioni di pO₂ producano grandi variazioni di saturazione.",
+      "pagine": [
+        686,
+        688
+      ]
+    },
+    {
+      "id": "hb-052",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono i valori tipici di pO₂ nel sangue periferico arterioso e venoso riportati nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Arterioso 20-40 mmHg, venoso 70-100 mmHg",
+          "spiegazione": "Errata: sono invertiti."
+        },
+        {
+          "id": "B",
+          "testo": "Entrambi 100 mmHg",
+          "spiegazione": "Errata: il venoso è più basso."
+        },
+        {
+          "id": "C",
+          "testo": "Arterioso 400 mmHg",
+          "spiegazione": "Errata: non è il valore indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Arterioso 70-100 mmHg, venoso 20-40 mmHg",
+          "spiegazione": "Corretta: sono i valori indicati."
+        },
+        {
+          "id": "E",
+          "testo": "Venoso 1-3 mmHg",
+          "spiegazione": "Errata: è la P50 della mioglobina."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La pO₂ del sangue periferico arterioso è 70-100 mmHg, quella del sangue venoso 20-40 mmHg. La mioglobina, con alta affinità (P50 1-3 mmHg), è satura a questi valori e cede O₂ solo quando nelle cellule metabolicamente attive la pO₂ scende ulteriormente.",
+      "pagine": [
+        680
+      ]
+    },
+    {
+      "id": "hb-053",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Nel sangue arterioso l'Hb è saturata al 98%, in quello venoso misto di un soggetto sotto sforzo al 25%. Con 150 g/L di Hb e 1,34 mL O₂/g, quanti mL di O₂ per litro di sangue vengono ceduti circa ai tessuti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 50 mL/L",
+          "spiegazione": "Errata: corrisponde a usare solo la saturazione venosa."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 197 mL/L",
+          "spiegazione": "Errata: è l'O₂ legato a saturazione 98%."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 1,5 mL/L",
+          "spiegazione": "Errata: errore di unità."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 147 mL/L",
+          "spiegazione": "Corretta: 201 mL/L × (0,98 − 0,25) ≈ 147 mL/L."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 73 mL/L",
+          "spiegazione": "Errata: errore di calcolo."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Capacità massima: 150 g/L × 1,34 mL/g ≈ 201 mL O₂/L. Differenza di saturazione: 98% − 25% = 73%. O₂ ceduto ≈ 201 × 0,73 ≈ 147 mL/L. Sotto sforzo, con pO₂ tissutale intorno a 20 mmHg, l'emoglobina rilascia gran parte dell'O₂ immagazzinato. Il calcolo usa i dati delle slide sulla capacità di trasporto.",
+      "pagine": [
+        681,
+        688
+      ]
+    },
+    {
+      "id": "hb-054",
+      "argomento": "emoglobina",
+      "sottoargomento": "Effetto Bohr, temperatura e 2,3-BPG",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale delle seguenti NON sposta la curva di dissociazione dell'emoglobina a destra?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Aumento della temperatura",
+          "spiegazione": "Errata come risposta: sposta a destra."
+        },
+        {
+          "id": "B",
+          "testo": "Aumento del 2,3-BPG",
+          "spiegazione": "Errata come risposta: sposta a destra."
+        },
+        {
+          "id": "C",
+          "testo": "Aumento della pCO₂",
+          "spiegazione": "Errata come risposta: sposta a destra."
+        },
+        {
+          "id": "D",
+          "testo": "Aumento del pH",
+          "spiegazione": "Corretta come risposta: un pH più alto (meno H⁺) sposta la curva a sinistra."
+        },
+        {
+          "id": "E",
+          "testo": "Permanenza ad alta quota",
+          "spiegazione": "Errata come risposta: sposta a destra (tramite il 2,3-BPG)."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Spostano a destra: ↑H⁺ (↓pH), ↑pCO₂, esercizio, ↑2,3-BPG, alta quota, ↑temperatura. Spostano a sinistra: ↓H⁺ (↑pH), ↓pCO₂, ↓2,3-BPG, ↓temperatura. Un aumento del pH significa meno protoni sull'emoglobina e maggiore affinità per l'O₂.",
+      "pagine": [
+        703
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1017 @@
+{
+  "argomento": "emoglobina",
+  "titolo": "Emoglobina e mioglobina (terzo blocco)",
+  "domande": [
+    {
+      "id": "hb-055",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale associazione tipo di emoglobina – composizione in catene è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "HbF = α₂β₂",
+          "spiegazione": "Errata: HbF = α₂γ₂."
+        },
+        {
+          "id": "B",
+          "testo": "HbA = α₂γ₂",
+          "spiegazione": "Errata: HbA = α₂β₂."
+        },
+        {
+          "id": "C",
+          "testo": "Hb embrionale = α₂δ₂",
+          "spiegazione": "Errata: l'Hb embrionale indicata è α₂ε₂."
+        },
+        {
+          "id": "D",
+          "testo": "HbH = 4γ",
+          "spiegazione": "Errata: HbH = 4β; l'Hb di Bart = 4γ."
+        },
+        {
+          "id": "E",
+          "testo": "HbA2 = α₂δ₂",
+          "spiegazione": "Corretta: è la composizione dell'HbA2."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Varianti fisiologiche: Hb embrionale (α₂ε₂), presente tra la 4ª e la 10ª settimana di gestazione; HbF fetale (α₂γ₂), dal 3° al 9° mese; HbA dell'adulto (α₂β₂), prevalente dai 3 mesi dopo la nascita; HbA2 (α₂δ₂), 0,5% alla nascita e 2,5% nell'adulto. Varianti patologiche delle α-talassemie: HbH (4β) e Hb di Bart (4γ).",
+      "pagine": [
+        707,
+        711
+      ]
+    },
+    {
+      "id": "hb-056",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'HbF permette il trasferimento di O₂ dal sangue materno a quello fetale?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'HbF lega più 2,3-BPG",
+          "spiegazione": "Errata: non lo lega."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'HbF ha affinità minore dell'HbA",
+          "spiegazione": "Errata: ha affinità maggiore."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'HbF è monomerica",
+          "spiegazione": "Errata: è un tetramero α₂γ₂."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il sangue fetale ha pO₂ più alta di quello materno",
+          "spiegazione": "Errata: non è la spiegazione indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'HbF non lega il 2,3-BPG e quindi ha per l'O₂ un'affinità maggiore dell'HbA materna",
+          "spiegazione": "Corretta: è la spiegazione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'HbF (α₂γ₂) non è in grado di legare il 2,3-BPG: ha quindi un'affinità per l'O₂ maggiore dell'HbA (curva spostata a sinistra rispetto all'emoglobina materna). Questo permette il trasferimento dell'O₂ dal sangue materno a quello fetale attraverso la placenta.",
+      "pagine": [
+        708
+      ]
+    },
+    {
+      "id": "hb-057",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Secondo la tabella delle slide, quali sono i valori di HbA e HbF alla nascita e nell'adulto?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "HbA 97% alla nascita",
+          "spiegazione": "Errata: alla nascita prevale l'HbF."
+        },
+        {
+          "id": "B",
+          "testo": "HbF 50% nell'adulto",
+          "spiegazione": "Errata: nell'adulto è < 1%."
+        },
+        {
+          "id": "C",
+          "testo": "HbA2 25% nell'adulto",
+          "spiegazione": "Errata: è circa 2,5%."
+        },
+        {
+          "id": "D",
+          "testo": "HbA 20-25% alla nascita e 97% nell'adulto; HbF 75-80% alla nascita e < 1% nell'adulto",
+          "spiegazione": "Corretta: sono i valori della tabella."
+        },
+        {
+          "id": "E",
+          "testo": "HbF assente alla nascita",
+          "spiegazione": "Errata: alla nascita è la forma prevalente."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Tabella dei tipi di emoglobina: HbA (α₂β₂) 20-25% alla nascita, 97% nell'adulto; HbF (α₂γ₂) 75-80% alla nascita, < 1% nell'adulto; HbA2 (α₂δ₂) 0,5% alla nascita, 2,5% nell'adulto. Lo switch emoglobinico porta l'HbA a prevalere dai 3 mesi di vita. La persistenza di γ o δ oltre i limiti può indicare talassemie.",
+      "pagine": [
+        707,
+        708
+      ]
+    },
+    {
+      "id": "hb-058",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nello schema dello switch emoglobinico, in quali organi avviene l'eritropoiesi nelle diverse fasi dello sviluppo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Solo midollo osseo fin dall'embrione",
+          "spiegazione": "Errata: il midollo subentra più tardi."
+        },
+        {
+          "id": "B",
+          "testo": "Rene, poi polmone",
+          "spiegazione": "Errata: non sono le sedi indicate."
+        },
+        {
+          "id": "C",
+          "testo": "Sacco vitellino nelle prime settimane, poi fegato e milza nel feto, infine midollo osseo verso la nascita e nell'infanzia",
+          "spiegazione": "Corretta: è la sequenza mostrata nello schema."
+        },
+        {
+          "id": "D",
+          "testo": "Fegato dopo la nascita",
+          "spiegazione": "Errata: dopo la nascita prevale il midollo osseo."
+        },
+        {
+          "id": "E",
+          "testo": "Milza nell'adulto",
+          "spiegazione": "Errata: nell'adulto la sede è il midollo osseo."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Lo schema dello switch emoglobinico mostra le sedi dell'eritropoiesi: sacco vitellino nelle prime settimane (catene ε, Hb embrionale), fegato e milza nella vita fetale (catene γ, HbF), midollo osseo verso la nascita e nell'infanzia (catene β, HbA). Alla nascita la sintesi di γ cala e quella di β aumenta.",
+      "pagine": [
+        707,
+        708
+      ]
+    },
+    {
+      "id": "hb-059",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come si distinguono le emoglobinopatie qualitative da quelle quantitative?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Qualitative: talassemie; quantitative: anemia falciforme",
+          "spiegazione": "Errata: è invertito."
+        },
+        {
+          "id": "B",
+          "testo": "Sono malattie acquisite da farmaci",
+          "spiegazione": "Errata: sono malattie genetiche ereditarie."
+        },
+        {
+          "id": "C",
+          "testo": "Qualitative: mutazioni nella sequenza amminoacidica di una catena (es. HbS, anemia falciforme); quantitative: difetti nella produzione delle catene (α- e β-talassemie)",
+          "spiegazione": "Corretta: è la distinzione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Riguardano solo l'eme",
+          "spiegazione": "Errata: riguardano i geni delle globine."
+        },
+        {
+          "id": "E",
+          "testo": "Non esistono emoglobinopatie quantitative",
+          "spiegazione": "Errata: le talassemie sono quantitative."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Le varianti patologiche dell'emoglobina derivano da alterazioni (mutazioni puntiformi, inserzioni/delezioni) dei geni delle catene globiniche: sono malattie genetiche ereditarie (emoglobinopatie). Disturbi qualitativi: cambiamenti della sequenza di una catena (es. HbS, anemia falciforme). Disturbi quantitativi: difetti nella produzione delle catene (α- e β-talassemie).",
+      "pagine": [
+        709
+      ]
+    },
+    {
+      "id": "hb-060",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nelle α-talassemie, perché i tetrameri HbH (4β) e Hb di Bart (4γ) sono inefficaci come trasportatori di O₂?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché non legano l'O₂",
+          "spiegazione": "Errata: lo legano con alta affinità."
+        },
+        {
+          "id": "B",
+          "testo": "Perché hanno curva sigmoide spostata a destra",
+          "spiegazione": "Errata: la curva è iperbolica e spostata a sinistra."
+        },
+        {
+          "id": "C",
+          "testo": "Perché sono instabili (precipitano formando corpi di Heinz) e legano l'O₂ con alta affinità senza cooperatività: curva iperbolica spostata a sinistra, quindi cedono poco O₂ ai tessuti",
+          "spiegazione": "Corretta: è quanto descritto nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Perché contengono Fe³⁺",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Perché sono troppo stabili",
+          "spiegazione": "Errata: sono instabili."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nelle α-talassemie (spesso estese delezioni dei geni α) c'è un deficit di catene α ed eccesso di β (adulto e bambino) o γ (feto), che formano tetrameri HbH (4β) e Hb di Bart (4γ). Questi 1) sono instabili e precipitano nel globulo rosso (corpi di Heinz); 2) legano l'O₂ con elevata affinità. La curva è spostata a sinistra e priva di cooperatività (iperbolica, non sigmoide).",
+      "pagine": [
+        711
+      ]
+    },
+    {
+      "id": "hb-061",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nelle β-talassemie, perché l'eccesso di catene α libere è dannoso per i precursori eritroidi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché le catene α libere non formano tetrameri stabili, precipitano e hanno elevato potere ossidante che induce apoptosi degli eritroblasti (forme diseritropoietiche) e, nei casi gravi, emolisi",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché formano HbH",
+          "spiegazione": "Errata: l'HbH (4β) si forma nelle α-talassemie."
+        },
+        {
+          "id": "C",
+          "testo": "Perché aumentano l'HbA",
+          "spiegazione": "Errata: l'HbA è ridotta."
+        },
+        {
+          "id": "D",
+          "testo": "Perché legano il 2,3-BPG",
+          "spiegazione": "Errata: non è il meccanismo indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Perché sono troppo solubili",
+          "spiegazione": "Errata: sono instabili e precipitano."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Nelle β-talassemie (mutazioni puntiformi o piccole inserzioni/delezioni dei geni β) il deficit di catene β causa eccesso di catene α, incapaci di associarsi in tetrameri: sono altamente instabili, precipitano e hanno elevato potere ossidante, che induce apoptosi. Ne derivano forme diseritropoietiche (morte prematura degli eritroblasti prima di entrare in circolo) e, nei casi più gravi, malattia emolitica.",
+      "pagine": [
+        712
+      ]
+    },
+    {
+      "id": "hb-062",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Con quale modalità si trasmettono α- e β-talassemie, secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Autosomica recessiva",
+          "spiegazione": "Corretta: è la modalità indicata."
+        },
+        {
+          "id": "B",
+          "testo": "X-linked dominante",
+          "spiegazione": "Errata: non è indicata."
+        },
+        {
+          "id": "C",
+          "testo": "Mitocondriale",
+          "spiegazione": "Errata: non è indicata."
+        },
+        {
+          "id": "D",
+          "testo": "Acquisita da farmaci",
+          "spiegazione": "Errata: sono genetiche."
+        },
+        {
+          "id": "E",
+          "testo": "Autosomica dominante",
+          "spiegazione": "Errata: le slide indicano recessiva."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Le α- e β-talassemie sono malattie genetiche autosomiche recessive, emoglobinopatie quantitative dovute a difetti nella produzione delle catene globiniche: estese delezioni dei geni α nelle α-talassemie, mutazioni puntiformi o piccole inserzioni/delezioni dei geni β nelle β-talassemie.",
+      "pagine": [
+        711,
+        712
+      ]
+    },
+    {
+      "id": "hb-063",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale mutazione causa l'anemia falciforme, secondo il codone indicato nelle slide (GAG → GTG nel gene della catena β)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una delezione della catena α",
+          "spiegazione": "Errata: è una mutazione puntiforme della catena β."
+        },
+        {
+          "id": "B",
+          "testo": "Una mutazione missenso in posizione 6 della catena β: GAG (acido glutammico) → GTG (valina), cioè sostituzione Glu → Val",
+          "spiegazione": "Corretta: GAG codifica Glu e GTG codifica Val."
+        },
+        {
+          "id": "C",
+          "testo": "Una mutazione nonsenso che tronca la catena β",
+          "spiegazione": "Errata: è missenso."
+        },
+        {
+          "id": "D",
+          "testo": "Una sostituzione nell'istidina prossimale",
+          "spiegazione": "Errata: riguarda la posizione 6 della catena β."
+        },
+        {
+          "id": "E",
+          "testo": "Una mutazione della citocromo b5 reduttasi",
+          "spiegazione": "Errata: causa metaemoglobinemia ereditaria."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'anemia falciforme è causata da una singola mutazione missenso (GAG → GTG) nel gene della catena β, in posizione 6: il codone GAG codifica acido glutammico, GTG valina, quindi la sostituzione è Glu → Val. Il testo della slide riporta la frase invertita («valina… con un acido glutammico»), ma il codone indicato chiarisce il verso. La variante è l'HbS (da sickle, falce).",
+      "pagine": [
+        713
+      ]
+    },
+    {
+      "id": "hb-064",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sui genotipi dell'anemia falciforme è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "HbA/HbS ha sempre la malattia conclamata",
+          "spiegazione": "Errata: è un portatore sano."
+        },
+        {
+          "id": "B",
+          "testo": "HbS/HbS non produce HbS",
+          "spiegazione": "Errata: produce solo HbS."
+        },
+        {
+          "id": "C",
+          "testo": "HbA/HbS è un portatore sano con circa il 40-45% di HbS, senza sintomi, che può trasmettere il gene; HbS/HbS è malato",
+          "spiegazione": "Corretta: sono i genotipi descritti nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Il portatore non può trasmettere il gene",
+          "spiegazione": "Errata: può trasmetterlo ai figli."
+        },
+        {
+          "id": "E",
+          "testo": "HbA/HbA produce HbS in ipossia",
+          "spiegazione": "Errata: il sano produce solo HbA."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Tre genotipi: HbA/HbA (sano), solo HbA, nessun sintomo; HbA/HbS (portatore sano), produce HbS (40-45%) e HbA, che compensa la forma mutata: nessun sintomo, ma può trasmettere il gene; HbS/HbS (malato), eredita entrambe le copie mutate, si forma HbS che induce la falcizzazione dei globuli rossi.",
+      "pagine": [
+        713
+      ]
+    },
+    {
+      "id": "hb-065",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un ragazzo con anemia falciforme (HbS/HbS) presenta crisi dolorose durante un'escursione in alta quota e dopo sforzo intenso. Quale meccanismo le spiega?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'alta pO₂ in quota provoca la falcizzazione",
+          "spiegazione": "Errata: in quota la pO₂ è bassa."
+        },
+        {
+          "id": "B",
+          "testo": "La falcizzazione si verifica quando la pO₂ scende sotto circa 40 mmHg: nel microcircolo e nei capillari venosi i globuli rossi rigidi e appiccicosi rallentano o arrestano il flusso, causando occlusioni vascolari dolorose",
+          "spiegazione": "Corretta: è il meccanismo descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "La falcizzazione dipende dall'aumento di metaemoglobina",
+          "spiegazione": "Errata: non è il meccanismo."
+        },
+        {
+          "id": "D",
+          "testo": "I globuli rossi falciformi vivono più a lungo",
+          "spiegazione": "Errata: hanno vita più breve."
+        },
+        {
+          "id": "E",
+          "testo": "L'HbS ha affinità altissima e non cede O₂",
+          "spiegazione": "Errata: il problema è la deformazione in ipossia."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La falcizzazione avviene quando la pO₂ scende a livelli molto bassi, sotto i 40 mmHg, come nel microcircolo dei tessuti periferici e nei capillari venosi (e più facilmente in quota o sotto sforzo). I globuli rossi rigidi e viscosi possono rallentare o arrestare il flusso, causando occlusioni vascolari responsabili di crisi dolorose. I globuli falciformi hanno vita breve, vanno incontro a emolisi e sono sequestrati dal sistema reticolo-endoteliale: da qui l'anemia.",
+      "pagine": [
+        713,
+        714
+      ]
+    },
+    {
+      "id": "hb-066",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché nell'anemia falciforme si sviluppa anemia?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché manca il ferro",
+          "spiegazione": "Errata: non è un'anemia sideropenica."
+        },
+        {
+          "id": "B",
+          "testo": "Perché non si produce emoglobina",
+          "spiegazione": "Errata: si produce HbS."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il midollo osseo è assente",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Perché i globuli rossi sono troppo grandi",
+          "spiegazione": "Errata: non è la causa indicata."
+        },
+        {
+          "id": "E",
+          "testo": "Perché i globuli rossi falciformi hanno vita media più breve, tendono all'emolisi e vengono sequestrati e rimossi dal sistema reticolo-endoteliale",
+          "spiegazione": "Corretta: è la spiegazione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "I globuli rossi falciformi hanno una vita media più breve di quelli normali: tendono più facilmente all'emolisi e all'agglutinazione nei piccoli vasi, che possono ostruirsi. Vengono facilmente sequestrati dal sistema reticolo-endoteliale e rimossi dal circolo: da qui lo stato di anemia.",
+      "pagine": [
+        714
+      ]
+    },
+    {
+      "id": "hb-067",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come si classificano le anemie in base al volume corpuscolare medio (MCV)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Microcitiche > 100 fL",
+          "spiegazione": "Errata: le microcitiche hanno MCV < 80 fL."
+        },
+        {
+          "id": "B",
+          "testo": "Normocitiche < 60 fL",
+          "spiegazione": "Errata: 80-100 fL."
+        },
+        {
+          "id": "C",
+          "testo": "Microcitiche MCV < 80 fL, normocitiche 80-100 fL, macrocitiche > 100 fL",
+          "spiegazione": "Corretta: è la classificazione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Macrocitiche 80-100 fL",
+          "spiegazione": "Errata: > 100 fL."
+        },
+        {
+          "id": "E",
+          "testo": "L'MCV non serve a classificare le anemie",
+          "spiegazione": "Errata: è il criterio indicato."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Nell'esame emocromocitometrico l'MCV si calcola come (HCT/RBC) × 10; MCH = (HGB/RBC) × 10; MCHC = (HGB/HCT) × 100. Classificazione delle anemie: microcitiche (MCV < 80 fL), normocitiche (80-100 fL), macrocitiche (> 100 fL). Le slide associano a questa classificazione talassemie e anemia falciforme.",
+      "pagine": [
+        710
+      ]
+    },
+    {
+      "id": "hb-068",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Un paziente ha ematocrito (HCT) 33% e globuli rossi (RBC) 5,5 × 10¹²/L. Usando la formula delle slide MCV = (HCT/RBC) × 10, quanto vale l'MCV e come si classifica l'anemia?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "60 fL, microcitica",
+          "spiegazione": "Corretta: (33/5,5) × 10 = 60 fL, < 80 fL."
+        },
+        {
+          "id": "B",
+          "testo": "6 fL, microcitica",
+          "spiegazione": "Errata: non è stato moltiplicato per 10."
+        },
+        {
+          "id": "C",
+          "testo": "90 fL, normocitica",
+          "spiegazione": "Errata: calcolo sbagliato."
+        },
+        {
+          "id": "D",
+          "testo": "167 fL, macrocitica",
+          "spiegazione": "Errata: il rapporto è stato invertito."
+        },
+        {
+          "id": "E",
+          "testo": "60 fL, macrocitica",
+          "spiegazione": "Errata: 60 fL è microcitica."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "MCV = (HCT/RBC) × 10 = (33/5,5) × 10 = 6 × 10 = 60 fL. Valore inferiore a 80 fL: anemia microcitica. Un MCV basso con globuli rossi numerosi è il quadro tipico che le slide associano alle talassemie nella classificazione delle anemie.",
+      "pagine": [
+        710
+      ]
+    },
+    {
+      "id": "hb-069",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un adulto presenta HbA2 al 5% e HbF elevata, con anemia microcitica. Quale interpretazione è coerente con le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "È un quadro normale nell'adulto",
+          "spiegazione": "Errata: nell'adulto HbA2 è circa 2,5% e HbF < 1%."
+        },
+        {
+          "id": "B",
+          "testo": "La persistenza nell'adulto di catene δ o γ oltre i limiti normali può indicare una talassemia (es. β-talassemia, con compenso di δ e γ)",
+          "spiegazione": "Corretta: le slide indicano che la persistenza di γ o δ oltre i limiti può indicare talassemie."
+        },
+        {
+          "id": "C",
+          "testo": "Indica metaemoglobinemia",
+          "spiegazione": "Errata: riguarda il ferro, non le catene."
+        },
+        {
+          "id": "D",
+          "testo": "Indica avvelenamento da CO",
+          "spiegazione": "Errata: non c'entra."
+        },
+        {
+          "id": "E",
+          "testo": "Indica anemia macrocitica",
+          "spiegazione": "Errata: il quadro è microcitico."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nell'adulto normale HbA2 (α₂δ₂) è circa 2,5% e HbF (α₂γ₂) < 1%. La persistenza nell'adulto di catene γ o δ al di sopra dei limiti descritti può indicare condizioni patologiche (α- e β-talassemie). Nella β-talassemia la ridotta produzione di catene β si accompagna a un aumento relativo di HbA2 e HbF; il quadro è microcitico.",
+      "pagine": [
+        707,
+        710
+      ]
+    },
+    {
+      "id": "hb-070",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Nell'α-talassemia fetale si forma l'Hb di Bart (4γ). Perché la sua curva di saturazione è iperbolica invece che sigmoide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché contiene una sola catena",
+          "spiegazione": "Errata: è un tetramero."
+        },
+        {
+          "id": "B",
+          "testo": "Perché lega il 2,3-BPG più dell'HbA",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "C",
+          "testo": "Perché è priva di eme",
+          "spiegazione": "Errata: ogni catena contiene un eme."
+        },
+        {
+          "id": "D",
+          "testo": "Perché un tetramero di catene identiche (4γ) manca dell'interazione α-β necessaria al legame cooperativo, comportandosi come subunità indipendenti ad alta affinità",
+          "spiegazione": "Corretta: le slide indicano l'assenza dell'effetto cooperativo."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la pO₂ fetale è molto alta",
+          "spiegazione": "Errata: non spiega la forma della curva."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le slide indicano che HbH (4β) e Hb di Bart (4γ) legano l'O₂ con elevata affinità e che la curva di dissociazione è spostata a sinistra e manca dell'effetto cooperativo (forma iperbolica, non sigmoide). Il legame cooperativo richiede la struttura quaternaria α₂β₂ (o α₂γ₂) e le transizioni T ↔ R tra subunità diverse; un tetramero di catene identiche non presenta questo comportamento.",
+      "pagine": [
+        686,
+        711
+      ]
+    },
+    {
+      "id": "hb-071",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Che cosa sono i corpi di Heinz citati nelle slide sulle talassemie?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Granuli di glicogeno",
+          "spiegazione": "Errata: non sono glicogeno."
+        },
+        {
+          "id": "B",
+          "testo": "Precipitati intracellulari di emoglobine instabili (es. tetrameri di catene in eccesso) nel globulo rosso",
+          "spiegazione": "Corretta: i tetrameri instabili precipitano nel globulo rosso."
+        },
+        {
+          "id": "C",
+          "testo": "Corpi lipidici",
+          "spiegazione": "Errata: non sono lipidi."
+        },
+        {
+          "id": "D",
+          "testo": "Frammenti del nucleo",
+          "spiegazione": "Errata: non sono nucleari."
+        },
+        {
+          "id": "E",
+          "testo": "Depositi di bilirubina",
+          "spiegazione": "Errata: non sono bilirubina."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Nelle α-talassemie le catene in eccesso formano tetrameri (HbH, Hb di Bart) instabili che tendono a precipitare all'interno del globulo rosso: le slide li associano ai corpi di Heinz. Anche nelle β-talassemie le catene α libere precipitano. Le emoglobine instabili danneggiano la cellula e ne accorciano la vita.",
+      "pagine": [
+        711,
+        712
+      ]
+    },
+    {
+      "id": "hb-072",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Perché la persistenza di HbF elevata in un paziente con anemia falciforme può attenuare la malattia?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'HbF contiene catene β mutate",
+          "spiegazione": "Errata: l'HbF contiene catene γ, non β."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'HbF (α₂γ₂) non contiene catene β e quindi non contiene la mutazione dell'HbS; inoltre ha maggiore affinità per l'O₂",
+          "spiegazione": "Corretta: il collegamento si basa sulla composizione dell'HbF descritta nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'HbF lega più 2,3-BPG",
+          "spiegazione": "Errata: non lo lega."
+        },
+        {
+          "id": "D",
+          "testo": "Perché l'HbF falcizza più facilmente",
+          "spiegazione": "Errata: non contiene la mutazione β6."
+        },
+        {
+          "id": "E",
+          "testo": "Perché l'HbF è presente solo nel feto",
+          "spiegazione": "Errata: la domanda riguarda la persistenza nell'adulto."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'HbF è composta da catene α e γ (α₂γ₂): non contiene catene β e quindi non porta la mutazione missenso della posizione 6 della catena β che genera l'HbS. Un aumento di HbF diluisce l'HbS nell'eritrocita. L'HbF ha inoltre maggiore affinità per l'O₂ perché non lega il 2,3-BPG.",
+      "pagine": [
+        707,
+        708,
+        713
+      ]
+    },
+    {
+      "id": "hb-073",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "In quale periodo dello sviluppo è presente l'emoglobina embrionale (α₂ε₂)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Dal 3° al 9° mese",
+          "spiegazione": "Errata: è il periodo dell'HbF."
+        },
+        {
+          "id": "B",
+          "testo": "Dai 3 mesi dopo la nascita",
+          "spiegazione": "Errata: è quando prevale l'HbA."
+        },
+        {
+          "id": "C",
+          "testo": "Per tutta la vita adulta",
+          "spiegazione": "Errata: è una forma precoce."
+        },
+        {
+          "id": "D",
+          "testo": "Tra la 4ª e la 10ª settimana di gestazione",
+          "spiegazione": "Corretta: è il periodo indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Solo alla nascita",
+          "spiegazione": "Errata: alla nascita prevale l'HbF."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nei globuli rossi si avvicendano diverse emoglobine: embrionale (α₂ε₂) nelle prime fasi (4ª-10ª settimana di gestazione); fetale HbF (α₂γ₂) dal 3° al 9° mese, sostituita dopo la nascita; HbA (α₂β₂), prevalente dai 3 mesi di vita; HbA2 (α₂δ₂), 2,5% nell'adulto.",
+      "pagine": [
+        707
+      ]
+    },
+    {
+      "id": "hb-074",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché un portatore HbA/HbS è in genere asintomatico?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché non produce HbS",
+          "spiegazione": "Errata: produce il 40-45% di HbS."
+        },
+        {
+          "id": "B",
+          "testo": "Perché produce solo HbF",
+          "spiegazione": "Errata: produce HbA e HbS."
+        },
+        {
+          "id": "C",
+          "testo": "Perché le sue catene α sono mutate",
+          "spiegazione": "Errata: la mutazione è sulla catena β."
+        },
+        {
+          "id": "D",
+          "testo": "Perché la mutazione è silente",
+          "spiegazione": "Errata: è missenso."
+        },
+        {
+          "id": "E",
+          "testo": "Perché produce sia HbS (40-45%) sia HbA, e l'HbA compensa la forma mutata",
+          "spiegazione": "Corretta: è la spiegazione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Nel genotipo HbA/HbS (portatore sano) viene prodotta HbS (circa 40-45%) e HbA; l'HbA compensa la forma mutata e non ci sono sintomi, ma il gene può essere trasmesso ai figli. Solo gli omozigoti HbS/HbS sviluppano la malattia con falcizzazione dei globuli rossi.",
+      "pagine": [
+        713
+      ]
+    },
+    {
+      "id": "hb-075",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché il Fe²⁺ dell'eme può formare 6 legami di coordinazione con geometria ottaedrica?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il ferro ha 6 elettroni di valenza in orbitali s",
+          "spiegazione": "Errata: non è la spiegazione."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'ibridazione è sp³",
+          "spiegazione": "Errata: sp³ darebbe 4 orbitali (tetraedrica)."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il ferro è Fe³⁺",
+          "spiegazione": "Errata: il ferro funzionale è Fe²⁺."
+        },
+        {
+          "id": "D",
+          "testo": "Perché nello stato eccitato gli elettroni 3d si riarrangiano liberando 6 orbitali vuoti (1 4s, 3 4p, 2 3d) che si ibridano sp³d², formando 6 orbitali equivalenti",
+          "spiegazione": "Corretta: è la spiegazione delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Perché lega 6 molecole di O₂",
+          "spiegazione": "Errata: lega una sola molecola di O₂."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nell'eme il ferro è lo ione ferroso Fe²⁺. Nello stato eccitato gli elettroni spaiati del livello 3d si riarrangiano e si liberano 6 orbitali vuoti (1 4s + 3 4p + 2 3d), che si ibridano sp³d² formando 6 orbitali ibridi equivalenti: possono accogliere 6 coppie di elettroni in geometria ottaedrica (4 N porfirinici, His prossimale, O₂).",
+      "pagine": [
+        670
+      ]
+    },
+    {
+      "id": "hb-076",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale proporzione delle catene globiniche è organizzata in α-elica, e quante eliche si distinguono?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Più del 75% degli amminoacidi, distribuiti su 8 α-eliche (A-H)",
+          "spiegazione": "Corretta: è quanto indicato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Circa il 10%, su 2 eliche",
+          "spiegazione": "Errata: le globine sono molto ricche di eliche."
+        },
+        {
+          "id": "C",
+          "testo": "Il 100%, su 4 eliche",
+          "spiegazione": "Errata: non è il dato indicato."
+        },
+        {
+          "id": "D",
+          "testo": "Nessuna: sono foglietti β",
+          "spiegazione": "Errata: sono prevalentemente α-elica."
+        },
+        {
+          "id": "E",
+          "testo": "Il 50%, su 12 eliche",
+          "spiegazione": "Errata: non è il dato indicato."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Ogni catena globinica è caratterizzata da un elevato numero di α-eliche: più del 75% degli amminoacidi è distribuito su 8 α-eliche (A, B, C, D, E, F, G, H), che formano una struttura terziaria globulare molto compatta e quasi sferica. Da qui la nomenclatura delle istidine E7 (distale) e F8 (prossimale).",
+      "pagine": [
+        677
+      ]
+    },
+    {
+      "id": "hb-077",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Quando l'ossiemoglobina completamente ossigenata perde la prima molecola di O₂, che cosa avviene secondo le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La molecola tende a passare dallo stato R allo stato T, facilitando l'espulsione delle altre 3 molecole di O₂",
+          "spiegazione": "Corretta: è la cooperatività in senso inverso."
+        },
+        {
+          "id": "B",
+          "testo": "Le altre 3 molecole vengono trattenute più saldamente",
+          "spiegazione": "Errata: vengono rilasciate più facilmente."
+        },
+        {
+          "id": "C",
+          "testo": "L'emoglobina si dissocia in monomeri",
+          "spiegazione": "Errata: resta tetramerica."
+        },
+        {
+          "id": "D",
+          "testo": "Il ferro si ossida a Fe³⁺",
+          "spiegazione": "Errata: non si ossida."
+        },
+        {
+          "id": "E",
+          "testo": "Si lega il CO",
+          "spiegazione": "Errata: non è indicato."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Quando l'ossiemoglobina perde una molecola di O₂ tende a passare dallo stato R (alta affinità) allo stato T (bassa affinità), facilitando l'espulsione delle altre 3 molecole di O₂. Specularmente, quando la deossiemoglobina lega la prima molecola di O₂, la transizione verso lo stato R facilita l'acquisizione delle altre 3. Il passaggio comporta modifiche della struttura terziaria e quaternaria.",
+      "pagine": [
+        687
+      ]
+    },
+    {
+      "id": "hb-078",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Emoglobina e mioglobina sono proteine coniugate. Quali sono le loro componenti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Una parte proteica e un gruppo lipidico",
+          "spiegazione": "Errata: il gruppo prostetico è l'eme."
+        },
+        {
+          "id": "B",
+          "testo": "Solo amminoacidi",
+          "spiegazione": "Errata: contengono l'eme."
+        },
+        {
+          "id": "C",
+          "testo": "Una parte glucidica e l'eme",
+          "spiegazione": "Errata: la parte proteica è la globina."
+        },
+        {
+          "id": "D",
+          "testo": "Due gruppi eme per ogni catena",
+          "spiegazione": "Errata: un eme per catena."
+        },
+        {
+          "id": "E",
+          "testo": "Una parte proteica (globina) e un gruppo prostetico (eme) che contiene il sito di legame dell'O₂",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Emoglobina e mioglobina sono proteine coniugate costituite da 1) una parte proteica, la globina, e 2) un gruppo prostetico, l'eme, sede del legame con l'O₂. Le globine aumentano la solubilità dell'O₂ in acqua e lo sequestrano per trasporto o immagazzinamento.",
+      "pagine": [
+        663,
+        666
+      ]
+    },
+    {
+      "id": "hb-079",
+      "argomento": "emoglobina",
+      "sottoargomento": "Varianti ed emoglobinopatie",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Nel grafico delle slide, la curva dell'emoglobina fetale è a sinistra di quella materna. Che cosa implica alla pO₂ placentare di circa 30-40 mmHg?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'HbF è meno saturata e cede O₂ alla madre",
+          "spiegazione": "Errata: è il contrario."
+        },
+        {
+          "id": "B",
+          "testo": "Le due emoglobine hanno la stessa saturazione",
+          "spiegazione": "Errata: le curve sono separate."
+        },
+        {
+          "id": "C",
+          "testo": "L'HbF non lega l'O₂ a quella pO₂",
+          "spiegazione": "Errata: lo lega con alta affinità."
+        },
+        {
+          "id": "D",
+          "testo": "A parità di pO₂ l'HbF è più saturata dell'Hb materna, quindi l'O₂ passa spontaneamente dall'Hb materna a quella fetale",
+          "spiegazione": "Corretta: la maggiore affinità dell'HbF guida il trasferimento."
+        },
+        {
+          "id": "E",
+          "testo": "L'HbF cede O₂ al 2,3-BPG",
+          "spiegazione": "Errata: l'HbF non lega il 2,3-BPG."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il grafico delle slide mostra la curva dell'emoglobina fetale spostata a sinistra rispetto a quella materna: a ogni pO₂ intermedia l'HbF è più saturata. Poiché l'HbF non lega il 2,3-BPG ha maggiore affinità per l'O₂, che passa quindi spontaneamente dal sangue materno al sangue fetale nella placenta.",
+      "pagine": [
+        708
+      ]
+    }
+  ]
+}

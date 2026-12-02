@@ -1,0 +1,1107 @@
+{
+  "argomento": "emoglobina",
+  "titolo": "Emoglobina e mioglobina",
+  "domande": [
+    {
+      "id": "hb-001",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "ragionamento",
+      "testo": "Perché una proteina di immagazzinamento come la mioglobina deve avere per l'O₂ un'affinità maggiore della proteina di trasporto (emoglobina)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché deve cedere O₂ all'emoglobina",
+          "spiegazione": "Errata: il flusso va dall'emoglobina alla mioglobina."
+        },
+        {
+          "id": "B",
+          "testo": "Perché la mioglobina circola nel sangue",
+          "spiegazione": "Errata: è localizzata nel muscolo."
+        },
+        {
+          "id": "C",
+          "testo": "Perché l'emoglobina non lega l'O₂",
+          "spiegazione": "Errata: l'emoglobina trasporta O₂."
+        },
+        {
+          "id": "D",
+          "testo": "Perché così può ricevere spontaneamente l'O₂ dalla proteina di trasporto e mantenerne una riserva nella cellula, rilasciandolo quando la concentrazione cala",
+          "spiegazione": "Corretta: è il principio enunciato nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Perché la mioglobina è tetramerica",
+          "spiegazione": "Errata: è monomerica."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Le proteine di trasporto legano il soluto dove è abbondante, ne assicurano la solubilità in circolo e lo rilasciano a destinazione dove la sua concentrazione è bassa. Le proteine di immagazzinamento mantengono una riserva nella cellula e la rilasciano quando la concentrazione cala. Per questo la proteina di immagazzinamento deve avere un'affinità per il soluto maggiore di quella della proteina che lo trasporta: l'emoglobina cede spontaneamente l'O₂ alla mioglobina, che lo trasferisce alla citocromo c ossidasi (ancora più affine).",
+      "pagine": [
+        661,
+        679
+      ]
+    },
+    {
+      "id": "hb-002",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulle funzioni dell'emoglobina è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si trova in tutte le cellule del corpo",
+          "spiegazione": "Errata: si trova solo negli eritrociti."
+        },
+        {
+          "id": "B",
+          "testo": "Immagazzina O₂ nel muscolo",
+          "spiegazione": "Errata: è la funzione della mioglobina."
+        },
+        {
+          "id": "C",
+          "testo": "Trasporta l'O₂ dai tessuti ai polmoni",
+          "spiegazione": "Errata: trasporta l'O₂ dai polmoni ai tessuti e la CO₂ in senso inverso."
+        },
+        {
+          "id": "D",
+          "testo": "Non ha alcun ruolo nel pH",
+          "spiegazione": "Errata: è un sistema tampone."
+        },
+        {
+          "id": "E",
+          "testo": "Si trova solo negli eritrociti e trasporta O₂ ai tessuti, CO₂ ai polmoni e funge da sistema tampone sul pH del sangue",
+          "spiegazione": "Corretta: sono le tre funzioni indicate nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'emoglobina si trova solo negli eritrociti e ha 3 funzioni: 1) trasporta l'O₂ dai polmoni ai tessuti periferici; 2) trasporta la CO₂ dai tessuti ai polmoni (eliminata dai polmoni); 3) funge da sistema tampone sul pH del sangue, legando direttamente gli H⁺ tramite residui di istidina (gli H⁺ vengono eliminati dai reni). La mioglobina, nel muscolo, è la riserva di O₂.",
+      "pagine": [
+        663,
+        664
+      ]
+    },
+    {
+      "id": "hb-003",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale reazione catalizza l'anidrasi carbonica, abbondante negli eritrociti, e quale ruolo ha nel trasporto dei gas?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "O₂ + Fe²⁺ → Fe³⁺: ossida il ferro dell'eme",
+          "spiegazione": "Errata: non è la reazione dell'anidrasi carbonica."
+        },
+        {
+          "id": "B",
+          "testo": "1,3-BPG → 2,3-BPG",
+          "spiegazione": "Errata: è la bisfosfoglicerato mutasi."
+        },
+        {
+          "id": "C",
+          "testo": "Glucosio → lattato",
+          "spiegazione": "Errata: è la glicolisi anaerobia."
+        },
+        {
+          "id": "D",
+          "testo": "CO₂ + H₂O ⇌ H₂CO₃ → HCO₃⁻ + H⁺: idrata la CO₂ prodotta nei tessuti, generando H⁺ che si legano all'emoglobina",
+          "spiegazione": "Corretta: è la reazione indicata nelle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Hb + CO → HbCO",
+          "spiegazione": "Errata: non è catalizzata da un enzima."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "A livello tissutale la CO₂ prodotta dall'ossidazione delle molecole organiche viene idratata dall'anidrasi carbonica, di cui i globuli rossi sono ricchi: CO₂ + H₂O ⇌ H₂CO₃ → HCO₃⁻ + H⁺. Gli H⁺ si legano all'emoglobina formando ponti salini (His146 con Asp94) che favoriscono la forma meno affine per l'O₂, rilasciato nei tessuti: effetto Bohr, esercitato direttamente da H⁺ e indirettamente da CO₂.",
+      "pagine": [
+        663,
+        664
+      ]
+    },
+    {
+      "id": "hb-004",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione confronta correttamente mioglobina ed emoglobina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "La mioglobina è una singola catena di 154 aa con un eme (struttura terziaria, lega 1 O₂); l'emoglobina è un tetramero α₂β₂ (α 141 aa, β 146 aa) con 4 eme",
+          "spiegazione": "Corretta: è il confronto riportato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "La mioglobina è un tetramero di 66500 Da",
+          "spiegazione": "Errata: è un monomero di circa 16500 Da."
+        },
+        {
+          "id": "C",
+          "testo": "L'emoglobina ha due eme",
+          "spiegazione": "Errata: ne ha quattro, uno per catena."
+        },
+        {
+          "id": "D",
+          "testo": "Le catene α e β sono identiche",
+          "spiegazione": "Errata: sono molto simili ma non identiche."
+        },
+        {
+          "id": "E",
+          "testo": "La mioglobina ha struttura quaternaria",
+          "spiegazione": "Errata: ha solo struttura terziaria."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "La mioglobina (PM circa 16500 Da) è una cromoproteina globulare con una singola catena di 154 aa ripiegata attorno a un eme: struttura terziaria (non quaternaria), lega una sola molecola di O₂. L'emoglobina (PM circa 66500 Da) è un tetramero di 2 subunità α (141 aa) e 2 β (146 aa), molto simili tra loro e alla mioglobina ma non identiche; ogni catena contiene un eme.",
+      "pagine": [
+        663,
+        667,
+        668
+      ]
+    },
+    {
+      "id": "hb-005",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale descrizione della struttura dell'eme è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "4 anelli pirrolici uniti da ponti metilenici, con ferro allo stato +3",
+          "spiegazione": "Errata: i ponti sono metinici (–CH=) e il ferro funzionale è Fe²⁺."
+        },
+        {
+          "id": "B",
+          "testo": "Esistono 15 disposizioni dei sostituenti, tutte presenti nei sistemi biologici",
+          "spiegazione": "Errata: solo la protoporfirina IX è presente nei sistemi biologici."
+        },
+        {
+          "id": "C",
+          "testo": "Protoporfirina IX: 4 anelli pirrolici uniti da ponti metinici, con 4 metili, 2 vinili e 2 propionati; il Fe²⁺ si lega ai 4 azoti centrali (ferroprotoporfirina IX)",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "L'eme contiene magnesio",
+          "spiegazione": "Errata: contiene ferro."
+        },
+        {
+          "id": "E",
+          "testo": "L'eme è idrosolubile e lega stabilmente l'acqua",
+          "spiegazione": "Errata: è idrofobico."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "Il gruppo eme è formato da una parte organica, la protoporfirina, e da un atomo di ferro. La protoporfirina è costituita da 4 anelli pirrolici uniti da ponti metinici (–CH=) a formare un anello tetrapirrolico, con 4 metili, 2 vinili e 2 propionati. I sostituenti possono disporsi in 15 modi, ma solo la protoporfirina IX è presente nei sistemi biologici. Il ferro si lega ai 4 azoti centrali: ferroprotoporfirina IX.",
+      "pagine": [
+        669
+      ]
+    },
+    {
+      "id": "hb-006",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quanti legami di coordinazione forma il Fe²⁺ dell'eme nell'ossiemoglobina, e con chi?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "6: 4 con gli azoti della porfirina, 1 con l'azoto dell'His prossimale F8 (His93) e 1 con l'O₂",
+          "spiegazione": "Corretta: è la coordinazione ottaedrica descritta nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "4: tutti con gli azoti della porfirina",
+          "spiegazione": "Errata: ne forma 6."
+        },
+        {
+          "id": "C",
+          "testo": "6: 4 con la porfirina e 2 con l'His distale E7",
+          "spiegazione": "Errata: l'His distale non si coordina al ferro; stabilizza l'O₂ con un legame idrogeno."
+        },
+        {
+          "id": "D",
+          "testo": "5: 4 con la porfirina e 1 con l'acqua",
+          "spiegazione": "Errata: l'acqua occupa il sesto sito nella metaemoglobina."
+        },
+        {
+          "id": "E",
+          "testo": "2: con O₂ e CO₂",
+          "spiegazione": "Errata: non è la coordinazione del ferro."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il Fe²⁺ dell'eme forma 6 legami di coordinazione (ibridazione sp³d², geometria ottaedrica): 4 con gli azoti sul piano della porfirina e 2 perpendicolari al piano. Uno è con l'azoto dell'istidina prossimale (His93, F8) dell'elica F della globina; l'altro con l'O₂ nell'ossiemoglobina. L'istidina distale (His64, E7) non si lega al ferro ma stabilizza l'O₂ con un legame idrogeno e impedisce la disposizione lineare Fe–O=O.",
+      "pagine": [
+        670,
+        671
+      ]
+    },
+    {
+      "id": "hb-007",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Qual è il ruolo dell'istidina distale (His64, E7) nel legame dell'O₂ e del CO?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si coordina al ferro al posto dell'O₂",
+          "spiegazione": "Errata: non si coordina al ferro."
+        },
+        {
+          "id": "B",
+          "testo": "Aumenta l'affinità per il CO",
+          "spiegazione": "Errata: la riduce."
+        },
+        {
+          "id": "C",
+          "testo": "Ossida il ferro a Fe³⁺",
+          "spiegazione": "Errata: la tasca globinica protegge dall'ossidazione."
+        },
+        {
+          "id": "D",
+          "testo": "Lega il 2,3-BPG",
+          "spiegazione": "Errata: il 2,3-BPG si lega nella cavità centrale tra le catene β."
+        },
+        {
+          "id": "E",
+          "testo": "Impedisce che l'O₂ si leghi in modo lineare (legame troppo stabile), lo stabilizza con un legame idrogeno e, per ingombro sterico, costringe il CO a legarsi angolato riducendone l'affinità da 20000 a 200 volte quella dell'O₂",
+          "spiegazione": "Corretta: sono i ruoli descritti nelle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'istidina distale His64 (E7) impedisce all'O₂ di formare con il ferro un legame Fe–O=O lineare (180°, perpendicolare al piano porfirinico), che sarebbe troppo stabile e difficile da rompere; il suo H stabilizza l'O₂ con un legame idrogeno. L'affinità intrinseca del CO per l'eme libero è 20000 volte quella dell'O₂, ma l'ingombro sterico dell'His distale costringe il CO a legarsi angolato, riducendo il rapporto a circa 200 volte e limitando i danni dell'avvelenamento.",
+      "pagine": [
+        671,
+        672
+      ]
+    },
+    {
+      "id": "hb-008",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Un paziente intossicato da monossido di carbonio ha il 30% di Hb legata al CO. Perché la cessione di O₂ ai tessuti è compromessa più di quanto spiegherebbe la sola perdita del 30% dei siti?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché il CO legato a una subunità aumenta l'affinità delle subunità libere per l'O₂ (effetto allosterico): l'O₂ legato viene trattenuto e non ceduto ai tessuti",
+          "spiegazione": "Corretta: è l'effetto descritto nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "Perché il CO ossida il ferro a Fe³⁺",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il CO riduce l'affinità delle altre subunità",
+          "spiegazione": "Errata: la aumenta."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il CO si lega al 2,3-BPG",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "E",
+          "testo": "Perché il CO distrugge gli eritrociti",
+          "spiegazione": "Errata: non è il meccanismo descritto."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il ferro dell'eme lega anche H₂S, NO e CO, ligandi con affinità maggiore dell'O₂ (da cui la tossicità). Quando una molecola di CO si lega a una delle quattro subunità, aumenta l'affinità delle altre subunità per l'O₂ (effetto allosterico): l'ossigeno legato viene trattenuto più saldamente e non viene rilasciato ai tessuti. Il danno è quindi duplice: meno siti disponibili e minore cessione dell'O₂ legato.",
+      "pagine": [
+        672
+      ]
+    },
+    {
+      "id": "hb-009",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla metaemoglobina è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Contiene Fe²⁺ e lega più O₂ dell'emoglobina normale",
+          "spiegazione": "Errata: contiene Fe³⁺ e non lega O₂."
+        },
+        {
+          "id": "B",
+          "testo": "È la forma normale dell'emoglobina nel sangue venoso",
+          "spiegazione": "Errata: il sangue venoso contiene deossiemoglobina con Fe²⁺."
+        },
+        {
+          "id": "C",
+          "testo": "Normalmente costituisce il 20% dell'Hb",
+          "spiegazione": "Errata: 0-1,5%."
+        },
+        {
+          "id": "D",
+          "testo": "Lega il CO al posto dell'O₂",
+          "spiegazione": "Errata: il sesto sito è occupato da acqua."
+        },
+        {
+          "id": "E",
+          "testo": "Contiene Fe³⁺ (ferrico), il cui sesto legame di coordinazione è occupato da una molecola d'acqua; non lega O₂; normalmente è lo 0-1,5% dell'Hb totale",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "Il ferro può essere +2 (ferroso) o +3 (ferrico); solo il Fe²⁺ lega l'O₂. Il Fe³⁺ si trova nella metaemoglobina (MetHb), in cui il sesto legame di coordinazione è occupato da una molecola d'acqua, che impedisce il legame dell'O₂. Fisiologicamente la MetHb è lo 0-1,5% dell'Hb totale; oltre questa soglia si parla di metaemoglobinemia.",
+      "pagine": [
+        673
+      ]
+    },
+    {
+      "id": "hb-010",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "caso_clinico",
+      "testo": "Dopo un'anestesia locale con benzocaina, un paziente presenta cianosi, cefalea, vertigini e tachicardia; la metaemoglobina è al 20%. Quale interpretazione è coerente con le slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Metaemoglobinemia ereditaria da deficit di citocromo b5 reduttasi",
+          "spiegazione": "Errata: l'esordio dopo un farmaco ossidante indica la forma acquisita."
+        },
+        {
+          "id": "B",
+          "testo": "Metaemoglobinemia acquisita da farmaco ossidante; con MetHb tra 15 e 30% compaiono cefalea, vertigini, affaticamento e tachicardia",
+          "spiegazione": "Corretta: è il quadro descritto nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Avvelenamento da CO",
+          "spiegazione": "Errata: il dato è la MetHb elevata dopo il farmaco."
+        },
+        {
+          "id": "D",
+          "testo": "Anemia falciforme",
+          "spiegazione": "Errata: non è correlata al farmaco."
+        },
+        {
+          "id": "E",
+          "testo": "Valori normali di MetHb",
+          "spiegazione": "Errata: il valore normale è 0-1,5%."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Sintomi per livelli di MetHb: cianosi fino al 10-15%; mal di testa, vertigini, affaticamento e tachicardia tra 15 e 30%; stato confusionale, dispnea, acidosi metabolica e coma oltre il 30%. Forma acquisita: esposizione a farmaci o agenti ossidanti, come anestetici locali (benzocaina, lidocaina), antibiotici (sulfamidici), nitrati di acqua e alimenti. Forma ereditaria: mutazione del gene della citocromo b5 reduttasi (metaemoglobina reduttasi).",
+      "pagine": [
+        673,
+        674
+      ]
+    },
+    {
+      "id": "hb-011",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "deficit_enzimatico",
+      "testo": "Un neonato presenta cianosi persistente senza cardiopatia. Si sospetta una forma ereditaria di metaemoglobinemia. Quale enzima è verosimilmente difettoso?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Anidrasi carbonica",
+          "spiegazione": "Errata: un suo difetto non causa metaemoglobinemia."
+        },
+        {
+          "id": "B",
+          "testo": "Citocromo b5 reduttasi (metaemoglobina reduttasi), che riconverte la metaemoglobina in emoglobina",
+          "spiegazione": "Corretta: è l'enzima indicato nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Bisfosfoglicerato mutasi",
+          "spiegazione": "Errata: riguarda il 2,3-BPG."
+        },
+        {
+          "id": "D",
+          "testo": "Piruvato chinasi",
+          "spiegazione": "Errata: un suo deficit aumenta il 2,3-BPG."
+        },
+        {
+          "id": "E",
+          "testo": "Esochinasi",
+          "spiegazione": "Errata: un suo deficit riduce il 2,3-BPG."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La forma ereditaria di metaemoglobinemia è dovuta a mutazioni del gene che codifica la citocromo b5 reduttasi (detta anche metaemoglobina reduttasi), normalmente espressa nei globuli rossi, che riconverte la metaemoglobina (Fe³⁺) in emoglobina (Fe²⁺). Senza questo enzima la MetHb si accumula e, già fino al 10-15%, causa cianosi.",
+      "pagine": [
+        673,
+        674
+      ]
+    },
+    {
+      "id": "hb-012",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'eme isolato non può fungere da trasportatore di O₂, mentre inserito nella globina sì?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "L'eme libero, reagendo con O₂ e acqua, si ossida irreversibilmente da Fe²⁺ a Fe³⁺ e non lega più O₂; nella tasca idrofobica della globina il ferro resta ridotto e il legame con l'O₂ è reversibile",
+          "spiegazione": "Corretta: è la funzione protettiva della globina."
+        },
+        {
+          "id": "B",
+          "testo": "L'eme libero non contiene ferro",
+          "spiegazione": "Errata: contiene ferro."
+        },
+        {
+          "id": "C",
+          "testo": "La globina ossida il ferro a Fe³⁺",
+          "spiegazione": "Errata: lo protegge dall'ossidazione."
+        },
+        {
+          "id": "D",
+          "testo": "L'eme libero è troppo idrosolubile",
+          "spiegazione": "Errata: l'eme è idrofobico."
+        },
+        {
+          "id": "E",
+          "testo": "L'eme libero lega l'O₂ in modo irreversibile senza ossidarsi",
+          "spiegazione": "Errata: si ossida."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "L'eme isolato reagisce con l'O₂ in modo reversibile, ma questo porta all'ossidazione irreversibile del ferro da Fe²⁺ a Fe³⁺, che non lega più O₂; in forma libera può legare 2 molecole d'acqua, interazione che ossida il ferro. Nelle globine l'eme è inserito in una tasca idrofobica e non è mai esposto all'acqua: il ferro resta ridotto e il legame con l'O₂ è duraturo ma reversibile.",
+      "pagine": [
+        675,
+        677,
+        678,
+        679
+      ]
+    },
+    {
+      "id": "hb-013",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come è legato l'eme alla globina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Con legami peptidici",
+          "spiegazione": "Errata: l'eme non è un amminoacido."
+        },
+        {
+          "id": "B",
+          "testo": "Con un ponte disolfuro",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "C",
+          "testo": "Con un legame covalente dativo tra Fe²⁺ e l'azoto imidazolico dell'istidina prossimale F8, più una ventina di interazioni idrofobiche",
+          "spiegazione": "Corretta: è quanto descritto nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Tramite l'istidina distale E7",
+          "spiegazione": "Errata: è l'istidina prossimale F8 a legare il ferro."
+        },
+        {
+          "id": "E",
+          "testo": "Solo con legami idrogeno",
+          "spiegazione": "Errata: c'è un legame dativo con il ferro."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "L'eme è legato alla globina tramite 1 legame covalente (dativo) tra il Fe²⁺ e l'azoto dell'anello imidazolico dell'istidina prossimale F8 (diversa dall'istidina distale E7), più una ventina di interazioni idrofobiche. Più del 75% degli amminoacidi delle globine è distribuito su 8 α-eliche (A-H), formando una struttura terziaria globulare compatta e quasi sferica.",
+      "pagine": [
+        677
+      ]
+    },
+    {
+      "id": "hb-014",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Come sono distribuiti gli amminoacidi nelle catene globiniche?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "I polari sulla superficie (alta solubilità), gli idrofobici all'interno a formare la tasca dell'eme; eccezione: le due istidine E7 e F8 nella tasca",
+          "spiegazione": "Corretta: è la distribuzione descritta nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "I polari all'interno, gli idrofobici sulla superficie",
+          "spiegazione": "Errata: è il contrario."
+        },
+        {
+          "id": "C",
+          "testo": "Distribuiti casualmente",
+          "spiegazione": "Errata: la distribuzione è ordinata."
+        },
+        {
+          "id": "D",
+          "testo": "Le globine sono ricche di foglietti β",
+          "spiegazione": "Errata: sono ricche di α-eliche."
+        },
+        {
+          "id": "E",
+          "testo": "L'eme è esposto all'esterno",
+          "spiegazione": "Errata: è nella tasca idrofobica."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Gli amminoacidi polari sono localizzati quasi esclusivamente sulla superficie delle globine e ne determinano l'alta solubilità; quelli idrofobici sono confinati all'interno, stabilizzano l'avvolgimento e formano la tasca che accoglie l'eme. L'unica eccezione sono le istidine E7 e F8 che, pur potendo essere cariche positivamente, sono fondamentali per stabilizzare l'eme.",
+      "pagine": [
+        678
+      ]
+    },
+    {
+      "id": "hb-015",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "1 L di sangue contiene 150 g di Hb e 1 g di Hb lega 1,34 mL di O₂. Quanto O₂ trasporta circa l'Hb di 1 L di sangue, e quante volte è più del plasma da solo (2,3 mL/L)?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa 20 mL, circa 9 volte",
+          "spiegazione": "Errata: errore di un fattore 10."
+        },
+        {
+          "id": "B",
+          "testo": "Circa 200 mL, circa 87 volte più del plasma",
+          "spiegazione": "Corretta: 150 × 1,34 ≈ 201 mL; 201/2,3 ≈ 87."
+        },
+        {
+          "id": "C",
+          "testo": "Circa 1,34 mL, meno del plasma",
+          "spiegazione": "Errata: è l'O₂ legato da 1 g."
+        },
+        {
+          "id": "D",
+          "testo": "Circa 2000 mL, circa 870 volte",
+          "spiegazione": "Errata: errore di un fattore 10."
+        },
+        {
+          "id": "E",
+          "testo": "Circa 112 mL, circa 49 volte",
+          "spiegazione": "Errata: calcolo sbagliato."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "L'O₂ è poco solubile: a 38 °C 1 L di plasma ne contiene in soluzione solo 2,3 mL. 1 L di sangue contiene 150 g di Hb; 1 g di Hb lega 1,34 mL di O₂: 150 × 1,34 ≈ 200 mL di O₂, circa 87 volte più di quanto il plasma da solo potrebbe veicolare (200/2,3 ≈ 87). Per questo è necessario un trasportatore.",
+      "pagine": [
+        681
+      ]
+    },
+    {
+      "id": "hb-016",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Dove avviene principalmente la sintesi dell'eme e con quali proporzioni, secondo le slide sulla struttura dell'emoglobina?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "85% nel fegato, 15% nel midollo",
+          "spiegazione": "Errata: il midollo osseo prevale."
+        },
+        {
+          "id": "B",
+          "testo": "Soprattutto negli eritrociti maturi",
+          "spiegazione": "Errata: gli eritrociti maturi sono trascrizionalmente inattivi."
+        },
+        {
+          "id": "C",
+          "testo": "Solo nel rene",
+          "spiegazione": "Errata: non è indicato."
+        },
+        {
+          "id": "D",
+          "testo": "85% nel midollo osseo (eme dei globuli rossi), 5% nel fegato (citocromi), 10% nei miociti (mioglobina)",
+          "spiegazione": "Corretta: sono le proporzioni indicate."
+        },
+        {
+          "id": "E",
+          "testo": "Esclusivamente nel citosol",
+          "spiegazione": "Errata: le reazioni si alternano tra mitocondri e citosol."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "La sintesi dell'eme avviene per l'85% nel midollo osseo (eme dei globuli rossi), per il 5% nel fegato (eme dei citocromi, es. P450 per la detossificazione) e per il 10% nei miociti (eme della mioglobina). Nel midollo avviene nelle cellule eritroidi immature (eritroblasti nucleati e reticolociti), non negli eritrociti maturi, trascrizionalmente non attivi. Gli enzimi si alternano tra mitocondri e citosol.",
+      "pagine": [
+        676
+      ]
+    },
+    {
+      "id": "hb-017",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "collegamento",
+      "testo": "Qual è la sequenza di affinità per l'O₂ che consente il trasferimento dai polmoni ai mitocondri del muscolo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Mioglobina < emoglobina < citocromo c ossidasi",
+          "spiegazione": "Errata: la mioglobina è più affine dell'emoglobina."
+        },
+        {
+          "id": "B",
+          "testo": "Citocromo c ossidasi < mioglobina < emoglobina",
+          "spiegazione": "Errata: è l'ordine inverso."
+        },
+        {
+          "id": "C",
+          "testo": "Emoglobina < mioglobina < citocromo c ossidasi: l'O₂ passa spontaneamente dall'Hb alla Mb e da questa alla citocromo c ossidasi mitocondriale",
+          "spiegazione": "Corretta: è la sequenza indicata nelle slide."
+        },
+        {
+          "id": "D",
+          "testo": "Hanno tutte la stessa affinità",
+          "spiegazione": "Errata: le affinità sono crescenti."
+        },
+        {
+          "id": "E",
+          "testo": "L'O₂ passa dalla mioglobina all'emoglobina",
+          "spiegazione": "Errata: il flusso va dall'Hb alla Mb."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La mioglobina trasferisce l'O₂, che arriva al muscolo con l'emoglobina, alla citocromo c ossidasi mitocondriale: la mioglobina ha per l'O₂ un'affinità superiore a quella dell'emoglobina ma inferiore a quella della citocromo c ossidasi. L'emoglobina cede spontaneamente l'O₂ alla mioglobina, che lo trasferisce alla citocromo c ossidasi.",
+      "pagine": [
+        679
+      ]
+    },
+    {
+      "id": "hb-018",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sulla mioglobina è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Si trova negli eritrociti",
+          "spiegazione": "Errata: si trova nel muscolo."
+        },
+        {
+          "id": "B",
+          "testo": "Si trova nel muscolo striato cardiaco e scheletrico; immagazzina O₂ nel citoplasma e lo rilascia ai mitocondri quando necessario",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Trasporta la CO₂ ai polmoni",
+          "spiegazione": "Errata: è una funzione dell'emoglobina."
+        },
+        {
+          "id": "D",
+          "testo": "È modulata dal 2,3-BPG",
+          "spiegazione": "Errata: non subisce modulazione allosterica."
+        },
+        {
+          "id": "E",
+          "testo": "Ha quattro siti di legame per l'O₂",
+          "spiegazione": "Errata: ne ha uno."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "La mioglobina si trova nelle cellule del muscolo striato cardiaco (miocardio) e scheletrico. La sua funzione è immagazzinare l'O₂ nel citoplasma e rilasciarlo ai mitocondri quando necessario, garantendo un rapido spostamento dell'O₂ nelle cellule muscolari. Ha un solo sito di legame e non è modulata da effettori allosterici.",
+      "pagine": [
+        665,
+        704
+      ]
+    },
+    {
+      "id": "hb-019",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Chi risolse per primi la struttura tridimensionale di emoglobina e mioglobina, ricevendo il Nobel nel 1962?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Watson e Crick",
+          "spiegazione": "Errata: risolsero la struttura del DNA."
+        },
+        {
+          "id": "B",
+          "testo": "Max Perutz (emoglobina) e John Kendrew (mioglobina)",
+          "spiegazione": "Corretta: sono gli scienziati citati nelle slide."
+        },
+        {
+          "id": "C",
+          "testo": "Singer e Nicolson",
+          "spiegazione": "Errata: proposero il modello a mosaico fluido."
+        },
+        {
+          "id": "D",
+          "testo": "Michaelis e Menten",
+          "spiegazione": "Errata: descrissero la cinetica enzimatica."
+        },
+        {
+          "id": "E",
+          "testo": "Hill e Bohr",
+          "spiegazione": "Errata: studiarono il legame dell'O₂, non la struttura cristallografica."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Le slide mostrano Max Perutz con il suo modello di emoglobina e John Kendrew con il modello di mioglobina, nel 1962. Il legame cooperativo dell'O₂ all'emoglobina fu invece descritto da Hill nel 1910.",
+      "pagine": [
+        671,
+        705
+      ]
+    },
+    {
+      "id": "hb-020",
+      "argomento": "emoglobina",
+      "sottoargomento": "Struttura di Hb, Mb ed eme",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché l'evoluzione dei vertebrati ha richiesto proteine dedicate al trasporto e all'immagazzinamento dell'O₂?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché l'O₂ è tossico e deve essere sempre legato",
+          "spiegazione": "Errata: non è la motivazione indicata."
+        },
+        {
+          "id": "B",
+          "testo": "Perché l'O₂ è molto solubile nel plasma",
+          "spiegazione": "Errata: è poco solubile."
+        },
+        {
+          "id": "C",
+          "testo": "Perché il metabolismo anaerobio rende più energia",
+          "spiegazione": "Errata: rende circa 15 volte meno."
+        },
+        {
+          "id": "D",
+          "testo": "Perché il metabolismo aerobico estrae dal glucosio circa 15 volte più energia, ma l'O₂ è poco solubile e, a differenza di unicellulari e invertebrati, i vertebrati non lo assorbono direttamente in tutte le cellule",
+          "spiegazione": "Corretta: è il ragionamento delle slide."
+        },
+        {
+          "id": "E",
+          "testo": "Perché i vertebrati non usano O₂",
+          "spiegazione": "Errata: lo usano nel metabolismo aerobico."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Il passaggio dal metabolismo anaerobio a quello aerobico ha reso disponibile molta più energia: da una molecola di glucosio in presenza di O₂ se ne estrae circa 15 volte di più. Unicellulari e invertebrati assorbono l'O₂ direttamente dall'ambiente; i vertebrati hanno sviluppato il sistema circolatorio e proteine per trasporto (emoglobina) e immagazzinamento (mioglobina) dell'O₂, che aumentano la solubilità di questo gas poco solubile.",
+      "pagine": [
+        662,
+        663,
+        681
+      ]
+    },
+    {
+      "id": "hb-021",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale forma ha la curva di saturazione della mioglobina e perché?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Sigmoide, per il legame cooperativo",
+          "spiegazione": "Errata: la mioglobina ha un solo sito e la curva è iperbolica."
+        },
+        {
+          "id": "B",
+          "testo": "Lineare",
+          "spiegazione": "Errata: non è lineare."
+        },
+        {
+          "id": "C",
+          "testo": "Iperbolica, perché la mioglobina ha un solo sito di legame: la saturazione cresce rapidamente e tende asintoticamente al 100%",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        },
+        {
+          "id": "D",
+          "testo": "A campana",
+          "spiegazione": "Errata: non è la forma della curva."
+        },
+        {
+          "id": "E",
+          "testo": "Iperbolica perché ha quattro siti indipendenti",
+          "spiegazione": "Errata: ne ha uno solo."
+        }
+      ],
+      "corretta": "C",
+      "spiegazione": "La mioglobina, proteina di riserva, ha un solo sito di legame per l'O₂: la curva di saturazione (θ o %) in funzione della pO₂ è iperbolica, con un rapido aumento iniziale e tendenza asintotica al 100% per pO₂ elevate. L'elevata affinità le permette di legare l'O₂ alle pO₂ del sangue periferico (arterioso 70-100 mmHg, venoso 20-40 mmHg); nelle cellule metabolicamente attive la pO₂ scende ulteriormente e la mioglobina cede l'O₂ alla catena respiratoria.",
+      "pagine": [
+        680
+      ]
+    },
+    {
+      "id": "hb-022",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quali sono i valori di P50 di mioglobina ed emoglobina riportati nelle slide?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Mioglobina 26 mmHg, emoglobina 1-3 mmHg",
+          "spiegazione": "Errata: i valori sono invertiti."
+        },
+        {
+          "id": "B",
+          "testo": "Mioglobina 1-3 mmHg, emoglobina 26 mmHg",
+          "spiegazione": "Corretta: la mioglobina ha P50 più bassa, cioè maggiore affinità."
+        },
+        {
+          "id": "C",
+          "testo": "Entrambe 26 mmHg",
+          "spiegazione": "Errata: la mioglobina è molto più affine."
+        },
+        {
+          "id": "D",
+          "testo": "Mioglobina 100 mmHg, emoglobina 40 mmHg",
+          "spiegazione": "Errata: non sono i valori di P50."
+        },
+        {
+          "id": "E",
+          "testo": "Entrambe 1-3 mmHg",
+          "spiegazione": "Errata: l'emoglobina ha P50 di 26 mmHg."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Confrontando le curve: quella della mioglobina è iperbolica, quella dell'emoglobina sigmoidale; la mioglobina ha, a ogni pO₂, un'affinità per l'O₂ maggiore dell'emoglobina; la P50 (pO₂ di semisaturazione) della mioglobina è 1-3 mmHg, quella dell'emoglobina 26 mmHg. Le differenze riflettono la struttura monomerica della mioglobina e tetramerica dell'emoglobina.",
+      "pagine": [
+        684
+      ]
+    },
+    {
+      "id": "hb-023",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Che cosa significa che il legame dell'O₂ all'emoglobina è cooperativo positivo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Ogni subunità lega l'O₂ indipendentemente dalle altre",
+          "spiegazione": "Errata: questo darebbe una curva iperbolica."
+        },
+        {
+          "id": "B",
+          "testo": "Il legame del primo O₂ riduce l'affinità delle altre subunità",
+          "spiegazione": "Errata: sarebbe cooperatività negativa."
+        },
+        {
+          "id": "C",
+          "testo": "L'O₂ si lega solo alle catene α",
+          "spiegazione": "Errata: si lega a tutte e quattro le subunità."
+        },
+        {
+          "id": "D",
+          "testo": "L'emoglobina lega O₂ e CO nello stesso sito contemporaneamente",
+          "spiegazione": "Errata: non è la definizione di cooperatività."
+        },
+        {
+          "id": "E",
+          "testo": "Il legame di una molecola di O₂ a un eme aumenta l'affinità degli altri eme per l'O₂, e così via con le altre subunità; ne deriva la curva sigmoide",
+          "spiegazione": "Corretta: è la definizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'andamento sigmoidale della curva dell'emoglobina è dovuto al legame cooperativo positivo tra i 4 gruppi eme, uno per subunità: il legame di una molecola di O₂ al ferro di un eme aumenta l'efficienza di legame di un'altra molecola di O₂ a un'altra subunità, e così via. L'O₂ è quindi un effettore allosterico omotropico positivo.",
+      "pagine": [
+        685,
+        698
+      ]
+    },
+    {
+      "id": "hb-024",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 3,
+      "tipo": "affermazioni",
+      "testo": "Quale affermazione sugli stati T e R dell'emoglobina è CORRETTA?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Lo stato T (teso) ha alta affinità per l'O₂ e prevale nei polmoni",
+          "spiegazione": "Errata: lo stato T ha bassa affinità e prevale nei tessuti."
+        },
+        {
+          "id": "B",
+          "testo": "La transizione T→R non modifica la struttura quaternaria",
+          "spiegazione": "Errata: la modifica."
+        },
+        {
+          "id": "C",
+          "testo": "La mioglobina passa tra stati T e R",
+          "spiegazione": "Errata: il comportamento allosterico è tipico delle proteine con struttura quaternaria."
+        },
+        {
+          "id": "D",
+          "testo": "Il 2,3-BPG stabilizza lo stato R",
+          "spiegazione": "Errata: stabilizza lo stato T."
+        },
+        {
+          "id": "E",
+          "testo": "Lo stato T (teso) ha bassa affinità e prevale a basse pO₂ (tessuti); lo stato R (rilassato) ha alta affinità e prevale ad alte pO₂ (polmoni); la transizione comporta modifiche della struttura terziaria e quaternaria",
+          "spiegazione": "Corretta: è la descrizione delle slide."
+        }
+      ],
+      "corretta": "E",
+      "spiegazione": "L'emoglobina lega l'O₂ efficientemente dove la pO₂ è alta (polmoni) e lo cede dove è bassa (tessuti): comportamento allosterico tipico delle proteine con struttura quaternaria. La curva sigmoide riflette la transizione da una conformazione tesa (T), a bassa affinità, prevalente a basse pO₂, a una conformazione rilassata (R), ad alta affinità, prevalente ad alte pO₂. Il passaggio deossi → ossi comporta modifiche della struttura terziaria e quaternaria.",
+      "pagine": [
+        686,
+        687
+      ]
+    },
+    {
+      "id": "hb-025",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 3,
+      "tipo": "calcolo",
+      "testo": "Secondo le slide, la saturazione dell'Hb è circa 97-98% nei polmoni (pO₂ ≈ 100 mmHg) e circa 75% nei tessuti a riposo (pO₂ ≈ 40 mmHg). Quale frazione dell'O₂ legato viene ceduta circa ai tessuti a riposo?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Circa il 75%",
+          "spiegazione": "Errata: 75% è la saturazione residua, non la frazione ceduta."
+        },
+        {
+          "id": "B",
+          "testo": "Circa il 98%",
+          "spiegazione": "Errata: è la saturazione nei polmoni."
+        },
+        {
+          "id": "C",
+          "testo": "Circa il 50%",
+          "spiegazione": "Errata: corrisponderebbe alla P50."
+        },
+        {
+          "id": "D",
+          "testo": "Circa il 23% (dal 98% al 75%), cioè meno di un quarto dell'O₂ legato",
+          "spiegazione": "Corretta: 98 − 75 = 23 punti; 23/98 ≈ 23%."
+        },
+        {
+          "id": "E",
+          "testo": "Nessuno",
+          "spiegazione": "Errata: una parte viene ceduta per il metabolismo basale."
+        }
+      ],
+      "corretta": "D",
+      "spiegazione": "Nei polmoni (pO₂ ≈ 100 mmHg) la saturazione è quasi massima (97-98%); nei tessuti a riposo (pO₂ ≈ 40 mmHg) scende a circa il 75%: l'Hb cede circa 23 punti percentuali, cioè meno di un quarto dell'O₂ legato, sufficiente per il metabolismo basale. Sotto sforzo (pO₂ ≈ 20 mmHg) la curva consente di rilasciare gran parte dell'O₂: l'emoglobina mantiene così un'ampia riserva.",
+      "pagine": [
+        688
+      ]
+    },
+    {
+      "id": "hb-026",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 3,
+      "tipo": "ragionamento",
+      "testo": "Perché una proteina con curva iperbolica e P50 di 1-3 mmHg (come la mioglobina) sarebbe un pessimo trasportatore di O₂ nel sangue?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "Perché non legherebbe O₂ nei polmoni",
+          "spiegazione": "Errata: lo legherebbe facilmente."
+        },
+        {
+          "id": "B",
+          "testo": "Perché sarebbe quasi satura sia nei polmoni (100 mmHg) sia nei tessuti (20-40 mmHg) e cederebbe pochissimo O₂ ai tessuti",
+          "spiegazione": "Corretta: l'alta affinità impedirebbe il rilascio alle pO₂ tissutali."
+        },
+        {
+          "id": "C",
+          "testo": "Perché cederebbe tutto l'O₂ già nei polmoni",
+          "spiegazione": "Errata: avendo alta affinità lo tratterrebbe."
+        },
+        {
+          "id": "D",
+          "testo": "Perché è troppo grande",
+          "spiegazione": "Errata: non è il motivo."
+        },
+        {
+          "id": "E",
+          "testo": "Perché lega anche la CO₂",
+          "spiegazione": "Errata: non è il motivo."
+        }
+      ],
+      "corretta": "B",
+      "spiegazione": "Un trasportatore deve legare O₂ nei polmoni (pO₂ ≈ 100 mmHg) e cederne una frazione apprezzabile nei tessuti (pO₂ ≈ 30 mmHg). Con P50 di 1-3 mmHg e curva iperbolica, la mioglobina resterebbe quasi satura anche nei tessuti e rilascerebbe pochissimo O₂. L'emoglobina, con curva sigmoide e P50 di 26 mmHg, ha la zona ripida proprio nell'intervallo delle pO₂ tissutali.",
+      "pagine": [
+        680,
+        683,
+        684
+      ]
+    },
+    {
+      "id": "hb-027",
+      "argomento": "emoglobina",
+      "sottoargomento": "Curve di legame e cooperatività",
+      "difficolta": 2,
+      "tipo": "affermazioni",
+      "testo": "Quale parametro indica la frazione dei siti di legame dell'emoglobina occupati da O₂?",
+      "opzioni": [
+        {
+          "id": "A",
+          "testo": "YO₂ (saturazione), equivalente a θ per la mioglobina",
+          "spiegazione": "Corretta: è il parametro indicato nelle slide."
+        },
+        {
+          "id": "B",
+          "testo": "P50",
+          "spiegazione": "Errata: è la pO₂ alla quale metà dei siti è occupata."
+        },
+        {
+          "id": "C",
+          "testo": "Km",
+          "spiegazione": "Errata: è un parametro della cinetica enzimatica."
+        },
+        {
+          "id": "D",
+          "testo": "pH",
+          "spiegazione": "Errata: misura la concentrazione di H⁺."
+        },
+        {
+          "id": "E",
+          "testo": "MCV",
+          "spiegazione": "Errata: è il volume corpuscolare medio."
+        }
+      ],
+      "corretta": "A",
+      "spiegazione": "Il parametro YO₂ indica la percentuale di saturazione dell'emoglobina e rappresenta la frazione dei siti di legame occupati da O₂ rispetto ai disponibili; θ per la mioglobina corrisponde a YO₂ per l'emoglobina. La curva di dissociazione rappresenta la percentuale di HbO₂ sull'emoglobina totale in funzione della pO₂.",
+      "pagine": [
+        683,
+        685
+      ]
+    }
+  ]
+}
