@@ -8,6 +8,7 @@
     "data": "tsx scripts/build-data.ts",
     "validate": "tsx scripts/validate-questions.ts",
     "next-id": "tsx scripts/next-id.ts",
+    "bilancia": "tsx scripts/bilancia-lettere.ts",
     "prebuild": "npm run validate -- --quiet && npm run data",
     "build": "next build",
     "postbuild": "tsx scripts/build-sw.ts",
